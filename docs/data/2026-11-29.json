@@ -1,0 +1,487 @@
+{
+ "date": "2026-11-29",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+   "title_zh": "無國界醫生表示，兩名工作人員在以色列對加薩的襲擊中喪生",
+   "summary_en": "Israeli forces attacked a medical clinic in Gaza City, killing two workers from Doctors Without Borders (MSF). The charity said the building was clearly marked, but it was still hit directly. MSF stated that 17 of its staff have died during the war.",
+   "summary_zh": "以色列軍隊襲擊了加薩市的一家診所，導致兩名無國界醫生（MSF）工作人員喪生。該慈善機構表示建築物有明顯標記，但仍直接遭受攻擊。無國界醫生表示已有 17 名員工在戰爭中死亡。",
+   "why_important_en": "This news is important because it shows the serious danger aid workers face while helping civilians in war zones.",
+   "why_important_zh": "這則新聞很重要，因為它展現了人道援助人員在戰區提供平民醫療協助時所面臨的嚴重危險。",
+   "vocab": [
+    {
+     "word": "strike",
+     "pos": "n.",
+     "kk": "[straɪk]",
+     "meaning_zh": "攻擊；罷工",
+     "definition_en": "a sudden military attack or a stop in work",
+     "sentence_en": "The bus drivers went on strike for better pay yesterday.",
+     "sentence_zh": "公車司機昨天為了爭取更好的薪資而發動罷工。",
+     "synonyms": [
+      "attack"
+     ],
+     "collocations": [
+      "go on strike",
+      "air strike"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "clinic",
+     "pos": "n.",
+     "kk": "[ˈklɪnɪk]",
+     "meaning_zh": "診所",
+     "definition_en": "a place where people go to get medical care or advice",
+     "sentence_en": "I need to visit the local dental clinic this afternoon.",
+     "sentence_zh": "我今天下午需要去一趟當地的牙醫診所。",
+     "synonyms": [
+      "medical center"
+     ],
+     "collocations": [
+      "walk-in clinic",
+      "medical clinic"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "location",
+     "pos": "n.",
+     "kk": "[loˈkeʃən]",
+     "meaning_zh": "地點、位置",
+     "definition_en": "a specific place or position",
+     "sentence_en": "The restaurant is in a very convenient location near the subway.",
+     "sentence_zh": "這間餐廳位於地鐵站附近的便利位置。",
+     "synonyms": [
+      "site",
+      "place"
+     ],
+     "collocations": [
+      "convenient location",
+      "central location"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "claim",
+     "pos": "v.",
+     "kk": "[klem]",
+     "meaning_zh": "聲稱；主張",
+     "definition_en": "to state that something is true without having proof",
+     "sentence_en": "He claims that he lost the hotel room key yesterday.",
+     "sentence_zh": "他聲稱他昨天把飯店房間的鑰匙弄丟了。",
+     "synonyms": [
+      "state",
+      "assert"
+     ],
+     "collocations": [
+      "claim that",
+      "false claim"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Argentina's bid to stop Falklands oil drilling rejected",
+   "title_zh": "阿根廷阻止福克蘭群島石油開採的企圖遭到駁回",
+   "summary_en": "A business partnership between UK and Israeli companies plans to search for oil and gas near the Falkland Islands. Argentina tried to stop this activity because it claims ownership of the islands. However, Argentina's attempt to halt the drilling was rejected.",
+   "summary_zh": "一家英以合資企業計劃在福克蘭群島附近探勘石油與天然氣。阿根廷因主張擁有該群島主權而試圖阻止該項行動。然而，阿根廷阻止開採的企圖已遭到駁回。",
+   "why_important_en": "It highlights continuous international tension over valuable natural resources and territorial ownership.",
+   "why_important_zh": "這凸顯了國際間針對珍貴自然資源以及領土主權歸屬的持續緊張局勢。",
+   "vocab": [
+    {
+     "word": "bid",
+     "pos": "n.",
+     "kk": "[bɪd]",
+     "meaning_zh": "努力、企圖；投標",
+     "definition_en": "an attempt to achieve something, or an offer of a price",
+     "sentence_en": "Our company submitted a bid for the government project.",
+     "sentence_zh": "我們公司為該政府專案提交了投標書。",
+     "synonyms": [
+      "attempt",
+      "offer"
+     ],
+     "collocations": [
+      "make a bid",
+      "bid for"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "reject",
+     "pos": "v.",
+     "kk": "[rɪˈdʒɛkt]",
+     "meaning_zh": "拒絕；駁回",
+     "definition_en": "to refuse to accept, use, or agree to something",
+     "sentence_en": "The manager rejected our proposal because the cost was too high.",
+     "sentence_zh": "經理拒絕了我們的提案，因為成本太高了。",
+     "synonyms": [
+      "refuse",
+      "decline"
+     ],
+     "collocations": [
+      "reject an offer",
+      "reject an application"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "venture",
+     "pos": "n.",
+     "kk": "[ˈvɛntʃɚ]",
+     "meaning_zh": "商業冒險；合資企業",
+     "definition_en": "a new business activity that involves risk",
+     "sentence_en": "The two partners started a new tech venture last year.",
+     "sentence_zh": "這兩位合夥人去年開辦了一家新的科技企業。",
+     "synonyms": [
+      "enterprise",
+      "project"
+     ],
+     "collocations": [
+      "joint venture",
+      "business venture"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "seek",
+     "pos": "v.",
+     "kk": "[sik]",
+     "meaning_zh": "尋求；試圖",
+     "definition_en": "to try to find or get something",
+     "sentence_en": "Many college graduates are seeking full-time jobs online right now.",
+     "sentence_zh": "許多大學畢業生現在正在網路上尋找全職工作。",
+     "synonyms": [
+      "look for",
+      "search"
+     ],
+     "collocations": [
+      "seek advice",
+      "seek approval"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+   "title_zh": "阿富汗爆炸造成 10 名學生喪生、百餘人受傷，官員表示",
+   "summary_en": "A powerful explosion occurred near a school in Afghanistan, killing 10 students. The blast also injured more than 100 other people. An official said the accident happened because of careless storage at a nearby explosives warehouse.",
+   "summary_zh": "阿富汗一所學校附近發生強烈爆炸，造成 10 名學生死亡。爆炸還造成其他 100 多人受傷。一名官員表示，事故原因是附近炸藥倉庫保管不慎所致。",
+   "why_important_en": "This incident shows the severe danger of keeping hazardous materials close to schools and public areas.",
+   "why_important_zh": "這起事件展現了將危險物品存放於學校和公共區域附近的嚴重危險。",
+   "vocab": [
+    {
+     "word": "injure",
+     "pos": "v.",
+     "kk": "[ˈɪndʒɚ]",
+     "meaning_zh": "使受傷",
+     "definition_en": "to hurt or cause physical harm to someone",
+     "sentence_en": "He injured his shoulder while moving heavy boxes this morning.",
+     "sentence_zh": "他今天早上搬重箱子時弄傷了肩膀。",
+     "synonyms": [
+      "hurt",
+      "wound"
+     ],
+     "collocations": [
+      "seriously injure",
+      "injure a shoulder"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "official",
+     "pos": "n.",
+     "kk": "[əˈfɪʃəl]",
+     "meaning_zh": "官員、主管",
+     "definition_en": "a person who holds a position of authority in an organization",
+     "sentence_en": "A city official will inspect our new office building tomorrow.",
+     "sentence_zh": "一位市府官員明天將會視察我們的新辦公大樓。",
+     "synonyms": [
+      "officer",
+      "executive"
+     ],
+     "collocations": [
+      "government official",
+      "company official"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "blast",
+     "pos": "n.",
+     "kk": "[blæst]",
+     "meaning_zh": "爆炸；強風",
+     "definition_en": "an explosion or a sudden strong movement of air",
+     "sentence_en": "A cold blast of wind hit us when opening the door.",
+     "sentence_zh": "打開門時，一陣冷風向我們迎面襲來。",
+     "synonyms": [
+      "explosion",
+      "burst"
+     ],
+     "collocations": [
+      "loud blast",
+      "blast of cold air"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "depot",
+     "pos": "n.",
+     "kk": "[ˈdipo]",
+     "meaning_zh": "倉庫；調度站",
+     "definition_en": "a place where goods or vehicles are stored",
+     "sentence_en": "All city delivery trucks return to the main depot at night.",
+     "sentence_zh": "所有市區外送卡車晚上都會返回總調度站。",
+     "synonyms": [
+      "warehouse",
+      "storehouse"
+     ],
+     "collocations": [
+      "bus depot",
+      "storage depot"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+   "title_zh": "阿富汗東部學校爆炸造成 10 人死亡、110 人受傷",
+   "summary_en": "A terrible explosion took place outside a school in eastern Afghanistan, killing 10 people and wounding 110. Most of the victims were young children. Local officials explained that the blast was caused by safety negligence at a mining depot next door.",
+   "summary_zh": "阿富汗東部一所學校外發生嚴重爆炸，造成 10 人死亡、110 人受傷。受害者大部分是兒童。當地官員解釋，爆炸是由隔壁採礦倉庫的安全疏失所造成的。",
+   "why_important_en": "It points out that poor safety standards and carelessness can lead to huge tragedies for young students.",
+   "why_important_zh": "這起事件指出，差勁的安全規範與人為疏忽可能對年幼學生造成重大悲劇。",
+   "vocab": [
+    {
+     "word": "wound",
+     "pos": "v.",
+     "kk": "[wund]",
+     "meaning_zh": "使受傷",
+     "definition_en": "to damage a part of the body, usually cutting the skin",
+     "sentence_en": "She wounded her arm on a sharp corner of the desk.",
+     "sentence_zh": "她的手臂在桌子的尖角上被弄傷了。",
+     "synonyms": [
+      "hurt",
+      "injure"
+     ],
+     "collocations": [
+      "badly wound",
+      "fatal wound"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "victim",
+     "pos": "n.",
+     "kk": "[ˈvɪktɪm]",
+     "meaning_zh": "受害者",
+     "definition_en": "someone who has suffered harm, damage, or death",
+     "sentence_en": "The bank offers quick support to victims of online credit fraud.",
+     "sentence_zh": "銀行為線上信用卡詐騙的受害者提供迅速的協助。",
+     "synonyms": [
+      "casualty",
+      "sufferer"
+     ],
+     "collocations": [
+      "innocent victim",
+      "fraud victim"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "negligence",
+     "pos": "n.",
+     "kk": "[ˈnɛɡlədʒəns]",
+     "meaning_zh": "疏忽、粗心",
+     "definition_en": "failure to take proper care in doing something",
+     "sentence_en": "The car accident occurred because of the driver's gross negligence.",
+     "sentence_zh": "這起車禍是由於駕駛的重大疏忽所引起的。",
+     "synonyms": [
+      "carelessness",
+      "neglect"
+     ],
+     "collocations": [
+      "gross negligence",
+      "due to negligence"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "initial",
+     "pos": "adj.",
+     "kk": "[ɪˈnɪʃəl]",
+     "meaning_zh": "最初的、早期的",
+     "definition_en": "happening at the beginning of a process or event",
+     "sentence_en": "Our initial plan was to finish the report before lunch.",
+     "sentence_zh": "我們最初的計劃是在午餐前完成這份報告。",
+     "synonyms": [
+      "first",
+      "early"
+     ],
+     "collocations": [
+      "initial plan",
+      "initial reaction"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Labor brand ‘damaged’ by federal budget, Paterson says",
+   "title_zh": "2026 維多利亞州選舉即時開票：綠黨領袖稱「歷史性」成果可能讓其成為反對黨；派特森稱工黨品牌受聯邦預算「損害」",
+   "summary_en": "The Victorian Coalition has won the state election, defeating the Labor party after 12 years in power. Labor suffered a major loss that political leaders called historic. Meanwhile, the Greens party had very strong results and may become the main opposition.",
+   "summary_zh": "維多利亞州聯盟黨贏得該州選舉，擊敗了執政 12 年的工黨。工黨遭遇了政界領袖稱之為歷史性的重大挫敗。同時，綠黨取得了極為亮眼的成績，可能會成為主要反對黨。",
+   "why_important_en": "The election outcome brings a major political shift in the state and may alter future government policies.",
+   "why_important_zh": "選舉結果帶來了該州重大的政治版圖轉變，並可能改變未來的政府政策。",
+   "vocab": [
+    {
+     "word": "defeat",
+     "pos": "n.",
+     "kk": "[dɪˈfit]",
+     "meaning_zh": "失敗、挫敗",
+     "definition_en": "a loss in a game, election, or battle",
+     "sentence_en": "The tennis player accepted the defeat with a warm smile.",
+     "sentence_zh": "那位網球選手帶著溫暖的微笑接受了失敗。",
+     "synonyms": [
+      "loss",
+      "failure"
+     ],
+     "collocations": [
+      "suffer a defeat",
+      "narrow defeat"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "damage",
+     "pos": "v.",
+     "kk": "[ˈdæmɪdʒ]",
+     "meaning_zh": "損害、破壞",
+     "definition_en": "to harm or spoil the quality or value of something",
+     "sentence_en": "Heavy summer rain can seriously damage the outdoor wooden furniture.",
+     "sentence_zh": "夏天的暴雨會嚴重損害戶外木製家具。",
+     "synonyms": [
+      "harm",
+      "ruin"
+     ],
+     "collocations": [
+      "damage the reputation",
+      "badly damage"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "extraordinary",
+     "pos": "adj.",
+     "kk": "[ɪkˈstrɔrdnˌɛri]",
+     "meaning_zh": "非凡的、出色的",
+     "definition_en": "very unusual, special, or surprising",
+     "sentence_en": "The young musician gave an extraordinary piano performance last weekend.",
+     "sentence_zh": "那位年輕音樂家上週末帶來了一場非凡的鋼琴演奏。",
+     "synonyms": [
+      "amazing",
+      "remarkable"
+     ],
+     "collocations": [
+      "extraordinary talent",
+      "extraordinary result"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "rapid",
+     "pos": "adj.",
+     "kk": "[ˈræpɪd]",
+     "meaning_zh": "迅速的、快速的",
+     "definition_en": "happening or moving very quickly",
+     "sentence_en": "The internet company achieved rapid growth over the past year.",
+     "sentence_zh": "這家互聯網公司在過去一年中實現了快速成長。",
+     "synonyms": [
+      "fast",
+      "quick"
+     ],
+     "collocations": [
+      "rapid growth",
+      "rapid change"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-11-29/n1-summary.mp3",
+  "n1-w1": "audio/2026-11-29/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-11-29/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-11-29/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-11-29/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-11-29/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-11-29/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-11-29/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-11-29/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-11-29/n2-summary.mp3",
+  "n2-w1": "audio/2026-11-29/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-11-29/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-11-29/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-11-29/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-11-29/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-11-29/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-11-29/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-11-29/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-11-29/n3-summary.mp3",
+  "n3-w1": "audio/2026-11-29/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-11-29/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-11-29/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-11-29/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-11-29/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-11-29/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-11-29/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-11-29/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-11-29/n4-summary.mp3",
+  "n4-w1": "audio/2026-11-29/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-11-29/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-11-29/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-11-29/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-11-29/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-11-29/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-11-29/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-11-29/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-11-29/n5-summary.mp3",
+  "n5-w1": "audio/2026-11-29/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-11-29/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-11-29/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-11-29/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-11-29/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-11-29/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-11-29/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-11-29/n5-w4-ex.mp3"
+ }
+}
