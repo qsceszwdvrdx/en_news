@@ -94,7 +94,7 @@ svg.i{width:1em;height:1em;fill:currentColor;vertical-align:-.125em}
 .tag{font-size:.7rem;font-weight:700;border-radius:6px;padding:1px 7px;background:var(--surface);color:var(--muted);border:1px solid var(--line)}
 .tag.toeic{background:var(--ok-soft);color:var(--ok);border-color:transparent}
 .v-mean{display:grid;gap:2px}
-.v-mean .meaning{font-size:1.06rem;font-weight:700;line-height:1.5}
+.v-mean .meaning{font-size:1.06rem;font-weight:700;line-height:1.5;color:var(--fg)}
 .v-def{margin:0;color:var(--muted);font-size:.92rem;line-height:1.55}
 body.en-only .v-def{color:var(--fg);font-size:.98rem}
 .meaning{display:inline-block;font-weight:600}
@@ -150,12 +150,10 @@ body.quiz .hint{display:flex}
 .tabs button{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:7px 16px;font:inherit;font-size:.92rem;cursor:pointer}
 .tabs button.on{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
 .tabs button b{margin-left:6px;font-size:.8rem;opacity:.85}
-.wlist{display:grid;gap:10px;margin-top:12px}
-.wrow{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.wrow .wm{flex:1;min-width:0}
-.wrow .wm p{margin:2px 0 0;font-size:.9rem}
-.wrow .meta{font-size:.78rem;color:var(--muted)}
-.wrow .wex{font-size:.86rem;margin-top:4px}.wrow .wex .zh{font-size:.8rem}
+.wlist{display:grid;gap:12px;margin-top:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+.wrow{background:var(--surface);border:1px solid var(--line)}
+.wrow .meta{font-size:.78rem;color:var(--muted);margin-top:-2px}
+.wrow.learned{opacity:1}
 .empty{color:var(--muted);text-align:center;padding:30px 0}
 .syncbox{margin-top:22px;padding:14px 16px;border-radius:14px;background:var(--accent-soft);font-size:.88rem;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .syncbox span{flex:1;min-width:220px}
