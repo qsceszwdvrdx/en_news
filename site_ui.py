@@ -120,6 +120,15 @@ body.quiz .hint{display:flex}
 .day ol{margin:0;padding-left:1.2rem;color:var(--muted);font-size:.92rem}
 .day li{margin:2px 0;display:list-item}
 .foot{margin-top:36px;text-align:center;color:var(--muted);font-size:.82rem}
+.runbox{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:18px;padding:14px 18px;border:1px solid var(--line);
+  border-radius:var(--r);background:var(--surface);box-shadow:var(--shadow)}
+.runbox[data-s=run]{border-color:var(--accent);background:var(--accent-soft)}
+.runbox[data-s=fail]{background:var(--warn-soft)}
+.runinfo{flex:1;min-width:240px;display:grid;gap:2px}
+.runinfo span{font-size:.92rem}
+.runinfo small{color:var(--muted);font-size:.78rem}
+.runbtn{background:var(--accent);color:var(--accent-fg);border-color:var(--accent);font-weight:600}
+.runbtn:hover{text-decoration:none;filter:brightness(1.08)}
 /* learned / new */
 .st{flex:none}
 .st button{padding:5px 9px;font-size:1.1rem;line-height:1;display:inline-grid;place-items:center}
@@ -197,7 +206,26 @@ function copyLearned(btn){const t=learnedList().join('\\n');(navigator.clipboard
   ()=>{btn.textContent='已複製 ✓';setTimeout(()=>btn.textContent='複製清單',1500)},()=>prompt('複製以下清單',t))}
 document.addEventListener('click',e=>{const b=e.target.closest('.st button');if(!b)return;
   const h=b.closest('[data-w]');if(h)vset(h.dataset.w,b.dataset.s)});
-window.addEventListener('DOMContentLoaded',()=>{vrender();vsync();readMark()});
+window.addEventListener('DOMContentLoaded',()=>{vrender();vsync();readMark();runStatus()});
+
+/* 立即更新：讀 GitHub Actions 公開 API 顯示執行進度（不需金鑰） */
+const RUNS='https://api.github.com/repos/qsceszwdvrdx/en_news/actions/workflows/daily-news.yml/runs?per_page=1';
+let runT=null,runWatch=0;try{runWatch=+sessionStorage.runWatch||0}catch(e){}
+function ago(t){const m=Math.round((Date.now()-new Date(t))/60000);
+  return m<1?'剛剛':m<60?m+' 分鐘前':m<1440?Math.round(m/60)+' 小時前':Math.round(m/1440)+' 天前'}
+async function runStatus(){const el=$('#runst'),box=$('#runbox');if(!el)return;clearTimeout(runT);
+  try{const r=await fetch(RUNS,{cache:'no-store'});if(!r.ok)throw 0;const x=((await r.json()).workflow_runs||[])[0];
+    if(!x){el.textContent='還沒有執行紀錄';return}
+    const watching=runWatch&&Date.now()-runWatch<10*60000,mine=new Date(x.created_at)>=runWatch-60000;
+    if(x.status!=='completed'){box.dataset.s='run';el.textContent='⏳ 正在產生今天的新聞…（'+ago(x.created_at)+'開始）';runT=setTimeout(runStatus,20000);return}
+    if(x.conclusion==='success'){box.dataset.s='ok';
+      el.innerHTML=watching&&mine?'✓ 產生完成！網站約 1 分鐘後更新，<a href="javascript:location.reload()">重新整理</a>'
+                                 :'✓ 最近一次更新：'+ago(x.updated_at)}
+    else{box.dataset.s='fail';el.innerHTML='✗ 最近一次執行失敗（'+ago(x.updated_at)+'）<a href="'+x.html_url+'" target="_blank" rel="noopener">看紀錄</a>'}
+    if(watching&&!mine){el.textContent='等待 GitHub 開始執行…（在 GitHub 按下 Run workflow 後會出現）';runT=setTimeout(runStatus,15000)}
+  }catch(e){el.textContent='暫時無法取得執行狀態'}}
+function runClicked(){runWatch=Date.now();try{sessionStorage.runWatch=runWatch}catch(e){}runT=setTimeout(runStatus,8000)}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&$('#runst'))runStatus()});
 
 /* 每一天的已讀 / 未讀（打開過該日頁面即算已讀，記在瀏覽器） */
 function readMap(){try{return JSON.parse(localStorage.readDays||'{}')}catch(e){return {}}}
@@ -226,12 +254,11 @@ function renderWords(){const L={new:[],learned:[]};WORDS.forEach(x=>L[vstate(x.w
   vmark()}
 """
 
-# 陌生＝天文望遠鏡（看遠方、還沒看過）；熟悉＝放大鏡（近看過了）
-ICON_NEW = ('<svg class="i" viewBox="0 0 24 24"><g transform="rotate(-35 11 12)"><rect x="3" y="10" width="13" height="4.5" rx="1"/>'
-            '<rect x="15.5" y="9" width="4" height="6.5" rx="1"/><rect x="1.5" y="10.9" width="2" height="2.7" rx=".5"/></g>'
-            '<path d="M10.5 14L7 22M10.5 14L14 22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>')
-ICON_DONE = ('<svg class="i" viewBox="0 0 24 24" style="fill:none" stroke="currentColor" stroke-linecap="round">'
-             '<circle cx="10" cy="10" r="6.5" stroke-width="2.6"/><path d="M15 15l6 6" stroke-width="3.4"/></svg>')
+# 陌生＝月亮（夜晚、看不清楚）；熟悉＝太陽（白天、看得清楚）
+ICON_NEW = '<svg class="i" viewBox="0 0 24 24"><path d="M20.5 14.8A8.8 8.8 0 0 1 9.2 3.5a8.8 8.8 0 1 0 11.3 11.3z"/></svg>'
+ICON_DONE = ('<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6"/>'
+             '<path d="M12 1.8v2.6M12 19.6v2.6M1.8 12h2.6M19.6 12h2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8" '
+             'stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>')
 # 陌生 / 熟悉 的切換按鈕（icon；滑鼠移上去有文字提示）
 ST = (f'<span class="seg st"><button data-s="new" title="陌生" aria-label="陌生">{ICON_NEW}</button>'
       f'<button data-s="learned" title="熟悉" aria-label="熟悉">{ICON_DONE}</button></span>')
@@ -338,7 +365,13 @@ def render_index(days: list[tuple[str, list[str], int]]) -> str:
     body = ('<div class="top"><span class="brand">每日新聞 × 單字<small>Daily News &amp; Vocabulary</small></span>'
             '<a class="pill" href="words.html">📚 我的單字</a></div>'
             '<div class="hero"><h1>每天 5 則英文新聞<br>邊讀邊學多益單字</h1>'
-            '<p class="sub">每天台灣時間 07:00 自動更新 · 英文語音 · 中英對照 · 單字自測</p></div>'
+            '<p class="sub">每天台灣時間 04:07 自動更新 · 英文語音 · 中英對照 · 單字自測</p></div>'
+            '<div class="runbox" id="runbox"><div class="runinfo"><b>想現在就看今天的新聞？</b>'
+            '<span id="runst">讀取執行狀態中…</span>'
+            '<small>按下後會開啟 GitHub，點右側 <b>Run workflow</b> → <b>Run workflow</b>；約 3 分鐘完成，這裡會自動顯示進度。'
+            '同一天重跑會覆蓋當天內容。</small></div>'
+            '<a class="pill runbtn" href="https://github.com/qsceszwdvrdx/en_news/actions/workflows/daily-news.yml" '
+            'target="_blank" rel="noopener" onclick="runClicked()">⟳ 立即更新今天新聞</a></div>'
             f'<div class="days">{"".join(cards)}</div>'
             '<div class="foot"><a href="https://github.com/qsceszwdvrdx/en_news">GitHub</a></div>')
     return page("每日新聞 × 單字學習", body, "每天 5 則英文新聞、語音、多益單字")
