@@ -122,7 +122,7 @@ body.quiz .hint{display:flex}
 .foot{margin-top:36px;text-align:center;color:var(--muted);font-size:.82rem}
 /* learned / new */
 .st{flex:none}
-.st button{padding:5px 9px;font-size:.95rem;line-height:1;display:inline-grid;place-items:center}
+.st button{padding:5px 9px;font-size:1.1rem;line-height:1;display:inline-grid;place-items:center}
 .st button[data-s=new].on{background:var(--accent);color:var(--accent-fg)}
 .st button[data-s=learned].on{background:var(--ok);color:#fff}
 .v.learned{opacity:.6}
@@ -173,7 +173,7 @@ window.addEventListener('DOMContentLoaded',()=>{
     const sp=parseFloat(localStorage.sp||1);const b=$$('.seg:not(.st) button').find(x=>parseFloat(x.dataset.v)===sp);if(b)setSpeed(sp,b)}catch(e){}
     mode()}});
 
-/* 單字分類：學過了 / 新單字（存在瀏覽器 localStorage，可同步到 GitHub 給下次產生單字參考） */
+/* 單字分類：熟悉 / 陌生（存在瀏覽器 localStorage，可同步到 GitHub 給下次產生單字參考） */
 const VK='vocabState';let VS;try{VS=JSON.parse(localStorage[VK]||'{}')}catch(e){VS={}}
 if(!VS.words)VS={words:{},synced:0};
 function vsave(){try{localStorage[VK]=JSON.stringify(VS)}catch(e){}}
@@ -222,15 +222,19 @@ function renderWords(){const L={new:[],learned:[]};WORDS.forEach(x=>L[vstate(x.w
   learnedList().filter(w=>!known.has(w)).forEach(w=>L.learned.push({w,kk:'',pos:'',zh:'',def:'',a:'',d:[]}));
   $('#cnt-new').textContent=L.new.length;$('#cnt-learned').textContent=L.learned.length;
   $$('.tabs button[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
-  $('#wlist').innerHTML=L[tab].length?L[tab].map(row).join(''):'<p class="empty">'+(tab==='new'?'沒有新單字了 🎉':'還沒有標記學過的單字')+'</p>';
+  $('#wlist').innerHTML=L[tab].length?L[tab].map(row).join(''):'<p class="empty">'+(tab==='new'?'沒有陌生的單字了 🎉':'還沒有標記熟悉的單字')+'</p>';
   vmark()}
 """
 
-ICON_NEW = '<svg class="i" viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1zM19 15l.9 2.6 2.6.9-2.6.9L19 22l-.9-2.6-2.6-.9 2.6-.9z"/></svg>'
-ICON_DONE = '<svg class="i" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.5 14.6L6 12.1l1.4-1.4 3.1 3.1 6.1-6.1L18 9.1z"/></svg>'
-# 新單字 / 學過了 的切換按鈕（icon；滑鼠移上去有文字提示）
-ST = (f'<span class="seg st"><button data-s="new" title="新單字" aria-label="新單字">{ICON_NEW}</button>'
-      f'<button data-s="learned" title="學過了" aria-label="學過了">{ICON_DONE}</button></span>')
+# 陌生＝天文望遠鏡（看遠方、還沒看過）；熟悉＝放大鏡（近看過了）
+ICON_NEW = ('<svg class="i" viewBox="0 0 24 24"><g transform="rotate(-35 11 12)"><rect x="3" y="10" width="13" height="4.5" rx="1"/>'
+            '<rect x="15.5" y="9" width="4" height="6.5" rx="1"/><rect x="1.5" y="10.9" width="2" height="2.7" rx=".5"/></g>'
+            '<path d="M10.5 14L7 22M10.5 14L14 22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>')
+ICON_DONE = ('<svg class="i" viewBox="0 0 24 24" style="fill:none" stroke="currentColor" stroke-linecap="round">'
+             '<circle cx="10" cy="10" r="6.5" stroke-width="2.6"/><path d="M15 15l6 6" stroke-width="3.4"/></svg>')
+# 陌生 / 熟悉 的切換按鈕（icon；滑鼠移上去有文字提示）
+ST = (f'<span class="seg st"><button data-s="new" title="陌生" aria-label="陌生">{ICON_NEW}</button>'
+      f'<button data-s="learned" title="熟悉" aria-label="熟悉">{ICON_DONE}</button></span>')
 
 ICON_PLAY = '<svg class="i tri" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><svg class="i pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>'
 ICON_SPK = '<svg class="i tri" viewBox="0 0 24 24"><path d="M3 10v4h4l5 4V6L7 10H3zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><svg class="i pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>'
@@ -341,19 +345,19 @@ def render_index(days: list[tuple[str, list[str], int]]) -> str:
 
 
 def render_words(words: list[dict]) -> str:
-    """我的單字：所有日期的單字，分成「新單字 / 學過了」兩個分頁。"""
+    """我的單字：所有日期的單字，分成「陌生 / 熟悉」兩個分頁。"""
     import json
     data = json.dumps(words, ensure_ascii=False).replace("</", "<\\/")
     icon = json.dumps(ICON_SPK)
     body = ('<div class="top"><a class="brand" href="index.html">每日新聞 × 單字<small>Daily News &amp; Vocabulary</small></a>'
             '<a class="pill" href="index.html">← 回首頁</a></div>'
-            '<div class="hero"><h1>我的單字</h1><p class="sub">標記「學過了」的單字，之後產生新單字時會盡量避開</p></div>'
-            f'<div class="tabs"><button data-t="new" onclick="setTab(\'new\')" title="新單字">{ICON_NEW}新單字<b id="cnt-new">0</b></button>'
-            f'<button data-t="learned" onclick="setTab(\'learned\')" title="學過了">{ICON_DONE}學過了<b id="cnt-learned">0</b></button></div>'
+            '<div class="hero"><h1>我的單字</h1><p class="sub">標記為「熟悉」的單字，之後產生單字時會盡量避開，多選陌生的單字</p></div>'
+            f'<div class="tabs"><button data-t="new" onclick="setTab(\'new\')" title="陌生">{ICON_NEW}陌生<b id="cnt-new">0</b></button>'
+            f'<button data-t="learned" onclick="setTab(\'learned\')" title="熟悉">{ICON_DONE}熟悉<b id="cnt-learned">0</b></button></div>'
             '<div class="wlist" id="wlist"></div>'
             '<div class="syncbox"><span>分類記錄存在這個瀏覽器。按「同步到 GitHub」會開啟 GitHub 新增檔案頁，按 <b>Commit changes</b> 後，'
-            '下次產生單字就會讀取這份「學過了」清單並盡量選新的單字（其他裝置之後開啟網站也會自動套用）。</span>'
+            '下次產生單字就會讀取這份「熟悉」清單並盡量選陌生的單字（其他裝置之後開啟網站也會自動套用）。</span>'
             '<button class="pill" onclick="ghSync()">⇪ 同步到 GitHub</button>'
             '<button class="pill" onclick="copyLearned(this)">複製清單</button></div>'
             f'<script>const WORDS={data};const ICON={icon};const ST={json.dumps(ST)};{WORDS_JS}</script>')
-    return page("我的單字 · 每日新聞 × 單字", body, "已學過與新單字清單")
+    return page("我的單字 · 每日新聞 × 單字", body, "陌生與熟悉的單字清單")

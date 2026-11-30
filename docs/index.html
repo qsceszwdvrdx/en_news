@@ -118,7 +118,7 @@ body.quiz .hint{display:flex}
 .foot{margin-top:36px;text-align:center;color:var(--muted);font-size:.82rem}
 /* learned / new */
 .st{flex:none}
-.st button{padding:5px 9px;font-size:.95rem;line-height:1;display:inline-grid;place-items:center}
+.st button{padding:5px 9px;font-size:1.1rem;line-height:1;display:inline-grid;place-items:center}
 .st button[data-s=new].on{background:var(--accent);color:var(--accent-fg)}
 .st button[data-s=learned].on{background:var(--ok);color:#fff}
 .v.learned{opacity:.6}
@@ -167,7 +167,7 @@ window.addEventListener('DOMContentLoaded',()=>{
     const sp=parseFloat(localStorage.sp||1);const b=$$('.seg:not(.st) button').find(x=>parseFloat(x.dataset.v)===sp);if(b)setSpeed(sp,b)}catch(e){}
     mode()}});
 
-/* 單字分類：學過了 / 新單字（存在瀏覽器 localStorage，可同步到 GitHub 給下次產生單字參考） */
+/* 單字分類：熟悉 / 陌生（存在瀏覽器 localStorage，可同步到 GitHub 給下次產生單字參考） */
 const VK='vocabState';let VS;try{VS=JSON.parse(localStorage[VK]||'{}')}catch(e){VS={}}
 if(!VS.words)VS={words:{},synced:0};
 function vsave(){try{localStorage[VK]=JSON.stringify(VS)}catch(e){}}
