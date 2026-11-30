@@ -167,13 +167,13 @@ function playAll(){if(queue.length||cur){stopAll();return}
   const l=$$('.sumbtn');if(!l.length)return;queue=l.slice(1);start(l[0]);$('#all').classList.add('on')}
 function setSpeed(v,btn){speed=v;A.playbackRate=v;$$('.seg:not(.st) button').forEach(x=>x.classList.toggle('on',x===btn));try{localStorage.sp=v}catch(e){}}
 function revealAll(){$$('.hide-q').forEach(x=>x.classList.add('reveal'))}
-function mode(){const zh=$('#zh').checked,q=$('#quiz').checked;
+function mode(){const zh=$('#zh').checked,qe=$('#quiz'),q=!!(qe&&qe.checked);
   document.body.classList.toggle('en-only',!zh);document.body.classList.toggle('quiz',q);
   if(!q)$$('.reveal').forEach(x=>x.classList.remove('reveal'));
-  try{localStorage.zh=zh?1:0;localStorage.quiz=q?1:0}catch(e){}}
+  try{localStorage.zh=zh?1:0;if(qe)localStorage.quiz=q?1:0}catch(e){}}
 document.addEventListener('click',e=>{const h=e.target.closest('.hide-q');if(h&&document.body.classList.contains('quiz'))h.classList.toggle('reveal')});
 window.addEventListener('DOMContentLoaded',()=>{
-  if($('#zh')){try{if(localStorage.zh==='0')$('#zh').checked=false;if(localStorage.quiz==='1')$('#quiz').checked=true;
+  if($('#zh')){try{if(localStorage.zh==='0')$('#zh').checked=false;if(localStorage.quiz==='1'&&$('#quiz'))$('#quiz').checked=true;
     const sp=parseFloat(localStorage.sp||1);const b=$$('.seg:not(.st) button').find(x=>parseFloat(x.dataset.v)===sp);if(b)setSpeed(sp,b)}catch(e){}
     mode()}});
 

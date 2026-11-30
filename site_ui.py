@@ -173,13 +173,13 @@ function playAll(){if(queue.length||cur){stopAll();return}
   const l=$$('.sumbtn');if(!l.length)return;queue=l.slice(1);start(l[0]);$('#all').classList.add('on')}
 function setSpeed(v,btn){speed=v;A.playbackRate=v;$$('.seg:not(.st) button').forEach(x=>x.classList.toggle('on',x===btn));try{localStorage.sp=v}catch(e){}}
 function revealAll(){$$('.hide-q').forEach(x=>x.classList.add('reveal'))}
-function mode(){const zh=$('#zh').checked,q=$('#quiz').checked;
+function mode(){const zh=$('#zh').checked,qe=$('#quiz'),q=!!(qe&&qe.checked);
   document.body.classList.toggle('en-only',!zh);document.body.classList.toggle('quiz',q);
   if(!q)$$('.reveal').forEach(x=>x.classList.remove('reveal'));
-  try{localStorage.zh=zh?1:0;localStorage.quiz=q?1:0}catch(e){}}
+  try{localStorage.zh=zh?1:0;if(qe)localStorage.quiz=q?1:0}catch(e){}}
 document.addEventListener('click',e=>{const h=e.target.closest('.hide-q');if(h&&document.body.classList.contains('quiz'))h.classList.toggle('reveal')});
 window.addEventListener('DOMContentLoaded',()=>{
-  if($('#zh')){try{if(localStorage.zh==='0')$('#zh').checked=false;if(localStorage.quiz==='1')$('#quiz').checked=true;
+  if($('#zh')){try{if(localStorage.zh==='0')$('#zh').checked=false;if(localStorage.quiz==='1'&&$('#quiz'))$('#quiz').checked=true;
     const sp=parseFloat(localStorage.sp||1);const b=$$('.seg:not(.st) button').find(x=>parseFloat(x.dataset.v)===sp);if(b)setSpeed(sp,b)}catch(e){}
     mode()}});
 
@@ -243,7 +243,7 @@ function setTab(t){tab=t;renderWords()}
 function row(x){const s=vstate(x.w);
   return '<div class="wrow" data-w="'+esc(x.w)+'"><button class="play" onclick="play(this)" data-text="'+esc(x.w)+'" data-src="'+esc(x.a)+'" aria-label="pronounce">'+ICON+'</button>'
    +'<div class="wm"><span class="word">'+esc(x.w)+'</span> <span class="kk">'+esc(x.kk)+'</span>'+(x.pos?' <span class="tag">'+esc(x.pos)+'</span>':'')
-   +(x.zh?'<p><span class="meaning">'+esc(x.zh)+'</span> · <span class="kk">'+esc(x.def)+'</span></p>':'')
+   +(x.zh||x.def?'<p>'+(x.zh?'<span class="meaning zh">'+esc(x.zh)+' · </span>':'')+'<span class="kk">'+esc(x.def)+'</span></p>':'')
    +(x.ex?'<p class="wex">'+esc(x.ex)+(x.exzh?' <span class="zh">'+esc(x.exzh)+'</span>':'')+'</p>':'')
    +'<div class="meta">'+(x.d.length?x.d.map(d=>DAYS.has(d[0])?'<a href="'+d[0]+'.html#n'+d[1]+'">'+d[0]+'</a>':'<span title="原新聞已刪除">'+d[0]+'</span>').join('、')
       +(x.d.some(d=>DAYS.has(d[0]))?'':' · 原新聞已刪除'):'舊紀錄（原新聞已刪除）')+'</div></div>'
@@ -390,7 +390,8 @@ def render_words(words: list[dict], days: list[str]) -> str:
             '<a class="pill" href="index.html">← 回首頁</a></div>'
             '<div class="hero"><h1>我的單字</h1><p class="sub">標記為「熟悉」的單字，之後產生單字時會盡量避開，多選陌生的單字</p></div>'
             f'<div class="tabs"><button data-t="new" onclick="setTab(\'new\')" title="陌生">{ICON_NEW}陌生<b id="cnt-new">0</b></button>'
-            f'<button data-t="learned" onclick="setTab(\'learned\')" title="熟悉">{ICON_DONE}熟悉<b id="cnt-learned">0</b></button></div>'
+            f'<button data-t="learned" onclick="setTab(\'learned\')" title="熟悉">{ICON_DONE}熟悉<b id="cnt-learned">0</b></button><span class="spacer"></span>'
+            '<label class="toggle"><input type="checkbox" id="zh" checked onchange="mode()">顯示中文</label></div>'
             '<div class="wlist" id="wlist"></div>'
             '<div class="syncbox"><span>分類記錄存在這個瀏覽器。按「同步到 GitHub」會開啟 GitHub 新增檔案頁，按 <b>Commit changes</b> 後，'
             '下次產生單字就會讀取這份「熟悉」清單並盡量選陌生的單字（其他裝置之後開啟網站也會自動套用）。</span>'
