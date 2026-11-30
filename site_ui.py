@@ -150,6 +150,7 @@ body.quiz .hint{display:flex}
 .wrow .wm{flex:1;min-width:0}
 .wrow .wm p{margin:2px 0 0;font-size:.9rem}
 .wrow .meta{font-size:.78rem;color:var(--muted)}
+.wrow .wex{font-size:.86rem;margin-top:4px}.wrow .wex .zh{font-size:.8rem}
 .empty{color:var(--muted);text-align:center;padding:30px 0}
 .syncbox{margin-top:22px;padding:14px 16px;border-radius:14px;background:var(--accent-soft);font-size:.88rem;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .syncbox span{flex:1;min-width:220px}
@@ -243,7 +244,9 @@ function row(x){const s=vstate(x.w);
   return '<div class="wrow" data-w="'+esc(x.w)+'"><button class="play" onclick="play(this)" data-text="'+esc(x.w)+'" data-src="'+esc(x.a)+'" aria-label="pronounce">'+ICON+'</button>'
    +'<div class="wm"><span class="word">'+esc(x.w)+'</span> <span class="kk">'+esc(x.kk)+'</span>'+(x.pos?' <span class="tag">'+esc(x.pos)+'</span>':'')
    +(x.zh?'<p><span class="meaning">'+esc(x.zh)+'</span> · <span class="kk">'+esc(x.def)+'</span></p>':'')
-   +'<div class="meta">'+(x.d.length?x.d.map(d=>'<a href="'+d[0]+'.html#n'+d[1]+'">'+d[0]+'</a>').join('、'):'舊紀錄（原新聞已刪除）')+'</div></div>'
+   +(x.ex?'<p class="wex">'+esc(x.ex)+(x.exzh?' <span class="zh">'+esc(x.exzh)+'</span>':'')+'</p>':'')
+   +'<div class="meta">'+(x.d.length?x.d.map(d=>DAYS.has(d[0])?'<a href="'+d[0]+'.html#n'+d[1]+'">'+d[0]+'</a>':'<span title="原新聞已刪除">'+d[0]+'</span>').join('、')
+      +(x.d.some(d=>DAYS.has(d[0]))?'':' · 原新聞已刪除'):'舊紀錄（原新聞已刪除）')+'</div></div>'
    +ST+'</div>'}
 function renderWords(){const L={new:[],learned:[]};WORDS.forEach(x=>L[vstate(x.w)].push(x));
   const known=new Set(WORDS.map(x=>vkey(x.w)));
@@ -377,10 +380,11 @@ def render_index(days: list[tuple[str, list[str], int]]) -> str:
     return page("每日新聞 × 單字學習", body, "每天 5 則英文新聞、語音、多益單字")
 
 
-def render_words(words: list[dict]) -> str:
-    """我的單字：所有日期的單字，分成「陌生 / 熟悉」兩個分頁。"""
+def render_words(words: list[dict], days: list[str]) -> str:
+    """我的單字：永久單字庫的所有單字，分成「陌生 / 熟悉」兩個分頁。days＝目前仍存在的日期（可連結）。"""
     import json
     data = json.dumps(words, ensure_ascii=False).replace("</", "<\\/")
+    days_js = json.dumps(days)
     icon = json.dumps(ICON_SPK)
     body = ('<div class="top"><a class="brand" href="index.html">每日新聞 × 單字<small>Daily News &amp; Vocabulary</small></a>'
             '<a class="pill" href="index.html">← 回首頁</a></div>'
@@ -392,5 +396,5 @@ def render_words(words: list[dict]) -> str:
             '下次產生單字就會讀取這份「熟悉」清單並盡量選陌生的單字（其他裝置之後開啟網站也會自動套用）。</span>'
             '<button class="pill" onclick="ghSync()">⇪ 同步到 GitHub</button>'
             '<button class="pill" onclick="copyLearned(this)">複製清單</button></div>'
-            f'<script>const WORDS={data};const ICON={icon};const ST={json.dumps(ST)};{WORDS_JS}</script>')
+            f'<script>const WORDS={data};const DAYS=new Set({days_js});const ICON={icon};const ST={json.dumps(ST)};{WORDS_JS}</script>')
     return page("我的單字 · 每日新聞 × 單字", body, "陌生與熟悉的單字清單")

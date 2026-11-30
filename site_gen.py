@@ -95,7 +95,8 @@ def collect_words(days: list) -> list[dict]:
                 k = v["word"].strip().lower()
                 if k not in words:
                     words[k] = {"w": v["word"].strip(), "pos": v["pos"], "kk": v["kk"], "zh": v["meaning_zh"],
-                                "def": v["definition_en"], "a": d.get("audio", {}).get(f"n{i}-w{j}", ""), "d": []}
+                                "def": v["definition_en"], "ex": v.get("sentence_en", ""), "exzh": v.get("sentence_zh", ""),
+                                "a": d.get("audio", {}).get(f"n{i}-w{j}", ""), "d": []}
                 words[k]["d"].append([d["date"], i])
     return list(words.values())
 
@@ -121,6 +122,35 @@ def load_learned(prune: bool = False, keep: int = 5) -> tuple[int, list[str]]:
     return updated, sorted(set(words))
 
 
+def update_vocab_archive(days: list) -> list[dict]:
+    """永久單字庫 docs/data/vocab.json：累積所有出現過的單字，新聞被刪除後仍保留。
+    目前仍存在的日期以最新資料覆蓋；出現日期取聯集。回傳依最近出現日期排序（新 -> 舊）。"""
+    path = DOCS / "data" / "vocab.json"
+    arch: dict[str, dict] = {}
+    if path.exists():
+        try:
+            for x in json.loads(path.read_text(encoding="utf-8")):
+                arch[x["w"].strip().lower()] = x
+        except Exception as ex:  # noqa: BLE001
+            print(f"[WARN] 讀取 vocab.json 失敗，將重建: {ex}", file=sys.stderr)
+    for x in collect_words(days):
+        k = x["w"].strip().lower()
+        old = arch.get(k, {})
+        arch[k] = {**old, **x, "d": old.get("d", []) + x["d"]}
+    for x in arch.values():
+        seen, dates = set(), []
+        for d in sorted(x.get("d", []), key=lambda d: d[0], reverse=True):
+            if d[0] not in seen:
+                seen.add(d[0])
+                dates.append(d)
+        x["d"] = dates
+        if x.get("a") and not (DOCS / x["a"]).exists():  # 語音已刪除 -> 改用瀏覽器朗讀
+            x["a"] = ""
+    words = sorted(arch.values(), key=lambda x: x["d"][0][0] if x["d"] else "", reverse=True)
+    path.write_text(json.dumps(words, ensure_ascii=False, indent=0), encoding="utf-8")
+    return words
+
+
 def rebuild_all() -> None:
     import site_ui
 
@@ -136,7 +166,8 @@ def rebuild_all() -> None:
         (DOCS / f"{d['date']}.html").write_text(site_ui.render_day(d, d.get("audio", {}), older, newer), encoding="utf-8")
     index = [(d["date"], [it["title_en"] for it in d["items"]], sum(len(it["vocab"]) for it in d["items"])) for d in days]
     (DOCS / "index.html").write_text(site_ui.render_index(index), encoding="utf-8")
-    (DOCS / "words.html").write_text(site_ui.render_words(collect_words(days)), encoding="utf-8")
+    words = update_vocab_archive(days)
+    (DOCS / "words.html").write_text(site_ui.render_words(words, [d["date"] for d in days]), encoding="utf-8")
     updated, learned = load_learned(prune=True)
     (DOCS / "data" / "learned.json").write_text(json.dumps({"updated": updated, "words": learned}, ensure_ascii=False),
                                                 encoding="utf-8")

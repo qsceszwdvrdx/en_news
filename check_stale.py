@@ -4,6 +4,7 @@
 - 檢查範圍：news/、news_en/、anki/、docs/（網頁、data、audio）、logs/
 - 超過 stale.days 天：刪除 docs/audio/YYYY-MM-DD/ 語音，其他只列報告。
 - 超過 stale.delete_news_days 天：刪除該日的所有新聞紀錄（logs 執行記錄保留），並更新 README 與網站。
+  單字會保留在永久單字庫 docs/data/vocab.json（不在刪除範圍內）。
 - 報告輸出到 logs/stale-files.md。
 """
 from __future__ import annotations
