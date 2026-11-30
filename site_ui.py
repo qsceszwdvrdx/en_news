@@ -88,18 +88,27 @@ svg.i{width:1em;height:1em;fill:currentColor;vertical-align:-.125em}
 
 /* vocabulary */
 .vgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
-.v{background:var(--surface2);border-radius:14px;padding:14px}
-.v-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.word{font-size:1.25rem;font-weight:800;letter-spacing:-.01em}
+.v{background:var(--surface2);border-radius:14px;padding:14px 16px 16px;display:flex;flex-direction:column;gap:12px}
+.v-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.v-title{display:flex;align-items:center;gap:8px;min-width:0}
+.v-title .word{overflow-wrap:anywhere}
+.v-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:-8px}
+.word{font-size:1.3rem;font-weight:800;letter-spacing:-.01em;line-height:1.25}
 .kk{color:var(--muted);font-size:.9rem}
 .tag{font-size:.7rem;font-weight:700;border-radius:6px;padding:1px 7px;background:var(--surface);color:var(--muted);border:1px solid var(--line)}
 .tag.toeic{background:var(--ok-soft);color:var(--ok);border-color:transparent}
-.v-def{margin:6px 0 0}
-.meaning{display:inline-block;margin-top:2px;font-weight:600}
-.ex{margin-top:10px;padding:10px 12px;background:var(--surface);border-radius:10px;border-left:3px solid var(--accent);display:flex;gap:10px;align-items:flex-start}
-.ex p{margin:0}.ex .en{font-size:.98rem}.ex .tr{font-size:.86rem;margin-top:2px}
-.rel{margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;font-size:.78rem;color:var(--muted);align-items:center}
-.rel em{font-style:normal;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:0 7px;color:var(--fg)}
+.v-mean{display:grid;gap:2px}
+.v-mean .meaning{font-size:1.06rem;font-weight:700;line-height:1.5}
+.v-def{margin:0;color:var(--muted);font-size:.92rem;line-height:1.55}
+body.en-only .v-def{color:var(--fg);font-size:.98rem}
+.meaning{display:inline-block;font-weight:600}
+.ex{padding:10px 12px;background:var(--surface);border-radius:10px;border-left:3px solid var(--accent);display:flex;gap:10px;align-items:flex-start}
+.ex p{margin:0}.ex .en{font-size:.96rem;line-height:1.55}.ex .tr{font-size:.85rem;margin-top:3px;line-height:1.5}
+.ex .play{margin-top:1px}
+.rel{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 10px;font-size:.78rem;align-items:center}
+.rel dt{color:var(--muted)}
+.rel dd{margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.rel em{font-style:normal;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1px 8px;color:var(--fg)}
 
 /* modes */
 body.en-only .zh{display:none}
@@ -337,19 +346,20 @@ def render_day(data: dict, audio: dict, prev: str | None, nxt: str | None) -> st
             col = "".join(f"<em>{e(x)}</em>" for x in v["collocations"][:2])
             rel = ""
             if syn:
-                rel += f"<span>同義</span>{syn}"
+                rel += f"<dt>同義</dt><dd>{syn}</dd>"
             if col:
-                rel += f"<span style='margin-left:6px'>搭配</span>{col}"
+                rel += f"<dt>搭配</dt><dd>{col}</dd>"
+            # 版面：標題列（單字＋發音｜陌生/熟悉）→ 音標詞性 → 中文意思（主）＋英文解釋（次）→ 例句 → 同義/搭配
             p.append(
-                f'<div class="v" data-w="{e(v["word"])}"><div class="v-top">'
-                f'<span class="word">{e(v["word"])}</span><span class="kk">{e(v["kk"])}</span>'
-                f'<span class="tag">{e(v["pos"])}</span>{toeic}<span class="spacer"></span>{ST}'
-                f'{pbtn(v["word"], audio.get(f"n{i}-w{j}"), ICON_SPK, "play", "pronounce")}</div>'
-                f'<p class="v-def">{e(v["definition_en"])}</p>'
-                f'<div class="zh"><span class="meaning hide-q">{e(v["meaning_zh"])}</span></div>'
+                f'<div class="v" data-w="{e(v["word"])}">'
+                f'<div class="v-head"><div class="v-title"><span class="word">{e(v["word"])}</span>'
+                f'{pbtn(v["word"], audio.get(f"n{i}-w{j}"), ICON_SPK, "play sm", "pronounce")}</div>{ST}</div>'
+                f'<div class="v-meta"><span class="kk">{e(v["kk"])}</span><span class="tag">{e(v["pos"])}</span>{toeic}</div>'
+                f'<div class="v-mean"><div class="zh"><span class="meaning hide-q">{e(v["meaning_zh"])}</span></div>'
+                f'<p class="v-def">{e(v["definition_en"])}</p></div>'
                 f'<div class="ex">{pbtn(v["sentence_en"], audio.get(f"n{i}-w{j}-ex"), ICON_PLAY, "play sm", "play example")}'
                 f'<div><p class="en">{e(v["sentence_en"])}</p><p class="tr zh hide-q">{e(v["sentence_zh"])}</p></div></div>'
-                f'<div class="rel">{rel}</div></div>')
+                + (f'<dl class="rel">{rel}</dl>' if rel else "") + '</div>')
         p.append("</div></div></article>")
     p.append(f'<i id="dayid" data-day="{e(d)}" hidden></i>')
     p.append('<div class="foot">語音由 edge-tts 產生 ·<a href="https://github.com/qsceszwdvrdx/en_news">GitHub</a></div>')
