@@ -89,7 +89,7 @@ classDiagram
         title_en / title_zh
         summary_en / summary_zh
         why_important_en / why_important_zh
-        vocab: Vocab[]
+        vocab: Vocab[]（偶數個）
     }
     class Vocab {
         word
@@ -102,7 +102,7 @@ classDiagram
         toeic_common
     }
     DailyResult "1" --> "5" NewsItem
-    NewsItem "1" --> "3-5" Vocab
+    NewsItem "1" --> "4" Vocab
 ```
 
 ## 4. 輸出與發佈
@@ -155,4 +155,14 @@ flowchart LR
 
 ## 8. 過期檔案檢查
 
-每天產生完成後執行 `check_stale.py`：依檔名日期找出超過 7 天的檔案（news、news_en、anki、docs、logs），報告寫到 `logs/stale-files.md`；其中 `docs/audio/日期/` 的過期語音會自動刪除（網頁改用瀏覽器內建朗讀），其他檔案只列出不刪除。天數與是否刪除語音可在 `config.yaml` 的 `stale` 調整。
+每天產生完成後執行 `check_stale.py`：依檔名日期找出超過 7 天的檔案（news、news_en、anki、docs、logs），報告寫到 `logs/stale-files.md`；其中 `docs/audio/日期/` 的過期語音會自動刪除（網頁改用瀏覽器內建朗讀），其他檔案只列出不刪除。另外，**超過 15 天**的新聞紀錄（news、news_en、anki、網頁、資料、語音）會整天刪除，並從 README 歷史清單與網站移除；`logs/` 執行記錄保留。天數可在 `config.yaml` 的 `stale.days`、`stale.delete_news_days` 調整（0 = 不刪）。
+
+## 9. 單字分類：新單字 / 學過了
+
+- 每個單字卡右上角有兩個 icon：✨ 新單字、✓ 學過了（滑鼠移上去有文字提示），記錄存在瀏覽器（localStorage）；預設都是新單字。
+- 網站的「📚 我的單字」頁（`docs/words.html`）彙整所有日期的單字，分成 **新單字**、**學過了** 兩個分頁。
+- 按「同步到 GitHub」會開啟 GitHub 新增檔案頁（內容已填好），按 **Commit changes** 即建立 `docs/learned/時間.txt`。
+- 下次 `main.py` 執行時讀取最新一份清單放進 prompt，請 Gemini 盡量避開這些字；同時產生 `docs/data/learned.json`，其他裝置開網站會自動套用。只保留最新 5 份清單。
+- 每則新聞的單字數固定為偶數（`config.yaml` → `learner.words_per_news`，預設 4）；Gemini 若回傳奇數，會優先刪掉已學過的字。
+- 首頁每一天的卡片會標示「● 未讀 / ✓ 已讀」：打開過該日頁面即算已讀，記錄存在瀏覽器。
+- 學過的單字即使原新聞已被刪除，仍會留在「學過了」分頁與同步清單中。

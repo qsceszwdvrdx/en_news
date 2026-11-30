@@ -28,7 +28,7 @@ gemini:
 
 learner:
   level: "多益 500–600 分（約 CEFR A2–B1）"
-  words_per_news: "3–5"
+  words_per_news: 4       # 每則新聞的單字數（會自動調成偶數）
 
 # 網站（GitHub Pages，來源設為 main 分支的 /docs 資料夾）
 site_url: https://qsceszwdvrdx.github.io/en_news/
@@ -44,3 +44,4 @@ tts:
 stale:
   days: 7              # 檔名日期早於「今天 - 7 天」視為過期
   delete_audio: true   # 自動刪除過期的 docs/audio/日期/ 語音；其他檔案只列報告
+  delete_news_days: 15 # 刪除超過 15 天的新聞紀錄（news、news_en、anki、網頁、資料、語音）；0 = 不刪

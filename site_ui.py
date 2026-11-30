@@ -25,14 +25,14 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 svg.i{width:1em;height:1em;fill:currentColor;vertical-align:-.125em}
 
 /* header */
-.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0 6px;gap:12px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0 6px;gap:12px;flex-wrap:wrap}
 .brand{font-weight:800;letter-spacing:-.01em;color:var(--fg)}
 .brand small{display:block;font-weight:500;color:var(--muted);font-size:.78rem;letter-spacing:0}
 .hero{padding:10px 0 4px}
 .hero h1{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.2;margin:.2rem 0;letter-spacing:-.02em}
 .hero .sub{color:var(--muted);margin:0}
-.daynav{display:flex;gap:8px}
-.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);color:var(--fg);
+.daynav{display:flex;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;white-space:nowrap;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);color:var(--fg);
   border-radius:999px;padding:6px 14px;font-size:.88rem;cursor:pointer;font-family:inherit;line-height:1.4}
 .pill:hover{text-decoration:none;border-color:var(--accent)}
 .pill[aria-disabled=true]{opacity:.4;pointer-events:none}
@@ -120,6 +120,30 @@ body.quiz .hint{display:flex}
 .day ol{margin:0;padding-left:1.2rem;color:var(--muted);font-size:.92rem}
 .day li{margin:2px 0;display:list-item}
 .foot{margin-top:36px;text-align:center;color:var(--muted);font-size:.82rem}
+/* learned / new */
+.st{flex:none}
+.st button{padding:5px 9px;font-size:.95rem;line-height:1;display:inline-grid;place-items:center}
+.st button[data-s=new].on{background:var(--accent);color:var(--accent-fg)}
+.st button[data-s=learned].on{background:var(--ok);color:#fff}
+.v.learned{opacity:.6}
+.v.learned .word::after{content:" ✓";color:var(--ok);font-size:.9rem}
+.tabs button svg{vertical-align:-.15em;margin-right:4px}
+.rd{font-size:.74rem;font-weight:700;border-radius:999px;padding:1px 9px}
+.rd.unread{background:var(--accent-soft);color:var(--accent)}
+.rd.read{color:var(--muted);border:1px solid var(--line)}
+.day.is-read ol{opacity:.7}
+.tabs{display:flex;gap:8px;margin:18px 0 6px;flex-wrap:wrap;align-items:center}
+.tabs button{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:7px 16px;font:inherit;font-size:.92rem;cursor:pointer}
+.tabs button.on{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.tabs button b{margin-left:6px;font-size:.8rem;opacity:.85}
+.wlist{display:grid;gap:10px;margin-top:12px}
+.wrow{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.wrow .wm{flex:1;min-width:0}
+.wrow .wm p{margin:2px 0 0;font-size:.9rem}
+.wrow .meta{font-size:.78rem;color:var(--muted)}
+.empty{color:var(--muted);text-align:center;padding:30px 0}
+.syncbox{margin-top:22px;padding:14px 16px;border-radius:14px;background:var(--accent-soft);font-size:.88rem;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.syncbox span{flex:1;min-width:220px}
 @media (max-width:640px){.bar-in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bar-in::-webkit-scrollbar{display:none}
   .bar-in>*{flex:none}.bar-in .spacer{display:none}.bar{padding:8px 16px}html{scroll-padding-top:64px}}
 @media (max-width:520px){.card-h{padding:16px 16px 2px}.sec{padding:12px 16px}.chip{max-width:170px}}
@@ -137,7 +161,7 @@ function start(b){A.pause();speechSynthesis.cancel();setCur(b);const s=b.dataset
 function play(b){if(cur===b){stopAll();return}queue=[];start(b)}
 function playAll(){if(queue.length||cur){stopAll();return}
   const l=$$('.sumbtn');if(!l.length)return;queue=l.slice(1);start(l[0]);$('#all').classList.add('on')}
-function setSpeed(v,btn){speed=v;A.playbackRate=v;$$('.seg button').forEach(x=>x.classList.toggle('on',x===btn));try{localStorage.sp=v}catch(e){}}
+function setSpeed(v,btn){speed=v;A.playbackRate=v;$$('.seg:not(.st) button').forEach(x=>x.classList.toggle('on',x===btn));try{localStorage.sp=v}catch(e){}}
 function revealAll(){$$('.hide-q').forEach(x=>x.classList.add('reveal'))}
 function mode(){const zh=$('#zh').checked,q=$('#quiz').checked;
   document.body.classList.toggle('en-only',!zh);document.body.classList.toggle('quiz',q);
@@ -146,9 +170,67 @@ function mode(){const zh=$('#zh').checked,q=$('#quiz').checked;
 document.addEventListener('click',e=>{const h=e.target.closest('.hide-q');if(h&&document.body.classList.contains('quiz'))h.classList.toggle('reveal')});
 window.addEventListener('DOMContentLoaded',()=>{
   if($('#zh')){try{if(localStorage.zh==='0')$('#zh').checked=false;if(localStorage.quiz==='1')$('#quiz').checked=true;
-    const sp=parseFloat(localStorage.sp||1);const b=$$('.seg button').find(x=>parseFloat(x.dataset.v)===sp);if(b)setSpeed(sp,b)}catch(e){}
+    const sp=parseFloat(localStorage.sp||1);const b=$$('.seg:not(.st) button').find(x=>parseFloat(x.dataset.v)===sp);if(b)setSpeed(sp,b)}catch(e){}
     mode()}});
+
+/* 單字分類：學過了 / 新單字（存在瀏覽器 localStorage，可同步到 GitHub 給下次產生單字參考） */
+const VK='vocabState';let VS;try{VS=JSON.parse(localStorage[VK]||'{}')}catch(e){VS={}}
+if(!VS.words)VS={words:{},synced:0};
+function vsave(){try{localStorage[VK]=JSON.stringify(VS)}catch(e){}}
+function vkey(w){return String(w).trim().toLowerCase()}
+function vstate(w){const x=VS.words[vkey(w)];return x&&x.s==='learned'?'learned':'new'}
+function vset(w,s){VS.words[vkey(w)]={s,t:Date.now()};vsave();vrender()}
+function vmark(){$$('[data-w]').forEach(el=>{const s=vstate(el.dataset.w);el.classList.toggle('learned',s==='learned');
+  el.querySelectorAll('.st button').forEach(b=>b.classList.toggle('on',b.dataset.s===s))})}
+function vrender(){if(window.renderWords)renderWords();else vmark()}
+function learnedList(){return Object.keys(VS.words).filter(w=>VS.words[w].s==='learned').sort()}
+async function vsync(){try{const r=await fetch('data/learned.json',{cache:'no-cache'});if(!r.ok)return;const d=await r.json();
+  if(!(d.updated>(VS.synced||0)))return;const set=new Set(d.words.map(vkey));
+  for(const w of set){const x=VS.words[w];if(!x||x.t<d.updated)VS.words[w]={s:'learned',t:d.updated}}
+  for(const w in VS.words){const x=VS.words[w];if(x.s==='learned'&&!set.has(w)&&x.t<d.updated)VS.words[w]={s:'new',t:d.updated}}
+  VS.synced=d.updated;vsave();vrender()}catch(e){}}
+function ghSync(){const now=Date.now(),ws=learnedList();
+  const name='docs/learned/'+new Date(now).toISOString().replace(/[-:]/g,'').slice(0,15)+'Z.txt';
+  const body='# updated '+now+'\\n'+ws.join('\\n')+'\\n';
+  window.open('https://github.com/qsceszwdvrdx/en_news/new/main?filename='+encodeURIComponent(name)+'&value='+encodeURIComponent(body),'_blank','noopener')}
+function copyLearned(btn){const t=learnedList().join('\\n');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(
+  ()=>{btn.textContent='已複製 ✓';setTimeout(()=>btn.textContent='複製清單',1500)},()=>prompt('複製以下清單',t))}
+document.addEventListener('click',e=>{const b=e.target.closest('.st button');if(!b)return;
+  const h=b.closest('[data-w]');if(h)vset(h.dataset.w,b.dataset.s)});
+window.addEventListener('DOMContentLoaded',()=>{vrender();vsync();readMark()});
+
+/* 每一天的已讀 / 未讀（打開過該日頁面即算已讀，記在瀏覽器） */
+function readMap(){try{return JSON.parse(localStorage.readDays||'{}')}catch(e){return {}}}
+function readMark(){const m=readMap(),cur=$('#dayid');
+  if(cur&&!m[cur.dataset.day]){m[cur.dataset.day]=Date.now();try{localStorage.readDays=JSON.stringify(m)}catch(e){}}
+  $$('.day[data-day]').forEach(a=>{const r=!!m[a.dataset.day],el=a.querySelector('.rd');a.classList.toggle('is-read',r);
+    el.className='rd '+(r?'read':'unread');el.textContent=r?'✓ 已讀':'● 未讀';el.title=r?'已打開過':'還沒打開過'})}
 """
+
+WORDS_JS = """
+let tab='new';
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function setTab(t){tab=t;renderWords()}
+function row(x){const s=vstate(x.w);
+  return '<div class="wrow" data-w="'+esc(x.w)+'"><button class="play" onclick="play(this)" data-text="'+esc(x.w)+'" data-src="'+esc(x.a)+'" aria-label="pronounce">'+ICON+'</button>'
+   +'<div class="wm"><span class="word">'+esc(x.w)+'</span> <span class="kk">'+esc(x.kk)+'</span>'+(x.pos?' <span class="tag">'+esc(x.pos)+'</span>':'')
+   +(x.zh?'<p><span class="meaning">'+esc(x.zh)+'</span> · <span class="kk">'+esc(x.def)+'</span></p>':'')
+   +'<div class="meta">'+(x.d.length?x.d.map(d=>'<a href="'+d[0]+'.html#n'+d[1]+'">'+d[0]+'</a>').join('、'):'舊紀錄（原新聞已刪除）')+'</div></div>'
+   +ST+'</div>'}
+function renderWords(){const L={new:[],learned:[]};WORDS.forEach(x=>L[vstate(x.w)].push(x));
+  const known=new Set(WORDS.map(x=>vkey(x.w)));
+  learnedList().filter(w=>!known.has(w)).forEach(w=>L.learned.push({w,kk:'',pos:'',zh:'',def:'',a:'',d:[]}));
+  $('#cnt-new').textContent=L.new.length;$('#cnt-learned').textContent=L.learned.length;
+  $$('.tabs button[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
+  $('#wlist').innerHTML=L[tab].length?L[tab].map(row).join(''):'<p class="empty">'+(tab==='new'?'沒有新單字了 🎉':'還沒有標記學過的單字')+'</p>';
+  vmark()}
+"""
+
+ICON_NEW = '<svg class="i" viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1zM19 15l.9 2.6 2.6.9-2.6.9L19 22l-.9-2.6-2.6-.9 2.6-.9z"/></svg>'
+ICON_DONE = '<svg class="i" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.5 14.6L6 12.1l1.4-1.4 3.1 3.1 6.1-6.1L18 9.1z"/></svg>'
+# 新單字 / 學過了 的切換按鈕（icon；滑鼠移上去有文字提示）
+ST = (f'<span class="seg st"><button data-s="new" title="新單字" aria-label="新單字">{ICON_NEW}</button>'
+      f'<button data-s="learned" title="學過了" aria-label="學過了">{ICON_DONE}</button></span>')
 
 ICON_PLAY = '<svg class="i tri" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><svg class="i pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>'
 ICON_SPK = '<svg class="i tri" viewBox="0 0 24 24"><path d="M3 10v4h4l5 4V6L7 10H3zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><svg class="i pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>'
@@ -183,7 +265,7 @@ def render_day(data: dict, audio: dict, prev: str | None, nxt: str | None) -> st
            f'<a class="pill" href="{nxt or "#"}{".html" if nxt else ""}" aria-disabled="{"false" if nxt else "true"}">後一天 →</a>')
     p = [
         '<div class="top"><a class="brand" href="index.html">每日新聞 × 單字<small>Daily News &amp; Vocabulary</small></a>'
-        f'<div class="daynav">{nav}</div></div>',
+        f'<div class="daynav"><a class="pill" href="words.html">📚 我的單字</a>{nav}</div></div>',
         f'<div class="hero"><h1>{e(big)}</h1><p class="sub">{e(small)} · {len(data["items"])} 則新聞 · '
         f'{sum(len(i["vocab"]) for i in data["items"])} 個單字</p></div>',
         '<div class="bar"><div class="bar-in">'
@@ -225,9 +307,9 @@ def render_day(data: dict, audio: dict, prev: str | None, nxt: str | None) -> st
             if col:
                 rel += f"<span style='margin-left:6px'>搭配</span>{col}"
             p.append(
-                '<div class="v"><div class="v-top">'
+                f'<div class="v" data-w="{e(v["word"])}"><div class="v-top">'
                 f'<span class="word">{e(v["word"])}</span><span class="kk">{e(v["kk"])}</span>'
-                f'<span class="tag">{e(v["pos"])}</span>{toeic}<span class="spacer"></span>'
+                f'<span class="tag">{e(v["pos"])}</span>{toeic}<span class="spacer"></span>{ST}'
                 f'{pbtn(v["word"], audio.get(f"n{i}-w{j}"), ICON_SPK, "play", "pronounce")}</div>'
                 f'<p class="v-def">{e(v["definition_en"])}</p>'
                 f'<div class="zh"><span class="meaning hide-q">{e(v["meaning_zh"])}</span></div>'
@@ -235,7 +317,8 @@ def render_day(data: dict, audio: dict, prev: str | None, nxt: str | None) -> st
                 f'<div><p class="en">{e(v["sentence_en"])}</p><p class="tr zh hide-q">{e(v["sentence_zh"])}</p></div></div>'
                 f'<div class="rel">{rel}</div></div>')
         p.append("</div></div></article>")
-    p.append('<div class="foot">語音由 edge-tts 產生 · <a href="https://github.com/qsceszwdvrdx/en_news">GitHub</a></div>')
+    p.append(f'<i id="dayid" data-day="{e(d)}" hidden></i>')
+    p.append('<div class="foot">語音由 edge-tts 產生 ·<a href="https://github.com/qsceszwdvrdx/en_news">GitHub</a></div>')
     return page(f"{big} 每日新聞 × 單字", "".join(p), "每日英文新聞摘要、語音與多益單字")
 
 
@@ -245,11 +328,32 @@ def render_index(days: list[tuple[str, list[str], int]]) -> str:
         big, small = date_label(d)
         badge = '<span class="badge">最新</span>' if k == 0 else ""
         lis = "".join(f"<li>{e(t)}</li>" for t in titles[:5])
-        cards.append(f'<a class="day" href="{d}.html"><div class="day-h"><b>{e(big)}</b><span>{e(small)}</span>{badge}'
+        cards.append(f'<a class="day" href="{d}.html" data-day="{d}"><div class="day-h"><b>{e(big)}</b><span>{e(small)}</span>{badge}'
+                     '<span class="rd unread">● 未讀</span>'
                      f'<span class="spacer"></span><span>{nvocab} 個單字</span></div><ol>{lis}</ol></a>')
-    body = ('<div class="top"><span class="brand">每日新聞 × 單字<small>Daily News &amp; Vocabulary</small></span></div>'
+    body = ('<div class="top"><span class="brand">每日新聞 × 單字<small>Daily News &amp; Vocabulary</small></span>'
+            '<a class="pill" href="words.html">📚 我的單字</a></div>'
             '<div class="hero"><h1>每天 5 則英文新聞<br>邊讀邊學多益單字</h1>'
             '<p class="sub">每天台灣時間 07:00 自動更新 · 英文語音 · 中英對照 · 單字自測</p></div>'
             f'<div class="days">{"".join(cards)}</div>'
             '<div class="foot"><a href="https://github.com/qsceszwdvrdx/en_news">GitHub</a></div>')
     return page("每日新聞 × 單字學習", body, "每天 5 則英文新聞、語音、多益單字")
+
+
+def render_words(words: list[dict]) -> str:
+    """我的單字：所有日期的單字，分成「新單字 / 學過了」兩個分頁。"""
+    import json
+    data = json.dumps(words, ensure_ascii=False).replace("</", "<\\/")
+    icon = json.dumps(ICON_SPK)
+    body = ('<div class="top"><a class="brand" href="index.html">每日新聞 × 單字<small>Daily News &amp; Vocabulary</small></a>'
+            '<a class="pill" href="index.html">← 回首頁</a></div>'
+            '<div class="hero"><h1>我的單字</h1><p class="sub">標記「學過了」的單字，之後產生新單字時會盡量避開</p></div>'
+            f'<div class="tabs"><button data-t="new" onclick="setTab(\'new\')" title="新單字">{ICON_NEW}新單字<b id="cnt-new">0</b></button>'
+            f'<button data-t="learned" onclick="setTab(\'learned\')" title="學過了">{ICON_DONE}學過了<b id="cnt-learned">0</b></button></div>'
+            '<div class="wlist" id="wlist"></div>'
+            '<div class="syncbox"><span>分類記錄存在這個瀏覽器。按「同步到 GitHub」會開啟 GitHub 新增檔案頁，按 <b>Commit changes</b> 後，'
+            '下次產生單字就會讀取這份「學過了」清單並盡量選新的單字（其他裝置之後開啟網站也會自動套用）。</span>'
+            '<button class="pill" onclick="ghSync()">⇪ 同步到 GitHub</button>'
+            '<button class="pill" onclick="copyLearned(this)">複製清單</button></div>'
+            f'<script>const WORDS={data};const ICON={icon};const ST={json.dumps(ST)};{WORDS_JS}</script>')
+    return page("我的單字 · 每日新聞 × 單字", body, "已學過與新單字清單")

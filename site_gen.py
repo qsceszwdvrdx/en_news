@@ -86,6 +86,41 @@ def build_site(date_str: str, news: list, result_dict: dict, audio: dict) -> Non
     rebuild_all()
 
 
+def collect_words(days: list) -> list[dict]:
+    """彙整所有日期的單字（依單字去重，保留最新一次的解釋）。days 需為新 -> 舊。"""
+    words: dict[str, dict] = {}
+    for d in days:
+        for i, it in enumerate(d["items"], 1):
+            for j, v in enumerate(it["vocab"], 1):
+                k = v["word"].strip().lower()
+                if k not in words:
+                    words[k] = {"w": v["word"].strip(), "pos": v["pos"], "kk": v["kk"], "zh": v["meaning_zh"],
+                                "def": v["definition_en"], "a": d.get("audio", {}).get(f"n{i}-w{j}", ""), "d": []}
+                words[k]["d"].append([d["date"], i])
+    return list(words.values())
+
+
+def load_learned(prune: bool = False, keep: int = 5) -> tuple[int, list[str]]:
+    """讀取最新一份「學過了」清單（docs/learned/*.txt，由網站的「同步到 GitHub」建立）。
+    回傳 (更新時間 ms, 單字清單)。prune=True 時只保留最新 keep 份。"""
+    files = sorted((DOCS / "learned").glob("*.txt"))
+    if not files:
+        return 0, []
+    if prune:
+        for f in files[:-keep]:
+            f.unlink(missing_ok=True)
+    updated, words = 0, []
+    for line in files[-1].read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if line.startswith("#"):
+            m = re.search(r"updated\s+(\d+)", line)
+            if m:
+                updated = int(m.group(1))
+        elif line:
+            words.append(line.lower())
+    return updated, sorted(set(words))
+
+
 def rebuild_all() -> None:
     import site_ui
 
@@ -101,6 +136,10 @@ def rebuild_all() -> None:
         (DOCS / f"{d['date']}.html").write_text(site_ui.render_day(d, d.get("audio", {}), older, newer), encoding="utf-8")
     index = [(d["date"], [it["title_en"] for it in d["items"]], sum(len(it["vocab"]) for it in d["items"])) for d in days]
     (DOCS / "index.html").write_text(site_ui.render_index(index), encoding="utf-8")
+    (DOCS / "words.html").write_text(site_ui.render_words(collect_words(days)), encoding="utf-8")
+    updated, learned = load_learned(prune=True)
+    (DOCS / "data" / "learned.json").write_text(json.dumps({"updated": updated, "words": learned}, ensure_ascii=False),
+                                                encoding="utf-8")
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
 
 

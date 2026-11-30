@@ -200,7 +200,28 @@ def collect_news(cfg: dict) -> list:
 # --------------------------------------------------------------------------
 # Gemini
 # --------------------------------------------------------------------------
-def build_prompt(news: list, cfg: dict) -> str:
+def words_per_news(cfg: dict) -> int:
+    """每則新聞的單字數，一律取偶數（至少 2）。"""
+    m = re.findall(r"\d+", str(cfg["learner"].get("words_per_news", 4)))
+    n = max(int(x) for x in m) if m else 4
+    return max(2, n - n % 2)
+
+
+def load_learned_words() -> list[str]:
+    try:
+        import site_gen
+        return site_gen.load_learned()[1]
+    except Exception as e:  # noqa: BLE001
+        print(f"[WARN] 讀取學過的單字失敗: {e}", file=sys.stderr)
+        return []
+
+
+def build_prompt(news: list, cfg: dict, learned: list[str] | None = None) -> str:
+    n = words_per_news(cfg)
+    avoid = ""
+    if learned:
+        avoid = ("\n學生已經學過以下單字，挑選 vocab 時請**盡量避開**這些字（包含其詞形變化），優先選新的單字；"
+                 "只有在該則新聞真的找不到其他合適單字時才可以重複：\n" + ", ".join(learned) + "\n")
     lines = []
     for i, a in enumerate(news, 1):
         lines.append(f"[{i}] Source: {a['source']}\nTitle: {a['title']}\nText: {a['summary'] or '(no summary)'}")
@@ -212,17 +233,26 @@ def build_prompt(news: list, cfg: dict) -> str:
 - title_en：原文標題；title_zh：中文翻譯（繁體中文）
 - summary_en：3 句以內的英文摘要，用 A2–B1 程度的簡單英文改寫（只根據提供的內容，不要編造細節）；summary_zh：同一份摘要的繁體中文版
 - why_important_en：為什麼重要（簡單英文，1–2 句）；why_important_zh：同上的繁體中文版
-- vocab：挑 {cfg['learner']['words_per_news']} 個「多益常考、日常實用」的單字；略過太艱深的專業術語、專有名詞、人名地名。每個單字：
+- vocab：每則**剛好挑 {n} 個**（偶數）「多益常考、日常實用」的單字，同一天不同新聞之間不要重複；略過太艱深的專業術語、專有名詞、人名地名。每個單字：
   - word（原形）、pos（詞性，如 n. / v. / adj.）、kk（KK 音標，如 [ˈkraɪsɪs]）、meaning_zh（繁體中文意思，貼合句中用法）、definition_en（A2–B1 程度的簡單英文解釋，貼合句中用法）
   - sentence_en：一個包含該單字的「生活例句」，**不要**使用或改寫新聞內容，也不要與該則新聞主題相關。用美國或英國人日常真的會說的口語、自然的說法（像在工作、購物、旅行、聊天、餐廳、通勤等場合）；若該單字日常很少用到，就直接放一個它最常出現的常見場合句子（例如會議、電子郵件、訂房、面試）。句子簡短（約 8–15 字），符合 A2–B1 程度；sentence_zh：該句中文翻譯
   - 單字的選擇仍然來自該則新聞，但例句與新聞無關
   - synonyms：最常用的 1–2 個同義詞；collocations：最常見的 1–2 個搭配詞（短語）
   - toeic_common：是否為多益常見字（true/false）
-
+{avoid}
 新聞：
 
 {joined}
 """
+
+
+def even_vocab(result: DailyResult, learned: set) -> None:
+    """確保每則新聞的單字數為偶數：奇數時優先拿掉已學過的字，否則拿掉最後一個。"""
+    for it in result.items:
+        if len(it.vocab) % 2 and len(it.vocab) > 1:
+            drop = next((k for k in range(len(it.vocab) - 1, -1, -1) if it.vocab[k].word.strip().lower() in learned),
+                        len(it.vocab) - 1)
+            it.vocab.pop(drop)
 
 
 def call_gemini(prompt: str, cfg: dict) -> DailyResult:
@@ -497,7 +527,11 @@ def main() -> int:
 def run_pipeline(cfg: dict, date_str: str) -> None:
     news = collect_news(cfg)
     print(f"[INFO] 選出 {len(news)} 則新聞")
-    result = call_gemini(build_prompt(news, cfg), cfg)
+    learned = load_learned_words()
+    LOG["learned_words"] = len(learned)
+    print(f"[INFO] 已學過的單字: {len(learned)} 個")
+    result = call_gemini(build_prompt(news, cfg, learned), cfg)
+    even_vocab(result, set(learned))
 
     (ROOT / "news").mkdir(exist_ok=True)
     (ROOT / "news_en").mkdir(exist_ok=True)
