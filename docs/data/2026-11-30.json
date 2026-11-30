@@ -1,0 +1,249 @@
+{
+ "date": "2026-11-30",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Switzerland votes to ease strict restrictions on arms exports",
+   "title_zh": "瑞士投票放寬嚴格的武器出口限制",
+   "summary_en": "Swiss voters decided to change their export rules. Now, it will be easier for Switzerland to sell weapons to 36 western countries. This change shows a shift in the country's traditional neutrality.",
+   "summary_zh": "瑞士選民決定修改出口規則。現在，瑞士將更容易向 36 個西方國家出售武器。這項改變顯示該國傳統中立立場的轉變。",
+   "why_important_en": "This vote changes how Switzerland handles its long-standing neutrality policy regarding international weapon sales.",
+   "why_important_zh": "這次投票改變了瑞士處理其長期以來關於國際武器銷售的中立政策的方式。",
+   "vocab": [
+    {
+     "word": "strict",
+     "pos": "adj.",
+     "kk": "[strɪkt]",
+     "meaning_zh": "嚴格的",
+     "definition_en": "Having rules that must be followed exactly.",
+     "sentence_en": "My boss has a strict rule about being on time.",
+     "sentence_zh": "我的老闆對於準時有嚴格的規定。",
+     "synonyms": [
+      "firm",
+      "severe"
+     ],
+     "collocations": [
+      "strict rules",
+      "strict policy"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "ease",
+     "pos": "v.",
+     "kk": "[iz]",
+     "meaning_zh": "放寬；減輕",
+     "definition_en": "To make something less difficult or less strict.",
+     "sentence_en": "This medicine will help ease your back pain.",
+     "sentence_zh": "這個藥會幫助減輕你的背痛。",
+     "synonyms": [
+      "relax",
+      "reduce"
+     ],
+     "collocations": [
+      "ease restrictions",
+      "ease pressure"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+   "title_zh": "艾森科特似乎拒絕了納坦雅胡推動的聯合政府協議",
+   "summary_en": "Gadi Eisenkot met with Benjamin Netanyahu to talk about a unity government. However, Eisenkot seems to have distanced himself from the deal. Netanyahu is currently trying to stay in power.",
+   "summary_zh": "加迪·艾森科特與班傑明·納坦雅胡會面討論聯合政府。然而，艾森科特似乎已與該協議保持距離。納坦雅胡目前正試圖維持權力。",
+   "why_important_en": "The formation of a unity government is crucial for political stability in Israel.",
+   "why_important_zh": "聯合政府的組成對於以色列的政治穩定至關重要。",
+   "vocab": [
+    {
+     "word": "potential",
+     "pos": "adj.",
+     "kk": "[pəˈtɛnʃəl]",
+     "meaning_zh": "潛在的；可能的",
+     "definition_en": "Possible to happen or become real in the future.",
+     "sentence_en": "We are looking for potential customers for our new product.",
+     "sentence_zh": "我們正在為新產品尋找潛在客戶。",
+     "synonyms": [
+      "possible",
+      "likely"
+     ],
+     "collocations": [
+      "potential problem",
+      "potential client"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "discuss",
+     "pos": "v.",
+     "kk": "[dɪˈskʌs]",
+     "meaning_zh": "討論",
+     "definition_en": "To talk about something with someone to reach a decision.",
+     "sentence_en": "Let's discuss the project details in the meeting tomorrow.",
+     "sentence_zh": "我們明天在會議上討論專案細節吧。",
+     "synonyms": [
+      "talk over",
+      "examine"
+     ],
+     "collocations": [
+      "discuss a plan",
+      "discuss the issue"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Beach Boys co-founder Mike Love dies",
+   "title_zh": "海灘男孩共同創辦人麥克·洛夫逝世",
+   "summary_en": "Mike Love, a co-founder of the band Beach Boys, has died at age 85. He was the lead singer for famous songs like 'Surfin' U.S.A.'",
+   "summary_zh": "海灘男孩樂團的共同創辦人麥克·洛夫以 85 歲之齡逝世。他曾是《Surfin' U.S.A.》等名曲的主唱。",
+   "why_important_en": "He was a key figure in a legendary band that influenced popular music history.",
+   "why_important_zh": "他是影響流行音樂史的傳奇樂團中的關鍵人物。",
+   "vocab": [
+    {
+     "word": "founder",
+     "pos": "n.",
+     "kk": "[ˈfaʊndɚ]",
+     "meaning_zh": "創辦人",
+     "definition_en": "A person who starts a company or an organization.",
+     "sentence_en": "The founder of this company started it in a garage.",
+     "sentence_zh": "這家公司的創辦人在車庫裡創立了它。",
+     "synonyms": [
+      "creator",
+      "originator"
+     ],
+     "collocations": [
+      "company founder",
+      "co-founder"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Why Spain's election is so important",
+   "title_zh": "為何西班牙大選如此重要",
+   "summary_en": "Millions of people in Spain voted in a new election. The results could bring the far-right party back to power.",
+   "summary_zh": "數百萬西班牙人參與了新的選舉投票。選舉結果可能會讓極右翼政黨重掌政權。",
+   "why_important_en": "The election results will determine the future political direction and leadership of Spain.",
+   "why_important_zh": "選舉結果將決定西班牙未來的政治方向與領導權。",
+   "vocab": [
+    {
+     "word": "election",
+     "pos": "n.",
+     "kk": "[ɪˈlɛkʃən]",
+     "meaning_zh": "選舉",
+     "definition_en": "A process where people vote to choose a leader.",
+     "sentence_en": "The company will hold an election for the new manager.",
+     "sentence_zh": "公司將為新經理舉行一場選舉。",
+     "synonyms": [
+      "vote",
+      "poll"
+     ],
+     "collocations": [
+      "general election",
+      "hold an election"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+   "title_zh": "哈利·斯泰爾斯粉絲在墨爾本演唱會從陽台墜落送醫",
+   "summary_en": "A fan fell from a balcony at a Harry Styles concert in Melbourne. She climbed on a railing for a photo and fell onto seats. She is now in stable condition.",
+   "summary_zh": "一名粉絲在哈利·斯泰爾斯於墨爾本的演唱會上從陽台墜落。她為了拍照爬上欄杆後掉到座位區。她目前狀況穩定。",
+   "why_important_en": "This incident highlights safety concerns at large public entertainment events.",
+   "why_important_zh": "這起事件凸顯了大型公共娛樂活動中的安全疑慮。",
+   "vocab": [
+    {
+     "word": "stable",
+     "pos": "adj.",
+     "kk": "[ˈstebəl]",
+     "meaning_zh": "穩定的",
+     "definition_en": "Not likely to change or get worse.",
+     "sentence_en": "The internet connection is finally stable today.",
+     "sentence_zh": "今天的網路連線終於穩定了。",
+     "synonyms": [
+      "steady",
+      "firm"
+     ],
+     "collocations": [
+      "stable condition",
+      "stable job"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "injuries",
+     "pos": "n.",
+     "kk": "[ˈɪndʒəriz]",
+     "meaning_zh": "傷害；受傷",
+     "definition_en": "Physical harm caused to the body.",
+     "sentence_en": "He had some minor injuries after the bike accident.",
+     "sentence_zh": "他在腳踏車意外後受了一些輕傷。",
+     "synonyms": [
+      "wounds",
+      "harm"
+     ],
+     "collocations": [
+      "serious injuries",
+      "multiple injuries"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-11-30/n1-summary.mp3",
+  "n1-w1": "audio/2026-11-30/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-11-30/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-11-30/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-11-30/n1-w2-ex.mp3",
+  "n2-summary": "audio/2026-11-30/n2-summary.mp3",
+  "n2-w1": "audio/2026-11-30/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-11-30/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-11-30/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-11-30/n2-w2-ex.mp3",
+  "n3-summary": "audio/2026-11-30/n3-summary.mp3",
+  "n3-w1": "audio/2026-11-30/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-11-30/n3-w1-ex.mp3",
+  "n4-summary": "audio/2026-11-30/n4-summary.mp3",
+  "n4-w1": "audio/2026-11-30/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-11-30/n4-w1-ex.mp3",
+  "n5-summary": "audio/2026-11-30/n5-summary.mp3",
+  "n5-w1": "audio/2026-11-30/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-11-30/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-11-30/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-11-30/n5-w2-ex.mp3"
+ }
+}

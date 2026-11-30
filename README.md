@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-11-29（[中文版](news/2026-11-29.md)｜[English only](news_en/2026-11-29.md)）
+## 最新一期：2026-11-30（[中文版](news/2026-11-30.md)｜[English only](news_en/2026-11-30.md)）
 
-1. Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says
-2. Argentina's bid to stop Falklands oil drilling rejected
-3. Afghanistan explosion kills 10 students and injures more than 100, official says
-4. School explosion in eastern Afghanistan kills 10 and wounds 110
-5. Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Labor brand ‘damaged’ by federal budget, Paterson says
+1. Switzerland votes to ease strict restrictions on arms exports
+2. Eisenkot appears to reject Netanyahu’s push for unity government deal
+3. Beach Boys co-founder Mike Love dies
+4. Why Spain's election is so important
+5. Harry Styles fan taken to hospital after fall from balcony at Melbourne concert
 
 ## 歷史清單
 
+- 2026-11-30：[中文版](news/2026-11-30.md)｜[English only](news_en/2026-11-30.md)｜[Anki](anki/2026-11-30.csv)
 - 2026-11-29：[中文版](news/2026-11-29.md)｜[English only](news_en/2026-11-29.md)｜[Anki](anki/2026-11-29.csv)
 - 2026-11-28：[中文版](news/2026-11-28.md)｜[English only](news_en/2026-11-28.md)｜[Anki](anki/2026-11-28.csv)
 - 2026-11-27：[中文版](news/2026-11-27.md)｜[English only](news_en/2026-11-27.md)｜[Anki](anki/2026-11-27.csv)
