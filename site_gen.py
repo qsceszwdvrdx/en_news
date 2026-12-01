@@ -151,8 +151,47 @@ def update_vocab_archive(days: list) -> list[dict]:
     return words
 
 
+def gist_id() -> str:
+    """config.yaml 的 vocab_sync.gist_id（跨裝置同步用的私人 Gist）。"""
+    try:
+        import yaml
+        cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8")) or {}
+        return str((cfg.get("vocab_sync") or {}).get("gist_id") or "").strip()
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+def load_gist_states(gid: str) -> dict[str, str]:
+    """讀取 Gist 裡的單字狀態 {word: "learned" | "new"}；讀不到回傳空 dict。"""
+    import os
+    import urllib.request
+
+    url = f"https://api.github.com/gists/{gid}"
+    tokens = [t for t in (os.environ.get("GITHUB_TOKEN"),) if t] + [None]  # 先用 Actions 的 token（額度較高），失敗再匿名
+    for tok in tokens:
+        req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "en-news-vocab"})
+        if tok:
+            req.add_header("Authorization", f"Bearer {tok}")
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                g = json.load(r)
+            f = (g.get("files") or {}).get("learned.json") or {}
+            content = f.get("content") or ""
+            if f.get("truncated") and f.get("raw_url"):
+                with urllib.request.urlopen(urllib.request.Request(f["raw_url"], headers={"User-Agent": "en-news-vocab"}), timeout=20) as r:
+                    content = r.read().decode("utf-8")
+            words = json.loads(content or "{}").get("words") or {}
+            return {k.strip().lower(): ("learned" if (v or {}).get("s") == "learned" else "new") for k, v in words.items()}
+        except Exception as ex:  # noqa: BLE001
+            if not tok:
+                print(f"[WARN] 讀取 Gist 失敗: {ex}", file=sys.stderr)
+    return {}
+
+
 def rebuild_all() -> None:
     import site_ui
+
+    site_ui.GIST_ID = gist_id()
 
     days = []
     for f in sorted((DOCS / "data").glob("2*.json"), reverse=True):  # 新 -> 舊

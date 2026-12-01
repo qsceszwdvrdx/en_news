@@ -172,3 +172,14 @@ flowchart LR
 - 首頁上方有「⟳ 立即更新今天新聞」按鈕：開啟 GitHub Actions 頁面，按 **Run workflow** 即可手動執行（等同 `workflow_dispatch`），不需在網站存任何金鑰。
 - 首頁會透過 GitHub 公開 API 讀取最近一次執行狀態：等待開始 → ⏳ 執行中（每 20 秒更新）→ ✓ 完成（提示重新整理）或 ✗ 失敗（附紀錄連結）。
 - 同一天重跑會覆蓋當天的新聞與單字；完成後 GitHub Pages 約需 1 分鐘部署。
+
+## 11. 跨裝置同步（GitHub Gist）
+
+- 所有「陌生／熟悉」標記（含修改時間）存在一個**私人 Gist** 的 `learned.json`。網站每次標記後約 2.5 秒自動上傳；打開網站或切回分頁時自動下載並合併（同一個單字以最後修改的為準）。
+- **讀取**不需要 Token；**上傳**需要 Token。Token 只存在該裝置的瀏覽器，請使用只有 Gist 權限的 fine-grained token，外洩也碰不到 repo。
+- 每天產生單字時，`main.py` 從 `config.yaml` 的 `vocab_sync.gist_id` 讀取 Gist，避開「熟悉」的字；Gist 沒有紀錄的字再參考 `docs/learned/` 的手動備份。
+- 設定：
+  1. GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token；Expiration 自訂；Repository access 選 **Public repositories (read-only)** 即可；Account permissions → **Gists：Read and write**。
+  2. 網站「我的單字」頁 → ☁️ 跨裝置同步 → 貼上 Token → 「還沒有 Gist？建立一個」，記下顯示的 Gist ID。
+  3. 把 Gist ID 填入 `config.yaml` 的 `vocab_sync.gist_id` 並 push；之後所有裝置自動使用這個 Gist。
+  4. 其他裝置：打開「我的單字」頁貼上 Token（只看不改的裝置可以不貼）。

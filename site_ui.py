@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import html
+import json
 from datetime import datetime
 
 WEEK = "一二三四五六日"
@@ -159,8 +160,15 @@ body.quiz .hint{display:flex}
 .wrow .meta{font-size:.78rem;color:var(--muted);margin-top:-2px}
 .wrow.learned{opacity:1}
 .empty{color:var(--muted);text-align:center;padding:30px 0}
-.syncbox{margin-top:22px;padding:14px 16px;border-radius:14px;background:var(--accent-soft);font-size:.88rem;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.syncbox span{flex:1;min-width:220px}
+.gsbox{margin-top:22px;padding:12px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:.88rem}
+.gsbox summary{cursor:pointer;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.gsst{font-weight:500;font-size:.8rem;color:var(--muted)}
+.gsst[data-s=ok]{color:var(--ok)}.gsst[data-s=err]{color:#e5484d}.gsst[data-s=warn]{color:#d97706}
+.gsbox label{display:grid;gap:4px;margin-top:10px;color:var(--muted);font-size:.8rem}
+.gsbox input{font:inherit;font-size:.9rem;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--fg)}
+.gsbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.gshelp{color:var(--muted);font-size:.8rem;margin:10px 0 0}
+.gsnew{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:var(--ok-soft);font-size:.85rem}
 @media (max-width:640px){.bar-in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bar-in::-webkit-scrollbar{display:none}
   .bar-in>*{flex:none}.bar-in .spacer{display:none}.bar{padding:8px 16px}html{scroll-padding-top:64px}}
 @media (max-width:520px){.card-h{padding:16px 16px 2px}.sec{padding:12px 16px}.chip{max-width:170px}}
@@ -196,7 +204,7 @@ if(!VS.words)VS={words:{},synced:0};
 function vsave(){try{localStorage[VK]=JSON.stringify(VS)}catch(e){}}
 function vkey(w){return String(w).trim().toLowerCase()}
 function vstate(w){const x=VS.words[vkey(w)];return x&&x.s==='learned'?'learned':'new'}
-function vset(w,s){VS.words[vkey(w)]={s,t:Date.now()};vsave();vrender()}
+function vset(w,s){VS.words[vkey(w)]={s,t:Date.now()};vsave();vrender();gsQueue()}
 function vmark(){$$('[data-w]').forEach(el=>{const s=vstate(el.dataset.w);el.classList.toggle('learned',s==='learned');
   el.querySelectorAll('.st button').forEach(b=>b.classList.toggle('on',b.dataset.s===s))})}
 function vrender(){if(window.renderWords)renderWords();else vmark()}
@@ -214,7 +222,53 @@ function copyLearned(btn){const t=learnedList().join('\\n');(navigator.clipboard
   ()=>{btn.textContent='已複製 ✓';setTimeout(()=>btn.textContent='複製清單',1500)},()=>prompt('複製以下清單',t))}
 document.addEventListener('click',e=>{const b=e.target.closest('.st button');if(!b)return;
   const h=b.closest('[data-w]');if(h)vset(h.dataset.w,b.dataset.s)});
-window.addEventListener('DOMContentLoaded',()=>{vrender();vsync();readMark();runStatus()});
+window.addEventListener('DOMContentLoaded',()=>{vrender();vsync();readMark();runStatus();gsInit();gistSync()});
+
+/* 跨裝置同步：所有標記（含時間戳）存在一個私人 GitHub Gist。
+   讀取不需 Token；寫入需要「只有 Gist 讀寫權限」的 Token（只存在該裝置的瀏覽器）。
+   合併規則：同一個單字以最後修改時間較新的為準。 */
+const GFILE='learned.json';
+function gistId(){try{return localStorage.gistId||GIST}catch(e){return GIST}}
+function ghTok(){try{return localStorage.ghToken||''}catch(e){return ''}}
+function ghHeaders(json){const h={Accept:'application/vnd.github+json'},t=ghTok();if(t)h.Authorization='Bearer '+t;
+  if(json)h['Content-Type']='application/json';return h}
+let gsT=null,gsBusy=false,gsDirty=false;
+function gsStatus(msg,s){const el=$('#gsst');if(el){el.textContent=msg;el.dataset.s=s||''}}
+async function gistSync(){const id=gistId();if(!id){gsStatus('尚未設定','warn');return}if(gsBusy){gsDirty=true;return}
+  gsBusy=true;gsDirty=false;
+  try{gsStatus('同步中…');
+    const r=await fetch('https://api.github.com/gists/'+encodeURIComponent(id),{headers:ghHeaders(),cache:'no-store'});
+    if(!r.ok)throw new Error(r.status===404?'找不到這個 Gist':r.status===403?'GitHub 讀取次數暫時用完，稍後再試':'讀取失敗（'+r.status+'）');
+    const f=((await r.json()).files||{})[GFILE];let remote={};
+    if(f&&f.content){try{remote=JSON.parse(f.content).words||{}}catch(e){}}
+    let changed=false,push=false;
+    for(const w in remote){const x=remote[w],l=VS.words[w];if(x&&x.t&&(!l||x.t>l.t)){VS.words[w]={s:x.s,t:x.t};changed=true}}
+    for(const w in VS.words){const x=remote[w];if(!x||VS.words[w].t>x.t)push=true}
+    if(changed){vsave();vrender()}
+    if(push&&!ghTok()){gsStatus('已取得雲端紀錄；這台裝置沒有 Token，標記不會上傳','warn');return}
+    if(push){const p=await fetch('https://api.github.com/gists/'+encodeURIComponent(id),{method:'PATCH',headers:ghHeaders(1),
+        body:JSON.stringify({files:{[GFILE]:{content:JSON.stringify({updated:Date.now(),words:VS.words})}}})});
+      if(!p.ok)throw new Error(p.status===401||p.status===403||p.status===404?'Token 無效或沒有 Gist 寫入權限':'上傳失敗（'+p.status+'）')}
+    gsStatus('✓ 已同步 '+new Date().toLocaleTimeString('zh-TW',{hour:'2-digit',minute:'2-digit'}),'ok')
+  }catch(e){gsStatus('✗ '+(e.message||'同步失敗'),'err')}
+  finally{gsBusy=false;if(gsDirty)gsQueue()}}
+function gsQueue(){if(!gistId())return;gsDirty=true;clearTimeout(gsT);gsT=setTimeout(gistSync,2500)}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)gistSync()});
+function gsInit(){const i=$('#gsid'),t=$('#gstok');if(!i)return;i.value=gistId();
+  t.placeholder=ghTok()?'已設定（留空表示不變）':'github_pat_…'}
+function gsSave(){const id=$('#gsid').value.trim(),tok=$('#gstok').value.trim();
+  try{if(id&&id!==GIST)localStorage.gistId=id;else localStorage.removeItem('gistId');if(tok)localStorage.ghToken=tok}catch(e){}
+  $('#gstok').value='';gsInit();gistSync()}
+function gsForget(){try{localStorage.removeItem('ghToken')}catch(e){}gsInit();gsStatus('已清除這台裝置的 Token','warn')}
+async function gsCreate(){const tok=$('#gstok').value.trim()||ghTok();if(!tok){gsStatus('請先貼上 Token','err');return}
+  try{localStorage.ghToken=tok}catch(e){}
+  try{gsStatus('建立中…');
+    const r=await fetch('https://api.github.com/gists',{method:'POST',headers:ghHeaders(1),body:JSON.stringify({description:'en_news 單字同步（陌生／熟悉）',
+      public:false,files:{[GFILE]:{content:JSON.stringify({updated:Date.now(),words:VS.words})}}})});
+    if(!r.ok)throw new Error(r.status===401||r.status===403||r.status===404?'Token 無效或沒有 Gist 寫入權限':'建立失敗（'+r.status+'）');
+    const g=await r.json();try{localStorage.gistId=g.id}catch(e){}
+    $('#gstok').value='';gsInit();$('#gsnew').hidden=false;$('#gsnewid').textContent=g.id;gsStatus('✓ 已建立並同步','ok')
+  }catch(e){gsStatus('✗ '+e.message,'err')}}
 
 /* 立即更新：讀 GitHub Actions 公開 API 顯示執行進度（不需金鑰） */
 const RUNS='https://api.github.com/repos/qsceszwdvrdx/en_news/actions/workflows/daily-news.yml/runs?per_page=1';
@@ -290,12 +344,15 @@ def pbtn(text: str, src: str | None, icon: str = ICON_PLAY, cls: str = "play", l
             f'aria-label="{label}">{icon}</button>')
 
 
+GIST_ID = ""  # 由 site_gen 依 config.yaml 的 vocab_sync.gist_id 設定
+
+
 def page(title: str, body: str, desc: str = "") -> str:
     return f"""<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
 <meta name="description" content="{e(desc)}"><title>{e(title)}</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234f46e5'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3EN%3C/text%3E%3C/svg%3E">
-<style>{CSS}</style></head><body><div class="wrap">{body}</div><script>{JS}</script></body></html>"""
+<style>{CSS}</style></head><body><div class="wrap">{body}</div><script>const GIST={json.dumps(GIST_ID)};{JS}</script></body></html>"""
 
 
 def date_label(d: str) -> tuple[str, str]:
@@ -405,9 +462,17 @@ def render_words(words: list[dict], days: list[str]) -> str:
             f'<button data-t="learned" onclick="setTab(\'learned\')" title="熟悉">{ICON_DONE}熟悉<b id="cnt-learned">0</b></button><span class="spacer"></span>'
             '<label class="toggle"><input type="checkbox" id="zh" checked onchange="mode()">顯示中文</label></div>'
             '<div class="wlist" id="wlist"></div>'
-            '<div class="syncbox"><span>分類記錄存在這個瀏覽器。按「同步到 GitHub」會開啟 GitHub 新增檔案頁，按 <b>Commit changes</b> 後，'
-            '下次產生單字就會讀取這份「熟悉」清單並盡量選陌生的單字（其他裝置之後開啟網站也會自動套用）。</span>'
-            '<button class="pill" onclick="ghSync()">⇪ 同步到 GitHub</button>'
-            '<button class="pill" onclick="copyLearned(this)">複製清單</button></div>'
+            '<details class="gsbox"><summary>☁️ 跨裝置同步 <span id="gsst" class="gsst"></span></summary>'
+            '<p class="gshelp">每次點月亮／太陽，幾秒內會自動存到你的私人 Gist；其他裝置打開網站就會套用，每天產生單字時也會避開「熟悉」的字。'
+            '每台裝置貼一次 Token 就能上傳標記；沒貼 Token 的裝置仍可讀取、但標記不會上傳。</p>'
+            '<label>Gist ID<input id="gsid" placeholder="例如 3f1c…（32 個英數字）" autocomplete="off" spellcheck="false"></label>'
+            '<label>GitHub Token（只存在這台裝置，不會上傳）<input id="gstok" type="password" autocomplete="off" spellcheck="false"></label>'
+            '<div class="gsbtns"><button class="pill runbtn" onclick="gsSave()">儲存並同步</button>'
+            '<button class="pill" onclick="gsCreate()">還沒有 Gist？建立一個</button>'
+            '<button class="pill" onclick="gsForget()">清除這台裝置的 Token</button></div>'
+            '<p id="gsnew" class="gsnew" hidden>已建立 Gist，ID：<code id="gsnewid"></code><br>請把這個 ID 告訴 Claude（或填入 config.yaml 的 '
+            '<code>vocab_sync.gist_id</code>），其他裝置和每天產生單字才會用同一份紀錄。</p>'
+            '<p class="gshelp">手動備份：<button class="pill" onclick="ghSync()">⇪ 存一份到 GitHub repo</button> '
+            '<button class="pill" onclick="copyLearned(this)">複製熟悉清單</button></p></details>'
             f'<script>const WORDS={data};const DAYS=new Set({days_js});const ICON={icon};const PLAYI={json.dumps(ICON_PLAY)};const ST={json.dumps(ST)};{WORDS_JS}</script>')
     return page("我的單字 · 每日新聞 × 單字", body, "陌生與熟悉的單字清單")
