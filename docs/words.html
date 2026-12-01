@@ -190,7 +190,7 @@ function renderWords(){const L={new:[],learned:[]};WORDS.forEach(x=>L[vstate(x.w
   $$('.tabs button[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
   $('#wlist').innerHTML=L[tab].length?L[tab].map(row).join(''):'<p class="empty">'+(tab==='new'?'沒有陌生的單字了 🎉':'還沒有標記熟悉的單字')+'</p>';
   vmark()}
-</script></div><script>const GIST="";
+</script></div><script>const GIST="8a5c4c6785af9404683559c812951331";
 const A=new Audio();let cur=null,speed=1,queue=[];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 function setCur(b){if(cur)cur.classList.remove('playing');cur=b;if(b)b.classList.add('playing')}

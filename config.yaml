@@ -42,7 +42,7 @@ tts:
 
 # 單字「陌生／熟悉」跨裝置同步（私人 GitHub Gist；網站「我的單字」頁可建立）
 vocab_sync:
-  gist_id: ""          # 填入 Gist ID 後：網站各裝置自動同步、每天產生單字會避開「熟悉」的字
+  gist_id: "8a5c4c6785af9404683559c812951331"          # 填入 Gist ID 後：網站各裝置自動同步、每天產生單字會避開「熟悉」的字
 
 # 過期檔案檢查（check_stale.py）
 stale:
