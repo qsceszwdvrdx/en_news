@@ -155,10 +155,22 @@ body.quiz .hint{display:flex}
 .tabs button{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:7px 16px;font:inherit;font-size:.92rem;cursor:pointer}
 .tabs button.on{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
 .tabs button b{margin-left:6px;font-size:.8rem;opacity:.85}
-.wlist{display:grid;gap:12px;margin-top:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
-.wrow{background:var(--surface);border:1px solid var(--line)}
+.wlist{display:grid;gap:8px;margin-top:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));align-items:start}
+.wrow{background:var(--surface);border:1px solid var(--line);padding:10px 12px;gap:8px;border-radius:12px}
 .wrow .meta{font-size:.78rem;color:var(--muted);margin-top:-2px}
 .wrow.learned{opacity:1}
+.wrow .v-head{cursor:pointer}
+.wrow .word{font-size:1.1rem}
+.wrow .w-sum{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:-4px;cursor:pointer;font-size:.92rem}
+.wrow .w-sum .meaning{font-weight:700}
+.wrow .w-sum .kk{font-size:.82rem}
+.wrow .w-more{display:none;flex-direction:column;gap:10px;padding-top:8px;border-top:1px dashed var(--line)}
+.wrow.open .w-more{display:flex}
+.wrow .caret{margin-left:auto;color:var(--muted);font-size:.8rem;transition:transform .2s}
+.wrow.open .caret{transform:rotate(180deg)}
+.wtools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.wtools input{flex:1;min-width:180px;font:inherit;font-size:.92rem;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
+.wmore{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:14px;color:var(--muted);font-size:.85rem}
 .empty{color:var(--muted);text-align:center;padding:30px 0}
 .gsbox{margin-top:22px;padding:12px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:.88rem}
 .gsbox summary{cursor:pointer;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -298,28 +310,40 @@ function readMark(){const m=readMap(),cur=$('#dayid');
 """
 
 WORDS_JS = """
-let tab='new';
+const PAGE=24;let tab='new',shown=PAGE,q='';const OPEN=new Set();
 function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function setTab(t){tab=t;renderWords()}
-function row(x){const s=vstate(x.w);
-  /* 與每日頁單字卡相同的版面：標題列 → 音標詞性 → 中文意思＋英文解釋 → 例句 → 出現日期 */
-  return '<div class="v wrow" data-w="'+esc(x.w)+'">'
+function setTab(t){tab=t;shown=PAGE;renderWords()}
+function setQ(v){q=v.trim().toLowerCase();shown=PAGE;renderWords()}
+function more(){shown+=PAGE;renderWords()}
+function row(x){const k=vkey(x.w),has=x.def||x.ex||x.d.length;
+  /* 精簡列：單字＋發音｜陌生/熟悉 → 中文意思＋音標詞性；點一下才展開英文解釋、例句、出現日期 */
+  return '<div class="v wrow'+(OPEN.has(k)?' open':'')+'" data-w="'+esc(x.w)+'">'
    +'<div class="v-head"><div class="v-title"><span class="word">'+esc(x.w)+'</span>'
    +'<button class="play sm" onclick="play(this)" data-text="'+esc(x.w)+'" data-src="'+esc(x.a)+'" aria-label="pronounce">'+ICON+'</button></div>'+ST+'</div>'
-   +(x.kk||x.pos?'<div class="v-meta"><span class="kk">'+esc(x.kk)+'</span>'+(x.pos?'<span class="tag">'+esc(x.pos)+'</span>':'')+'</div>':'')
-   +(x.zh||x.def?'<div class="v-mean">'+(x.zh?'<div class="zh"><span class="meaning">'+esc(x.zh)+'</span></div>':'')
-      +(x.def?'<p class="v-def">'+esc(x.def)+'</p>':'')+'</div>':'')
+   +'<div class="w-sum">'+(x.zh?'<span class="zh meaning">'+esc(x.zh)+'</span>':'')
+      +(x.kk?'<span class="kk">'+esc(x.kk)+'</span>':'')+(x.pos?'<span class="tag">'+esc(x.pos)+'</span>':'')
+      +(has?'<span class="caret" aria-hidden="true">▾</span>':'')+'</div>'
+   +(has?'<div class="w-more">'+(x.def?'<p class="v-def">'+esc(x.def)+'</p>':'')
    +(x.ex?'<div class="ex"><button class="play sm" onclick="play(this)" data-text="'+esc(x.ex)+'" data-src="" aria-label="play example">'+PLAYI+'</button>'
       +'<div><p class="en">'+esc(x.ex)+'</p>'+(x.exzh?'<p class="tr zh">'+esc(x.exzh)+'</p>':'')+'</div></div>':'')
    +'<div class="meta">'+(x.d.length?x.d.map(d=>DAYS.has(d[0])?'<a href="'+d[0]+'.html#n'+d[1]+'">'+d[0]+'</a>':'<span title="原新聞已刪除">'+d[0]+'</span>').join('、')
-      +(x.d.some(d=>DAYS.has(d[0]))?'':' · 原新聞已刪除'):'舊紀錄（原新聞已刪除）')+'</div></div>'}
+      +(x.d.some(d=>DAYS.has(d[0]))?'':' · 原新聞已刪除'):'舊紀錄（原新聞已刪除）')+'</div></div>':'')+'</div>'}
+function match(x){return !q||x.w.toLowerCase().includes(q)||String(x.zh||'').includes(q)}
 function renderWords(){const L={new:[],learned:[]};WORDS.forEach(x=>L[vstate(x.w)].push(x));
   const known=new Set(WORDS.map(x=>vkey(x.w)));
   learnedList().filter(w=>!known.has(w)).forEach(w=>L.learned.push({w,kk:'',pos:'',zh:'',def:'',a:'',d:[]}));
   $('#cnt-new').textContent=L.new.length;$('#cnt-learned').textContent=L.learned.length;
   $$('.tabs button[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
-  $('#wlist').innerHTML=L[tab].length?L[tab].map(row).join(''):'<p class="empty">'+(tab==='new'?'沒有陌生的單字了 🎉':'還沒有標記熟悉的單字')+'</p>';
+  const list=L[tab].filter(match),vis=list.slice(0,shown);
+  $('#wlist').innerHTML=vis.length?vis.map(row).join('')
+    :'<p class="empty">'+(q?'找不到符合的單字':tab==='new'?'沒有陌生的單字了 🎉':'還沒有標記熟悉的單字')+'</p>';
+  $('#wmore').innerHTML=list.length>shown?'<span>顯示 '+vis.length+' / '+list.length+'</span><button class="pill" onclick="more()">再顯示 '+Math.min(PAGE,list.length-shown)+' 個</button>'
+    :list.length>PAGE?'<span>已顯示全部 '+list.length+' 個</span>':'';
   vmark()}
+document.addEventListener('click',e=>{if(e.target.closest('button,a'))return;const r=e.target.closest('.wrow');
+  if(!r||!r.querySelector('.w-more')||!e.target.closest('.v-head,.w-sum'))return;
+  if(document.body.classList.contains('quiz'))return;
+  const k=vkey(r.dataset.w);r.classList.toggle('open')?OPEN.add(k):OPEN.delete(k)});
 """
 
 # 陌生＝月亮（夜晚、看不清楚）；熟悉＝太陽（白天、看得清楚）
@@ -461,7 +485,8 @@ def render_words(words: list[dict], days: list[str]) -> str:
             f'<div class="tabs"><button data-t="new" onclick="setTab(\'new\')" title="陌生">{ICON_NEW}陌生<b id="cnt-new">0</b></button>'
             f'<button data-t="learned" onclick="setTab(\'learned\')" title="熟悉">{ICON_DONE}熟悉<b id="cnt-learned">0</b></button><span class="spacer"></span>'
             '<label class="toggle"><input type="checkbox" id="zh" checked onchange="mode()">顯示中文</label></div>'
-            '<div class="wlist" id="wlist"></div>'
+            '<div class="wtools"><input type="search" id="wq" placeholder="搜尋單字或中文…" oninput="setQ(this.value)" autocomplete="off"></div>'
+            '<div class="wlist" id="wlist"></div><div class="wmore" id="wmore"></div>'
             '<details class="gsbox"><summary>☁️ 跨裝置同步 <span id="gsst" class="gsst"></span></summary>'
             '<p class="gshelp">每次點月亮／太陽，幾秒內會自動存到你的私人 Gist；其他裝置打開網站就會套用，每天產生單字時也會避開「熟悉」的字。'
             '每台裝置貼一次 Token 就能上傳標記；沒貼 Token 的裝置仍可讀取、但標記不會上傳。</p>'
