@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-01",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+   "title_zh": "聯邦法官暫停胡德堡槍擊案槍手的行刑隊處決計畫",
+   "summary_en": "A US judge stopped the planned execution of a former army major. This person killed 13 people in 2009. The execution is now delayed for six months.",
+   "summary_zh": "一位美國法官暫停了一名前陸軍少校的處決計畫。此人曾在2009年殺害13人。目前處決已延後六個月。",
+   "why_important_en": "This would have been the first US military firing squad execution since 1945. It shows the legal complexity of military death sentences.",
+   "why_important_zh": "這將是自1945年以來首次美國軍事行刑隊處決。這顯示了軍事死刑在法律上的複雜性。",
+   "vocab": [
+    {
+     "word": "convict",
+     "pos": "v.",
+     "kk": "[kənˈvɪkt]",
+     "meaning_zh": "判決有罪",
+     "definition_en": "To decide officially in a court of law that someone is guilty of a crime.",
+     "sentence_en": "The jury will convict the man after hearing all the evidence.",
+     "sentence_zh": "陪審團在聽取所有證據後將判決該男子有罪。",
+     "synonyms": [
+      "find guilty",
+      "sentence"
+     ],
+     "collocations": [
+      "convict of a crime",
+      "wrongly convict"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "postpone",
+     "pos": "v.",
+     "kk": "[poˈspon]",
+     "meaning_zh": "延後",
+     "definition_en": "To arrange for an event to take place at a time later than first planned.",
+     "sentence_en": "We had to postpone our meeting because the manager is sick.",
+     "sentence_zh": "因為經理生病了，我們不得不延後會議。",
+     "synonyms": [
+      "delay",
+      "put off"
+     ],
+     "collocations": [
+      "postpone a meeting",
+      "postpone until later"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "schedule",
+     "pos": "v.",
+     "kk": "[ˈskɛdʒʊl]",
+     "meaning_zh": "安排",
+     "definition_en": "To plan for an event or activity to happen at a particular time.",
+     "sentence_en": "Please schedule an appointment with the dentist for next week.",
+     "sentence_zh": "請幫我預約下週看牙醫的時間。",
+     "synonyms": [
+      "arrange",
+      "plan"
+     ],
+     "collocations": [
+      "schedule a meeting",
+      "tight schedule"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "deploy",
+     "pos": "v.",
+     "kk": "[dɪˈplɔɪ]",
+     "meaning_zh": "部署",
+     "definition_en": "To move soldiers or equipment into position for military action.",
+     "sentence_en": "The company will deploy new software to all computers tomorrow.",
+     "sentence_zh": "公司明天將把新軟體部署到所有電腦上。",
+     "synonyms": [
+      "use",
+      "position"
+     ],
+     "collocations": [
+      "deploy resources",
+      "deploy troops"
+     ],
+     "toeic_common": false
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
+   "title_zh": "金正恩搭乘裝甲列車抵達北京進行首次訪華國事訪問",
+   "summary_en": "North Korean leader Kim Jong-un visited Beijing by train. He met with Chinese leader Xi Jinping. They discussed common issues.",
+   "summary_zh": "北韓領導人金正恩搭火車訪問北京。他與中國領導人習近平會面。雙方討論了共同關心的議題。",
+   "why_important_en": "This visit shows the strong relationship between North Korea and China. It is a significant diplomatic event.",
+   "why_important_zh": "此次訪問顯示了北韓與中國之間的緊密關係。這是一場重大的外交活動。",
+   "vocab": [
+    {
+     "word": "underscores",
+     "pos": "v.",
+     "kk": "[ˌʌndɚˈskɔrz]",
+     "meaning_zh": "強調",
+     "definition_en": "To show that something is important or true.",
+     "sentence_en": "This report underscores the need for better customer service.",
+     "sentence_zh": "這份報告強調了改善客戶服務的必要性。",
+     "synonyms": [
+      "emphasize",
+      "highlight"
+     ],
+     "collocations": [
+      "underscores the importance",
+      "underscores the need"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "relationship",
+     "pos": "n.",
+     "kk": "[rɪˈleʃənˌʃɪp]",
+     "meaning_zh": "關係",
+     "definition_en": "The way in which two or more people or groups behave towards each other.",
+     "sentence_en": "He has a good relationship with his coworkers.",
+     "sentence_zh": "他和同事們的關係很好。",
+     "synonyms": [
+      "connection",
+      "bond"
+     ],
+     "collocations": [
+      "build a relationship",
+      "strong relationship"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "depart",
+     "pos": "v.",
+     "kk": "[dɪˈpɑrt]",
+     "meaning_zh": "離開",
+     "definition_en": "To leave a place, especially to start a journey.",
+     "sentence_en": "Our flight will depart from gate 12 at noon.",
+     "sentence_zh": "我們的班機將於中午從12號登機門起飛。",
+     "synonyms": [
+      "leave",
+      "go"
+     ],
+     "collocations": [
+      "depart from",
+      "time of departure"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "accompany",
+     "pos": "v.",
+     "kk": "[əˈkʌmpəni]",
+     "meaning_zh": "陪伴",
+     "definition_en": "To go somewhere with someone.",
+     "sentence_en": "Would you like to accompany me to the lunch party?",
+     "sentence_zh": "你想陪我一起去參加午餐派對嗎？",
+     "synonyms": [
+      "go with",
+      "escort"
+     ],
+     "collocations": [
+      "accompany someone",
+      "be accompanied by"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Estonia's border shutdown with Russia poses dilemma for families",
+   "title_zh": "愛沙尼亞關閉與俄羅斯的邊界對家庭造成兩難",
+   "summary_en": "Estonia closed its borders with Russia. This will last for at least six months. It is for national security reasons.",
+   "summary_zh": "愛沙尼亞關閉了與俄羅斯的邊界。這將持續至少六個月。這是基於國家安全考量。",
+   "why_important_en": "The border closure affects many families who live in both countries. It highlights current security tensions.",
+   "why_important_zh": "邊界關閉影響了許多居住在兩國的家庭。這凸顯了當前的安全緊張局勢。",
+   "vocab": [
+    {
+     "word": "shutdown",
+     "pos": "n.",
+     "kk": "[ˈʃʌtˌdaʊn]",
+     "meaning_zh": "關閉",
+     "definition_en": "The act of stopping the operation of a business, machine, or service.",
+     "sentence_en": "The factory shutdown caused many workers to lose their jobs.",
+     "sentence_zh": "工廠的關閉導致許多工人失業。",
+     "synonyms": [
+      "closure",
+      "stoppage"
+     ],
+     "collocations": [
+      "temporary shutdown",
+      "government shutdown"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "pose",
+     "pos": "v.",
+     "kk": "[poz]",
+     "meaning_zh": "造成（問題或威脅）",
+     "definition_en": "To cause a problem or a difficult situation.",
+     "sentence_en": "These new rules pose a challenge for our small team.",
+     "sentence_zh": "這些新規定對我們的小團隊造成了挑戰。",
+     "synonyms": [
+      "present",
+      "create"
+     ],
+     "collocations": [
+      "pose a threat",
+      "pose a problem"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "dilemma",
+     "pos": "n.",
+     "kk": "[dəˈlɛmə]",
+     "meaning_zh": "兩難",
+     "definition_en": "A situation in which you have to make a difficult choice between two things.",
+     "sentence_en": "I face a dilemma between taking the job or traveling abroad.",
+     "sentence_zh": "我在接受這份工作與出國旅遊之間面臨兩難。",
+     "synonyms": [
+      "difficult choice",
+      "problem"
+     ],
+     "collocations": [
+      "face a dilemma",
+      "solve a dilemma"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "security",
+     "pos": "n.",
+     "kk": "[sɪˈkjʊrəti]",
+     "meaning_zh": "安全",
+     "definition_en": "Things done to keep a person, building, or country safe.",
+     "sentence_en": "Please show your ID card to the security guard.",
+     "sentence_zh": "請向警衛出示您的身分證。",
+     "synonyms": [
+      "safety",
+      "protection"
+     ],
+     "collocations": [
+      "security guard",
+      "national security"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+   "title_zh": "巴基斯坦要求 Netflix 封鎖印度內容以進行報復",
+   "summary_en": "Pakistan asked Netflix to remove Indian shows. This happened after a problem with a Pakistani show in India. It is a retaliatory action.",
+   "summary_zh": "巴基斯坦要求 Netflix 下架印度節目。這是因為印度發生了關於巴基斯坦節目的爭議。這是一種報復行為。",
+   "why_important_en": "This shows how cultural content can become a political issue. It reflects the tense relations between the two countries.",
+   "why_important_zh": "這顯示了文化內容如何成為政治議題。這反映了兩國之間緊張的關係。",
+   "vocab": [
+    {
+     "word": "block",
+     "pos": "v.",
+     "kk": "[blɑk]",
+     "meaning_zh": "封鎖",
+     "definition_en": "To stop something from moving or being seen.",
+     "sentence_en": "The construction work will block the road for two days.",
+     "sentence_zh": "施工工程將封鎖道路兩天。",
+     "synonyms": [
+      "stop",
+      "prevent"
+     ],
+     "collocations": [
+      "block access",
+      "block the view"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "content",
+     "pos": "n.",
+     "kk": "[ˈkɑntɛnt]",
+     "meaning_zh": "內容",
+     "definition_en": "The information, articles, or images contained in a website or media.",
+     "sentence_en": "The website has a lot of useful content for students.",
+     "sentence_zh": "這個網站有許多對學生很有用的內容。",
+     "synonyms": [
+      "material",
+      "information"
+     ],
+     "collocations": [
+      "digital content",
+      "create content"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "controversy",
+     "pos": "n.",
+     "kk": "[ˈkɑntrəˌvɝsi]",
+     "meaning_zh": "爭議",
+     "definition_en": "A lot of disagreement or argument about something.",
+     "sentence_en": "The new policy caused a lot of controversy among the staff.",
+     "sentence_zh": "新政策在員工之間引起了許多爭議。",
+     "synonyms": [
+      "disagreement",
+      "argument"
+     ],
+     "collocations": [
+      "cause controversy",
+      "public controversy"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "original",
+     "pos": "adj.",
+     "kk": "[əˈrɪdʒənəl]",
+     "meaning_zh": "原創的",
+     "definition_en": "Created directly by a person or company, not copied.",
+     "sentence_en": "This is an original idea for our marketing campaign.",
+     "sentence_zh": "這是我們行銷活動的一個原創點子。",
+     "synonyms": [
+      "new",
+      "creative"
+     ],
+     "collocations": [
+      "original design",
+      "original version"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+   "title_zh": "加拿大警告在偵測到人工智慧網路攻擊後，部分公共網站可能離線",
+   "summary_en": "Canada found unauthorized activity in its digital networks. AI tools were likely used in the attack. Some websites may go offline for safety.",
+   "summary_zh": "加拿大在數位網路中發現了未經授權的活動。攻擊中可能使用了人工智慧工具。為了安全，部分網站可能會離線。",
+   "why_important_en": "This highlights the growing threat of AI in cyber attacks. It shows how governments are trying to protect digital services.",
+   "why_important_zh": "這凸顯了人工智慧在網路攻擊中日益增長的威脅。這顯示了政府如何努力保護數位服務。",
+   "vocab": [
+    {
+     "word": "detect",
+     "pos": "v.",
+     "kk": "[dɪˈtɛkt]",
+     "meaning_zh": "偵測",
+     "definition_en": "To notice or discover something that is not easy to see.",
+     "sentence_en": "The alarm will detect smoke in the kitchen.",
+     "sentence_zh": "警報器會偵測到廚房裡的煙霧。",
+     "synonyms": [
+      "find",
+      "notice"
+     ],
+     "collocations": [
+      "detect a problem",
+      "detect a change"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "unauthorized",
+     "pos": "adj.",
+     "kk": "[ʌnˈɔθəˌraɪzd]",
+     "meaning_zh": "未經授權的",
+     "definition_en": "Without official permission.",
+     "sentence_en": "Unauthorized access to this room is strictly forbidden.",
+     "sentence_zh": "未經授權禁止進入此房間。",
+     "synonyms": [
+      "illegal",
+      "forbidden"
+     ],
+     "collocations": [
+      "unauthorized access",
+      "unauthorized use"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "network",
+     "pos": "n.",
+     "kk": "[ˈnɛtˌwɝk]",
+     "meaning_zh": "網路",
+     "definition_en": "A group of computers that are connected to each other.",
+     "sentence_en": "The office network is very slow today.",
+     "sentence_zh": "辦公室網路今天很慢。",
+     "synonyms": [
+      "system",
+      "connection"
+     ],
+     "collocations": [
+      "computer network",
+      "social network"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "precautionary",
+     "pos": "adj.",
+     "kk": "[prɪˈkɔʃəˌnɛri]",
+     "meaning_zh": "預防性的",
+     "definition_en": "Done to prevent something bad from happening.",
+     "sentence_en": "We took precautionary measures to keep the data safe.",
+     "sentence_zh": "我們採取了預防措施來保護資料安全。",
+     "synonyms": [
+      "preventive",
+      "careful"
+     ],
+     "collocations": [
+      "precautionary measure",
+      "precautionary step"
+     ],
+     "toeic_common": false
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-01/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-01/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-01/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-01/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-01/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-01/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-01/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-01/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-01/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-01/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-01/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-01/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-01/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-01/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-01/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-01/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-01/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-01/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-01/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-01/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-01/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-01/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-01/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-01/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-01/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-01/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-01/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-01/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-01/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-01/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-01/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-01/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-01/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-01/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-01/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-01/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-01/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-01/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-01/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-01/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-01/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-01/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-01/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-01/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-01/n5-w4-ex.mp3"
+ }
+}

@@ -1,5 +1,349 @@
 [
 {
+"w": "convict",
+"pos": "v.",
+"kk": "[kənˈvɪkt]",
+"zh": "判決有罪",
+"def": "To decide officially in a court of law that someone is guilty of a crime.",
+"ex": "The jury will convict the man after hearing all the evidence.",
+"exzh": "陪審團在聽取所有證據後將判決該男子有罪。",
+"a": "audio/2026-12-01/n1-w1.mp3",
+"d": [
+[
+"2026-12-01",
+1
+],
+[
+"2026-11-28",
+3
+],
+[
+"2026-11-22",
+2
+]
+]
+},
+{
+"w": "deploy",
+"pos": "v.",
+"kk": "[dɪˈplɔɪ]",
+"zh": "部署",
+"def": "To move soldiers or equipment into position for military action.",
+"ex": "The company will deploy new software to all computers tomorrow.",
+"exzh": "公司明天將把新軟體部署到所有電腦上。",
+"a": "audio/2026-12-01/n1-w4.mp3",
+"d": [
+[
+"2026-12-01",
+1
+],
+[
+"2026-11-27",
+4
+]
+]
+},
+{
+"w": "postpone",
+"pos": "v.",
+"kk": "[poˈspon]",
+"zh": "延後",
+"def": "To arrange for an event to take place at a time later than first planned.",
+"ex": "We had to postpone our meeting because the manager is sick.",
+"exzh": "因為經理生病了，我們不得不延後會議。",
+"a": "audio/2026-12-01/n1-w2.mp3",
+"d": [
+[
+"2026-12-01",
+1
+],
+[
+"2026-11-26",
+2
+]
+]
+},
+{
+"w": "security",
+"pos": "n.",
+"kk": "[sɪˈkjʊrəti]",
+"zh": "安全",
+"def": "Things done to keep a person, building, or country safe.",
+"ex": "Please show your ID card to the security guard.",
+"exzh": "請向警衛出示您的身分證。",
+"a": "audio/2026-12-01/n3-w4.mp3",
+"d": [
+[
+"2026-12-01",
+3
+],
+[
+"2026-11-21",
+2
+],
+[
+"2026-11-17",
+5
+]
+]
+},
+{
+"w": "schedule",
+"pos": "v.",
+"kk": "[ˈskɛdʒʊl]",
+"zh": "安排",
+"def": "To plan for an event or activity to happen at a particular time.",
+"ex": "Please schedule an appointment with the dentist for next week.",
+"exzh": "請幫我預約下週看牙醫的時間。",
+"a": "audio/2026-12-01/n1-w3.mp3",
+"d": [
+[
+"2026-12-01",
+1
+]
+]
+},
+{
+"w": "underscores",
+"pos": "v.",
+"kk": "[ˌʌndɚˈskɔrz]",
+"zh": "強調",
+"def": "To show that something is important or true.",
+"ex": "This report underscores the need for better customer service.",
+"exzh": "這份報告強調了改善客戶服務的必要性。",
+"a": "audio/2026-12-01/n2-w1.mp3",
+"d": [
+[
+"2026-12-01",
+2
+]
+]
+},
+{
+"w": "relationship",
+"pos": "n.",
+"kk": "[rɪˈleʃənˌʃɪp]",
+"zh": "關係",
+"def": "The way in which two or more people or groups behave towards each other.",
+"ex": "He has a good relationship with his coworkers.",
+"exzh": "他和同事們的關係很好。",
+"a": "audio/2026-12-01/n2-w2.mp3",
+"d": [
+[
+"2026-12-01",
+2
+]
+]
+},
+{
+"w": "depart",
+"pos": "v.",
+"kk": "[dɪˈpɑrt]",
+"zh": "離開",
+"def": "To leave a place, especially to start a journey.",
+"ex": "Our flight will depart from gate 12 at noon.",
+"exzh": "我們的班機將於中午從12號登機門起飛。",
+"a": "audio/2026-12-01/n2-w3.mp3",
+"d": [
+[
+"2026-12-01",
+2
+]
+]
+},
+{
+"w": "accompany",
+"pos": "v.",
+"kk": "[əˈkʌmpəni]",
+"zh": "陪伴",
+"def": "To go somewhere with someone.",
+"ex": "Would you like to accompany me to the lunch party?",
+"exzh": "你想陪我一起去參加午餐派對嗎？",
+"a": "audio/2026-12-01/n2-w4.mp3",
+"d": [
+[
+"2026-12-01",
+2
+]
+]
+},
+{
+"w": "shutdown",
+"pos": "n.",
+"kk": "[ˈʃʌtˌdaʊn]",
+"zh": "關閉",
+"def": "The act of stopping the operation of a business, machine, or service.",
+"ex": "The factory shutdown caused many workers to lose their jobs.",
+"exzh": "工廠的關閉導致許多工人失業。",
+"a": "audio/2026-12-01/n3-w1.mp3",
+"d": [
+[
+"2026-12-01",
+3
+]
+]
+},
+{
+"w": "pose",
+"pos": "v.",
+"kk": "[poz]",
+"zh": "造成（問題或威脅）",
+"def": "To cause a problem or a difficult situation.",
+"ex": "These new rules pose a challenge for our small team.",
+"exzh": "這些新規定對我們的小團隊造成了挑戰。",
+"a": "audio/2026-12-01/n3-w2.mp3",
+"d": [
+[
+"2026-12-01",
+3
+]
+]
+},
+{
+"w": "dilemma",
+"pos": "n.",
+"kk": "[dəˈlɛmə]",
+"zh": "兩難",
+"def": "A situation in which you have to make a difficult choice between two things.",
+"ex": "I face a dilemma between taking the job or traveling abroad.",
+"exzh": "我在接受這份工作與出國旅遊之間面臨兩難。",
+"a": "audio/2026-12-01/n3-w3.mp3",
+"d": [
+[
+"2026-12-01",
+3
+]
+]
+},
+{
+"w": "block",
+"pos": "v.",
+"kk": "[blɑk]",
+"zh": "封鎖",
+"def": "To stop something from moving or being seen.",
+"ex": "The construction work will block the road for two days.",
+"exzh": "施工工程將封鎖道路兩天。",
+"a": "audio/2026-12-01/n4-w1.mp3",
+"d": [
+[
+"2026-12-01",
+4
+]
+]
+},
+{
+"w": "content",
+"pos": "n.",
+"kk": "[ˈkɑntɛnt]",
+"zh": "內容",
+"def": "The information, articles, or images contained in a website or media.",
+"ex": "The website has a lot of useful content for students.",
+"exzh": "這個網站有許多對學生很有用的內容。",
+"a": "audio/2026-12-01/n4-w2.mp3",
+"d": [
+[
+"2026-12-01",
+4
+]
+]
+},
+{
+"w": "controversy",
+"pos": "n.",
+"kk": "[ˈkɑntrəˌvɝsi]",
+"zh": "爭議",
+"def": "A lot of disagreement or argument about something.",
+"ex": "The new policy caused a lot of controversy among the staff.",
+"exzh": "新政策在員工之間引起了許多爭議。",
+"a": "audio/2026-12-01/n4-w3.mp3",
+"d": [
+[
+"2026-12-01",
+4
+]
+]
+},
+{
+"w": "original",
+"pos": "adj.",
+"kk": "[əˈrɪdʒənəl]",
+"zh": "原創的",
+"def": "Created directly by a person or company, not copied.",
+"ex": "This is an original idea for our marketing campaign.",
+"exzh": "這是我們行銷活動的一個原創點子。",
+"a": "audio/2026-12-01/n4-w4.mp3",
+"d": [
+[
+"2026-12-01",
+4
+]
+]
+},
+{
+"w": "detect",
+"pos": "v.",
+"kk": "[dɪˈtɛkt]",
+"zh": "偵測",
+"def": "To notice or discover something that is not easy to see.",
+"ex": "The alarm will detect smoke in the kitchen.",
+"exzh": "警報器會偵測到廚房裡的煙霧。",
+"a": "audio/2026-12-01/n5-w1.mp3",
+"d": [
+[
+"2026-12-01",
+5
+]
+]
+},
+{
+"w": "unauthorized",
+"pos": "adj.",
+"kk": "[ʌnˈɔθəˌraɪzd]",
+"zh": "未經授權的",
+"def": "Without official permission.",
+"ex": "Unauthorized access to this room is strictly forbidden.",
+"exzh": "未經授權禁止進入此房間。",
+"a": "audio/2026-12-01/n5-w2.mp3",
+"d": [
+[
+"2026-12-01",
+5
+]
+]
+},
+{
+"w": "network",
+"pos": "n.",
+"kk": "[ˈnɛtˌwɝk]",
+"zh": "網路",
+"def": "A group of computers that are connected to each other.",
+"ex": "The office network is very slow today.",
+"exzh": "辦公室網路今天很慢。",
+"a": "audio/2026-12-01/n5-w3.mp3",
+"d": [
+[
+"2026-12-01",
+5
+]
+]
+},
+{
+"w": "precautionary",
+"pos": "adj.",
+"kk": "[prɪˈkɔʃəˌnɛri]",
+"zh": "預防性的",
+"def": "Done to prevent something bad from happening.",
+"ex": "We took precautionary measures to keep the data safe.",
+"exzh": "我們採取了預防措施來保護資料安全。",
+"a": "audio/2026-12-01/n5-w4.mp3",
+"d": [
+[
+"2026-12-01",
+5
+]
+]
+},
+{
 "w": "strict",
 "pos": "adj.",
 "kk": "[strɪkt]",
@@ -604,26 +948,6 @@
 ]
 },
 {
-"w": "convict",
-"pos": "v.",
-"kk": "[kənˈvɪkt]",
-"zh": "宣判有罪，定罪",
-"def": "to officially state in court that someone is guilty of a crime",
-"ex": "The jury took only two hours to convict the thief.",
-"exzh": "陪審團只花了兩個小時就判定小偷有罪。",
-"a": "audio/2026-11-28/n3-w1.mp3",
-"d": [
-[
-"2026-11-28",
-3
-],
-[
-"2026-11-22",
-2
-]
-]
-},
-{
 "w": "further",
 "pos": "adj.",
 "kk": "[ˈfɝðɚ]",
@@ -956,22 +1280,6 @@
 ]
 },
 {
-"w": "deploy",
-"pos": "v.",
-"kk": "[dɪˈplɔɪ]",
-"zh": "部署、設置",
-"def": "to put something into use or into an effective position",
-"ex": "The IT team will deploy the new software update this weekend.",
-"exzh": "資訊團隊將於本週末部署並啟用新的軟體更新。",
-"a": "audio/2026-11-27/n4-w1.mp3",
-"d": [
-[
-"2026-11-27",
-4
-]
-]
-},
-{
 "w": "skeptical",
 "pos": "adj.",
 "kk": "[ˈskɛptɪkl]",
@@ -1104,22 +1412,6 @@
 [
 "2026-11-11",
 5
-]
-]
-},
-{
-"w": "postpone",
-"pos": "v.",
-"kk": "[poˈspon]",
-"zh": "延期",
-"def": "To arrange for an event to take place at a later time.",
-"ex": "We had to postpone our meeting until next week.",
-"exzh": "我們必須將會議延期到下週。",
-"a": "audio/2026-11-26/n2-w1.mp3",
-"d": [
-[
-"2026-11-26",
-2
 ]
 ]
 },
@@ -1559,7 +1851,7 @@
 "def": "To not succeed in what you are trying to do.",
 "ex": "Do not fail to call me when you arrive home.",
 "exzh": "你到家時千萬別忘了打電話給我。",
-"a": "audio/2026-11-23/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-23",
@@ -1579,7 +1871,7 @@
 "def": "To think that something is true or likely to happen.",
 "ex": "I suspect that the meeting will be moved to tomorrow.",
 "exzh": "我懷疑會議會改到明天舉行。",
-"a": "audio/2026-11-23/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-23",
@@ -1603,7 +1895,7 @@
 "def": "An amount of something that is available to be used.",
 "ex": "We need to check our office supply before ordering more.",
 "exzh": "我們在訂購更多之前，需要先檢查辦公室用品庫存。",
-"a": "audio/2026-11-23/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-23",
@@ -1619,7 +1911,7 @@
 "def": "To officially stop working for an organization.",
 "ex": "The CEO decided to resign after ten years of service.",
 "exzh": "執行長在任職十年後決定辭職。",
-"a": "audio/2026-11-23/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-23",
@@ -1639,7 +1931,7 @@
 "def": "An action or event that causes public shock or anger.",
 "ex": "The company faced a big scandal regarding its financial reports.",
 "exzh": "該公司面臨了一起關於財務報告的重大醜聞。",
-"a": "audio/2026-11-23/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-23",
@@ -1655,7 +1947,7 @@
 "def": "To succeed in getting something, like a prize or a position.",
 "ex": "Our team managed to capture the first prize in the competition.",
 "exzh": "我們的團隊成功贏得了比賽的第一名。",
-"a": "audio/2026-11-23/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-23",
@@ -1671,7 +1963,7 @@
 "def": "A statement that you will definitely do something.",
 "ex": "I made a promise to finish the report by Friday.",
 "exzh": "我承諾會在週五前完成報告。",
-"a": "audio/2026-11-23/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-23",
@@ -1687,7 +1979,7 @@
 "def": "Not able to be found.",
 "ex": "I have a missing file on my computer desktop.",
 "exzh": "我的電腦桌面上遺失了一個檔案。",
-"a": "audio/2026-11-23/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-23",
@@ -1703,7 +1995,7 @@
 "def": "To look carefully for someone or something.",
 "ex": "I need to search for a new apartment near the station.",
 "exzh": "我需要搜尋車站附近的新公寓。",
-"a": "audio/2026-11-23/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-23",
@@ -1916,26 +2208,6 @@
 [
 "2026-11-21",
 2
-]
-]
-},
-{
-"w": "security",
-"pos": "n.",
-"kk": "[sɪˈkjʊrəti]",
-"zh": "保全；安全",
-"def": "protection against danger or crime",
-"ex": "Please pass through airport security before heading to your gate.",
-"exzh": "前往登機門之前，請先通過機場安檢。",
-"a": "",
-"d": [
-[
-"2026-11-21",
-2
-],
-[
-"2026-11-17",
-5
 ]
 ]
 },
