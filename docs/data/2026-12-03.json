@@ -1,0 +1,487 @@
+{
+ "date": "2026-12-03",
+ "news": [
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+   "title_zh": "中國與北韓關係拉近，習近平與金正恩同意深化合作",
+   "summary_en": "The leaders of China and North Korea met in Beijing. They talked about working together more closely. This was Kim Jong Un's first state visit to China.",
+   "summary_zh": "中國與北韓領導人在北京會面。他們討論了如何更緊密地合作。這是金正恩首次對中國進行國是訪問。",
+   "why_important_en": "This meeting shows the strong relationship between two neighboring countries.",
+   "why_important_zh": "這次會面顯示了兩個鄰國之間強大的關係。",
+   "vocab": [
+    {
+     "word": "cooperation",
+     "pos": "n.",
+     "kk": "[koˌɑpəˈreʃən]",
+     "meaning_zh": "合作",
+     "definition_en": "The act of working together with others to achieve a goal.",
+     "sentence_en": "We need your cooperation to finish this project on time.",
+     "sentence_zh": "我們需要你的合作才能準時完成這個專案。",
+     "synonyms": [
+      "collaboration"
+     ],
+     "collocations": [
+      "international cooperation",
+      "close cooperation"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "deepen",
+     "pos": "v.",
+     "kk": "[ˈdipən]",
+     "meaning_zh": "加深",
+     "definition_en": "To make something stronger or more serious.",
+     "sentence_en": "They want to deepen their friendship over the summer.",
+     "sentence_zh": "他們想在夏天加深彼此的友誼。",
+     "synonyms": [
+      "strengthen",
+      "intensify"
+     ],
+     "collocations": [
+      "deepen understanding",
+      "deepen ties"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "leader",
+     "pos": "n.",
+     "kk": "[ˈlidɚ]",
+     "meaning_zh": "領導者",
+     "definition_en": "A person who is in charge of a group or country.",
+     "sentence_en": "She is a great leader for our sales team.",
+     "sentence_zh": "她是我們銷售團隊很棒的領導者。",
+     "synonyms": [
+      "head",
+      "chief"
+     ],
+     "collocations": [
+      "team leader",
+      "political leader"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "visit",
+     "pos": "n.",
+     "kk": "[ˈvɪzɪt]",
+     "meaning_zh": "訪問",
+     "definition_en": "A short stay in a place to see someone or something.",
+     "sentence_en": "I am planning a visit to my parents next month.",
+     "sentence_zh": "我計畫下個月去探望我的父母。",
+     "synonyms": [
+      "trip",
+      "stay"
+     ],
+     "collocations": [
+      "business visit",
+      "official visit"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Rubio warns Ukraine war risks spreading into other countries",
+   "title_zh": "盧比歐警告烏克蘭戰爭有蔓延至其他國家的風險",
+   "summary_en": "The US Secretary of State spoke at a Nato meeting. He is worried that the war in Ukraine might move into other countries. Many allies share this concern.",
+   "summary_zh": "美國國務卿在北約會議上發言。他擔心烏克蘭戰爭可能會蔓延到其他國家。許多盟友也有同樣的擔憂。",
+   "why_important_en": "It highlights the danger of the conflict growing beyond its current borders.",
+   "why_important_zh": "這凸顯了衝突擴大到現有邊界之外的危險。",
+   "vocab": [
+    {
+     "word": "warn",
+     "pos": "v.",
+     "kk": "[wɔrn]",
+     "meaning_zh": "警告",
+     "definition_en": "To tell someone about a possible danger.",
+     "sentence_en": "The weather report warned us about the heavy rain.",
+     "sentence_zh": "天氣預報警告我們會有大雨。",
+     "synonyms": [
+      "caution",
+      "alert"
+     ],
+     "collocations": [
+      "warn someone about",
+      "issue a warning"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "spread",
+     "pos": "v.",
+     "kk": "[sprɛd]",
+     "meaning_zh": "蔓延",
+     "definition_en": "To cover a larger area or affect more people.",
+     "sentence_en": "The fire started to spread to the next building.",
+     "sentence_zh": "火勢開始蔓延到隔壁建築物。",
+     "synonyms": [
+      "expand",
+      "extend"
+     ],
+     "collocations": [
+      "spread quickly",
+      "spread across"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "hostile",
+     "pos": "adj.",
+     "kk": "[ˈhɑstəl]",
+     "meaning_zh": "敵對的",
+     "definition_en": "Unfriendly or showing strong dislike.",
+     "sentence_en": "He had a hostile attitude toward the new rules.",
+     "sentence_zh": "他對新規定抱持敵對的態度。",
+     "synonyms": [
+      "unfriendly",
+      "aggressive"
+     ],
+     "collocations": [
+      "hostile environment",
+      "hostile takeover"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "territory",
+     "pos": "n.",
+     "kk": "[ˈtɛrəˌtɔri]",
+     "meaning_zh": "領土",
+     "definition_en": "Land that belongs to a specific country or group.",
+     "sentence_en": "The company is expanding into new sales territory.",
+     "sentence_zh": "公司正在擴展新的銷售領域。",
+     "synonyms": [
+      "area",
+      "region"
+     ],
+     "collocations": [
+      "foreign territory",
+      "national territory"
+     ],
+     "toeic_common": false
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+   "title_zh": "國會擴大、選區重劃：莫迪的計畫對印度意味著什麼",
+   "summary_en": "India is planning to make its Parliament larger and change voting districts. This might give more power to northern states. Some people are worried this is not fair.",
+   "summary_zh": "印度計畫擴大國會並改變選區。這可能會讓北部各邦獲得更多權力。有些人擔心這並不公平。",
+   "why_important_en": "Changes to political systems can change how a country is governed.",
+   "why_important_zh": "政治制度的改變會影響一個國家的治理方式。",
+   "vocab": [
+    {
+     "word": "expansion",
+     "pos": "n.",
+     "kk": "[ɪkˈspænʃən]",
+     "meaning_zh": "擴張",
+     "definition_en": "The act of making something bigger.",
+     "sentence_en": "The company announced an expansion of its office space.",
+     "sentence_zh": "公司宣布擴大辦公空間。",
+     "synonyms": [
+      "growth",
+      "increase"
+     ],
+     "collocations": [
+      "business expansion",
+      "rapid expansion"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "influence",
+     "pos": "n.",
+     "kk": "[ˈɪnfluəns]",
+     "meaning_zh": "影響力",
+     "definition_en": "The power to change how someone thinks or acts.",
+     "sentence_en": "She has a lot of influence on her younger brother.",
+     "sentence_zh": "她對她弟弟有很大的影響力。",
+     "synonyms": [
+      "impact",
+      "effect"
+     ],
+     "collocations": [
+      "have influence over",
+      "strong influence"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "populous",
+     "pos": "adj.",
+     "kk": "[ˈpɑpjələs]",
+     "meaning_zh": "人口稠密的",
+     "definition_en": "Having a large number of people living in an area.",
+     "sentence_en": "Tokyo is one of the most populous cities in the world.",
+     "sentence_zh": "東京是世界上人口最稠密的城市之一。",
+     "synonyms": [
+      "crowded",
+      "densely populated"
+     ],
+     "collocations": [
+      "populous country",
+      "populous area"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "unequal",
+     "pos": "adj.",
+     "kk": "[ʌnˈikwəl]",
+     "meaning_zh": "不平等的",
+     "definition_en": "Not the same for everyone; unfair.",
+     "sentence_en": "The team felt the rules were unequal for new members.",
+     "sentence_zh": "團隊覺得這些規則對新成員來說是不平等的。",
+     "synonyms": [
+      "unfair",
+      "imbalanced"
+     ],
+     "collocations": [
+      "unequal treatment",
+      "unequal distribution"
+     ],
+     "toeic_common": false
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+   "title_zh": "億萬富翁投資家華倫·巴菲特去世，享壽 96 歲，歐巴馬與柯林頓帶頭致敬",
+   "summary_en": "Warren Buffett, a famous billionaire, died at 96. Important leaders like Obama and Clinton honored him. He was known for his plan to give away his money.",
+   "summary_zh": "知名億萬富翁華倫·巴菲特去世，享壽 96 歲。歐巴馬和柯林頓等重要領導人向他致敬。他以捐出大部分財產的計畫而聞名。",
+   "why_important_en": "Buffett was one of the world's most successful and influential investors.",
+   "why_important_zh": "巴菲特是世界上最成功且最具影響力的投資者之一。",
+   "vocab": [
+    {
+     "word": "investor",
+     "pos": "n.",
+     "kk": "[ɪnˈvɛstɚ]",
+     "meaning_zh": "投資者",
+     "definition_en": "A person who puts money into a business to make a profit.",
+     "sentence_en": "The investor decided to buy shares in the new startup.",
+     "sentence_zh": "那位投資者決定購買這家新創公司的股票。",
+     "synonyms": [
+      "financier",
+      "backer"
+     ],
+     "collocations": [
+      "private investor",
+      "foreign investor"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "billionaire",
+     "pos": "n.",
+     "kk": "[ˌbɪljəˈnɛr]",
+     "meaning_zh": "億萬富翁",
+     "definition_en": "A person who has at least one billion dollars.",
+     "sentence_en": "The billionaire donated money to build a new library.",
+     "sentence_zh": "那位億萬富翁捐錢蓋了一座新圖書館。",
+     "synonyms": [
+      "wealthy person"
+     ],
+     "collocations": [
+      "self-made billionaire",
+      "tech billionaire"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "tribute",
+     "pos": "n.",
+     "kk": "[ˈtrɪbjut]",
+     "meaning_zh": "致敬",
+     "definition_en": "Something said or done to show respect for someone.",
+     "sentence_en": "The concert was a tribute to the famous singer.",
+     "sentence_zh": "這場音樂會是向那位知名歌手致敬。",
+     "synonyms": [
+      "homage",
+      "respect"
+     ],
+     "collocations": [
+      "pay tribute to",
+      "a moving tribute"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "famous",
+     "pos": "adj.",
+     "kk": "[ˈfeməs]",
+     "meaning_zh": "著名的",
+     "definition_en": "Known by many people.",
+     "sentence_en": "This restaurant is famous for its delicious pizza.",
+     "sentence_zh": "這家餐廳以美味的披薩聞名。",
+     "synonyms": [
+      "well-known",
+      "popular"
+     ],
+     "collocations": [
+      "world-famous",
+      "become famous"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "China tested a new space-based weapon, Pentagon says",
+   "title_zh": "五角大廈稱中國測試了一種新型太空武器",
+   "summary_en": "The US says China tested a weapon in space. The US is also testing space weapons. These weapons are seen as a risk to national security.",
+   "summary_zh": "美國表示中國在太空測試了一種武器。美國自己也在測試太空武器。這些武器被視為對國家安全的威脅。",
+   "why_important_en": "Space technology is becoming a new area for military competition.",
+   "why_important_zh": "太空技術正成為軍事競爭的新領域。",
+   "vocab": [
+    {
+     "word": "weapon",
+     "pos": "n.",
+     "kk": "[ˈwɛpən]",
+     "meaning_zh": "武器",
+     "definition_en": "An object used to fight or hurt someone.",
+     "sentence_en": "The police found a weapon in the suspect's car.",
+     "sentence_zh": "警方在嫌疑人的車裡發現了一件武器。",
+     "synonyms": [
+      "arm",
+      "arms"
+     ],
+     "collocations": [
+      "nuclear weapon",
+      "secret weapon"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "develop",
+     "pos": "v.",
+     "kk": "[dɪˈvɛləp]",
+     "meaning_zh": "開發",
+     "definition_en": "To create or make something new.",
+     "sentence_en": "The team is working to develop a new mobile app.",
+     "sentence_zh": "團隊正在努力開發一款新的手機應用程式。",
+     "synonyms": [
+      "create",
+      "design"
+     ],
+     "collocations": [
+      "develop a product",
+      "develop skills"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "security",
+     "pos": "n.",
+     "kk": "[sɪˈkjʊrəti]",
+     "meaning_zh": "安全",
+     "definition_en": "The state of being safe and protected.",
+     "sentence_en": "The building has very tight security at the front door.",
+     "sentence_zh": "這棟大樓的前門有非常嚴密的保全。",
+     "synonyms": [
+      "protection",
+      "safety"
+     ],
+     "collocations": [
+      "national security",
+      "security guard"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "interest",
+     "pos": "n.",
+     "kk": "[ˈɪntrɪst]",
+     "meaning_zh": "利益",
+     "definition_en": "Something that is good or helpful for a person or group.",
+     "sentence_en": "The new law is in the best interest of the public.",
+     "sentence_zh": "這項新法律符合大眾的最佳利益。",
+     "synonyms": [
+      "benefit",
+      "advantage"
+     ],
+     "collocations": [
+      "common interest",
+      "protect interests"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-03/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-03/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-03/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-03/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-03/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-03/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-03/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-03/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-03/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-03/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-03/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-03/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-03/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-03/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-03/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-03/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-03/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-03/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-03/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-03/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-03/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-03/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-03/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-03/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-03/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-03/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-03/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-03/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-03/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-03/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-03/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-03/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-03/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-03/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-03/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-03/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-03/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-03/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-03/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-03/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-03/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-03/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-03/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-03/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-03/n5-w4-ex.mp3"
+ }
+}

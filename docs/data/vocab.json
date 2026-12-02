@@ -3,12 +3,16 @@
 "w": "security",
 "pos": "n.",
 "kk": "[sɪˈkjʊrəti]",
-"zh": "安全，保衛",
-"def": "protection from danger or harm",
-"ex": "Visitors must show their ID at airport security.",
-"exzh": "訪客必須在機場安檢處出示身分證件。",
-"a": "audio/2026-12-02/n4-w2.mp3",
+"zh": "安全",
+"def": "The state of being safe and protected.",
+"ex": "The building has very tight security at the front door.",
+"exzh": "這棟大樓的前門有非常嚴密的保全。",
+"a": "audio/2026-12-03/n5-w3.mp3",
 "d": [
+[
+"2026-12-03",
+5
+],
 [
 "2026-12-02",
 4
@@ -23,6 +27,330 @@
 ],
 [
 "2026-11-17",
+5
+]
+]
+},
+{
+"w": "visit",
+"pos": "n.",
+"kk": "[ˈvɪzɪt]",
+"zh": "訪問",
+"def": "A short stay in a place to see someone or something.",
+"ex": "I am planning a visit to my parents next month.",
+"exzh": "我計畫下個月去探望我的父母。",
+"a": "audio/2026-12-03/n1-w4.mp3",
+"d": [
+[
+"2026-12-03",
+1
+],
+[
+"2026-12-02",
+1
+]
+]
+},
+{
+"w": "leader",
+"pos": "n.",
+"kk": "[ˈlidɚ]",
+"zh": "領導者",
+"def": "A person who is in charge of a group or country.",
+"ex": "She is a great leader for our sales team.",
+"exzh": "她是我們銷售團隊很棒的領導者。",
+"a": "audio/2026-12-03/n1-w3.mp3",
+"d": [
+[
+"2026-12-03",
+1
+],
+[
+"2026-12-02",
+1
+]
+]
+},
+{
+"w": "interest",
+"pos": "n.",
+"kk": "[ˈɪntrɪst]",
+"zh": "利益",
+"def": "Something that is good or helpful for a person or group.",
+"ex": "The new law is in the best interest of the public.",
+"exzh": "這項新法律符合大眾的最佳利益。",
+"a": "audio/2026-12-03/n5-w4.mp3",
+"d": [
+[
+"2026-12-03",
+5
+],
+[
+"2026-12-02",
+4
+]
+]
+},
+{
+"w": "develop",
+"pos": "v.",
+"kk": "[dɪˈvɛləp]",
+"zh": "開發",
+"def": "To create or make something new.",
+"ex": "The team is working to develop a new mobile app.",
+"exzh": "團隊正在努力開發一款新的手機應用程式。",
+"a": "audio/2026-12-03/n5-w2.mp3",
+"d": [
+[
+"2026-12-03",
+5
+],
+[
+"2026-12-02",
+4
+]
+]
+},
+{
+"w": "spread",
+"pos": "v.",
+"kk": "[sprɛd]",
+"zh": "蔓延",
+"def": "To cover a larger area or affect more people.",
+"ex": "The fire started to spread to the next building.",
+"exzh": "火勢開始蔓延到隔壁建築物。",
+"a": "audio/2026-12-03/n2-w2.mp3",
+"d": [
+[
+"2026-12-03",
+2
+],
+[
+"2026-11-27",
+1
+]
+]
+},
+{
+"w": "cooperation",
+"pos": "n.",
+"kk": "[koˌɑpəˈreʃən]",
+"zh": "合作",
+"def": "The act of working together with others to achieve a goal.",
+"ex": "We need your cooperation to finish this project on time.",
+"exzh": "我們需要你的合作才能準時完成這個專案。",
+"a": "audio/2026-12-03/n1-w1.mp3",
+"d": [
+[
+"2026-12-03",
+1
+]
+]
+},
+{
+"w": "deepen",
+"pos": "v.",
+"kk": "[ˈdipən]",
+"zh": "加深",
+"def": "To make something stronger or more serious.",
+"ex": "They want to deepen their friendship over the summer.",
+"exzh": "他們想在夏天加深彼此的友誼。",
+"a": "audio/2026-12-03/n1-w2.mp3",
+"d": [
+[
+"2026-12-03",
+1
+]
+]
+},
+{
+"w": "warn",
+"pos": "v.",
+"kk": "[wɔrn]",
+"zh": "警告",
+"def": "To tell someone about a possible danger.",
+"ex": "The weather report warned us about the heavy rain.",
+"exzh": "天氣預報警告我們會有大雨。",
+"a": "audio/2026-12-03/n2-w1.mp3",
+"d": [
+[
+"2026-12-03",
+2
+]
+]
+},
+{
+"w": "hostile",
+"pos": "adj.",
+"kk": "[ˈhɑstəl]",
+"zh": "敵對的",
+"def": "Unfriendly or showing strong dislike.",
+"ex": "He had a hostile attitude toward the new rules.",
+"exzh": "他對新規定抱持敵對的態度。",
+"a": "audio/2026-12-03/n2-w3.mp3",
+"d": [
+[
+"2026-12-03",
+2
+]
+]
+},
+{
+"w": "territory",
+"pos": "n.",
+"kk": "[ˈtɛrəˌtɔri]",
+"zh": "領土",
+"def": "Land that belongs to a specific country or group.",
+"ex": "The company is expanding into new sales territory.",
+"exzh": "公司正在擴展新的銷售領域。",
+"a": "audio/2026-12-03/n2-w4.mp3",
+"d": [
+[
+"2026-12-03",
+2
+]
+]
+},
+{
+"w": "expansion",
+"pos": "n.",
+"kk": "[ɪkˈspænʃən]",
+"zh": "擴張",
+"def": "The act of making something bigger.",
+"ex": "The company announced an expansion of its office space.",
+"exzh": "公司宣布擴大辦公空間。",
+"a": "audio/2026-12-03/n3-w1.mp3",
+"d": [
+[
+"2026-12-03",
+3
+]
+]
+},
+{
+"w": "influence",
+"pos": "n.",
+"kk": "[ˈɪnfluəns]",
+"zh": "影響力",
+"def": "The power to change how someone thinks or acts.",
+"ex": "She has a lot of influence on her younger brother.",
+"exzh": "她對她弟弟有很大的影響力。",
+"a": "audio/2026-12-03/n3-w2.mp3",
+"d": [
+[
+"2026-12-03",
+3
+]
+]
+},
+{
+"w": "populous",
+"pos": "adj.",
+"kk": "[ˈpɑpjələs]",
+"zh": "人口稠密的",
+"def": "Having a large number of people living in an area.",
+"ex": "Tokyo is one of the most populous cities in the world.",
+"exzh": "東京是世界上人口最稠密的城市之一。",
+"a": "audio/2026-12-03/n3-w3.mp3",
+"d": [
+[
+"2026-12-03",
+3
+]
+]
+},
+{
+"w": "unequal",
+"pos": "adj.",
+"kk": "[ʌnˈikwəl]",
+"zh": "不平等的",
+"def": "Not the same for everyone; unfair.",
+"ex": "The team felt the rules were unequal for new members.",
+"exzh": "團隊覺得這些規則對新成員來說是不平等的。",
+"a": "audio/2026-12-03/n3-w4.mp3",
+"d": [
+[
+"2026-12-03",
+3
+]
+]
+},
+{
+"w": "investor",
+"pos": "n.",
+"kk": "[ɪnˈvɛstɚ]",
+"zh": "投資者",
+"def": "A person who puts money into a business to make a profit.",
+"ex": "The investor decided to buy shares in the new startup.",
+"exzh": "那位投資者決定購買這家新創公司的股票。",
+"a": "audio/2026-12-03/n4-w1.mp3",
+"d": [
+[
+"2026-12-03",
+4
+]
+]
+},
+{
+"w": "billionaire",
+"pos": "n.",
+"kk": "[ˌbɪljəˈnɛr]",
+"zh": "億萬富翁",
+"def": "A person who has at least one billion dollars.",
+"ex": "The billionaire donated money to build a new library.",
+"exzh": "那位億萬富翁捐錢蓋了一座新圖書館。",
+"a": "audio/2026-12-03/n4-w2.mp3",
+"d": [
+[
+"2026-12-03",
+4
+]
+]
+},
+{
+"w": "tribute",
+"pos": "n.",
+"kk": "[ˈtrɪbjut]",
+"zh": "致敬",
+"def": "Something said or done to show respect for someone.",
+"ex": "The concert was a tribute to the famous singer.",
+"exzh": "這場音樂會是向那位知名歌手致敬。",
+"a": "audio/2026-12-03/n4-w3.mp3",
+"d": [
+[
+"2026-12-03",
+4
+]
+]
+},
+{
+"w": "famous",
+"pos": "adj.",
+"kk": "[ˈfeməs]",
+"zh": "著名的",
+"def": "Known by many people.",
+"ex": "This restaurant is famous for its delicious pizza.",
+"exzh": "這家餐廳以美味的披薩聞名。",
+"a": "audio/2026-12-03/n4-w4.mp3",
+"d": [
+[
+"2026-12-03",
+4
+]
+]
+},
+{
+"w": "weapon",
+"pos": "n.",
+"kk": "[ˈwɛpən]",
+"zh": "武器",
+"def": "An object used to fight or hurt someone.",
+"ex": "The police found a weapon in the suspect's car.",
+"exzh": "警方在嫌疑人的車裡發現了一件武器。",
+"a": "audio/2026-12-03/n5-w1.mp3",
+"d": [
+[
+"2026-12-03",
 5
 ]
 ]
@@ -188,38 +516,6 @@
 ]
 },
 {
-"w": "visit",
-"pos": "n.",
-"kk": "[ˈvɪzɪt]",
-"zh": "訪問，拜訪",
-"def": "a journey to a place to see someone or something",
-"ex": "I plan to visit my parents this weekend.",
-"exzh": "我計畫這週末去探望我父母。",
-"a": "audio/2026-12-02/n1-w1.mp3",
-"d": [
-[
-"2026-12-02",
-1
-]
-]
-},
-{
-"w": "leader",
-"pos": "n.",
-"kk": "[ˈliːdɚ]",
-"zh": "領導者，領袖",
-"def": "a person who is in control of a group or country",
-"ex": "A good manager is a fair leader for the team.",
-"exzh": "好的經理是團隊中公正的領導者。",
-"a": "audio/2026-12-02/n1-w2.mp3",
-"d": [
-[
-"2026-12-02",
-1
-]
-]
-},
-{
 "w": "foreign",
 "pos": "adj.",
 "kk": "[ˈfɔːrən]",
@@ -312,38 +608,6 @@
 [
 "2026-12-02",
 3
-]
-]
-},
-{
-"w": "interest",
-"pos": "n.",
-"kk": "[ˈɪntrɪst]",
-"zh": "利益，興趣",
-"def": "the advantage or benefit of a person or group",
-"ex": "The manager always acts in the company's best interest.",
-"exzh": "經理總是為了公司的最大利益行事。",
-"a": "audio/2026-12-02/n4-w3.mp3",
-"d": [
-[
-"2026-12-02",
-4
-]
-]
-},
-{
-"w": "develop",
-"pos": "v.",
-"kk": "[dɪˈvɛləp]",
-"zh": "發展，開發",
-"def": "to grow or cause something to grow and become more advanced",
-"ex": "Our team wants to develop a new mobile app.",
-"exzh": "我們的團隊想要開發一個新的手機應用程式。",
-"a": "audio/2026-12-02/n4-w4.mp3",
-"d": [
-[
-"2026-12-02",
-4
 ]
 ]
 },
@@ -1448,22 +1712,6 @@
 ]
 },
 {
-"w": "spread",
-"pos": "v.",
-"kk": "[sprɛd]",
-"zh": "擴散、蔓延",
-"def": "to reach or affect a larger area or more people",
-"ex": "Good news spreads fast in a small office like ours.",
-"exzh": "在我們這種小型辦公室裡，好消息傳播得特別快。",
-"a": "audio/2026-11-27/n1-w3.mp3",
-"d": [
-[
-"2026-11-27",
-1
-]
-]
-},
-{
 "w": "disrupt",
 "pos": "v.",
 "kk": "[dɪsˈrʌpt]",
@@ -1835,7 +2083,7 @@
 "def": "To include someone or something as a necessary part of an activity.",
 "ex": "Does your new job involve a lot of travel?",
 "exzh": "你的新工作需要經常出差嗎？",
-"a": "audio/2026-11-25/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-25",
@@ -1851,7 +2099,7 @@
 "def": "The act of examining a problem or crime to find the truth.",
 "ex": "The police started an investigation into the accident.",
 "exzh": "警方對這起事故展開了調查。",
-"a": "audio/2026-11-25/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-25",
@@ -1867,7 +2115,7 @@
 "def": "To show or make known something that was secret.",
 "ex": "The report will reveal the company's annual profit.",
 "exzh": "這份報告將揭露公司的年度利潤。",
-"a": "audio/2026-11-25/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-25",
@@ -1883,7 +2131,7 @@
 "def": "Far away from cities or other people.",
 "ex": "We stayed in a remote village during our vacation.",
 "exzh": "我們度假時住在一個偏遠的村莊。",
-"a": "audio/2026-11-25/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-25",
@@ -1899,7 +2147,7 @@
 "def": "The amount of money you need to pay for something.",
 "ex": "The cost of living in this city is very high.",
 "exzh": "這座城市的生活成本非常高。",
-"a": "audio/2026-11-25/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-25",
@@ -1919,7 +2167,7 @@
 "def": "To buy something.",
 "ex": "You can purchase your tickets online before you arrive.",
 "exzh": "你可以在抵達前線上購買票券。",
-"a": "audio/2026-11-25/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-25",
@@ -1935,7 +2183,7 @@
 "def": "To move back or go down in value.",
 "ex": "The stock market began to retreat after the news.",
 "exzh": "消息傳出後，股市開始回落。",
-"a": "audio/2026-11-25/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-25",
@@ -1951,7 +2199,7 @@
 "def": "A statement or situation that suggests something bad will happen.",
 "ex": "The new law is a threat to small businesses.",
 "exzh": "這項新法律對小型企業構成威脅。",
-"a": "audio/2026-11-25/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-25",
