@@ -155,19 +155,17 @@ body.quiz .hint{display:flex}
 .tabs button{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:7px 16px;font:inherit;font-size:.92rem;cursor:pointer}
 .tabs button.on{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
 .tabs button b{margin-left:6px;font-size:.8rem;opacity:.85}
-.wlist{display:grid;gap:8px;margin-top:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));align-items:start}
+.wlist{display:grid;gap:8px;margin-top:12px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+@media (max-width:640px){.wlist{grid-template-columns:1fr}}
 .wrow{background:var(--surface);border:1px solid var(--line);padding:10px 12px;gap:8px;border-radius:12px}
 .wrow .meta{font-size:.78rem;color:var(--muted);margin-top:-2px}
 .wrow.learned{opacity:1}
-.wrow .v-head{cursor:pointer}
 .wrow .word{font-size:1.1rem}
-.wrow .w-sum{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:-4px;cursor:pointer;font-size:.92rem}
+.wrow .w-sum{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:-4px;font-size:.92rem}
 .wrow .w-sum .meaning{font-weight:700}
 .wrow .w-sum .kk{font-size:.82rem}
-.wrow .w-more{display:none;flex-direction:column;gap:10px;padding-top:8px;border-top:1px dashed var(--line)}
-.wrow.open .w-more{display:flex}
-.wrow .caret{margin-left:auto;color:var(--muted);font-size:.8rem;transition:transform .2s}
-.wrow.open .caret{transform:rotate(180deg)}
+.wrow .v-def{margin:0}
+body.no-def .wrow .v-def,body.no-ex .wrow .ex,body.no-ex .wrow .meta{display:none}
 .wtools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
 .wtools input{flex:1;min-width:180px;font:inherit;font-size:.92rem;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
 .wmore{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:14px;color:var(--muted);font-size:.85rem}
@@ -310,24 +308,23 @@ function readMark(){const m=readMap(),cur=$('#dayid');
 """
 
 WORDS_JS = """
-const PAGE=24;let tab='new',shown=PAGE,q='';const OPEN=new Set();
+const PAGE=24;let tab='new',shown=PAGE,q='';
 function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function setTab(t){tab=t;shown=PAGE;renderWords()}
 function setQ(v){q=v.trim().toLowerCase();shown=PAGE;renderWords()}
 function more(){shown+=PAGE;renderWords()}
-function row(x){const k=vkey(x.w),has=x.def||x.ex||x.d.length;
-  /* 精簡列：單字＋發音｜陌生/熟悉 → 中文意思＋音標詞性；點一下才展開英文解釋、例句、出現日期 */
-  return '<div class="v wrow'+(OPEN.has(k)?' open':'')+'" data-w="'+esc(x.w)+'">'
+function row(x){
+  /* 精簡列：單字＋發音｜陌生/熟悉 → 中文意思＋音標詞性 → 英文解釋、例句、出現日期（可用上方按鈕開關） */
+  return '<div class="v wrow" data-w="'+esc(x.w)+'">'
    +'<div class="v-head"><div class="v-title"><span class="word">'+esc(x.w)+'</span>'
    +'<button class="play sm" onclick="play(this)" data-text="'+esc(x.w)+'" data-src="'+esc(x.a)+'" aria-label="pronounce">'+ICON+'</button></div>'+ST+'</div>'
    +'<div class="w-sum">'+(x.zh?'<span class="zh meaning">'+esc(x.zh)+'</span>':'')
-      +(x.kk?'<span class="kk">'+esc(x.kk)+'</span>':'')+(x.pos?'<span class="tag">'+esc(x.pos)+'</span>':'')
-      +(has?'<span class="caret" aria-hidden="true">▾</span>':'')+'</div>'
-   +(has?'<div class="w-more">'+(x.def?'<p class="v-def">'+esc(x.def)+'</p>':'')
+      +(x.kk?'<span class="kk">'+esc(x.kk)+'</span>':'')+(x.pos?'<span class="tag">'+esc(x.pos)+'</span>':'')+'</div>'
+   +(x.def?'<p class="v-def">'+esc(x.def)+'</p>':'')
    +(x.ex?'<div class="ex"><button class="play sm" onclick="play(this)" data-text="'+esc(x.ex)+'" data-src="" aria-label="play example">'+PLAYI+'</button>'
       +'<div><p class="en">'+esc(x.ex)+'</p>'+(x.exzh?'<p class="tr zh">'+esc(x.exzh)+'</p>':'')+'</div></div>':'')
    +'<div class="meta">'+(x.d.length?x.d.map(d=>DAYS.has(d[0])?'<a href="'+d[0]+'.html#n'+d[1]+'">'+d[0]+'</a>':'<span title="原新聞已刪除">'+d[0]+'</span>').join('、')
-      +(x.d.some(d=>DAYS.has(d[0]))?'':' · 原新聞已刪除'):'舊紀錄（原新聞已刪除）')+'</div></div>':'')+'</div>'}
+      +(x.d.some(d=>DAYS.has(d[0]))?'':' · 原新聞已刪除'):'舊紀錄（原新聞已刪除）')+'</div></div>'}
 function match(x){return !q||x.w.toLowerCase().includes(q)||String(x.zh||'').includes(q)}
 function renderWords(){const L={new:[],learned:[]};WORDS.forEach(x=>L[vstate(x.w)].push(x));
   const known=new Set(WORDS.map(x=>vkey(x.w)));
@@ -340,10 +337,10 @@ function renderWords(){const L={new:[],learned:[]};WORDS.forEach(x=>L[vstate(x.w
   $('#wmore').innerHTML=list.length>shown?'<span>顯示 '+vis.length+' / '+list.length+'</span><button class="pill" onclick="more()">再顯示 '+Math.min(PAGE,list.length-shown)+' 個</button>'
     :list.length>PAGE?'<span>已顯示全部 '+list.length+' 個</span>':'';
   vmark()}
-document.addEventListener('click',e=>{if(e.target.closest('button,a'))return;const r=e.target.closest('.wrow');
-  if(!r||!r.querySelector('.w-more')||!e.target.closest('.v-head,.w-sum'))return;
-  if(document.body.classList.contains('quiz'))return;
-  const k=vkey(r.dataset.w);r.classList.toggle('open')?OPEN.add(k):OPEN.delete(k)});
+function opt(){const d=$('#opt-def').checked,x=$('#opt-ex').checked;
+  document.body.classList.toggle('no-def',!d);document.body.classList.toggle('no-ex',!x);
+  try{localStorage.wdef=d?1:0;localStorage.wex=x?1:0}catch(e){}}
+window.addEventListener('DOMContentLoaded',()=>{try{$('#opt-def').checked=localStorage.wdef==='1';$('#opt-ex').checked=localStorage.wex!=='0'}catch(e){}opt()});
 """
 
 # 陌生＝月亮（夜晚、看不清楚）；熟悉＝太陽（白天、看得清楚）
@@ -484,6 +481,8 @@ def render_words(words: list[dict], days: list[str]) -> str:
             '<div class="hero"><h1>我的單字</h1><p class="sub">標記為「熟悉」的單字，之後產生單字時會盡量避開，多選陌生的單字</p></div>'
             f'<div class="tabs"><button data-t="new" onclick="setTab(\'new\')" title="陌生">{ICON_NEW}陌生<b id="cnt-new">0</b></button>'
             f'<button data-t="learned" onclick="setTab(\'learned\')" title="熟悉">{ICON_DONE}熟悉<b id="cnt-learned">0</b></button><span class="spacer"></span>'
+            '<label class="toggle"><input type="checkbox" id="opt-def" onchange="opt()">英文解釋</label>'
+            '<label class="toggle"><input type="checkbox" id="opt-ex" checked onchange="opt()">例句</label>'
             '<label class="toggle"><input type="checkbox" id="zh" checked onchange="mode()">顯示中文</label></div>'
             '<div class="wtools"><input type="search" id="wq" placeholder="搜尋單字或中文…" oninput="setQ(this.value)" autocomplete="off"></div>'
             '<div class="wlist" id="wlist"></div><div class="wmore" id="wmore"></div>'
