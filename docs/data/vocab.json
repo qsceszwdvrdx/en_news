@@ -1,5 +1,385 @@
 [
 {
+"w": "security",
+"pos": "n.",
+"kk": "[sɪˈkjʊrəti]",
+"zh": "安全，保衛",
+"def": "protection from danger or harm",
+"ex": "Visitors must show their ID at airport security.",
+"exzh": "訪客必須在機場安檢處出示身分證件。",
+"a": "audio/2026-12-02/n4-w2.mp3",
+"d": [
+[
+"2026-12-02",
+4
+],
+[
+"2026-12-01",
+3
+],
+[
+"2026-11-21",
+2
+],
+[
+"2026-11-17",
+5
+]
+]
+},
+{
+"w": "official",
+"pos": "adj.",
+"kk": "[əˈfɪʃəl]",
+"zh": "官方的，正式的",
+"def": "approved by someone in authority",
+"ex": "We are waiting for the official reply from the company.",
+"exzh": "我們正在等待公司的正式回覆。",
+"a": "audio/2026-12-02/n1-w3.mp3",
+"d": [
+[
+"2026-12-02",
+1
+],
+[
+"2026-11-29",
+3
+],
+[
+"2026-11-24",
+2
+],
+[
+"2026-11-22",
+3
+]
+]
+},
+{
+"w": "challenge",
+"pos": "n.",
+"kk": "[ˈtʃælɪndʒ]",
+"zh": "挑戰",
+"def": "something new and difficult that tests your ability",
+"ex": "Learning a new software program is a big challenge.",
+"exzh": "學習新的軟體程式是一個很大的挑戰。",
+"a": "audio/2026-12-02/n3-w4.mp3",
+"d": [
+[
+"2026-12-02",
+3
+],
+[
+"2026-11-28",
+1
+],
+[
+"2026-11-17",
+4
+]
+]
+},
+{
+"w": "test",
+"pos": "v.",
+"kk": "[test]",
+"zh": "測試，試驗",
+"def": "to check the quality or performance of something",
+"ex": "Mechanics need to test the brakes before fixing the car.",
+"exzh": "技師在修車前需要測試煞車。",
+"a": "audio/2026-12-02/n4-w1.mp3",
+"d": [
+[
+"2026-12-02",
+4
+],
+[
+"2026-11-26",
+3
+]
+]
+},
+{
+"w": "demand",
+"pos": "n.",
+"kk": "[dɪˈmænd]",
+"zh": "需求，要求",
+"def": "the desire of customers to buy goods",
+"ex": "There is a high demand for English teachers abroad.",
+"exzh": "海外對英語老師的需求很高。",
+"a": "audio/2026-12-02/n3-w3.mp3",
+"d": [
+[
+"2026-12-02",
+3
+],
+[
+"2026-11-25",
+2
+]
+]
+},
+{
+"w": "attack",
+"pos": "v.",
+"kk": "[əˈtæk]",
+"zh": "攻擊，襲擊",
+"def": "to use violence against someone or something",
+"ex": "The stray dog tried to attack the mailman.",
+"exzh": "那隻流浪狗試圖攻擊郵差。",
+"a": "audio/2026-12-02/n2-w1.mp3",
+"d": [
+[
+"2026-12-02",
+2
+],
+[
+"2026-11-22",
+5
+],
+[
+"2026-11-18",
+2
+]
+]
+},
+{
+"w": "issue",
+"pos": "n.",
+"kk": "[ˈɪʃuː]",
+"zh": "議題，問題",
+"def": "an important topic or problem that people are talking about",
+"ex": "We need to fix this technical issue before the meeting.",
+"exzh": "我們需要在會議前解決這個技術問題。",
+"a": "audio/2026-12-02/n5-w3.mp3",
+"d": [
+[
+"2026-12-02",
+5
+],
+[
+"2026-11-21",
+3
+],
+[
+"2026-11-14",
+1
+]
+]
+},
+{
+"w": "local",
+"pos": "adj.",
+"kk": "[ˈloʊkəl]",
+"zh": "當地的，本地的",
+"def": "relating to a particular area, city, or town",
+"ex": "We bought fresh fruit from a local farmer's market.",
+"exzh": "我們從當地的農夫市集買了新鮮水果。",
+"a": "audio/2026-12-02/n5-w4.mp3",
+"d": [
+[
+"2026-12-02",
+5
+],
+[
+"2026-11-15",
+4
+]
+]
+},
+{
+"w": "visit",
+"pos": "n.",
+"kk": "[ˈvɪzɪt]",
+"zh": "訪問，拜訪",
+"def": "a journey to a place to see someone or something",
+"ex": "I plan to visit my parents this weekend.",
+"exzh": "我計畫這週末去探望我父母。",
+"a": "audio/2026-12-02/n1-w1.mp3",
+"d": [
+[
+"2026-12-02",
+1
+]
+]
+},
+{
+"w": "leader",
+"pos": "n.",
+"kk": "[ˈliːdɚ]",
+"zh": "領導者，領袖",
+"def": "a person who is in control of a group or country",
+"ex": "A good manager is a fair leader for the team.",
+"exzh": "好的經理是團隊中公正的領導者。",
+"a": "audio/2026-12-02/n1-w2.mp3",
+"d": [
+[
+"2026-12-02",
+1
+]
+]
+},
+{
+"w": "foreign",
+"pos": "adj.",
+"kk": "[ˈfɔːrən]",
+"zh": "國外的，外國的",
+"def": "from another country",
+"ex": "She wants to study a foreign language next year.",
+"exzh": "她明年想要學習一門外國語言。",
+"a": "audio/2026-12-02/n1-w4.mp3",
+"d": [
+[
+"2026-12-02",
+1
+]
+]
+},
+{
+"w": "violence",
+"pos": "n.",
+"kk": "[ˈvaɪələns]",
+"zh": "暴力，暴行",
+"def": "actions that are intended to hurt people",
+"ex": "The movie contains too much violence for young kids.",
+"exzh": "這部電影包含太多適合小孩子的暴力內容。",
+"a": "audio/2026-12-02/n2-w2.mp3",
+"d": [
+[
+"2026-12-02",
+2
+]
+]
+},
+{
+"w": "strong",
+"pos": "adj.",
+"kk": "[strɔːŋ]",
+"zh": "強烈的，強壯的",
+"def": "having great power or force",
+"ex": "I need a strong cup of coffee to wake me up.",
+"exzh": "我需要一杯濃咖啡讓我清醒。",
+"a": "audio/2026-12-02/n2-w3.mp3",
+"d": [
+[
+"2026-12-02",
+2
+]
+]
+},
+{
+"w": "international",
+"pos": "adj.",
+"kk": "[ˌɪntɚˈnæʃənəl]",
+"zh": "國際的",
+"def": "involving more than one country",
+"ex": "Our company does business with international clients.",
+"exzh": "我們公司與國際客戶做生意。",
+"a": "audio/2026-12-02/n2-w4.mp3",
+"d": [
+[
+"2026-12-02",
+2
+]
+]
+},
+{
+"w": "production",
+"pos": "n.",
+"kk": "[prəˈdʌkʃən]",
+"zh": "生產，製造",
+"def": "the process of making or growing things",
+"ex": "The factory increased the production of smartphones this month.",
+"exzh": "這家工廠這個月增加了智慧型手機的產量。",
+"a": "audio/2026-12-02/n3-w1.mp3",
+"d": [
+[
+"2026-12-02",
+3
+]
+]
+},
+{
+"w": "close",
+"pos": "v.",
+"kk": "[kloʊz]",
+"zh": "關閉，歇業",
+"def": "to shut or stop operating a business",
+"ex": "Most shops close early on Sunday evenings.",
+"exzh": "大多數商店在週日傍晚很早就打烊。",
+"a": "audio/2026-12-02/n3-w2.mp3",
+"d": [
+[
+"2026-12-02",
+3
+]
+]
+},
+{
+"w": "interest",
+"pos": "n.",
+"kk": "[ˈɪntrɪst]",
+"zh": "利益，興趣",
+"def": "the advantage or benefit of a person or group",
+"ex": "The manager always acts in the company's best interest.",
+"exzh": "經理總是為了公司的最大利益行事。",
+"a": "audio/2026-12-02/n4-w3.mp3",
+"d": [
+[
+"2026-12-02",
+4
+]
+]
+},
+{
+"w": "develop",
+"pos": "v.",
+"kk": "[dɪˈvɛləp]",
+"zh": "發展，開發",
+"def": "to grow or cause something to grow and become more advanced",
+"ex": "Our team wants to develop a new mobile app.",
+"exzh": "我們的團隊想要開發一個新的手機應用程式。",
+"a": "audio/2026-12-02/n4-w4.mp3",
+"d": [
+[
+"2026-12-02",
+4
+]
+]
+},
+{
+"w": "fine",
+"pos": "n.",
+"kk": "[faɪn]",
+"zh": "罰款，罰金",
+"def": "money that you have to pay as a punishment",
+"ex": "He had to pay a fine for parking in the wrong zone.",
+"exzh": "他因為停錯區域而必須繳納罰款。",
+"a": "audio/2026-12-02/n5-w1.mp3",
+"d": [
+[
+"2026-12-02",
+5
+]
+]
+},
+{
+"w": "argument",
+"pos": "n.",
+"kk": "[ˈɑːrɡjəmənt]",
+"zh": "辯論，爭論",
+"def": "a discussion in which people express different opinions",
+"ex": "The board members had a long argument about the budget.",
+"exzh": "董事會成員針對預算進行了長時間的辯論。",
+"a": "audio/2026-12-02/n5-w2.mp3",
+"d": [
+[
+"2026-12-02",
+5
+]
+]
+},
+{
 "w": "convict",
 "pos": "v.",
 "kk": "[kənˈvɪkt]",
@@ -60,30 +440,6 @@
 [
 "2026-11-26",
 2
-]
-]
-},
-{
-"w": "security",
-"pos": "n.",
-"kk": "[sɪˈkjʊrəti]",
-"zh": "安全",
-"def": "Things done to keep a person, building, or country safe.",
-"ex": "Please show your ID card to the security guard.",
-"exzh": "請向警衛出示您的身分證。",
-"a": "audio/2026-12-01/n3-w4.mp3",
-"d": [
-[
-"2026-12-01",
-3
-],
-[
-"2026-11-21",
-2
-],
-[
-"2026-11-17",
-5
 ]
 ]
 },
@@ -640,30 +996,6 @@
 ]
 },
 {
-"w": "official",
-"pos": "n.",
-"kk": "[əˈfɪʃəl]",
-"zh": "官員、主管",
-"def": "a person who holds a position of authority in an organization",
-"ex": "A city official will inspect our new office building tomorrow.",
-"exzh": "一位市府官員明天將會視察我們的新辦公大樓。",
-"a": "audio/2026-11-29/n3-w2.mp3",
-"d": [
-[
-"2026-11-29",
-3
-],
-[
-"2026-11-24",
-2
-],
-[
-"2026-11-22",
-3
-]
-]
-},
-{
 "w": "blast",
 "pos": "n.",
 "kk": "[blæst]",
@@ -864,26 +1196,6 @@
 [
 "2026-11-28",
 1
-]
-]
-},
-{
-"w": "challenge",
-"pos": "n.",
-"kk": "[ˈtʃælɪndʒ]",
-"zh": "質疑，挑戰",
-"def": "a questioning of whether something is right or fair",
-"ex": "Learning a new computer program was a big challenge for him.",
-"exzh": "學習一套新的電腦程式對他來說是一大挑戰。",
-"a": "audio/2026-11-28/n1-w3.mp3",
-"d": [
-[
-"2026-11-28",
-1
-],
-[
-"2026-11-17",
-4
 ]
 ]
 },
@@ -1448,22 +1760,6 @@
 ]
 },
 {
-"w": "test",
-"pos": "v.",
-"kk": "[tɛst]",
-"zh": "測試",
-"def": "To check how something works.",
-"ex": "I need to test the new software before the meeting.",
-"exzh": "會議前我需要測試一下新軟體。",
-"a": "audio/2026-11-26/n3-w2.mp3",
-"d": [
-[
-"2026-11-26",
-3
-]
-]
-},
-{
 "w": "success",
 "pos": "n.",
 "kk": "[səkˈsɛs]",
@@ -1556,22 +1852,6 @@
 "ex": "The police started an investigation into the accident.",
 "exzh": "警方對這起事故展開了調查。",
 "a": "audio/2026-11-25/n2-w1.mp3",
-"d": [
-[
-"2026-11-25",
-2
-]
-]
-},
-{
-"w": "demand",
-"pos": "v.",
-"kk": "[dɪˈmænd]",
-"zh": "要求",
-"def": "To ask for something in a very firm way.",
-"ex": "Customers demand better service from the airline.",
-"exzh": "顧客要求航空公司提供更好的服務。",
-"a": "audio/2026-11-25/n2-w2.mp3",
 "d": [
 [
 "2026-11-25",
@@ -1691,7 +1971,7 @@
 "def": "A choice that you make after thinking about it.",
 "ex": "I made a final decision to buy this laptop.",
 "exzh": "我做出了購買這台筆電的最終決定。",
-"a": "audio/2026-11-24/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-24",
@@ -1711,7 +1991,7 @@
 "def": "To tell people about something officially.",
 "ex": "The manager will announce the new office hours today.",
 "exzh": "經理今天會宣布新的辦公時間。",
-"a": "audio/2026-11-24/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-24",
@@ -1731,7 +2011,7 @@
 "def": "To get something, especially by effort.",
 "ex": "You need to obtain a permit to park here.",
 "exzh": "你需要獲得許可證才能在這裡停車。",
-"a": "audio/2026-11-24/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-24",
@@ -1747,7 +2027,7 @@
 "def": "To say that something is true.",
 "ex": "Can you confirm your email address for the booking?",
 "exzh": "你能確認一下預訂用的電子郵件地址嗎？",
-"a": "audio/2026-11-24/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-24",
@@ -1767,7 +2047,7 @@
 "def": "To use or control a machine or system.",
 "ex": "It is easy to operate this coffee machine.",
 "exzh": "操作這台咖啡機很容易。",
-"a": "audio/2026-11-24/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-24",
@@ -1783,7 +2063,7 @@
 "def": "To help something to happen or increase.",
 "ex": "The company wants to promote its new product line.",
 "exzh": "公司想要宣傳他們的新產品系列。",
-"a": "audio/2026-11-24/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-24",
@@ -1799,7 +2079,7 @@
 "def": "Connected with the law.",
 "ex": "We need to get some legal advice before signing.",
 "exzh": "簽署前我們需要尋求一些法律建議。",
-"a": "audio/2026-11-24/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-24",
@@ -1819,7 +2099,7 @@
 "def": "To laugh at someone in an unkind way.",
 "ex": "It is not nice to mock people for their mistakes.",
 "exzh": "因為別人的錯誤而嘲笑他們是不好的。",
-"a": "audio/2026-11-24/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-24",
@@ -1835,7 +2115,7 @@
 "def": "The act of entertaining people by acting or singing.",
 "ex": "The band gave a great performance last night.",
 "exzh": "樂團昨晚有很棒的表演。",
-"a": "audio/2026-11-24/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-24",
@@ -2120,26 +2400,6 @@
 ]
 },
 {
-"w": "attack",
-"pos": "v.",
-"kk": "[əˈtæk]",
-"zh": "攻擊",
-"def": "To try to hurt or damage something using violence.",
-"ex": "The dog will not attack if you stay calm.",
-"exzh": "如果你保持冷靜，那隻狗就不會攻擊你。",
-"a": "",
-"d": [
-[
-"2026-11-22",
-5
-],
-[
-"2026-11-18",
-2
-]
-]
-},
-{
 "w": "press",
 "pos": "n.",
 "kk": "[prɛs]",
@@ -2224,26 +2484,6 @@
 [
 "2026-11-21",
 3
-]
-]
-},
-{
-"w": "issue",
-"pos": "v.",
-"kk": "[ˈɪʃu]",
-"zh": "核發；發行；發布",
-"def": "to officially give or make something available",
-"ex": "The bank will issue a new credit card to you next week.",
-"exzh": "銀行下週會發行一張新的信用卡給你。",
-"a": "",
-"d": [
-[
-"2026-11-21",
-3
-],
-[
-"2026-11-14",
-1
 ]
 ]
 },
@@ -3360,22 +3600,6 @@
 [
 "2026-11-15",
 3
-]
-]
-},
-{
-"w": "local",
-"pos": "adj.",
-"kk": "[ˈloʊkəl]",
-"zh": "當地的",
-"def": "Related to the area where you live.",
-"ex": "I like to buy fresh fruit at the local market.",
-"exzh": "我喜歡在當地的市場買新鮮水果。",
-"a": "",
-"d": [
-[
-"2026-11-15",
-4
 ]
 ]
 },

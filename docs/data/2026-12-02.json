@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-02",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+   "title_zh": "金正恩首次官式訪問中國期間與習近平會談",
+   "summary_en": "North Korean leader Kim Jong-un arrived in Beijing for a state visit. He held talks with Chinese President Xi Jinping. The two leaders discussed issues of common concern.",
+   "summary_zh": "北韓領導人金正恩抵達北京進行國是訪問。他與中國國家主席習近平舉行會談。兩位領導人討論了共同關心的議題。",
+   "why_important_en": "This visit shows the strong and developing relationship between North and China.",
+   "why_important_zh": "這次訪問顯示了北韓與中國之間緊密且不斷發展的關係。",
+   "vocab": [
+    {
+     "word": "visit",
+     "pos": "n.",
+     "kk": "[ˈvɪzɪt]",
+     "meaning_zh": "訪問，拜訪",
+     "definition_en": "a journey to a place to see someone or something",
+     "sentence_en": "I plan to visit my parents this weekend.",
+     "sentence_zh": "我計畫這週末去探望我父母。",
+     "synonyms": [
+      "trip",
+      "stay"
+     ],
+     "collocations": [
+      "state visit",
+      "pay a visit"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "leader",
+     "pos": "n.",
+     "kk": "[ˈliːdɚ]",
+     "meaning_zh": "領導者，領袖",
+     "definition_en": "a person who is in control of a group or country",
+     "sentence_en": "A good manager is a fair leader for the team.",
+     "sentence_zh": "好的經理是團隊中公正的領導者。",
+     "synonyms": [
+      "head",
+      "director"
+     ],
+     "collocations": [
+      "team leader",
+      "political leader"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "official",
+     "pos": "adj.",
+     "kk": "[əˈfɪʃəl]",
+     "meaning_zh": "官方的，正式的",
+     "definition_en": "approved by someone in authority",
+     "sentence_en": "We are waiting for the official reply from the company.",
+     "sentence_zh": "我們正在等待公司的正式回覆。",
+     "synonyms": [
+      "formal",
+      "authorized"
+     ],
+     "collocations": [
+      "official website",
+      "official language"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "foreign",
+     "pos": "adj.",
+     "kk": "[ˈfɔːrən]",
+     "meaning_zh": "國外的，外國的",
+     "definition_en": "from another country",
+     "sentence_en": "She wants to study a foreign language next year.",
+     "sentence_zh": "她明年想要學習一門外國語言。",
+     "synonyms": [
+      "overseas",
+      "external"
+     ],
+     "collocations": [
+      "foreign country",
+      "foreign currency"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+   "title_zh": "以色列激進分子在約旦河西岸教堂的「恐怖主義行為」中焚燒耶誕馬槽布景",
+   "summary_en": "Israeli militants attacked churches and a monastery in the West Bank. They burned religious scenes and left graffiti. This attack caused strong international condemnation.",
+   "summary_zh": "以色列激進分子攻擊了約旦河西岸的教堂與修道院。他們燒毀了宗教場景並留下塗鴉。這次攻擊引起強烈的國際譴責。",
+   "why_important_en": "Rising violence against places of worship creates serious international tension.",
+   "why_important_zh": "針對禮拜場所的暴力事件上升，造成了嚴重的國際緊張局勢。",
+   "vocab": [
+    {
+     "word": "attack",
+     "pos": "v.",
+     "kk": "[əˈtæk]",
+     "meaning_zh": "攻擊，襲擊",
+     "definition_en": "to use violence against someone or something",
+     "sentence_en": "The stray dog tried to attack the mailman.",
+     "sentence_zh": "那隻流浪狗試圖攻擊郵差。",
+     "synonyms": [
+      "strike",
+      "assault"
+     ],
+     "collocations": [
+      "cyber attack",
+      "attack system"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "violence",
+     "pos": "n.",
+     "kk": "[ˈvaɪələns]",
+     "meaning_zh": "暴力，暴行",
+     "definition_en": "actions that are intended to hurt people",
+     "sentence_en": "The movie contains too much violence for young kids.",
+     "sentence_zh": "這部電影包含太多適合小孩子的暴力內容。",
+     "synonyms": [
+      "force",
+      "brutality"
+     ],
+     "collocations": [
+      "domestic violence",
+      "act of violence"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "strong",
+     "pos": "adj.",
+     "kk": "[strɔːŋ]",
+     "meaning_zh": "強烈的，強壯的",
+     "definition_en": "having great power or force",
+     "sentence_en": "I need a strong cup of coffee to wake me up.",
+     "sentence_zh": "我需要一杯濃咖啡讓我清醒。",
+     "synonyms": [
+      "powerful",
+      "firm"
+     ],
+     "collocations": [
+      "strong evidence",
+      "strong support"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "international",
+     "pos": "adj.",
+     "kk": "[ˌɪntɚˈnæʃənəl]",
+     "meaning_zh": "國際的",
+     "definition_en": "involving more than one country",
+     "sentence_en": "Our company does business with international clients.",
+     "sentence_zh": "我們公司與國際客戶做生意。",
+     "synonyms": [
+      "global",
+      "worldwide"
+     ],
+     "collocations": [
+      "international market",
+      "international flight"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Ford to end car production in Germany after nearly a century",
+   "title_zh": "福特在將近一世紀後將結束德國的汽車生產",
+   "summary_en": "Ford will close its car plant in Germany by mid-2028. This decision will result in the loss of 2,300 jobs. The company faces competition from China and slowing demand for electric vehicles.",
+   "summary_zh": "福特將在2028年中期關閉其位於德國的汽車廠。這項決定將導致2300個工作機會消失。該公司面臨來自中國的競爭以及電動車需求放緩。",
+   "why_important_en": "Major job losses in Germany show the big challenges traditional carmakers face today.",
+   "why_important_zh": "德國大量工作機會的流失，顯示了傳統車廠當前面臨的巨大挑戰。",
+   "vocab": [
+    {
+     "word": "production",
+     "pos": "n.",
+     "kk": "[prəˈdʌkʃən]",
+     "meaning_zh": "生產，製造",
+     "definition_en": "the process of making or growing things",
+     "sentence_en": "The factory increased the production of smartphones this month.",
+     "sentence_zh": "這家工廠這個月增加了智慧型手機的產量。",
+     "synonyms": [
+      "manufacturing",
+      "output"
+     ],
+     "collocations": [
+      "mass production",
+      "production line"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "close",
+     "pos": "v.",
+     "kk": "[kloʊz]",
+     "meaning_zh": "關閉，歇業",
+     "definition_en": "to shut or stop operating a business",
+     "sentence_en": "Most shops close early on Sunday evenings.",
+     "sentence_zh": "大多數商店在週日傍晚很早就打烊。",
+     "synonyms": [
+      "shut",
+      "terminate"
+     ],
+     "collocations": [
+      "close down",
+      "close a deal"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "demand",
+     "pos": "n.",
+     "kk": "[dɪˈmænd]",
+     "meaning_zh": "需求，要求",
+     "definition_en": "the desire of customers to buy goods",
+     "sentence_en": "There is a high demand for English teachers abroad.",
+     "sentence_zh": "海外對英語老師的需求很高。",
+     "synonyms": [
+      "need",
+      "request"
+     ],
+     "collocations": [
+      "high demand",
+      "supply and demand"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "challenge",
+     "pos": "n.",
+     "kk": "[ˈtʃælɪndʒ]",
+     "meaning_zh": "挑戰",
+     "definition_en": "something new and difficult that tests your ability",
+     "sentence_en": "Learning a new software program is a big challenge.",
+     "sentence_zh": "學習新的軟體程式是一個很大的挑戰。",
+     "synonyms": [
+      "test",
+      "difficulty"
+     ],
+     "collocations": [
+      "face a challenge",
+      "major challenge"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "China tested a new space-based weapon, Pentagon says",
+   "title_zh": "五角大廈表示中國測試了一項新型太空武器",
+   "summary_en": "The Pentagon stated that China tested a new space-based weapon. The US noted that this development threatens national security interests. Both countries have tested weapons in space.",
+   "summary_zh": "五角大廈表示中國測試了一項新型太空武器。美國指出這項發展威脅了國家安全利益。兩國都曾在太空中測試武器。",
+   "why_important_en": "Space weapons test highlights growing security competition between superpowers.",
+   "why_important_zh": "太空武器測試凸顯了超級大國之間日益加劇的安全競爭。",
+   "vocab": [
+    {
+     "word": "test",
+     "pos": "v.",
+     "kk": "[test]",
+     "meaning_zh": "測試，試驗",
+     "definition_en": "to check the quality or performance of something",
+     "sentence_en": "Mechanics need to test the brakes before fixing the car.",
+     "sentence_zh": "技師在修車前需要測試煞車。",
+     "synonyms": [
+      "examine",
+      "check"
+     ],
+     "collocations": [
+      "test drive",
+      "test result"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "security",
+     "pos": "n.",
+     "kk": "[sɪˈkjʊrəti]",
+     "meaning_zh": "安全，保衛",
+     "definition_en": "protection from danger or harm",
+     "sentence_en": "Visitors must show their ID at airport security.",
+     "sentence_zh": "訪客必須在機場安檢處出示身分證件。",
+     "synonyms": [
+      "safety",
+      "protection"
+     ],
+     "collocations": [
+      "security guard",
+      "national security"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "interest",
+     "pos": "n.",
+     "kk": "[ˈɪntrɪst]",
+     "meaning_zh": "利益，興趣",
+     "definition_en": "the advantage or benefit of a person or group",
+     "sentence_en": "The manager always acts in the company's best interest.",
+     "sentence_zh": "經理總是為了公司的最大利益行事。",
+     "synonyms": [
+      "benefit",
+      "advantage"
+     ],
+     "collocations": [
+      "best interest",
+      "rate of interest"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "develop",
+     "pos": "v.",
+     "kk": "[dɪˈvɛləp]",
+     "meaning_zh": "發展，開發",
+     "definition_en": "to grow or cause something to grow and become more advanced",
+     "sentence_en": "Our team wants to develop a new mobile app.",
+     "sentence_zh": "我們的團隊想要開發一個新的手機應用程式。",
+     "synonyms": [
+      "expand",
+      "advance"
+     ],
+     "collocations": [
+      "develop a plan",
+      "develop software"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+   "title_zh": "最高法院法官對阿拉斯加載啤酒飛機的罰款似乎意見分歧",
+   "summary_en": "The Supreme Court heard arguments on Tuesday. Justices debated whether confiscating a plane was an excessive fine. The issue involved bringing alcohol to a dry village in Alaska.",
+   "summary_zh": "最高法院於週二聽取了辯論。法官們討論沒收飛機是否為過高的罰款。此議題涉及將酒精帶到阿拉斯加一個禁酒村莊。",
+   "why_important_en": "This case tests legal limits on government fines for breaking local rules.",
+   "why_important_zh": "此案件考驗了政府對違反當地規定之罰款的法律界線。",
+   "vocab": [
+    {
+     "word": "fine",
+     "pos": "n.",
+     "kk": "[faɪn]",
+     "meaning_zh": "罰款，罰金",
+     "definition_en": "money that you have to pay as a punishment",
+     "sentence_en": "He had to pay a fine for parking in the wrong zone.",
+     "sentence_zh": "他因為停錯區域而必須繳納罰款。",
+     "synonyms": [
+      "penalty",
+      "charge"
+     ],
+     "collocations": [
+      "pay a fine",
+      "parking fine"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "argument",
+     "pos": "n.",
+     "kk": "[ˈɑːrɡjəmənt]",
+     "meaning_zh": "辯論，爭論",
+     "definition_en": "a discussion in which people express different opinions",
+     "sentence_en": "The board members had a long argument about the budget.",
+     "sentence_zh": "董事會成員針對預算進行了長時間的辯論。",
+     "synonyms": [
+      "debate",
+      "discussion"
+     ],
+     "collocations": [
+      "legal argument",
+      "make an argument"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "issue",
+     "pos": "n.",
+     "kk": "[ˈɪʃuː]",
+     "meaning_zh": "議題，問題",
+     "definition_en": "an important topic or problem that people are talking about",
+     "sentence_en": "We need to fix this technical issue before the meeting.",
+     "sentence_zh": "我們需要在會議前解決這個技術問題。",
+     "synonyms": [
+      "matter",
+      "problem"
+     ],
+     "collocations": [
+      "key issue",
+      "raise an issue"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "local",
+     "pos": "adj.",
+     "kk": "[ˈloʊkəl]",
+     "meaning_zh": "當地的，本地的",
+     "definition_en": "relating to a particular area, city, or town",
+     "sentence_en": "We bought fresh fruit from a local farmer's market.",
+     "sentence_zh": "我們從當地的農夫市集買了新鮮水果。",
+     "synonyms": [
+      "regional",
+      "nearby"
+     ],
+     "collocations": [
+      "local business",
+      "local community"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-02/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-02/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-02/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-02/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-02/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-02/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-02/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-02/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-02/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-02/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-02/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-02/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-02/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-02/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-02/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-02/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-02/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-02/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-02/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-02/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-02/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-02/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-02/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-02/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-02/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-02/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-02/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-02/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-02/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-02/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-02/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-02/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-02/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-02/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-02/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-02/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-02/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-02/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-02/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-02/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-02/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-02/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-02/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-02/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-02/n5-w4-ex.mp3"
+ }
+}
