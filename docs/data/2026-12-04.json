@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-04",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Norway’s ruling party ousts Nobel peace prize chief in unprecedented move",
+   "title_zh": "挪威執政黨史無前例地撤換諾貝爾和平獎委員會主席",
+   "summary_en": "Norway's Labour party decided not to keep the current Nobel peace prize chief for a second term. This is a very rare action. Donald Trump said this shows the award is controlled by politics.",
+   "summary_zh": "挪威工黨決定不讓現任諾貝爾和平獎委員會主席連任。這是一個非常罕見的舉動。唐納·川普表示，這證明了該獎項受到政治控制。",
+   "why_important_en": "This event is important because it changes how the Nobel committee works and creates political debate.",
+   "why_important_zh": "此事件之所以重要，是因為它改變了諾貝爾委員會的運作方式，並引發了政治辯論。",
+   "vocab": [
+    {
+     "word": "ruling",
+     "pos": "adj.",
+     "kk": "[ˈruːlɪŋ]",
+     "meaning_zh": "執政的",
+     "definition_en": "Having the power to govern a country.",
+     "sentence_en": "The ruling party promised to lower taxes next year.",
+     "sentence_zh": "執政黨承諾明年會減稅。",
+     "synonyms": [
+      "governing",
+      "in power"
+     ],
+     "collocations": [
+      "ruling party",
+      "ruling class"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "unprecedented",
+     "pos": "adj.",
+     "kk": "[ʌnˈprɛsɪˌdɛntɪd]",
+     "meaning_zh": "史無前例的",
+     "definition_en": "Never having happened or existed before.",
+     "sentence_en": "The company saw an unprecedented rise in sales this month.",
+     "sentence_zh": "這家公司本月的銷售額出現了史無前例的成長。",
+     "synonyms": [
+      "unique",
+      "unmatched"
+     ],
+     "collocations": [
+      "unprecedented growth",
+      "unprecedented level"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "appointment",
+     "pos": "n.",
+     "kk": "[əˈpɔɪntmənt]",
+     "meaning_zh": "任命",
+     "definition_en": "The act of choosing someone for a job or position.",
+     "sentence_en": "His appointment as manager was a great surprise to everyone.",
+     "sentence_zh": "他被任命為經理，讓每個人都感到非常驚訝。",
+     "synonyms": [
+      "selection",
+      "assignment"
+     ],
+     "collocations": [
+      "job appointment",
+      "new appointment"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "expire",
+     "pos": "v.",
+     "kk": "[ɪkˈspaɪər]",
+     "meaning_zh": "到期",
+     "definition_en": "To come to an end or stop being valid.",
+     "sentence_en": "My gym membership will expire at the end of May.",
+     "sentence_zh": "我的健身房會員資格將在五月底到期。",
+     "synonyms": [
+      "end",
+      "terminate"
+     ],
+     "collocations": [
+      "contract expires",
+      "passport expires"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+   "title_zh": "為什麼俄羅斯對一通假冒的伯納姆與馬克宏通話大作文章？",
+   "summary_en": "Russia is angry about a transcript of a phone call. The call was supposed to be between the UK Prime Minister and the French President. The UK and France say the call is fake.",
+   "summary_zh": "俄羅斯對一份通話紀錄感到憤怒。該通話據稱是英國首相與法國總統之間的對話。但英法兩國表示該通話是偽造的。",
+   "why_important_en": "It shows how fake information can cause tension between countries.",
+   "why_important_zh": "這顯示了假訊息如何導致國家間的緊張關係。",
+   "vocab": [
+    {
+     "word": "dismiss",
+     "pos": "v.",
+     "kk": "[dɪsˈmɪs]",
+     "meaning_zh": "不予理會",
+     "definition_en": "To decide that something is not important enough to consider.",
+     "sentence_en": "The boss dismissed my idea because it was too expensive.",
+     "sentence_zh": "老闆不理會我的想法，因為那太昂貴了。",
+     "synonyms": [
+      "reject",
+      "ignore"
+     ],
+     "collocations": [
+      "dismiss a claim",
+      "dismiss an idea"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "transcript",
+     "pos": "n.",
+     "kk": "[ˈtrænskrɪpt]",
+     "meaning_zh": "文字紀錄",
+     "definition_en": "A written record of words that were spoken.",
+     "sentence_en": "I need a transcript of the meeting for my records.",
+     "sentence_zh": "我需要一份會議的文字紀錄來存檔。",
+     "synonyms": [
+      "record",
+      "copy"
+     ],
+     "collocations": [
+      "official transcript",
+      "meeting transcript"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "purport",
+     "pos": "v.",
+     "kk": "[pərˈpɔːrt]",
+     "meaning_zh": "聲稱",
+     "definition_en": "To claim to be something, often falsely.",
+     "sentence_en": "The website purports to offer free travel advice.",
+     "sentence_zh": "該網站聲稱提供免費的旅遊建議。",
+     "synonyms": [
+      "claim",
+      "allege"
+     ],
+     "collocations": [
+      "purport to be",
+      "purport to show"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "conversation",
+     "pos": "n.",
+     "kk": "[ˌkɑːnvərˈseɪʃən]",
+     "meaning_zh": "對話",
+     "definition_en": "A talk between two or more people.",
+     "sentence_en": "We had a long conversation about our future plans.",
+     "sentence_zh": "我們針對未來的計畫進行了一場長談。",
+     "synonyms": [
+      "talk",
+      "chat"
+     ],
+     "collocations": [
+      "have a conversation",
+      "start a conversation"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Ethiopia backs plans for Prime Minister Abiy to become president",
+   "title_zh": "衣索比亞支持總理阿比成為總統的計畫",
+   "summary_en": "Ethiopia is planning to change its leadership structure. Prime Minister Abiy might become president next April. He would serve for six years.",
+   "summary_zh": "衣索比亞計畫改變其領導結構。總理阿比可能會在明年四月成為總統，任期為六年。",
+   "why_important_en": "This change affects the political future and power structure of the country.",
+   "why_important_zh": "此變動影響了該國的政治未來與權力結構。",
+   "vocab": [
+    {
+     "word": "back",
+     "pos": "v.",
+     "kk": "[bæk]",
+     "meaning_zh": "支持",
+     "definition_en": "To support someone or something, especially with money or approval.",
+     "sentence_en": "The investors decided to back his new business idea.",
+     "sentence_zh": "投資者決定支持他的新創業點子。",
+     "synonyms": [
+      "support",
+      "endorse"
+     ],
+     "collocations": [
+      "back a plan",
+      "back a candidate"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "structure",
+     "pos": "n.",
+     "kk": "[ˈstrʌktʃər]",
+     "meaning_zh": "結構",
+     "definition_en": "The way in which parts are arranged or organized.",
+     "sentence_en": "The company changed its management structure to work faster.",
+     "sentence_zh": "公司改變了管理結構以提高工作效率。",
+     "synonyms": [
+      "organization",
+      "arrangement"
+     ],
+     "collocations": [
+      "company structure",
+      "team structure"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "serve",
+     "pos": "v.",
+     "kk": "[sɜːrv]",
+     "meaning_zh": "任職",
+     "definition_en": "To perform duties for a period of time in a job.",
+     "sentence_en": "She will serve as the head of the department for two years.",
+     "sentence_zh": "她將擔任該部門主管兩年。",
+     "synonyms": [
+      "work",
+      "act"
+     ],
+     "collocations": [
+      "serve as",
+      "serve a term"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "election",
+     "pos": "n.",
+     "kk": "[ɪˈlɛkʃən]",
+     "meaning_zh": "選舉",
+     "definition_en": "The process of choosing a person for a position by voting.",
+     "sentence_en": "The company held an election to choose the new team leader.",
+     "sentence_zh": "公司舉辦了一場選舉來選出新的團隊負責人。",
+     "synonyms": [
+      "vote",
+      "ballot"
+     ],
+     "collocations": [
+      "general election",
+      "hold an election"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling",
+   "title_zh": "參議員對黃仁勳與涉嫌中國間諜的緋聞及輝達晶片走私案進行質詢，引發兩黨憤怒",
+   "summary_en": "US senators are questioning Nvidia CEO Jensen Huang. They want to know about his relationship with a suspected spy and how chips reached China. He is also being asked if the company followed export rules.",
+   "summary_zh": "美國參議員正在質詢輝達執行長黃仁勳。他們想了解他與一名疑似間諜的關係，以及晶片如何流入中國。他也被問及公司是否遵守了出口規定。",
+   "why_important_en": "This is a major security issue involving a top tech company and international trade rules.",
+   "why_important_zh": "這是一起涉及頂尖科技公司與國際貿易規則的重大安全問題。",
+   "vocab": [
+    {
+     "word": "fury",
+     "pos": "n.",
+     "kk": "[ˈfjʊri]",
+     "meaning_zh": "憤怒",
+     "definition_en": "Extreme anger.",
+     "sentence_en": "The customer expressed his fury when the flight was cancelled.",
+     "sentence_zh": "當航班被取消時，顧客表達了他的憤怒。",
+     "synonyms": [
+      "anger",
+      "rage"
+     ],
+     "collocations": [
+      "public fury",
+      "express fury"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "grill",
+     "pos": "v.",
+     "kk": "[ɡrɪl]",
+     "meaning_zh": "嚴厲盤問",
+     "definition_en": "To ask someone a lot of questions for a long time.",
+     "sentence_en": "The manager grilled the team about why the project failed.",
+     "sentence_zh": "經理嚴厲盤問團隊為什麼專案會失敗。",
+     "synonyms": [
+      "question",
+      "interrogate"
+     ],
+     "collocations": [
+      "grill someone",
+      "grill about"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "comply",
+     "pos": "v.",
+     "kk": "[kəmˈplaɪ]",
+     "meaning_zh": "遵守",
+     "definition_en": "To act in accordance with a rule or request.",
+     "sentence_en": "All employees must comply with the new safety rules.",
+     "sentence_zh": "所有員工都必須遵守新的安全規定。",
+     "synonyms": [
+      "obey",
+      "follow"
+     ],
+     "collocations": [
+      "comply with",
+      "comply with regulations"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "export",
+     "pos": "n.",
+     "kk": "[ˈɛkspɔːrt]",
+     "meaning_zh": "出口",
+     "definition_en": "The business of selling goods to another country.",
+     "sentence_en": "The company wants to increase its export of electronic parts.",
+     "sentence_zh": "公司想要增加電子零件的出口。",
+     "synonyms": [
+      "shipping",
+      "trade"
+     ],
+     "collocations": [
+      "export market",
+      "export rules"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+   "title_zh": "俄羅斯連續第三天轟炸基輔，並擊中購物中心",
+   "summary_en": "Russia bombed Kyiv for the third day in a row. A shopping mall was hit, killing five people. Many others were taken to the hospital.",
+   "summary_zh": "俄羅斯連續第三天轟炸基輔。一家購物中心被擊中，造成五人死亡。許多人被送往醫院。",
+   "why_important_en": "The attack on civilian areas shows the ongoing danger to people in the capital.",
+   "why_important_zh": "對平民區的攻擊顯示了首都人民持續面臨的危險。",
+   "vocab": [
+    {
+     "word": "consecutive",
+     "pos": "adj.",
+     "kk": "[kənˈsɛkjətɪv]",
+     "meaning_zh": "連續的",
+     "definition_en": "Following one after another without interruption.",
+     "sentence_en": "It rained for five consecutive days last week.",
+     "sentence_zh": "上週連續下了五天的雨。",
+     "synonyms": [
+      "successive",
+      "continuous"
+     ],
+     "collocations": [
+      "consecutive days",
+      "consecutive years"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "strike",
+     "pos": "v.",
+     "kk": "[straɪk]",
+     "meaning_zh": "攻擊",
+     "definition_en": "To hit or attack someone or something.",
+     "sentence_en": "The storm struck the coast early this morning.",
+     "sentence_zh": "暴風雨在今天清晨襲擊了海岸。",
+     "synonyms": [
+      "hit",
+      "attack"
+     ],
+     "collocations": [
+      "strike a target",
+      "strike a building"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "treatment",
+     "pos": "n.",
+     "kk": "[ˈtriːtmənt]",
+     "meaning_zh": "治療",
+     "definition_en": "Medical care given to a patient.",
+     "sentence_en": "He is receiving treatment for his back pain.",
+     "sentence_zh": "他正在接受背痛的治療。",
+     "synonyms": [
+      "care",
+      "therapy"
+     ],
+     "collocations": [
+      "medical treatment",
+      "receive treatment"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "warning",
+     "pos": "n.",
+     "kk": "[ˈwɔːrnɪŋ]",
+     "meaning_zh": "警告",
+     "definition_en": "A statement or sign that something bad may happen.",
+     "sentence_en": "The weather report gave a warning about the heavy snow.",
+     "sentence_zh": "氣象報告針對大雪發布了警告。",
+     "synonyms": [
+      "alert",
+      "notice"
+     ],
+     "collocations": [
+      "give a warning",
+      "safety warning"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-04/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-04/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-04/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-04/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-04/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-04/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-04/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-04/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-04/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-04/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-04/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-04/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-04/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-04/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-04/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-04/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-04/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-04/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-04/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-04/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-04/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-04/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-04/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-04/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-04/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-04/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-04/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-04/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-04/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-04/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-04/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-04/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-04/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-04/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-04/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-04/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-04/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-04/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-04/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-04/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-04/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-04/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-04/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-04/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-04/n5-w4-ex.mp3"
+ }
+}

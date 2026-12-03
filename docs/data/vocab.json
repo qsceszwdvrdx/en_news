@@ -1,5 +1,337 @@
 [
 {
+"w": "election",
+"pos": "n.",
+"kk": "[ɪˈlɛkʃən]",
+"zh": "選舉",
+"def": "The process of choosing a person for a position by voting.",
+"ex": "The company held an election to choose the new team leader.",
+"exzh": "公司舉辦了一場選舉來選出新的團隊負責人。",
+"a": "audio/2026-12-04/n3-w4.mp3",
+"d": [
+[
+"2026-12-04",
+3
+],
+[
+"2026-11-30",
+4
+]
+]
+},
+{
+"w": "strike",
+"pos": "v.",
+"kk": "[straɪk]",
+"zh": "攻擊",
+"def": "To hit or attack someone or something.",
+"ex": "The storm struck the coast early this morning.",
+"exzh": "暴風雨在今天清晨襲擊了海岸。",
+"a": "audio/2026-12-04/n5-w2.mp3",
+"d": [
+[
+"2026-12-04",
+5
+],
+[
+"2026-11-29",
+1
+]
+]
+},
+{
+"w": "comply",
+"pos": "v.",
+"kk": "[kəmˈplaɪ]",
+"zh": "遵守",
+"def": "To act in accordance with a rule or request.",
+"ex": "All employees must comply with the new safety rules.",
+"exzh": "所有員工都必須遵守新的安全規定。",
+"a": "audio/2026-12-04/n4-w3.mp3",
+"d": [
+[
+"2026-12-04",
+4
+],
+[
+"2026-11-22",
+1
+]
+]
+},
+{
+"w": "ruling",
+"pos": "adj.",
+"kk": "[ˈruːlɪŋ]",
+"zh": "執政的",
+"def": "Having the power to govern a country.",
+"ex": "The ruling party promised to lower taxes next year.",
+"exzh": "執政黨承諾明年會減稅。",
+"a": "audio/2026-12-04/n1-w1.mp3",
+"d": [
+[
+"2026-12-04",
+1
+]
+]
+},
+{
+"w": "unprecedented",
+"pos": "adj.",
+"kk": "[ʌnˈprɛsɪˌdɛntɪd]",
+"zh": "史無前例的",
+"def": "Never having happened or existed before.",
+"ex": "The company saw an unprecedented rise in sales this month.",
+"exzh": "這家公司本月的銷售額出現了史無前例的成長。",
+"a": "audio/2026-12-04/n1-w2.mp3",
+"d": [
+[
+"2026-12-04",
+1
+]
+]
+},
+{
+"w": "appointment",
+"pos": "n.",
+"kk": "[əˈpɔɪntmənt]",
+"zh": "任命",
+"def": "The act of choosing someone for a job or position.",
+"ex": "His appointment as manager was a great surprise to everyone.",
+"exzh": "他被任命為經理，讓每個人都感到非常驚訝。",
+"a": "audio/2026-12-04/n1-w3.mp3",
+"d": [
+[
+"2026-12-04",
+1
+]
+]
+},
+{
+"w": "expire",
+"pos": "v.",
+"kk": "[ɪkˈspaɪər]",
+"zh": "到期",
+"def": "To come to an end or stop being valid.",
+"ex": "My gym membership will expire at the end of May.",
+"exzh": "我的健身房會員資格將在五月底到期。",
+"a": "audio/2026-12-04/n1-w4.mp3",
+"d": [
+[
+"2026-12-04",
+1
+]
+]
+},
+{
+"w": "dismiss",
+"pos": "v.",
+"kk": "[dɪsˈmɪs]",
+"zh": "不予理會",
+"def": "To decide that something is not important enough to consider.",
+"ex": "The boss dismissed my idea because it was too expensive.",
+"exzh": "老闆不理會我的想法，因為那太昂貴了。",
+"a": "audio/2026-12-04/n2-w1.mp3",
+"d": [
+[
+"2026-12-04",
+2
+]
+]
+},
+{
+"w": "transcript",
+"pos": "n.",
+"kk": "[ˈtrænskrɪpt]",
+"zh": "文字紀錄",
+"def": "A written record of words that were spoken.",
+"ex": "I need a transcript of the meeting for my records.",
+"exzh": "我需要一份會議的文字紀錄來存檔。",
+"a": "audio/2026-12-04/n2-w2.mp3",
+"d": [
+[
+"2026-12-04",
+2
+]
+]
+},
+{
+"w": "purport",
+"pos": "v.",
+"kk": "[pərˈpɔːrt]",
+"zh": "聲稱",
+"def": "To claim to be something, often falsely.",
+"ex": "The website purports to offer free travel advice.",
+"exzh": "該網站聲稱提供免費的旅遊建議。",
+"a": "audio/2026-12-04/n2-w3.mp3",
+"d": [
+[
+"2026-12-04",
+2
+]
+]
+},
+{
+"w": "conversation",
+"pos": "n.",
+"kk": "[ˌkɑːnvərˈseɪʃən]",
+"zh": "對話",
+"def": "A talk between two or more people.",
+"ex": "We had a long conversation about our future plans.",
+"exzh": "我們針對未來的計畫進行了一場長談。",
+"a": "audio/2026-12-04/n2-w4.mp3",
+"d": [
+[
+"2026-12-04",
+2
+]
+]
+},
+{
+"w": "back",
+"pos": "v.",
+"kk": "[bæk]",
+"zh": "支持",
+"def": "To support someone or something, especially with money or approval.",
+"ex": "The investors decided to back his new business idea.",
+"exzh": "投資者決定支持他的新創業點子。",
+"a": "audio/2026-12-04/n3-w1.mp3",
+"d": [
+[
+"2026-12-04",
+3
+]
+]
+},
+{
+"w": "structure",
+"pos": "n.",
+"kk": "[ˈstrʌktʃər]",
+"zh": "結構",
+"def": "The way in which parts are arranged or organized.",
+"ex": "The company changed its management structure to work faster.",
+"exzh": "公司改變了管理結構以提高工作效率。",
+"a": "audio/2026-12-04/n3-w2.mp3",
+"d": [
+[
+"2026-12-04",
+3
+]
+]
+},
+{
+"w": "serve",
+"pos": "v.",
+"kk": "[sɜːrv]",
+"zh": "任職",
+"def": "To perform duties for a period of time in a job.",
+"ex": "She will serve as the head of the department for two years.",
+"exzh": "她將擔任該部門主管兩年。",
+"a": "audio/2026-12-04/n3-w3.mp3",
+"d": [
+[
+"2026-12-04",
+3
+]
+]
+},
+{
+"w": "fury",
+"pos": "n.",
+"kk": "[ˈfjʊri]",
+"zh": "憤怒",
+"def": "Extreme anger.",
+"ex": "The customer expressed his fury when the flight was cancelled.",
+"exzh": "當航班被取消時，顧客表達了他的憤怒。",
+"a": "audio/2026-12-04/n4-w1.mp3",
+"d": [
+[
+"2026-12-04",
+4
+]
+]
+},
+{
+"w": "grill",
+"pos": "v.",
+"kk": "[ɡrɪl]",
+"zh": "嚴厲盤問",
+"def": "To ask someone a lot of questions for a long time.",
+"ex": "The manager grilled the team about why the project failed.",
+"exzh": "經理嚴厲盤問團隊為什麼專案會失敗。",
+"a": "audio/2026-12-04/n4-w2.mp3",
+"d": [
+[
+"2026-12-04",
+4
+]
+]
+},
+{
+"w": "export",
+"pos": "n.",
+"kk": "[ˈɛkspɔːrt]",
+"zh": "出口",
+"def": "The business of selling goods to another country.",
+"ex": "The company wants to increase its export of electronic parts.",
+"exzh": "公司想要增加電子零件的出口。",
+"a": "audio/2026-12-04/n4-w4.mp3",
+"d": [
+[
+"2026-12-04",
+4
+]
+]
+},
+{
+"w": "consecutive",
+"pos": "adj.",
+"kk": "[kənˈsɛkjətɪv]",
+"zh": "連續的",
+"def": "Following one after another without interruption.",
+"ex": "It rained for five consecutive days last week.",
+"exzh": "上週連續下了五天的雨。",
+"a": "audio/2026-12-04/n5-w1.mp3",
+"d": [
+[
+"2026-12-04",
+5
+]
+]
+},
+{
+"w": "treatment",
+"pos": "n.",
+"kk": "[ˈtriːtmənt]",
+"zh": "治療",
+"def": "Medical care given to a patient.",
+"ex": "He is receiving treatment for his back pain.",
+"exzh": "他正在接受背痛的治療。",
+"a": "audio/2026-12-04/n5-w3.mp3",
+"d": [
+[
+"2026-12-04",
+5
+]
+]
+},
+{
+"w": "warning",
+"pos": "n.",
+"kk": "[ˈwɔːrnɪŋ]",
+"zh": "警告",
+"def": "A statement or sign that something bad may happen.",
+"ex": "The weather report gave a warning about the heavy snow.",
+"exzh": "氣象報告針對大雪發布了警告。",
+"a": "audio/2026-12-04/n5-w4.mp3",
+"d": [
+[
+"2026-12-04",
+5
+]
+]
+},
+{
 "w": "security",
 "pos": "n.",
 "kk": "[sɪˈkjʊrəti]",
@@ -1056,22 +1388,6 @@
 ]
 },
 {
-"w": "election",
-"pos": "n.",
-"kk": "[ɪˈlɛkʃən]",
-"zh": "選舉",
-"def": "A process where people vote to choose a leader.",
-"ex": "The company will hold an election for the new manager.",
-"exzh": "公司將為新經理舉行一場選舉。",
-"a": "audio/2026-11-30/n4-w1.mp3",
-"d": [
-[
-"2026-11-30",
-4
-]
-]
-},
-{
 "w": "stable",
 "pos": "adj.",
 "kk": "[ˈstebəl]",
@@ -1100,22 +1416,6 @@
 [
 "2026-11-30",
 5
-]
-]
-},
-{
-"w": "strike",
-"pos": "n.",
-"kk": "[straɪk]",
-"zh": "攻擊；罷工",
-"def": "a sudden military attack or a stop in work",
-"ex": "The bus drivers went on strike for better pay yesterday.",
-"exzh": "公車司機昨天為了爭取更好的薪資而發動罷工。",
-"a": "audio/2026-11-29/n1-w1.mp3",
-"d": [
-[
-"2026-11-29",
-1
 ]
 ]
 },
@@ -1947,7 +2247,7 @@
 "def": "A sudden accident where a vehicle hits something.",
 "ex": "I was late for work because of a car crash.",
 "exzh": "我因為一場車禍上班遲到了。",
-"a": "audio/2026-11-26/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-26",
@@ -1963,7 +2263,7 @@
 "def": "Hurt or physically damaged.",
 "ex": "He got injured while playing soccer yesterday.",
 "exzh": "他昨天踢足球時受傷了。",
-"a": "audio/2026-11-26/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-26",
@@ -1983,7 +2283,7 @@
 "def": "Because of something.",
 "ex": "The flight was canceled due to bad weather.",
 "exzh": "航班因為惡劣天氣而取消了。",
-"a": "audio/2026-11-26/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-26",
@@ -1999,7 +2299,7 @@
 "def": "The outside part of something.",
 "ex": "Please wipe the surface of the table clean.",
 "exzh": "請把桌子的表面擦乾淨。",
-"a": "audio/2026-11-26/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-26",
@@ -2015,7 +2315,7 @@
 "def": "The achievement of a goal.",
 "ex": "The new marketing project was a big success.",
 "exzh": "新的行銷專案非常成功。",
-"a": "audio/2026-11-26/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-26",
@@ -2031,7 +2331,7 @@
 "def": "A feeling of worry about something.",
 "ex": "The manager expressed concern about the low sales.",
 "exzh": "經理表達了對低銷售額的擔憂。",
-"a": "audio/2026-11-26/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-26",
@@ -2047,7 +2347,7 @@
 "def": "To save someone from a dangerous situation.",
 "ex": "The firefighters were able to rescue the cat.",
 "exzh": "消防員成功救出了那隻貓。",
-"a": "audio/2026-11-26/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-26",
@@ -2063,7 +2363,7 @@
 "def": "A group of people trained for a specific job, like the police or army.",
 "ex": "She decided to join the police force last year.",
 "exzh": "她去年決定加入警隊。",
-"a": "audio/2026-11-26/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-26",
@@ -2543,22 +2843,6 @@
 "def": "A person or company that does work for others under a written agreement.",
 "ex": "We hired a contractor to fix our kitchen last month.",
 "exzh": "我們上個月請了一位承包商來修理廚房。",
-"a": "",
-"d": [
-[
-"2026-11-22",
-1
-]
-]
-},
-{
-"w": "comply",
-"pos": "v.",
-"kk": "[kəmˈplaɪ]",
-"zh": "遵守",
-"def": "To act according to an order, set of rules, or request.",
-"ex": "You must comply with the safety rules in the factory.",
-"exzh": "你必須遵守工廠的安全規定。",
 "a": "",
 "d": [
 [
