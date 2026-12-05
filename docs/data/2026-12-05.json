@@ -1,0 +1,486 @@
+{
+ "date": "2026-12-05",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Five killed in fire at Russian nuclear research centre",
+   "title_zh": "俄羅斯核能研究中心發生火災致五人喪生",
+   "summary_en": "Five people died in a fire at a Russian nuclear research center. Officials said the fire started from an accidental explosion at a manufacturing facility. Fortunately, they reported that there was no danger to the public or the environment.",
+   "summary_zh": "俄羅斯一座核能研究中心發生火災，造成五人死亡。官方表示，火災起因於一處製造工廠的意外爆炸。所幸的是，官方回報事件並未對大眾或環境造成危險。",
+   "why_important_en": "It is important because accidents at nuclear facilities can cause serious public safety and environmental concerns.",
+   "why_important_zh": "這則新聞之所以重要，是因為核能設施的事故可能會引發嚴重的公共安全與環境隱憂。",
+   "vocab": [
+    {
+     "word": "facility",
+     "pos": "n.",
+     "kk": "[fəˈsɪləti]",
+     "meaning_zh": "場所、設施",
+     "definition_en": "a place or building used for a particular activity",
+     "sentence_en": "Our company just opened a new training facility downtown.",
+     "sentence_zh": "我們公司剛在市中心設立了一處新的培訓中心。",
+     "synonyms": [
+      "building",
+      "center"
+     ],
+     "collocations": [
+      "modern facility",
+      "sports facility"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "threat",
+     "pos": "n.",
+     "kk": "[θrɛt]",
+     "meaning_zh": "威脅、危害",
+     "definition_en": "something that is likely to cause harm or trouble",
+     "sentence_en": "Bad weather poses a serious threat to our weekend travel plans.",
+     "sentence_zh": "壞天氣對我們週末的旅行計畫構成了嚴重威脅。",
+     "synonyms": [
+      "danger",
+      "risk"
+     ],
+     "collocations": [
+      "pose a threat",
+      "threat to"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "incident",
+     "pos": "n.",
+     "kk": "[ˈɪnsədənt]",
+     "meaning_zh": "事件（通常指不尋常或不愉快的事）",
+     "definition_en": "an event, especially one that is unusual or unpleasant",
+     "sentence_en": "The manager apologized for the minor incident at the hotel reception.",
+     "sentence_zh": "經理為飯店櫃檯發生的這起小插曲表示歉意。",
+     "synonyms": [
+      "event",
+      "occurrence"
+     ],
+     "collocations": [
+      "isolated incident",
+      "report an incident"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "contain",
+     "pos": "v.",
+     "kk": "[kənˈten]",
+     "meaning_zh": "控制、遏制",
+     "definition_en": "to stop something harmful from spreading or getting worse",
+     "sentence_en": "The team worked hard to contain costs during the project.",
+     "sentence_zh": "該團隊在專案期間努力控制成本支出。",
+     "synonyms": [
+      "control",
+      "limit"
+     ],
+     "collocations": [
+      "contain costs",
+      "contain a problem"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "title_zh": "美國最高法院不會阻止胡德堡襲擊者的死刑執行",
+   "summary_en": "Nidal Hasan killed 13 unarmed soldiers at an army base in 2009. He is scheduled to face execution soon. The US Supreme Court rejected his final attempt to stop the sentence.",
+   "summary_zh": "尼達爾·哈桑（Nidal Hasan）於 2009 年在軍事基地殺害了 13 名未攜帶武器的士兵。他預計即將面臨死刑執行。美國最高法院駁回了他阻止該判決的最後請求。",
+   "why_important_en": "This decision ends a long legal battle over one of the deadliest shootings on a US military base.",
+   "why_important_zh": "這項裁決結束了一場針對美國軍事基地史上死傷最慘重槍擊案之一的漫長法律訴訟。",
+   "vocab": [
+    {
+     "word": "unarmed",
+     "pos": "adj.",
+     "kk": "[ʌnˈɑrmd]",
+     "meaning_zh": "未攜帶武器的、赤手空拳的",
+     "definition_en": "not carrying any weapons",
+     "sentence_en": "The security guards at this entrance are completely unarmed.",
+     "sentence_zh": "這個入口處的警衛完全沒有配戴武器。",
+     "synonyms": [
+      "defenseless"
+     ],
+     "collocations": [
+      "unarmed guard",
+      "unarmed person"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "base",
+     "pos": "n.",
+     "kk": "[bes]",
+     "meaning_zh": "基地、總部",
+     "definition_en": "a place where an organization or army works and keeps equipment",
+     "sentence_en": "The tech firm moved its main customer service base to Chicago.",
+     "sentence_zh": "這家科技公司將其主要的客戶服務據點遷至芝加哥。",
+     "synonyms": [
+      "headquarters",
+      "center"
+     ],
+     "collocations": [
+      "customer base",
+      "home base"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "schedule",
+     "pos": "v.",
+     "kk": "[ˈskɛdʒʊl]",
+     "meaning_zh": "排定、預定",
+     "definition_en": "to arrange that an event will happen at a particular time",
+     "sentence_en": "We scheduled an online interview with the candidate for tomorrow morning.",
+     "sentence_zh": "我們安排了明天早上與求職者進行線上線試。",
+     "synonyms": [
+      "arrange",
+      "plan"
+     ],
+     "collocations": [
+      "be scheduled to",
+      "schedule an appointment"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "halt",
+     "pos": "v.",
+     "kk": "[hɔlt]",
+     "meaning_zh": "暫停、中止",
+     "definition_en": "to stop something from continuing or moving forward",
+     "sentence_en": "Heavy rain forced the airline to halt all outgoing flights.",
+     "sentence_zh": "大雨迫使航空公司暫停所有出境航班。",
+     "synonyms": [
+      "stop",
+      "pause"
+     ],
+     "collocations": [
+      "halt production",
+      "halt work"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Donald Trump posthumously pardons jazz great Billie Holiday",
+   "title_zh": "唐納·川普死後追授爵士巨星比莉·哈樂黛特赦",
+   "summary_en": "Donald Trump gave an official pardon to famous jazz singer Billie Holiday after her death. In 1947, she had pleaded guilty to drug charges. She is also famous for singing powerful songs against racism.",
+   "summary_zh": "唐納·川普在著名爵士歌手比莉·哈樂黛（Billie Holiday）逝世後給予她官方特赦。她曾於 1947 年承認毒品指控。她同時也以演唱反對種族歧視的強烈歌曲而聞名。",
+   "why_important_en": "It honors a legendary American singer whose career and life were affected by legal and social struggles.",
+   "why_important_zh": "這表彰了一位傳奇的美國歌手，其職業生涯與人生曾深受法律與社會困境的影響。",
+   "vocab": [
+    {
+     "word": "charge",
+     "pos": "n.",
+     "kk": "[tʃɑrdʒ]",
+     "meaning_zh": "指控、控告",
+     "definition_en": "an official statement by the police saying someone may be guilty of a crime",
+     "sentence_en": "He left the meeting immediately after facing a charge of cheating.",
+     "sentence_zh": "在面臨作弊指控後，他立刻離開了會議室。",
+     "synonyms": [
+      "accusation"
+     ],
+     "collocations": [
+      "face charges",
+      "criminal charges"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "issue",
+     "pos": "v.",
+     "kk": "[ˈɪʃu]",
+     "meaning_zh": "發行、核發、發布",
+     "definition_en": "to officially give something to people or make an announcement",
+     "sentence_en": "The bank will issue a new credit card to you soon.",
+     "sentence_zh": "銀行很快就會發行一張新的信用卡給你。",
+     "synonyms": [
+      "release",
+      "provide"
+     ],
+     "collocations": [
+      "issue a statement",
+      "issue a card"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "record",
+     "pos": "n.",
+     "kk": "[ˈrɛkɚd]",
+     "meaning_zh": "唱片、紀錄",
+     "definition_en": "a round plastic disc with recorded music, or written information kept for the future",
+     "sentence_en": "My grandfather loves listening to jazz on an old record player.",
+     "sentence_zh": "我祖父喜歡用老舊黑膠唱片機聽爵士樂。",
+     "synonyms": [
+      "album",
+      "track"
+     ],
+     "collocations": [
+      "track record",
+      "keep a record"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "formation",
+     "pos": "n.",
+     "kk": "[fɔrˈmeʃən]",
+     "meaning_zh": "形成、建立",
+     "definition_en": "the process of creating or developing something",
+     "sentence_en": "The rapid formation of this new sales team surprised everyone.",
+     "sentence_zh": "這個新業務團隊的迅速建立令大家感到驚訝。",
+     "synonyms": [
+      "creation",
+      "development"
+     ],
+     "collocations": [
+      "the formation of",
+      "team formation"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Federal court allows Kennedy Center's main building to close for renovations",
+   "title_zh": "聯邦法院允許甘迺迪中心主樓關閉進行翻修",
+   "summary_en": "A judge decided that the main building of the Kennedy Center can close for repairs. The judge explained that both the building and its money are in very bad condition. Keeping it open without full repairs would harm the public interest.",
+   "summary_zh": "一名法官裁定甘迺迪中心的主樓可以關閉進行修繕。該法官說明，該建築物及其財務狀況均極為糟糕。若不徹底修繕而維持開放，將損害公共利益。",
+   "why_important_en": "A famous cultural venue will shut down for big updates to protect public safety and fix deep financial issues.",
+   "why_important_zh": "這座著名的文化場館將關閉進行重大整修，以保障公共安全並解決深層的財務問題。",
+   "vocab": [
+    {
+     "word": "renovation",
+     "pos": "n.",
+     "kk": "[ˌrɛnəˈveʃən]",
+     "meaning_zh": "翻新、整修",
+     "definition_en": "the act of repairing and improving a building",
+     "sentence_en": "The office will be closed on Friday for building renovations.",
+     "sentence_zh": "辦公室週五將關閉以進行大樓整修。",
+     "synonyms": [
+      "repair",
+      "improvement"
+     ],
+     "collocations": [
+      "major renovation",
+      "under renovation"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "judge",
+     "pos": "n.",
+     "kk": "[dʒʌdʒ]",
+     "meaning_zh": "法官、裁判",
+     "definition_en": "a person in a court who has the power to make legal decisions",
+     "sentence_en": "The judge asked both lawyers to present their evidence clearly.",
+     "sentence_zh": "法官要求兩位律師清楚呈現他們的證據。",
+     "synonyms": [
+      "magistrate"
+     ],
+     "collocations": [
+      "court judge",
+      "act as a judge"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "finance",
+     "pos": "n.",
+     "kk": "[ˈfaɪnæns]",
+     "meaning_zh": "財務狀況、資金",
+     "definition_en": "the money someone has, or the way money is managed",
+     "sentence_en": "She took a weekend course to manage her personal finances better.",
+     "sentence_zh": "她上了一堂週末課程以更好地管理個人財務。",
+     "synonyms": [
+      "funds",
+      "budget"
+     ],
+     "collocations": [
+      "personal finances",
+      "department of finance"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "closure",
+     "pos": "n.",
+     "kk": "[ˈkloʒɚ]",
+     "meaning_zh": "關閉、歇業",
+     "definition_en": "the permanent or temporary shutting of a place or business",
+     "sentence_en": "Commuters were frustrated by the sudden road closure this morning.",
+     "sentence_zh": "通勤族對今天早上的突然封路感到很沮喪。",
+     "synonyms": [
+      "shutting",
+      "stoppage"
+     ],
+     "collocations": [
+      "temporary closure",
+      "road closure"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "title_zh": "輝達執行長遭國會質詢隔日 川普出面為黃仁勳辯護",
+   "summary_en": "Donald Trump defended Nvidia CEO Jensen Huang following questions from Congress. Trump called computer chips the most powerful weapon in the world today. He stated that Huang is very important and must be protected.",
+   "summary_zh": "在國會質詢後，唐納·川普出面為輝達執行長黃仁勳辯護。川普稱電腦晶片是當今世界上最強大的武器。他表示黃仁勳非常重要，必須受到保護。",
+   "why_important_en": "It shows how critical semiconductor technology and its industry leaders have become in global politics and trade.",
+   "why_important_zh": "這顯示了半導體科技及其產業領袖在國際政治與貿易中扮演著多麼關鍵的角色。",
+   "vocab": [
+    {
+     "word": "defend",
+     "pos": "v.",
+     "kk": "[dɪˈfɛnd]",
+     "meaning_zh": "保護、為…辯護",
+     "definition_en": "to protect someone or something against attack or criticism",
+     "sentence_en": "The supervisor spoke up to defend her team against customer complaints.",
+     "sentence_zh": "主管出面替團隊說話，為他們抵擋顧客的抱怨。",
+     "synonyms": [
+      "protect",
+      "support"
+     ],
+     "collocations": [
+      "defend a decision",
+      "defend someone"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "powerful",
+     "pos": "adj.",
+     "kk": "[ˈpaʊɚfəl]",
+     "meaning_zh": "有影響力的、強大的",
+     "definition_en": "having great power, strength, or influence",
+     "sentence_en": "This small tablet has a very powerful battery and screen.",
+     "sentence_zh": "這台小型平板電腦擁有非常強勁的電池與螢幕。",
+     "synonyms": [
+      "strong",
+      "influential"
+     ],
+     "collocations": [
+      "powerful tool",
+      "powerful impact"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "weapon",
+     "pos": "n.",
+     "kk": "[ˈwɛpən]",
+     "meaning_zh": "武器、手段",
+     "definition_en": "an object used for fighting, or a tool used to win an advantage",
+     "sentence_en": "Great customer service is our store's best weapon against competition.",
+     "sentence_zh": "卓越的客戶服務是我們店家對抗競爭的最佳利器。",
+     "synonyms": [
+      "tool",
+      "instrument"
+     ],
+     "collocations": [
+      "secret weapon",
+      "effective weapon"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "protect",
+     "pos": "v.",
+     "kk": "[prəˈtɛkt]",
+     "meaning_zh": "保護、防護",
+     "definition_en": "to keep someone or something safe from harm, damage, or loss",
+     "sentence_en": "You need to change your password often to protect your account.",
+     "sentence_zh": "你需要經常更改密碼以保護你的帳號安全。",
+     "synonyms": [
+      "guard",
+      "shield"
+     ],
+     "collocations": [
+      "protect privacy",
+      "protect the environment"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-05/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-05/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-05/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-05/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-05/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-05/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-05/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-05/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-05/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-05/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-05/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-05/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-05/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-05/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-05/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-05/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-05/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-05/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-05/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-05/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-05/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-05/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-05/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-05/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-05/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-05/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-05/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-05/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-05/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-05/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-05/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-05/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-05/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-05/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-05/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-05/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-05/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-05/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-05/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-05/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-05/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-05/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-05/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-05/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-05/n5-w4-ex.mp3"
+ }
+}

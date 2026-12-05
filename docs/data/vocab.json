@@ -1,5 +1,369 @@
 [
 {
+"w": "weapon",
+"pos": "n.",
+"kk": "[ˈwɛpən]",
+"zh": "武器、手段",
+"def": "an object used for fighting, or a tool used to win an advantage",
+"ex": "Great customer service is our store's best weapon against competition.",
+"exzh": "卓越的客戶服務是我們店家對抗競爭的最佳利器。",
+"a": "audio/2026-12-05/n5-w3.mp3",
+"d": [
+[
+"2026-12-05",
+5
+],
+[
+"2026-12-03",
+5
+]
+]
+},
+{
+"w": "issue",
+"pos": "v.",
+"kk": "[ˈɪʃu]",
+"zh": "發行、核發、發布",
+"def": "to officially give something to people or make an announcement",
+"ex": "The bank will issue a new credit card to you soon.",
+"exzh": "銀行很快就會發行一張新的信用卡給你。",
+"a": "audio/2026-12-05/n3-w2.mp3",
+"d": [
+[
+"2026-12-05",
+3
+],
+[
+"2026-12-02",
+5
+],
+[
+"2026-11-21",
+3
+],
+[
+"2026-11-14",
+1
+]
+]
+},
+{
+"w": "schedule",
+"pos": "v.",
+"kk": "[ˈskɛdʒʊl]",
+"zh": "排定、預定",
+"def": "to arrange that an event will happen at a particular time",
+"ex": "We scheduled an online interview with the candidate for tomorrow morning.",
+"exzh": "我們安排了明天早上與求職者進行線上線試。",
+"a": "audio/2026-12-05/n2-w3.mp3",
+"d": [
+[
+"2026-12-05",
+2
+],
+[
+"2026-12-01",
+1
+]
+]
+},
+{
+"w": "contain",
+"pos": "v.",
+"kk": "[kənˈten]",
+"zh": "控制、遏制",
+"def": "to stop something harmful from spreading or getting worse",
+"ex": "The team worked hard to contain costs during the project.",
+"exzh": "該團隊在專案期間努力控制成本支出。",
+"a": "audio/2026-12-05/n1-w4.mp3",
+"d": [
+[
+"2026-12-05",
+1
+],
+[
+"2026-11-27",
+1
+]
+]
+},
+{
+"w": "threat",
+"pos": "n.",
+"kk": "[θrɛt]",
+"zh": "威脅、危害",
+"def": "something that is likely to cause harm or trouble",
+"ex": "Bad weather poses a serious threat to our weekend travel plans.",
+"exzh": "壞天氣對我們週末的旅行計畫構成了嚴重威脅。",
+"a": "audio/2026-12-05/n1-w2.mp3",
+"d": [
+[
+"2026-12-05",
+1
+],
+[
+"2026-11-25",
+5
+],
+[
+"2026-11-13",
+3
+]
+]
+},
+{
+"w": "facility",
+"pos": "n.",
+"kk": "[fəˈsɪləti]",
+"zh": "場所、設施",
+"def": "a place or building used for a particular activity",
+"ex": "Our company just opened a new training facility downtown.",
+"exzh": "我們公司剛在市中心設立了一處新的培訓中心。",
+"a": "audio/2026-12-05/n1-w1.mp3",
+"d": [
+[
+"2026-12-05",
+1
+],
+[
+"2026-11-22",
+4
+]
+]
+},
+{
+"w": "judge",
+"pos": "n.",
+"kk": "[dʒʌdʒ]",
+"zh": "法官、裁判",
+"def": "a person in a court who has the power to make legal decisions",
+"ex": "The judge asked both lawyers to present their evidence clearly.",
+"exzh": "法官要求兩位律師清楚呈現他們的證據。",
+"a": "audio/2026-12-05/n4-w2.mp3",
+"d": [
+[
+"2026-12-05",
+4
+],
+[
+"2026-11-21",
+3
+]
+]
+},
+{
+"w": "record",
+"pos": "n.",
+"kk": "[ˈrɛkɚd]",
+"zh": "唱片、紀錄",
+"def": "a round plastic disc with recorded music, or written information kept for the future",
+"ex": "My grandfather loves listening to jazz on an old record player.",
+"exzh": "我祖父喜歡用老舊黑膠唱片機聽爵士樂。",
+"a": "audio/2026-12-05/n3-w3.mp3",
+"d": [
+[
+"2026-12-05",
+3
+],
+[
+"2026-11-18",
+3
+]
+]
+},
+{
+"w": "incident",
+"pos": "n.",
+"kk": "[ˈɪnsədənt]",
+"zh": "事件（通常指不尋常或不愉快的事）",
+"def": "an event, especially one that is unusual or unpleasant",
+"ex": "The manager apologized for the minor incident at the hotel reception.",
+"exzh": "經理為飯店櫃檯發生的這起小插曲表示歉意。",
+"a": "audio/2026-12-05/n1-w3.mp3",
+"d": [
+[
+"2026-12-05",
+1
+]
+]
+},
+{
+"w": "unarmed",
+"pos": "adj.",
+"kk": "[ʌnˈɑrmd]",
+"zh": "未攜帶武器的、赤手空拳的",
+"def": "not carrying any weapons",
+"ex": "The security guards at this entrance are completely unarmed.",
+"exzh": "這個入口處的警衛完全沒有配戴武器。",
+"a": "audio/2026-12-05/n2-w1.mp3",
+"d": [
+[
+"2026-12-05",
+2
+]
+]
+},
+{
+"w": "base",
+"pos": "n.",
+"kk": "[bes]",
+"zh": "基地、總部",
+"def": "a place where an organization or army works and keeps equipment",
+"ex": "The tech firm moved its main customer service base to Chicago.",
+"exzh": "這家科技公司將其主要的客戶服務據點遷至芝加哥。",
+"a": "audio/2026-12-05/n2-w2.mp3",
+"d": [
+[
+"2026-12-05",
+2
+]
+]
+},
+{
+"w": "halt",
+"pos": "v.",
+"kk": "[hɔlt]",
+"zh": "暫停、中止",
+"def": "to stop something from continuing or moving forward",
+"ex": "Heavy rain forced the airline to halt all outgoing flights.",
+"exzh": "大雨迫使航空公司暫停所有出境航班。",
+"a": "audio/2026-12-05/n2-w4.mp3",
+"d": [
+[
+"2026-12-05",
+2
+]
+]
+},
+{
+"w": "charge",
+"pos": "n.",
+"kk": "[tʃɑrdʒ]",
+"zh": "指控、控告",
+"def": "an official statement by the police saying someone may be guilty of a crime",
+"ex": "He left the meeting immediately after facing a charge of cheating.",
+"exzh": "在面臨作弊指控後，他立刻離開了會議室。",
+"a": "audio/2026-12-05/n3-w1.mp3",
+"d": [
+[
+"2026-12-05",
+3
+]
+]
+},
+{
+"w": "formation",
+"pos": "n.",
+"kk": "[fɔrˈmeʃən]",
+"zh": "形成、建立",
+"def": "the process of creating or developing something",
+"ex": "The rapid formation of this new sales team surprised everyone.",
+"exzh": "這個新業務團隊的迅速建立令大家感到驚訝。",
+"a": "audio/2026-12-05/n3-w4.mp3",
+"d": [
+[
+"2026-12-05",
+3
+]
+]
+},
+{
+"w": "renovation",
+"pos": "n.",
+"kk": "[ˌrɛnəˈveʃən]",
+"zh": "翻新、整修",
+"def": "the act of repairing and improving a building",
+"ex": "The office will be closed on Friday for building renovations.",
+"exzh": "辦公室週五將關閉以進行大樓整修。",
+"a": "audio/2026-12-05/n4-w1.mp3",
+"d": [
+[
+"2026-12-05",
+4
+]
+]
+},
+{
+"w": "finance",
+"pos": "n.",
+"kk": "[ˈfaɪnæns]",
+"zh": "財務狀況、資金",
+"def": "the money someone has, or the way money is managed",
+"ex": "She took a weekend course to manage her personal finances better.",
+"exzh": "她上了一堂週末課程以更好地管理個人財務。",
+"a": "audio/2026-12-05/n4-w3.mp3",
+"d": [
+[
+"2026-12-05",
+4
+]
+]
+},
+{
+"w": "closure",
+"pos": "n.",
+"kk": "[ˈkloʒɚ]",
+"zh": "關閉、歇業",
+"def": "the permanent or temporary shutting of a place or business",
+"ex": "Commuters were frustrated by the sudden road closure this morning.",
+"exzh": "通勤族對今天早上的突然封路感到很沮喪。",
+"a": "audio/2026-12-05/n4-w4.mp3",
+"d": [
+[
+"2026-12-05",
+4
+]
+]
+},
+{
+"w": "defend",
+"pos": "v.",
+"kk": "[dɪˈfɛnd]",
+"zh": "保護、為…辯護",
+"def": "to protect someone or something against attack or criticism",
+"ex": "The supervisor spoke up to defend her team against customer complaints.",
+"exzh": "主管出面替團隊說話，為他們抵擋顧客的抱怨。",
+"a": "audio/2026-12-05/n5-w1.mp3",
+"d": [
+[
+"2026-12-05",
+5
+]
+]
+},
+{
+"w": "powerful",
+"pos": "adj.",
+"kk": "[ˈpaʊɚfəl]",
+"zh": "有影響力的、強大的",
+"def": "having great power, strength, or influence",
+"ex": "This small tablet has a very powerful battery and screen.",
+"exzh": "這台小型平板電腦擁有非常強勁的電池與螢幕。",
+"a": "audio/2026-12-05/n5-w2.mp3",
+"d": [
+[
+"2026-12-05",
+5
+]
+]
+},
+{
+"w": "protect",
+"pos": "v.",
+"kk": "[prəˈtɛkt]",
+"zh": "保護、防護",
+"def": "to keep someone or something safe from harm, damage, or loss",
+"ex": "You need to change your password often to protect your account.",
+"exzh": "你需要經常更改密碼以保護你的帳號安全。",
+"a": "audio/2026-12-05/n5-w4.mp3",
+"d": [
+[
+"2026-12-05",
+5
+]
+]
+},
+{
 "w": "election",
 "pos": "n.",
 "kk": "[ɪˈlɛkʃən]",
@@ -672,22 +1036,6 @@
 ]
 },
 {
-"w": "weapon",
-"pos": "n.",
-"kk": "[ˈwɛpən]",
-"zh": "武器",
-"def": "An object used to fight or hurt someone.",
-"ex": "The police found a weapon in the suspect's car.",
-"exzh": "警方在嫌疑人的車裡發現了一件武器。",
-"a": "audio/2026-12-03/n5-w1.mp3",
-"d": [
-[
-"2026-12-03",
-5
-]
-]
-},
-{
 "w": "official",
 "pos": "adj.",
 "kk": "[əˈfɪʃəl]",
@@ -800,30 +1148,6 @@
 [
 "2026-11-18",
 2
-]
-]
-},
-{
-"w": "issue",
-"pos": "n.",
-"kk": "[ˈɪʃuː]",
-"zh": "議題，問題",
-"def": "an important topic or problem that people are talking about",
-"ex": "We need to fix this technical issue before the meeting.",
-"exzh": "我們需要在會議前解決這個技術問題。",
-"a": "audio/2026-12-02/n5-w3.mp3",
-"d": [
-[
-"2026-12-02",
-5
-],
-[
-"2026-11-21",
-3
-],
-[
-"2026-11-14",
-1
 ]
 ]
 },
@@ -1036,22 +1360,6 @@
 [
 "2026-11-26",
 2
-]
-]
-},
-{
-"w": "schedule",
-"pos": "v.",
-"kk": "[ˈskɛdʒʊl]",
-"zh": "安排",
-"def": "To plan for an event or activity to happen at a particular time.",
-"ex": "Please schedule an appointment with the dentist for next week.",
-"exzh": "請幫我預約下週看牙醫的時間。",
-"a": "audio/2026-12-01/n1-w3.mp3",
-"d": [
-[
-"2026-12-01",
-1
 ]
 ]
 },
@@ -1987,7 +2295,7 @@
 "def": "to arrive at a particular point, level, or number",
 "ex": "Sales reached a new high this month thanks to our marketing team.",
 "exzh": "多虧我們的行銷團隊，這個月的銷售額達到了新高。",
-"a": "audio/2026-11-27/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2003,7 +2311,7 @@
 "def": "to move people away from a dangerous place to a safer place",
 "ex": "All employees had to evacuate the office during the fire drill yesterday.",
 "exzh": "昨天消防演習期間，所有員工都必須撤離辦公室。",
-"a": "audio/2026-11-27/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2019,23 +2327,7 @@
 "def": "to stop something from continuing in the normal way",
 "ex": "Heavy snow disrupted train services across the city this morning.",
 "exzh": "今天早上的大雪擾亂了全城的火車營運。",
-"a": "audio/2026-11-27/n1-w4.mp3",
-"d": [
-[
-"2026-11-27",
-1
-]
-]
-},
-{
-"w": "contain",
-"pos": "v.",
-"kk": "[kənˈten]",
-"zh": "控制、遏制",
-"def": "to keep something harmful within limits and stop it from growing",
-"ex": "The manager acted quickly to contain the problem before clients noticed.",
-"exzh": "經理迅速採取行動遏制問題，以免客戶察覺。",
-"a": "audio/2026-11-27/n1-w5.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2051,7 +2343,7 @@
 "def": "to take an official job or position after someone else",
 "ex": "Lisa will succeed Mr. Green as the department manager next month.",
 "exzh": "麗莎下個月將接替格林先生成為部門經理。",
-"a": "audio/2026-11-27/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2067,7 +2359,7 @@
 "def": "agreement with an idea, group, or person",
 "ex": "The new proposal received strong support from our team members.",
 "exzh": "這項新提案得到了我們團隊成員的全力支持。",
-"a": "audio/2026-11-27/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2087,7 +2379,7 @@
 "def": "a legal process in a court to decide if someone is guilty",
 "ex": "The lawyer spent several days preparing documents for the court trial.",
 "exzh": "律師花了幾天時間為法庭審判準備文件。",
-"a": "audio/2026-11-27/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2115,7 +2407,7 @@
 "def": "to make an official legal decision",
 "ex": "The judge ruled in favor of the customer after the hearing.",
 "exzh": "聽證會結束後，法官做出了對顧客有利的裁決。",
-"a": "audio/2026-11-27/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2131,7 +2423,7 @@
 "def": "stated to be true, although not yet proven",
 "ex": "Police are looking into the alleged theft at the jewelry store.",
 "exzh": "警方正在調查那起涉嫌發生在珠寶店的竊案。",
-"a": "audio/2026-11-27/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2147,7 +2439,7 @@
 "def": "doubting that something is true or useful",
 "ex": "My boss was skeptical about the idea until she saw the numbers.",
 "exzh": "我老闆在看到數據之前，對這個點子一直抱持懷疑態度。",
-"a": "audio/2026-11-27/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2163,7 +2455,7 @@
 "def": "to make something new exist or happen",
 "ex": "We need to create a simple plan for the project by Friday.",
 "exzh": "我們必須在星期五之前為這個專案制定一個簡單的計畫。",
-"a": "audio/2026-11-27/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2179,7 +2471,7 @@
 "def": "to cause something to exist, or bring up a topic",
 "ex": "Several customers raised concerns about the high shipping costs.",
 "exzh": "幾位顧客對昂貴的運費提出了疑慮。",
-"a": "audio/2026-11-27/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2195,7 +2487,7 @@
 "def": "a worker trained with special skills, especially in machines or science",
 "ex": "The technician repaired our office air conditioner in less than an hour.",
 "exzh": "技師不到一個小時就修好了我們辦公室的冷氣。",
-"a": "audio/2026-11-27/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2211,7 +2503,7 @@
 "def": "to say that something is not true",
 "ex": "He denied taking the missing laptop from the conference room.",
 "exzh": "他否認從會議室拿走了那台失蹤的筆記型電腦。",
-"a": "audio/2026-11-27/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2231,7 +2523,7 @@
 "def": "the state of being the person or cause behind an event or problem",
 "ex": "Taking responsibility for your own mistakes is very important at work.",
 "exzh": "在工作上，為自己的錯誤承擔責任非常重要。",
-"a": "audio/2026-11-27/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-11-27",
@@ -2488,26 +2780,6 @@
 [
 "2026-11-25",
 5
-]
-]
-},
-{
-"w": "threat",
-"pos": "n.",
-"kk": "[θrɛt]",
-"zh": "威脅",
-"def": "A statement or situation that suggests something bad will happen.",
-"ex": "The new law is a threat to small businesses.",
-"exzh": "這項新法律對小型企業構成威脅。",
-"a": "",
-"d": [
-[
-"2026-11-25",
-5
-],
-[
-"2026-11-13",
-3
 ]
 ]
 },
@@ -2884,22 +3156,6 @@
 ]
 },
 {
-"w": "facility",
-"pos": "n.",
-"kk": "[fəˈsɪləti]",
-"zh": "設施",
-"def": "A place or building used for a particular activity or purpose.",
-"ex": "The hotel has a great fitness facility for guests.",
-"exzh": "這家飯店為房客提供了很棒的健身設施。",
-"a": "",
-"d": [
-[
-"2026-11-22",
-4
-]
-]
-},
-{
 "w": "intercept",
 "pos": "v.",
 "kk": "[ˌɪntɚˈsɛpt]",
@@ -3000,22 +3256,6 @@
 [
 "2026-11-21",
 2
-]
-]
-},
-{
-"w": "judge",
-"pos": "n.",
-"kk": "[dʒʌdʒ]",
-"zh": "法官；裁判",
-"def": "a person in a court who decides legal cases",
-"ex": "The judge listened carefully to both sides of the story.",
-"exzh": "法官仔細聆聽了雙方的說法。",
-"a": "",
-"d": [
-[
-"2026-11-21",
-3
 ]
 ]
 },
@@ -3616,22 +3856,6 @@
 [
 "2026-11-18",
 2
-]
-]
-},
-{
-"w": "record",
-"pos": "adj.",
-"kk": "[ˈrɛkɚd]",
-"zh": "創紀錄的",
-"def": "Better, bigger, or worse than anything before.",
-"ex": "The store had record sales during the holiday season.",
-"exzh": "這家店在假期期間創下了銷售紀錄。",
-"a": "",
-"d": [
-[
-"2026-11-18",
-3
 ]
 ]
 },

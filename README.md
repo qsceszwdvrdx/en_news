@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-04（[中文版](news/2026-12-04.md)｜[English only](news_en/2026-12-04.md)）
+## 最新一期：2026-12-05（[中文版](news/2026-12-05.md)｜[English only](news_en/2026-12-05.md)）
 
-1. Norway’s ruling party ousts Nobel peace prize chief in unprecedented move
-2. Why is Russia making a big deal over a fake Burnham-Macron call?
-3. Ethiopia backs plans for Prime Minister Abiy to become president
-4. Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling
-5. Russia strikes shopping centre as it bombs Kyiv for third consecutive day
+1. Five killed in fire at Russian nuclear research centre
+2. US Supreme Court will not stop Fort Hood attacker's execution
+3. Donald Trump posthumously pardons jazz great Billie Holiday
+4. Federal court allows Kennedy Center's main building to close for renovations
+5. Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress
 
 ## 歷史清單
 
+- 2026-12-05：[中文版](news/2026-12-05.md)｜[English only](news_en/2026-12-05.md)｜[Anki](anki/2026-12-05.csv)
 - 2026-12-04：[中文版](news/2026-12-04.md)｜[English only](news_en/2026-12-04.md)｜[Anki](anki/2026-12-04.csv)
 - 2026-12-03：[中文版](news/2026-12-03.md)｜[English only](news_en/2026-12-03.md)｜[Anki](anki/2026-12-03.csv)
 - 2026-12-02：[中文版](news/2026-12-02.md)｜[English only](news_en/2026-12-02.md)｜[Anki](anki/2026-12-02.csv)
@@ -29,7 +30,6 @@
 - 2026-11-22：[中文版](news/2026-11-22.md)｜[English only](news_en/2026-11-22.md)｜[Anki](anki/2026-11-22.csv)
 - 2026-11-21：[中文版](news/2026-11-21.md)｜[English only](news_en/2026-11-21.md)｜[Anki](anki/2026-11-21.csv)
 - 2026-11-20：[中文版](news/2026-11-20.md)｜[English only](news_en/2026-11-20.md)｜[Anki](anki/2026-11-20.csv)
-- 2026-11-19：[中文版](news/2026-11-19.md)｜[English only](news_en/2026-11-19.md)｜[Anki](anki/2026-11-19.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句
