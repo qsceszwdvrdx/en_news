@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-05（[中文版](news/2026-12-05.md)｜[English only](news_en/2026-12-05.md)）
+## 最新一期：2026-12-06（[中文版](news/2026-12-06.md)｜[English only](news_en/2026-12-06.md)）
 
-1. Five killed in fire at Russian nuclear research centre
-2. US Supreme Court will not stop Fort Hood attacker's execution
-3. Donald Trump posthumously pardons jazz great Billie Holiday
-4. Federal court allows Kennedy Center's main building to close for renovations
-5. Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress
+1. US executes Fort Hood shooter by military firing squad
+2. One Australian hostage killed by militants in Pakistan mine attack
+3. What you need to know about new White House press secretary Mike Waltz
+4. Trump renames California forest after film star John Wayne
+5. Highway tunnel fire in China kills 26, state media reports
 
 ## 歷史清單
 
+- 2026-12-06：[中文版](news/2026-12-06.md)｜[English only](news_en/2026-12-06.md)｜[Anki](anki/2026-12-06.csv)
 - 2026-12-05：[中文版](news/2026-12-05.md)｜[English only](news_en/2026-12-05.md)｜[Anki](anki/2026-12-05.csv)
 - 2026-12-04：[中文版](news/2026-12-04.md)｜[English only](news_en/2026-12-04.md)｜[Anki](anki/2026-12-04.csv)
 - 2026-12-03：[中文版](news/2026-12-03.md)｜[English only](news_en/2026-12-03.md)｜[Anki](anki/2026-12-03.csv)
@@ -29,7 +30,6 @@
 - 2026-11-23：[中文版](news/2026-11-23.md)｜[English only](news_en/2026-11-23.md)｜[Anki](anki/2026-11-23.csv)
 - 2026-11-22：[中文版](news/2026-11-22.md)｜[English only](news_en/2026-11-22.md)｜[Anki](anki/2026-11-22.csv)
 - 2026-11-21：[中文版](news/2026-11-21.md)｜[English only](news_en/2026-11-21.md)｜[Anki](anki/2026-11-21.csv)
-- 2026-11-20：[中文版](news/2026-11-20.md)｜[English only](news_en/2026-11-20.md)｜[Anki](anki/2026-11-20.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句

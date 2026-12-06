@@ -1,5 +1,357 @@
 [
 {
+"w": "convict",
+"pos": "v.",
+"kk": "[kənˈvɪkt]",
+"zh": "宣判有罪",
+"def": "to officially state in court that someone is guilty of a crime",
+"ex": "The jury took only two hours to convict the thief.",
+"exzh": "陪審團只花了兩個小時就判定那名小偷有罪。",
+"a": "audio/2026-12-06/n1-w2.mp3",
+"d": [
+[
+"2026-12-06",
+1
+],
+[
+"2026-12-01",
+1
+],
+[
+"2026-11-28",
+3
+],
+[
+"2026-11-22",
+2
+]
+]
+},
+{
+"w": "reject",
+"pos": "v.",
+"kk": "[rɪˈdʒɛkt]",
+"zh": "拒絕，駁回",
+"def": "to say no to an offer, proposal, or request",
+"ex": "The manager had to reject my request for extra vacation time.",
+"exzh": "經理不得不拒絕我增加休假時間的請求。",
+"a": "audio/2026-12-06/n1-w3.mp3",
+"d": [
+[
+"2026-12-06",
+1
+],
+[
+"2026-11-29",
+2
+],
+[
+"2026-11-23",
+1
+]
+]
+},
+{
+"w": "confirm",
+"pos": "v.",
+"kk": "[kənˈfɝm]",
+"zh": "確認，證實",
+"def": "to state that something is true or correct",
+"ex": "I will send an email to confirm our meeting time.",
+"exzh": "我會寄電子郵件去確認我們的會議時間。",
+"a": "audio/2026-12-06/n2-w1.mp3",
+"d": [
+[
+"2026-12-06",
+2
+],
+[
+"2026-11-24",
+3
+],
+[
+"2026-11-15",
+1
+]
+]
+},
+{
+"w": "scandal",
+"pos": "n.",
+"kk": "[ˈskændəl]",
+"zh": "醜聞",
+"def": "an action or event that causes widespread public shock and anger",
+"ex": "The sudden scandal ruined the director's career in business.",
+"exzh": "這場突如其來的醜聞毀了那位主管的商業生涯。",
+"a": "audio/2026-12-06/n3-w4.mp3",
+"d": [
+[
+"2026-12-06",
+3
+],
+[
+"2026-11-23",
+3
+]
+]
+},
+{
+"w": "execute",
+"pos": "v.",
+"kk": "[ˈɛksɪˌkjut]",
+"zh": "執行，實行",
+"def": "to do or complete a planned action",
+"ex": "Our team needs to execute this marketing plan carefully.",
+"exzh": "我們團隊需要小心執行這項行銷計畫。",
+"a": "audio/2026-12-06/n1-w1.mp3",
+"d": [
+[
+"2026-12-06",
+1
+]
+]
+},
+{
+"w": "tightly",
+"pos": "adv.",
+"kk": "[ˈtaɪtli]",
+"zh": "緊緊地，牢固地",
+"def": "in a firm way so that something does not move or come loose",
+"ex": "Please close the bottle cap tightly so water does not leak.",
+"exzh": "請把瓶蓋轉緊，水才不會漏出來。",
+"a": "audio/2026-12-06/n1-w4.mp3",
+"d": [
+[
+"2026-12-06",
+1
+]
+]
+},
+{
+"w": "national",
+"pos": "n.",
+"kk": "[ˈnæʃənəl]",
+"zh": "國民，公民",
+"def": "a citizen of a particular country",
+"ex": "Foreign nationals must show their passports at the hotel desk.",
+"exzh": "外國籍人士在飯店櫃台必須出示護照。",
+"a": "audio/2026-12-06/n2-w2.mp3",
+"d": [
+[
+"2026-12-06",
+2
+]
+]
+},
+{
+"w": "identity",
+"pos": "n.",
+"kk": "[aɪˈdɛntəti]",
+"zh": "身分",
+"def": "who a person is",
+"ex": "The bank needs two forms of identification to verify your identity.",
+"exzh": "銀行需要兩份身分證明文件來核對您的身分。",
+"a": "audio/2026-12-06/n2-w3.mp3",
+"d": [
+[
+"2026-12-06",
+2
+]
+]
+},
+{
+"w": "disclose",
+"pos": "v.",
+"kk": "[dɪsˈkloz]",
+"zh": "透露，公開",
+"def": "to make secret or private information known to the public",
+"ex": "The company refused to disclose the price of the new phone.",
+"exzh": "該公司拒絕透露這款新手機的售價。",
+"a": "audio/2026-12-06/n2-w4.mp3",
+"d": [
+[
+"2026-12-06",
+2
+]
+]
+},
+{
+"w": "role",
+"pos": "n.",
+"kk": "[rol]",
+"zh": "職責，角色",
+"def": "the position or purpose that someone has in an organization",
+"ex": "Her main role in the company is to help new customers.",
+"exzh": "她在公司裡的主要職責是協助新客戶。",
+"a": "audio/2026-12-06/n3-w1.mp3",
+"d": [
+[
+"2026-12-06",
+3
+]
+]
+},
+{
+"w": "vacant",
+"pos": "adj.",
+"kk": "[ˈvekənt]",
+"zh": "空缺的，未被占用的",
+"def": "not filled, used, or occupied by anyone",
+"ex": "We have two vacant rooms available for guests tonight.",
+"exzh": "我們今晚有兩間空房可供客人入住。",
+"a": "audio/2026-12-06/n3-w2.mp3",
+"d": [
+[
+"2026-12-06",
+3
+]
+]
+},
+{
+"w": "adviser",
+"pos": "n.",
+"kk": "[ædˈvaɪzɚ]",
+"zh": "顧問",
+"def": "a person who gives professional advice to someone",
+"ex": "You should speak with a financial adviser before buying a house.",
+"exzh": "買房前你應該先諮詢財務顧問。",
+"a": "audio/2026-12-06/n3-w3.mp3",
+"d": [
+[
+"2026-12-06",
+3
+]
+]
+},
+{
+"w": "rename",
+"pos": "v.",
+"kk": "[riˈnem]",
+"zh": "重新命名",
+"def": "to give a new name to someone or something",
+"ex": "The city decided to rename the main street next month.",
+"exzh": "市府決定下個月為這條主要街道重新命名。",
+"a": "audio/2026-12-06/n4-w1.mp3",
+"d": [
+[
+"2026-12-06",
+4
+]
+]
+},
+{
+"w": "forest",
+"pos": "n.",
+"kk": "[ˈfɔrɪst]",
+"zh": "森林",
+"def": "a large area of land covered with trees and plants",
+"ex": "We took a peaceful walk through the pine forest yesterday.",
+"exzh": "我們昨天在松樹林裡悠閒漫步。",
+"a": "audio/2026-12-06/n4-w2.mp3",
+"d": [
+[
+"2026-12-06",
+4
+]
+]
+},
+{
+"w": "actor",
+"pos": "n.",
+"kk": "[ˈæktɚ]",
+"zh": "演員",
+"def": "a person who performs in movies, plays, or TV shows",
+"ex": "My favorite actor won an award for his role in the comedy.",
+"exzh": "我最喜歡的演員因他在該部喜劇中的角色獲了獎。",
+"a": "audio/2026-12-06/n4-w3.mp3",
+"d": [
+[
+"2026-12-06",
+4
+]
+]
+},
+{
+"w": "strip",
+"pos": "v.",
+"kk": "[strɪp]",
+"zh": "剝奪，除去",
+"def": "to take away a title, right, or honor from someone",
+"ex": "The committee decided to strip the player of his title.",
+"exzh": "委員會決定剝奪該選手的頭銜。",
+"a": "audio/2026-12-06/n4-w4.mp3",
+"d": [
+[
+"2026-12-06",
+4
+]
+]
+},
+{
+"w": "highway",
+"pos": "n.",
+"kk": "[ˈhaɪˌwe]",
+"zh": "公路，高速公路",
+"def": "a public road that connects towns or cities",
+"ex": "Traffic on the highway is always heavy on Friday afternoon.",
+"exzh": "星期五下午公路上的交通總是很繁忙。",
+"a": "audio/2026-12-06/n5-w1.mp3",
+"d": [
+[
+"2026-12-06",
+5
+]
+]
+},
+{
+"w": "tunnel",
+"pos": "n.",
+"kk": "[ˈtʌnəl]",
+"zh": "隧道",
+"def": "a long path built under the ground or through a mountain",
+"ex": "The train slowed down as it entered the long tunnel.",
+"exzh": "火車在進入長隧道時減慢了速度。",
+"a": "audio/2026-12-06/n5-w2.mp3",
+"d": [
+[
+"2026-12-06",
+5
+]
+]
+},
+{
+"w": "media",
+"pos": "n.",
+"kk": "[ˈmidiə]",
+"zh": "媒體",
+"def": "television, radio, newspapers, and websites that share information",
+"ex": "Social media helps local businesses reach more young buyers.",
+"exzh": "社群媒體能幫助在地商家觸及更多年輕買家。",
+"a": "audio/2026-12-06/n5-w3.mp3",
+"d": [
+[
+"2026-12-06",
+5
+]
+]
+},
+{
+"w": "province",
+"pos": "n.",
+"kk": "[ˈprɑvɪns]",
+"zh": "省份",
+"def": "one of the large parts into which a country is divided",
+"ex": "She moved to another province to start her new job.",
+"exzh": "她搬到了另一個省份去展開新工作。",
+"a": "audio/2026-12-06/n5-w4.mp3",
+"d": [
+[
+"2026-12-06",
+5
+]
+]
+},
+{
 "w": "weapon",
 "pos": "n.",
 "kk": "[ˈwɛpən]",
@@ -1300,30 +1652,6 @@
 ]
 },
 {
-"w": "convict",
-"pos": "v.",
-"kk": "[kənˈvɪkt]",
-"zh": "判決有罪",
-"def": "To decide officially in a court of law that someone is guilty of a crime.",
-"ex": "The jury will convict the man after hearing all the evidence.",
-"exzh": "陪審團在聽取所有證據後將判決該男子有罪。",
-"a": "audio/2026-12-01/n1-w1.mp3",
-"d": [
-[
-"2026-12-01",
-1
-],
-[
-"2026-11-28",
-3
-],
-[
-"2026-11-22",
-2
-]
-]
-},
-{
 "w": "deploy",
 "pos": "v.",
 "kk": "[dɪˈplɔɪ]",
@@ -1792,26 +2120,6 @@
 ]
 },
 {
-"w": "reject",
-"pos": "v.",
-"kk": "[rɪˈdʒɛkt]",
-"zh": "拒絕；駁回",
-"def": "to refuse to accept, use, or agree to something",
-"ex": "The manager rejected our proposal because the cost was too high.",
-"exzh": "經理拒絕了我們的提案，因為成本太高了。",
-"a": "audio/2026-11-29/n2-w2.mp3",
-"d": [
-[
-"2026-11-29",
-2
-],
-[
-"2026-11-23",
-1
-]
-]
-},
-{
 "w": "venture",
 "pos": "n.",
 "kk": "[ˈvɛntʃɚ]",
@@ -2047,7 +2355,7 @@
 "def": "to agree with a previous decision or rule",
 "ex": "The manager decided to uphold the company rule about late arrivals.",
 "exzh": "經理決定維持公司關於遲到的規定。",
-"a": "audio/2026-11-28/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2063,7 +2371,7 @@
 "def": "one part of a country's business or economic activities",
 "ex": "She works in the financial sector and travels often for business.",
 "exzh": "她在金融領域工作，經常因公出差。",
-"a": "audio/2026-11-28/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2079,7 +2387,7 @@
 "def": "a legal disagreement brought to a court for a decision",
 "ex": "The two partners settled their lawsuit before going to court.",
 "exzh": "兩位合夥人在上法庭之前解決了他們的訴訟。",
-"a": "audio/2026-11-28/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2099,7 +2407,7 @@
 "def": "a company that provides goods or services to another business",
 "ex": "We need to find a new supplier for office paper.",
 "exzh": "我們需要為辦公用紙尋找新的供應商。",
-"a": "audio/2026-11-28/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2115,7 +2423,7 @@
 "def": "the right or opportunity to use or enter something",
 "ex": "Do you have access to the building after six in the evening?",
 "exzh": "晚上六點之後你有進入大樓的權限嗎？",
-"a": "audio/2026-11-28/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2139,7 +2447,7 @@
 "def": "more, or extra beyond what is already there",
 "ex": "Please contact our office if you need any further information.",
 "exzh": "如果您需要進一步的資訊，請聯絡我們的辦公室。",
-"a": "audio/2026-11-28/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2155,7 +2463,7 @@
 "def": "responsible for doing something illegal or bad",
 "ex": "He felt guilty about leaving the dinner party so early.",
 "exzh": "他因為這麼早就離開晚宴而感到內疚。",
-"a": "audio/2026-11-28/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2183,7 +2491,7 @@
 "def": "to decide that a planned event will not happen",
 "ex": "I need to cancel my hotel reservation for next weekend.",
 "exzh": "我需要取消下週末的飯店預訂。",
-"a": "audio/2026-11-28/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2203,7 +2511,7 @@
 "def": "a person who is traveling in a vehicle, train, or plane",
 "ex": "Every passenger must fasten their seatbelt before the car moves.",
 "exzh": "每位乘客在車子開動前都必須繫好安全帶。",
-"a": "audio/2026-11-28/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2219,7 +2527,7 @@
 "def": "very important, serious, or urgent",
 "ex": "It is critical that you finish this report before Friday afternoon.",
 "exzh": "你在週五下午之前完成這份報告是極其關鍵的。",
-"a": "audio/2026-11-28/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2239,7 +2547,7 @@
 "def": "to bring people together to support an effort or cause",
 "ex": "The team manager tried to rally the workers to meet the deadline.",
 "exzh": "團隊經理試圖召集員工一同趕上截止日期。",
-"a": "audio/2026-11-28/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2259,7 +2567,7 @@
 "def": "a person or business competing with another for the same goal",
 "ex": "Our company just bought products from our main rival in town.",
 "exzh": "我們公司剛向城裡的主要競爭對手購買了產品。",
-"a": "audio/2026-11-28/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2279,7 +2587,7 @@
 "def": "a person who agrees with and helps an idea, team, or person",
 "ex": "He has been a strong supporter of the local soccer team for years.",
 "exzh": "多年來他一直是這支當地足球隊的堅定支持者。",
-"a": "audio/2026-11-28/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-11-28",
@@ -2840,26 +3148,6 @@
 ]
 },
 {
-"w": "confirm",
-"pos": "v.",
-"kk": "[kənˈfɜːrm]",
-"zh": "確認",
-"def": "To say that something is true.",
-"ex": "Can you confirm your email address for the booking?",
-"exzh": "你能確認一下預訂用的電子郵件地址嗎？",
-"a": "",
-"d": [
-[
-"2026-11-24",
-3
-],
-[
-"2026-11-15",
-1
-]
-]
-},
-{
 "w": "operate",
 "pos": "v.",
 "kk": "[ˈɑːpəreɪt]",
@@ -3020,22 +3308,6 @@
 [
 "2026-11-13",
 1
-]
-]
-},
-{
-"w": "scandal",
-"pos": "n.",
-"kk": "[ˈskændl]",
-"zh": "醜聞",
-"def": "An action or event that causes public shock or anger.",
-"ex": "The company faced a big scandal regarding its financial reports.",
-"exzh": "該公司面臨了一起關於財務報告的重大醜聞。",
-"a": "",
-"d": [
-[
-"2026-11-23",
-3
 ]
 ]
 },

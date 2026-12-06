@@ -1,0 +1,484 @@
+{
+ "date": "2026-12-06",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "US executes Fort Hood shooter by military firing squad",
+   "title_zh": "美軍執行行刑隊槍決 處決胡德堡槍擊案犯人",
+   "summary_en": "The US military executed Nidal Hasan by firing squad. He killed 13 people in an attack in 2009. The court rejected his final request to stop the punishment.",
+   "summary_zh": "美軍以行刑隊方式處決了尼達爾·哈桑。他曾於 2009 年的襲擊中殺害 13 人。法院駁回了他停止死刑的最後請求。",
+   "why_important_en": "This is important because it is the first US military firing squad execution in over 80 years.",
+   "why_important_zh": "這件事非常重要，因為這是美軍 80 多年來首次以行刑隊執行死刑。",
+   "vocab": [
+    {
+     "word": "execute",
+     "pos": "v.",
+     "kk": "[ˈɛksɪˌkjut]",
+     "meaning_zh": "執行，實行",
+     "definition_en": "to do or complete a planned action",
+     "sentence_en": "Our team needs to execute this marketing plan carefully.",
+     "sentence_zh": "我們團隊需要小心執行這項行銷計畫。",
+     "synonyms": [
+      "perform",
+      "implement"
+     ],
+     "collocations": [
+      "execute a plan",
+      "execute a strategy"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "convict",
+     "pos": "v.",
+     "kk": "[kənˈvɪkt]",
+     "meaning_zh": "宣判有罪",
+     "definition_en": "to officially state in court that someone is guilty of a crime",
+     "sentence_en": "The jury took only two hours to convict the thief.",
+     "sentence_zh": "陪審團只花了兩個小時就判定那名小偷有罪。",
+     "synonyms": [
+      "sentence",
+      "find guilty"
+     ],
+     "collocations": [
+      "convict someone of a crime"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "reject",
+     "pos": "v.",
+     "kk": "[rɪˈdʒɛkt]",
+     "meaning_zh": "拒絕，駁回",
+     "definition_en": "to say no to an offer, proposal, or request",
+     "sentence_en": "The manager had to reject my request for extra vacation time.",
+     "sentence_zh": "經理不得不拒絕我增加休假時間的請求。",
+     "synonyms": [
+      "refuse",
+      "decline"
+     ],
+     "collocations": [
+      "reject an offer",
+      "reject an application"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "tightly",
+     "pos": "adv.",
+     "kk": "[ˈtaɪtli]",
+     "meaning_zh": "緊緊地，牢固地",
+     "definition_en": "in a firm way so that something does not move or come loose",
+     "sentence_en": "Please close the bottle cap tightly so water does not leak.",
+     "sentence_zh": "請把瓶蓋轉緊，水才不會漏出來。",
+     "synonyms": [
+      "firmly",
+      "securely"
+     ],
+     "collocations": [
+      "hold tightly",
+      "close tightly"
+     ],
+     "toeic_common": false
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "One Australian hostage killed by militants in Pakistan mine attack",
+   "title_zh": "巴基斯坦礦場遭武裝分子襲擊 一名澳洲人質遇害",
+   "summary_en": "Armed militants attacked a mining project in Pakistan. Eight people were killed, including an Australian hostage. Another Australian hostage lived through the attack.",
+   "summary_zh": "武裝分子襲擊了巴基斯坦的一個採礦項目。包含一名澳洲人質在內共有八人遇害。另一名澳洲人質在攻擊中倖存。",
+   "why_important_en": "It shows that security problems in foreign mining areas can put international workers in serious danger.",
+   "why_important_zh": "這顯示外國礦區的安全問題可能讓國際工作人員面臨極大危險。",
+   "vocab": [
+    {
+     "word": "confirm",
+     "pos": "v.",
+     "kk": "[kənˈfɝm]",
+     "meaning_zh": "確認，證實",
+     "definition_en": "to state that something is true or correct",
+     "sentence_en": "I will send an email to confirm our meeting time.",
+     "sentence_zh": "我會寄電子郵件去確認我們的會議時間。",
+     "synonyms": [
+      "verify",
+      "prove"
+     ],
+     "collocations": [
+      "confirm a reservation",
+      "confirm details"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "national",
+     "pos": "n.",
+     "kk": "[ˈnæʃənəl]",
+     "meaning_zh": "國民，公民",
+     "definition_en": "a citizen of a particular country",
+     "sentence_en": "Foreign nationals must show their passports at the hotel desk.",
+     "sentence_zh": "外國籍人士在飯店櫃台必須出示護照。",
+     "synonyms": [
+      "citizen"
+     ],
+     "collocations": [
+      "foreign national"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "identity",
+     "pos": "n.",
+     "kk": "[aɪˈdɛntəti]",
+     "meaning_zh": "身分",
+     "definition_en": "who a person is",
+     "sentence_en": "The bank needs two forms of identification to verify your identity.",
+     "sentence_zh": "銀行需要兩份身分證明文件來核對您的身分。",
+     "synonyms": [
+      "name",
+      "status"
+     ],
+     "collocations": [
+      "proof of identity",
+      "identity card"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "disclose",
+     "pos": "v.",
+     "kk": "[dɪsˈkloz]",
+     "meaning_zh": "透露，公開",
+     "definition_en": "to make secret or private information known to the public",
+     "sentence_en": "The company refused to disclose the price of the new phone.",
+     "sentence_zh": "該公司拒絕透露這款新手機的售價。",
+     "synonyms": [
+      "reveal",
+      "unveil"
+     ],
+     "collocations": [
+      "disclose information",
+      "disclose details"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "What you need to know about new White House press secretary Mike Waltz",
+   "title_zh": "關於白宮新任新聞秘書麥克·沃爾茲 你需要知道的事",
+   "summary_en": "President Trump chose Mike Waltz to become the new White House press secretary. The position has been empty since last summer. Waltz previously worked as a national security adviser.",
+   "summary_zh": "川普總統選定麥克·沃爾茲擔任白宮新任新聞秘書。該職位自去年夏天以來一直空缺。沃爾茲先前曾擔任國家安全顧問。",
+   "why_important_en": "The White House press secretary is the main voice of the US government to the public and the media.",
+   "why_important_zh": "白宮新聞秘書是美國政府向公眾及媒體發聲的主要代表窗口。",
+   "vocab": [
+    {
+     "word": "role",
+     "pos": "n.",
+     "kk": "[rol]",
+     "meaning_zh": "職責，角色",
+     "definition_en": "the position or purpose that someone has in an organization",
+     "sentence_en": "Her main role in the company is to help new customers.",
+     "sentence_zh": "她在公司裡的主要職責是協助新客戶。",
+     "synonyms": [
+      "duty",
+      "part"
+     ],
+     "collocations": [
+      "play a role",
+      "leadership role"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "vacant",
+     "pos": "adj.",
+     "kk": "[ˈvekənt]",
+     "meaning_zh": "空缺的，未被占用的",
+     "definition_en": "not filled, used, or occupied by anyone",
+     "sentence_en": "We have two vacant rooms available for guests tonight.",
+     "sentence_zh": "我們今晚有兩間空房可供客人入住。",
+     "synonyms": [
+      "empty",
+      "available"
+     ],
+     "collocations": [
+      "vacant position",
+      "vacant seat"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "adviser",
+     "pos": "n.",
+     "kk": "[ædˈvaɪzɚ]",
+     "meaning_zh": "顧問",
+     "definition_en": "a person who gives professional advice to someone",
+     "sentence_en": "You should speak with a financial adviser before buying a house.",
+     "sentence_zh": "買房前你應該先諮詢財務顧問。",
+     "synonyms": [
+      "consultant",
+      "counselor"
+     ],
+     "collocations": [
+      "financial adviser",
+      "senior adviser"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "scandal",
+     "pos": "n.",
+     "kk": "[ˈskændəl]",
+     "meaning_zh": "醜聞",
+     "definition_en": "an action or event that causes widespread public shock and anger",
+     "sentence_en": "The sudden scandal ruined the director's career in business.",
+     "sentence_zh": "這場突如其來的醜聞毀了那位主管的商業生涯。",
+     "synonyms": [
+      "disgrace",
+      "controversy"
+     ],
+     "collocations": [
+      "political scandal",
+      "avoid a scandal"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Trump renames California forest after film star John Wayne",
+   "title_zh": "川普以電影明星約翰·韋恩之名為加州森林重新命名",
+   "summary_en": "President Trump gave a new name to a national forest in California. The forest is now named after the famous actor John Wayne. Earlier, officials took the actor's name away from an airport close by.",
+   "summary_zh": "川普總統為加州的一座國家森林重新命名。該森林現在以著名演員約翰·韋恩的名字命名。在此之前，官員們才將該演員的名字從鄰近的一座機場移除。",
+   "why_important_en": "This change brings new attention to the debate over naming public places after historical celebrities.",
+   "why_important_zh": "這項改變讓以歷史名人替公共場所命名的爭議再次受到關注。",
+   "vocab": [
+    {
+     "word": "rename",
+     "pos": "v.",
+     "kk": "[riˈnem]",
+     "meaning_zh": "重新命名",
+     "definition_en": "to give a new name to someone or something",
+     "sentence_en": "The city decided to rename the main street next month.",
+     "sentence_zh": "市府決定下個月為這條主要街道重新命名。",
+     "synonyms": [
+      "retitle",
+      "relabel"
+     ],
+     "collocations": [
+      "rename after",
+      "officially rename"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "forest",
+     "pos": "n.",
+     "kk": "[ˈfɔrɪst]",
+     "meaning_zh": "森林",
+     "definition_en": "a large area of land covered with trees and plants",
+     "sentence_en": "We took a peaceful walk through the pine forest yesterday.",
+     "sentence_zh": "我們昨天在松樹林裡悠閒漫步。",
+     "synonyms": [
+      "woods"
+     ],
+     "collocations": [
+      "national forest",
+      "dense forest"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "actor",
+     "pos": "n.",
+     "kk": "[ˈæktɚ]",
+     "meaning_zh": "演員",
+     "definition_en": "a person who performs in movies, plays, or TV shows",
+     "sentence_en": "My favorite actor won an award for his role in the comedy.",
+     "sentence_zh": "我最喜歡的演員因他在該部喜劇中的角色獲了獎。",
+     "synonyms": [
+      "performer",
+      "star"
+     ],
+     "collocations": [
+      "lead actor",
+      "famous actor"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "strip",
+     "pos": "v.",
+     "kk": "[strɪp]",
+     "meaning_zh": "剝奪，除去",
+     "definition_en": "to take away a title, right, or honor from someone",
+     "sentence_en": "The committee decided to strip the player of his title.",
+     "sentence_zh": "委員會決定剝奪該選手的頭銜。",
+     "synonyms": [
+      "take away",
+      "deprive"
+     ],
+     "collocations": [
+      "strip away",
+      "strip of"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Highway tunnel fire in China kills 26, state media reports",
+   "title_zh": "中國公路隧道火災造成 26 人死亡 官方媒體報導",
+   "summary_en": "A truck caught fire inside a highway tunnel in southern China. The fire caused 26 deaths. Chinese state media reported the news.",
+   "summary_zh": "一輛大貨車在中國南部的一座公路隧道內起火。火災造成 26 人死亡。中國官媒報導了這起消息。",
+   "why_important_en": "Highway tunnel accidents are very dangerous and remind people of the importance of fire safety on roads.",
+   "why_important_zh": "公路隧道事故極為危險，提醒了人們道路消防安全的重要性。",
+   "vocab": [
+    {
+     "word": "highway",
+     "pos": "n.",
+     "kk": "[ˈhaɪˌwe]",
+     "meaning_zh": "公路，高速公路",
+     "definition_en": "a public road that connects towns or cities",
+     "sentence_en": "Traffic on the highway is always heavy on Friday afternoon.",
+     "sentence_zh": "星期五下午公路上的交通總是很繁忙。",
+     "synonyms": [
+      "freeway",
+      "expressway"
+     ],
+     "collocations": [
+      "highway traffic",
+      "on the highway"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "tunnel",
+     "pos": "n.",
+     "kk": "[ˈtʌnəl]",
+     "meaning_zh": "隧道",
+     "definition_en": "a long path built under the ground or through a mountain",
+     "sentence_en": "The train slowed down as it entered the long tunnel.",
+     "sentence_zh": "火車在進入長隧道時減慢了速度。",
+     "synonyms": [
+      "passageway",
+      "underpass"
+     ],
+     "collocations": [
+      "railway tunnel",
+      "through a tunnel"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "media",
+     "pos": "n.",
+     "kk": "[ˈmidiə]",
+     "meaning_zh": "媒體",
+     "definition_en": "television, radio, newspapers, and websites that share information",
+     "sentence_en": "Social media helps local businesses reach more young buyers.",
+     "sentence_zh": "社群媒體能幫助在地商家觸及更多年輕買家。",
+     "synonyms": [
+      "press"
+     ],
+     "collocations": [
+      "social media",
+      "mass media"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "province",
+     "pos": "n.",
+     "kk": "[ˈprɑvɪns]",
+     "meaning_zh": "省份",
+     "definition_en": "one of the large parts into which a country is divided",
+     "sentence_en": "She moved to another province to start her new job.",
+     "sentence_zh": "她搬到了另一個省份去展開新工作。",
+     "synonyms": [
+      "region",
+      "state"
+     ],
+     "collocations": [
+      "northern province",
+      "in the province"
+     ],
+     "toeic_common": false
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-06/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-06/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-06/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-06/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-06/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-06/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-06/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-06/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-06/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-06/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-06/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-06/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-06/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-06/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-06/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-06/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-06/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-06/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-06/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-06/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-06/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-06/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-06/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-06/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-06/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-06/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-06/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-06/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-06/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-06/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-06/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-06/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-06/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-06/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-06/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-06/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-06/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-06/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-06/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-06/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-06/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-06/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-06/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-06/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-06/n5-w4-ex.mp3"
+ }
+}
