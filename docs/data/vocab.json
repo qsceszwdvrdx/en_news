@@ -1,5 +1,361 @@
 [
 {
+"w": "confirm",
+"pos": "v.",
+"kk": "[kənˈfɝm]",
+"zh": "證實；確認",
+"def": "to state that something is definitely true or correct",
+"ex": "Please check your email to confirm your hotel reservation.",
+"exzh": "請檢查您的電子郵件以確認飯店預訂。",
+"a": "audio/2026-12-07/n1-w2.mp3",
+"d": [
+[
+"2026-12-07",
+1
+],
+[
+"2026-12-06",
+2
+],
+[
+"2026-11-24",
+3
+],
+[
+"2026-11-15",
+1
+]
+]
+},
+{
+"w": "seek",
+"pos": "v.",
+"kk": "[sik]",
+"zh": "尋求；尋找",
+"def": "to try to find or get something",
+"ex": "Many young people move to big cities to seek better job opportunities.",
+"exzh": "許多年輕人搬到大城市尋求更好的工作機會。",
+"a": "audio/2026-12-07/n1-w3.mp3",
+"d": [
+[
+"2026-12-07",
+1
+],
+[
+"2026-11-29",
+2
+],
+[
+"2026-11-17",
+1
+]
+]
+},
+{
+"w": "crash",
+"pos": "v.",
+"kk": "[kræʃ]",
+"zh": "墜毀；撞毀",
+"def": "to hit something hard and cause serious damage",
+"ex": "The delivery van crashed into a tree on the icy road yesterday.",
+"exzh": "那輛貨車昨天在結冰的道路上撞上了一棵樹。",
+"a": "audio/2026-12-07/n5-w2.mp3",
+"d": [
+[
+"2026-12-07",
+5
+],
+[
+"2026-11-26",
+1
+]
+]
+},
+{
+"w": "attempt",
+"pos": "v.",
+"kk": "[əˈtɛmpt]",
+"zh": "嘗試；企圖",
+"def": "to try to do something, especially something difficult",
+"ex": "Do not attempt to fix the machine while it is still running.",
+"exzh": "機器仍在運轉時，請勿嘗試進行維修。",
+"a": "audio/2026-12-07/n2-w3.mp3",
+"d": [
+[
+"2026-12-07",
+2
+],
+[
+"2026-11-20",
+3
+]
+]
+},
+{
+"w": "secure",
+"pos": "v.",
+"kk": "[sɪˈkjʊr]",
+"zh": "獲得；確保",
+"def": "to get or achieve something after making an effort",
+"ex": "Our sales team managed to secure a major contract this morning.",
+"exzh": "我們的業務團隊今天早上成功爭取到了一份大合約。",
+"a": "audio/2026-12-07/n3-w1.mp3",
+"d": [
+[
+"2026-12-07",
+3
+],
+[
+"2026-11-15",
+3
+]
+]
+},
+{
+"w": "form",
+"pos": "v.",
+"kk": "[fɔrm]",
+"zh": "組建；建立；形成",
+"def": "to start, organize, or bring something into existence",
+"ex": "The manager asked the employees to form small groups for the project.",
+"exzh": "經理請員工們分組以進行該專案。",
+"a": "audio/2026-12-07/n3-w2.mp3",
+"d": [
+[
+"2026-12-07",
+3
+],
+[
+"2026-11-11",
+3
+]
+]
+},
+{
+"w": "retire",
+"pos": "v.",
+"kk": "[rɪˈtaɪr]",
+"zh": "退休",
+"def": "to stop working because you have reached a certain age",
+"ex": "My father plans to retire next year and travel around the world.",
+"exzh": "我父親計畫明年退休並去環遊世界。",
+"a": "audio/2026-12-07/n1-w1.mp3",
+"d": [
+[
+"2026-12-07",
+1
+]
+]
+},
+{
+"w": "dominant",
+"pos": "adj.",
+"kk": "[ˈdɑmənənt]",
+"zh": "占主導地位的；最有影響力的",
+"def": "more important, strong, or noticeable than others",
+"ex": "Smartphone sales play a dominant role in the company's total profits.",
+"exzh": "智慧型手機銷售在該公司的總利潤中佔有主導地位。",
+"a": "audio/2026-12-07/n1-w4.mp3",
+"d": [
+[
+"2026-12-07",
+1
+]
+]
+},
+{
+"w": "military",
+"pos": "adj.",
+"kk": "[ˈmɪlətɛri]",
+"zh": "軍事的；軍隊的",
+"def": "connected with soldiers or the armed forces",
+"ex": "He left university to begin his military service last month.",
+"exzh": "他上個月離開大學開始服兵役。",
+"a": "audio/2026-12-07/n2-w1.mp3",
+"d": [
+[
+"2026-12-07",
+2
+]
+]
+},
+{
+"w": "chief",
+"pos": "n.",
+"kk": "[tʃif]",
+"zh": "長官；主管",
+"def": "a person who is in charge of a group or organization",
+"ex": "She met with the police chief to discuss traffic safety in town.",
+"exzh": "她與警長會面以討論鎮上的交通安全。",
+"a": "audio/2026-12-07/n2-w2.mp3",
+"d": [
+[
+"2026-12-07",
+2
+]
+]
+},
+{
+"w": "withdraw",
+"pos": "v.",
+"kk": "[wɪðˈdrɔ]",
+"zh": "撤退；撤回；提款",
+"def": "to move back or take something away from a place",
+"ex": "I need to find an ATM to withdraw some cash before lunch.",
+"exzh": "午餐前我需要找一台自動提款機領點現金。",
+"a": "audio/2026-12-07/n2-w4.mp3",
+"d": [
+[
+"2026-12-07",
+2
+]
+]
+},
+{
+"w": "coalition",
+"pos": "n.",
+"kk": "[ˌkoʊəˈlɪʃən]",
+"zh": "聯盟；同盟",
+"def": "a group of people or organizations working together for a goal",
+"ex": "Several local charities built a coalition to help homeless families.",
+"exzh": "數個當地慈善團體組成聯盟來幫助無家可歸的家庭。",
+"a": "audio/2026-12-07/n3-w3.mp3",
+"d": [
+[
+"2026-12-07",
+3
+]
+]
+},
+{
+"w": "vote",
+"pos": "n.",
+"kk": "[voʊt]",
+"zh": "投票；選票",
+"def": "a formal choice made by a group to make a decision",
+"ex": "The board members will take a vote on the new proposal tomorrow.",
+"exzh": "董事會成員明天將對這項新提案進行表決。",
+"a": "audio/2026-12-07/n3-w4.mp3",
+"d": [
+[
+"2026-12-07",
+3
+]
+]
+},
+{
+"w": "crowd",
+"pos": "n.",
+"kk": "[kraʊd]",
+"zh": "人群；大批民眾",
+"def": "a large group of people who are gathered together",
+"ex": "A large crowd waited outside the department store before opening hours.",
+"exzh": "開店前，大批人群在百貨公司外面等候。",
+"a": "audio/2026-12-07/n4-w1.mp3",
+"d": [
+[
+"2026-12-07",
+4
+]
+]
+},
+{
+"w": "celebration",
+"pos": "n.",
+"kk": "[ˌsɛləˈbreɪʃən]",
+"zh": "慶祝活動；慶祝",
+"def": "a special social event organized for an important day or reason",
+"ex": "Our office is planning a celebration for the team's record sales.",
+"exzh": "我們辦公室正計畫舉辦一場慶祝活動，慶祝團隊創紀錄的銷售額。",
+"a": "audio/2026-12-07/n4-w2.mp3",
+"d": [
+[
+"2026-12-07",
+4
+]
+]
+},
+{
+"w": "gathering",
+"pos": "n.",
+"kk": "[ˈɡæðərɪŋ]",
+"zh": "集會；聚會",
+"def": "a meeting of people for a particular purpose",
+"ex": "We had a small family gathering at my grandmother's house last Sunday.",
+"exzh": "上週日我們在祖母家舉辦了一個小型的家庭聚會。",
+"a": "audio/2026-12-07/n4-w3.mp3",
+"d": [
+[
+"2026-12-07",
+4
+]
+]
+},
+{
+"w": "event",
+"pos": "n.",
+"kk": "[ɪˈvɛnt]",
+"zh": "活動；事件",
+"def": "a planned public or social occasion",
+"ex": "The marketing team organized a successful event to launch the new car.",
+"exzh": "行銷團隊舉辦了一場成功的活動來發表這款新車。",
+"a": "audio/2026-12-07/n4-w4.mp3",
+"d": [
+[
+"2026-12-07",
+4
+]
+]
+},
+{
+"w": "aircraft",
+"pos": "n.",
+"kk": "[ˈɛrˌkræft]",
+"zh": "航空器；飛機",
+"def": "any vehicle that can fly, such as an airplane or helicopter",
+"ex": "All passengers must remain seated until the aircraft comes to a complete stop.",
+"exzh": "在飛機完全停穩之前，所有乘客都必須留在座位上。",
+"a": "audio/2026-12-07/n5-w1.mp3",
+"d": [
+[
+"2026-12-07",
+5
+]
+]
+},
+{
+"w": "commercial",
+"pos": "adj.",
+"kk": "[kəˈmɝʃəl]",
+"zh": "商業的；商務的",
+"def": "related to buying and selling goods or services for business",
+"ex": "The downtown district is filled with commercial buildings and popular restaurants.",
+"exzh": "市中心區域到處都是商業大樓和熱門餐廳。",
+"a": "audio/2026-12-07/n5-w3.mp3",
+"d": [
+[
+"2026-12-07",
+5
+]
+]
+},
+{
+"w": "condition",
+"pos": "n.",
+"kk": "[kənˈdɪʃən]",
+"zh": "狀況；狀態",
+"def": "the physical state that someone or something is in",
+"ex": "The used laptop is still in excellent condition and works very fast.",
+"exzh": "這台二手筆記型電腦狀況依然極佳，而且運作非常快。",
+"a": "audio/2026-12-07/n5-w4.mp3",
+"d": [
+[
+"2026-12-07",
+5
+]
+]
+},
+{
 "w": "convict",
 "pos": "v.",
 "kk": "[kənˈvɪkt]",
@@ -47,30 +403,6 @@
 ],
 [
 "2026-11-23",
-1
-]
-]
-},
-{
-"w": "confirm",
-"pos": "v.",
-"kk": "[kənˈfɝm]",
-"zh": "確認，證實",
-"def": "to state that something is true or correct",
-"ex": "I will send an email to confirm our meeting time.",
-"exzh": "我會寄電子郵件去確認我們的會議時間。",
-"a": "audio/2026-12-06/n2-w1.mp3",
-"d": [
-[
-"2026-12-06",
-2
-],
-[
-"2026-11-24",
-3
-],
-[
-"2026-11-15",
 1
 ]
 ]
@@ -2063,7 +2395,7 @@
 "def": "a place where people go to get medical care or advice",
 "ex": "I need to visit the local dental clinic this afternoon.",
 "exzh": "我今天下午需要去一趟當地的牙醫診所。",
-"a": "audio/2026-11-29/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2079,7 +2411,7 @@
 "def": "a specific place or position",
 "ex": "The restaurant is in a very convenient location near the subway.",
 "exzh": "這間餐廳位於地鐵站附近的便利位置。",
-"a": "audio/2026-11-29/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2095,7 +2427,7 @@
 "def": "to state that something is true without having proof",
 "ex": "He claims that he lost the hotel room key yesterday.",
 "exzh": "他聲稱他昨天把飯店房間的鑰匙弄丟了。",
-"a": "audio/2026-11-29/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2111,7 +2443,7 @@
 "def": "an attempt to achieve something, or an offer of a price",
 "ex": "Our company submitted a bid for the government project.",
 "exzh": "我們公司為該政府專案提交了投標書。",
-"a": "audio/2026-11-29/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2127,31 +2459,11 @@
 "def": "a new business activity that involves risk",
 "ex": "The two partners started a new tech venture last year.",
 "exzh": "這兩位合夥人去年開辦了一家新的科技企業。",
-"a": "audio/2026-11-29/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
 2
-]
-]
-},
-{
-"w": "seek",
-"pos": "v.",
-"kk": "[sik]",
-"zh": "尋求；試圖",
-"def": "to try to find or get something",
-"ex": "Many college graduates are seeking full-time jobs online right now.",
-"exzh": "許多大學畢業生現在正在網路上尋找全職工作。",
-"a": "audio/2026-11-29/n2-w4.mp3",
-"d": [
-[
-"2026-11-29",
-2
-],
-[
-"2026-11-17",
-1
 ]
 ]
 },
@@ -2163,7 +2475,7 @@
 "def": "to hurt or cause physical harm to someone",
 "ex": "He injured his shoulder while moving heavy boxes this morning.",
 "exzh": "他今天早上搬重箱子時弄傷了肩膀。",
-"a": "audio/2026-11-29/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2183,7 +2495,7 @@
 "def": "an explosion or a sudden strong movement of air",
 "ex": "A cold blast of wind hit us when opening the door.",
 "exzh": "打開門時，一陣冷風向我們迎面襲來。",
-"a": "audio/2026-11-29/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2199,7 +2511,7 @@
 "def": "a place where goods or vehicles are stored",
 "ex": "All city delivery trucks return to the main depot at night.",
 "exzh": "所有市區外送卡車晚上都會返回總調度站。",
-"a": "audio/2026-11-29/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2215,7 +2527,7 @@
 "def": "to damage a part of the body, usually cutting the skin",
 "ex": "She wounded her arm on a sharp corner of the desk.",
 "exzh": "她的手臂在桌子的尖角上被弄傷了。",
-"a": "audio/2026-11-29/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2231,7 +2543,7 @@
 "def": "someone who has suffered harm, damage, or death",
 "ex": "The bank offers quick support to victims of online credit fraud.",
 "exzh": "銀行為線上信用卡詐騙的受害者提供迅速的協助。",
-"a": "audio/2026-11-29/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2247,7 +2559,7 @@
 "def": "failure to take proper care in doing something",
 "ex": "The car accident occurred because of the driver's gross negligence.",
 "exzh": "這起車禍是由於駕駛的重大疏忽所引起的。",
-"a": "audio/2026-11-29/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2263,7 +2575,7 @@
 "def": "happening at the beginning of a process or event",
 "ex": "Our initial plan was to finish the report before lunch.",
 "exzh": "我們最初的計劃是在午餐前完成這份報告。",
-"a": "audio/2026-11-29/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2279,7 +2591,7 @@
 "def": "a loss in a game, election, or battle",
 "ex": "The tennis player accepted the defeat with a warm smile.",
 "exzh": "那位網球選手帶著溫暖的微笑接受了失敗。",
-"a": "audio/2026-11-29/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2299,7 +2611,7 @@
 "def": "to harm or spoil the quality or value of something",
 "ex": "Heavy summer rain can seriously damage the outdoor wooden furniture.",
 "exzh": "夏天的暴雨會嚴重損害戶外木製家具。",
-"a": "audio/2026-11-29/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2323,7 +2635,7 @@
 "def": "very unusual, special, or surprising",
 "ex": "The young musician gave an extraordinary piano performance last weekend.",
 "exzh": "那位年輕音樂家上週末帶來了一場非凡的鋼琴演奏。",
-"a": "audio/2026-11-29/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2339,7 +2651,7 @@
 "def": "happening or moving very quickly",
 "ex": "The internet company achieved rapid growth over the past year.",
 "exzh": "這家互聯網公司在過去一年中實現了快速成長。",
-"a": "audio/2026-11-29/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-11-29",
@@ -2836,22 +3148,6 @@
 [
 "2026-11-27",
 5
-]
-]
-},
-{
-"w": "crash",
-"pos": "n.",
-"kk": "[kræʃ]",
-"zh": "車禍",
-"def": "A sudden accident where a vehicle hits something.",
-"ex": "I was late for work because of a car crash.",
-"exzh": "我因為一場車禍上班遲到了。",
-"a": "",
-"d": [
-[
-"2026-11-26",
-1
 ]
 ]
 },
@@ -3824,22 +4120,6 @@
 ]
 },
 {
-"w": "attempt",
-"pos": "n.",
-"kk": "[əˈtɛmpt]",
-"zh": "嘗試",
-"def": "an act of trying to do something",
-"ex": "He passed the driving test on his first attempt yesterday.",
-"exzh": "他昨天第一次嘗試就通過了駕照考試。",
-"a": "",
-"d": [
-[
-"2026-11-20",
-3
-]
-]
-},
-{
 "w": "emergency",
 "pos": "n.",
 "kk": "[ɪˈmɜːrdʒənsi]",
@@ -4616,22 +4896,6 @@
 ]
 },
 {
-"w": "secure",
-"pos": "v.",
-"kk": "[sɪˈkjʊr]",
-"zh": "固定；確保",
-"def": "To fasten something firmly in place.",
-"ex": "Please secure your seatbelt before the plane takes off.",
-"exzh": "飛機起飛前請繫好您的安全帶。",
-"a": "",
-"d": [
-[
-"2026-11-15",
-3
-]
-]
-},
-{
 "w": "victory",
 "pos": "n.",
 "kk": "[ˈvɪktəri]",
@@ -4968,22 +5232,6 @@
 [
 "2026-11-11",
 1
-]
-]
-},
-{
-"w": "form",
-"pos": "v.",
-"kk": "[fɔːrm]",
-"zh": "組成；形成",
-"def": "To start or create an organization or group.",
-"ex": "The students decided to form a new study group.",
-"exzh": "學生們決定組成一個新的讀書會。",
-"a": "",
-"d": [
-[
-"2026-11-11",
-3
 ]
 ]
 },

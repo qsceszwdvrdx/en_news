@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-07",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader",
+   "title_zh": "在面臨被拉下參院民主黨領袖位置的挑戰後，查克·舒默宣布將於 2028 年退休",
+   "summary_en": "US Senator Chuck Schumer confirmed he will retire in 2028. He decided not to seek re-election to allow younger leaders to take over. This announcement came after a challenge to his leadership in the Democratic party.",
+   "summary_zh": "美國參議員查克·舒默證實他將於 2028 年退休。他決定不再尋求連任，讓年輕一代的領導人接棒。這項宣布是在他的黨內領導地位面臨挑戰之後發布的。",
+   "why_important_en": "Chuck Schumer has been a very powerful political leader for many years. His retirement will bring big changes to the leadership of the Democratic Party.",
+   "why_important_zh": "查克·舒默多年來一直是極具影響力的政治領袖。他的退休將為民主黨的領導階層帶來重大改變。",
+   "vocab": [
+    {
+     "word": "retire",
+     "pos": "v.",
+     "kk": "[rɪˈtaɪr]",
+     "meaning_zh": "退休",
+     "definition_en": "to stop working because you have reached a certain age",
+     "sentence_en": "My father plans to retire next year and travel around the world.",
+     "sentence_zh": "我父親計畫明年退休並去環遊世界。",
+     "synonyms": [
+      "step down",
+      "stop working"
+     ],
+     "collocations": [
+      "retire early",
+      "retire from work"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "confirm",
+     "pos": "v.",
+     "kk": "[kənˈfɝm]",
+     "meaning_zh": "證實；確認",
+     "definition_en": "to state that something is definitely true or correct",
+     "sentence_en": "Please check your email to confirm your hotel reservation.",
+     "sentence_zh": "請檢查您的電子郵件以確認飯店預訂。",
+     "synonyms": [
+      "verify",
+      "prove"
+     ],
+     "collocations": [
+      "confirm a booking",
+      "confirm an appointment"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "seek",
+     "pos": "v.",
+     "kk": "[sik]",
+     "meaning_zh": "尋求；尋找",
+     "definition_en": "to try to find or get something",
+     "sentence_en": "Many young people move to big cities to seek better job opportunities.",
+     "sentence_zh": "許多年輕人搬到大城市尋求更好的工作機會。",
+     "synonyms": [
+      "look for",
+      "pursue"
+     ],
+     "collocations": [
+      "seek advice",
+      "seek employment"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "dominant",
+     "pos": "adj.",
+     "kk": "[ˈdɑmənənt]",
+     "meaning_zh": "占主導地位的；最有影響力的",
+     "definition_en": "more important, strong, or noticeable than others",
+     "sentence_en": "Smartphone sales play a dominant role in the company's total profits.",
+     "sentence_zh": "智慧型手機銷售在該公司的總利潤中佔有主導地位。",
+     "synonyms": [
+      "leading",
+      "primary"
+     ],
+     "collocations": [
+      "dominant position",
+      "dominant player"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Israeli strike kills Hamas military chief in Gaza",
+   "title_zh": "以色列空襲擊斃加薩哈瑪斯軍事首領",
+   "summary_en": "An Israeli strike killed a top Hamas military leader in Gaza. This happened while US officials were working on a peace plan. The plan asks Hamas to give up weapons and Israeli troops to leave.",
+   "summary_zh": "以色列的一次襲擊擊斃了加薩哈瑪斯的一名高階軍事首領。這起事件發生在美國官員正致力推動和平計畫之際。該計畫要求哈瑪斯解除武裝並讓以色列軍隊撤出。",
+   "why_important_en": "The death of a top military leader could change the war situation. It may also affect peace negotiations in the Middle East.",
+   "why_important_zh": "最高軍事首領的喪生可能會改變戰爭局勢，也可能影響中東的和平談判。",
+   "vocab": [
+    {
+     "word": "military",
+     "pos": "adj.",
+     "kk": "[ˈmɪlətɛri]",
+     "meaning_zh": "軍事的；軍隊的",
+     "definition_en": "connected with soldiers or the armed forces",
+     "sentence_en": "He left university to begin his military service last month.",
+     "sentence_zh": "他上個月離開大學開始服兵役。",
+     "synonyms": [
+      "armed",
+      "naval"
+     ],
+     "collocations": [
+      "military base",
+      "military service"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "chief",
+     "pos": "n.",
+     "kk": "[tʃif]",
+     "meaning_zh": "長官；主管",
+     "definition_en": "a person who is in charge of a group or organization",
+     "sentence_en": "She met with the police chief to discuss traffic safety in town.",
+     "sentence_zh": "她與警長會面以討論鎮上的交通安全。",
+     "synonyms": [
+      "head",
+      "leader"
+     ],
+     "collocations": [
+      "police chief",
+      "chief executive"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "attempt",
+     "pos": "v.",
+     "kk": "[əˈtɛmpt]",
+     "meaning_zh": "嘗試；企圖",
+     "definition_en": "to try to do something, especially something difficult",
+     "sentence_en": "Do not attempt to fix the machine while it is still running.",
+     "sentence_zh": "機器仍在運轉時，請勿嘗試進行維修。",
+     "synonyms": [
+      "try",
+      "strive"
+     ],
+     "collocations": [
+      "attempt to do",
+      "make an attempt"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "withdraw",
+     "pos": "v.",
+     "kk": "[wɪðˈdrɔ]",
+     "meaning_zh": "撤退；撤回；提款",
+     "definition_en": "to move back or take something away from a place",
+     "sentence_en": "I need to find an ATM to withdraw some cash before lunch.",
+     "sentence_zh": "午餐前我需要找一台自動提款機領點現金。",
+     "synonyms": [
+      "pull out",
+      "remove"
+     ],
+     "collocations": [
+      "withdraw cash",
+      "withdraw from"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+   "title_zh": "加迪·埃森科特將成為以色列下一任總理：重點一次看",
+   "summary_en": "Israeli opposition leader Gadi Eisenkot has gained enough support to create a new government. This step leads to a vote in parliament. If successful, he will become the country's 15th prime minister.",
+   "summary_zh": "以色列反對派領袖加迪·埃森科特已獲得足夠的支持來籌組新政府。這為國會的投票鋪平了道路。如果成功，他將成為該國第 15 任總理。",
+   "why_important_en": "A new prime minister will lead Israel's government during a critical time. This leadership change could shift the country's future policies.",
+   "why_important_zh": "新總理將在關鍵時刻領導以色列政府。這場領導層的變動可能會改變該國未來的政策走向。",
+   "vocab": [
+    {
+     "word": "secure",
+     "pos": "v.",
+     "kk": "[sɪˈkjʊr]",
+     "meaning_zh": "獲得；確保",
+     "definition_en": "to get or achieve something after making an effort",
+     "sentence_en": "Our sales team managed to secure a major contract this morning.",
+     "sentence_zh": "我們的業務團隊今天早上成功爭取到了一份大合約。",
+     "synonyms": [
+      "gain",
+      "acquire"
+     ],
+     "collocations": [
+      "secure a contract",
+      "secure a position"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "form",
+     "pos": "v.",
+     "kk": "[fɔrm]",
+     "meaning_zh": "組建；建立；形成",
+     "definition_en": "to start, organize, or bring something into existence",
+     "sentence_en": "The manager asked the employees to form small groups for the project.",
+     "sentence_zh": "經理請員工們分組以進行該專案。",
+     "synonyms": [
+      "create",
+      "establish"
+     ],
+     "collocations": [
+      "form a team",
+      "form a partnership"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "coalition",
+     "pos": "n.",
+     "kk": "[ˌkoʊəˈlɪʃən]",
+     "meaning_zh": "聯盟；同盟",
+     "definition_en": "a group of people or organizations working together for a goal",
+     "sentence_en": "Several local charities built a coalition to help homeless families.",
+     "sentence_zh": "數個當地慈善團體組成聯盟來幫助無家可歸的家庭。",
+     "synonyms": [
+      "alliance",
+      "union"
+     ],
+     "collocations": [
+      "form a coalition",
+      "coalition government"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "vote",
+     "pos": "n.",
+     "kk": "[voʊt]",
+     "meaning_zh": "投票；選票",
+     "definition_en": "a formal choice made by a group to make a decision",
+     "sentence_en": "The board members will take a vote on the new proposal tomorrow.",
+     "sentence_zh": "董事會成員明天將對這項新提案進行表決。",
+     "synonyms": [
+      "ballot",
+      "poll"
+     ],
+     "collocations": [
+      "take a vote",
+      "win a vote"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter",
+   "title_zh": "去年是澳洲最嚴重恐攻的發生地，今年邦代海灘迎來淚水與歡笑",
+   "summary_en": "Thousands of people met at Bondi Beach to remember victims of an attack from one year ago. Around 15,000 people gathered for a special event called 'We Are One'. Australia's Prime Minister told the crowd that they are not alone.",
+   "summary_zh": "數千人聚集在邦代海灘，悼念一年前一場攻擊事件的受害者。約有 15,000 人齊聚參加名為「我們是一體」的特別活動。澳洲總理向群眾表示，他們並不孤單。",
+   "why_important_en": "This event showed how the community came together to heal after tragedy. It also demonstrated national support for the Jewish community in Australia.",
+   "why_important_zh": "這項活動展現了社區在悲劇發生後如何團結療癒，也展示了澳洲全國對猶太社群的支持。",
+   "vocab": [
+    {
+     "word": "crowd",
+     "pos": "n.",
+     "kk": "[kraʊd]",
+     "meaning_zh": "人群；大批民眾",
+     "definition_en": "a large group of people who are gathered together",
+     "sentence_en": "A large crowd waited outside the department store before opening hours.",
+     "sentence_zh": "開店前，大批人群在百貨公司外面等候。",
+     "synonyms": [
+      "gathering",
+      "group"
+     ],
+     "collocations": [
+      "large crowd",
+      "attract a crowd"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "celebration",
+     "pos": "n.",
+     "kk": "[ˌsɛləˈbreɪʃən]",
+     "meaning_zh": "慶祝活動；慶祝",
+     "definition_en": "a special social event organized for an important day or reason",
+     "sentence_en": "Our office is planning a celebration for the team's record sales.",
+     "sentence_zh": "我們辦公室正計畫舉辦一場慶祝活動，慶祝團隊創紀錄的銷售額。",
+     "synonyms": [
+      "party",
+      "festivity"
+     ],
+     "collocations": [
+      "birthday celebration",
+      "anniversary celebration"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "gathering",
+     "pos": "n.",
+     "kk": "[ˈɡæðərɪŋ]",
+     "meaning_zh": "集會；聚會",
+     "definition_en": "a meeting of people for a particular purpose",
+     "sentence_en": "We had a small family gathering at my grandmother's house last Sunday.",
+     "sentence_zh": "上週日我們在祖母家舉辦了一個小型的家庭聚會。",
+     "synonyms": [
+      "meeting",
+      "assembly"
+     ],
+     "collocations": [
+      "family gathering",
+      "social gathering"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "event",
+     "pos": "n.",
+     "kk": "[ɪˈvɛnt]",
+     "meaning_zh": "活動；事件",
+     "definition_en": "a planned public or social occasion",
+     "sentence_en": "The marketing team organized a successful event to launch the new car.",
+     "sentence_zh": "行銷團隊舉辦了一場成功的活動來發表這款新車。",
+     "synonyms": [
+      "occasion",
+      "function"
+     ],
+     "collocations": [
+      "special event",
+      "attend an event"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+   "title_zh": "美軍表示：F-16 戰鬥機因美軍戰機「目標鎖定錯誤」而墜毀",
+   "summary_en": "A US F-16 fighter jet crashed near the Strait of Hormuz last week. The military explained that another American plane targeted it by mistake. Officials reported that the pilot was found in good condition.",
+   "summary_zh": "一架美國 F-16 戰鬥機上週在霍木茲海峽附近墜毀。軍方解釋，這是另一架美軍飛機鎖定錯誤造成的意外。官員報告指出該飛行員情況良好。",
+   "why_important_en": "This friendly-fire incident reveals dangerous risks during tense military operations. It highlights the need for better communication to protect soldiers and equipment.",
+   "why_important_zh": "這起誤擊事件揭示了緊張軍事行動中的危險風險，也突顯出需要更好的溝通機制來保護士兵與裝備。",
+   "vocab": [
+    {
+     "word": "aircraft",
+     "pos": "n.",
+     "kk": "[ˈɛrˌkræft]",
+     "meaning_zh": "航空器；飛機",
+     "definition_en": "any vehicle that can fly, such as an airplane or helicopter",
+     "sentence_en": "All passengers must remain seated until the aircraft comes to a complete stop.",
+     "sentence_zh": "在飛機完全停穩之前，所有乘客都必須留在座位上。",
+     "synonyms": [
+      "airplane",
+      "plane"
+     ],
+     "collocations": [
+      "commercial aircraft",
+      "board the aircraft"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "crash",
+     "pos": "v.",
+     "kk": "[kræʃ]",
+     "meaning_zh": "墜毀；撞毀",
+     "definition_en": "to hit something hard and cause serious damage",
+     "sentence_en": "The delivery van crashed into a tree on the icy road yesterday.",
+     "sentence_zh": "那輛貨車昨天在結冰的道路上撞上了一棵樹。",
+     "synonyms": [
+      "collide",
+      "wreck"
+     ],
+     "collocations": [
+      "crash into",
+      "car crash"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "commercial",
+     "pos": "adj.",
+     "kk": "[kəˈmɝʃəl]",
+     "meaning_zh": "商業的；商務的",
+     "definition_en": "related to buying and selling goods or services for business",
+     "sentence_en": "The downtown district is filled with commercial buildings and popular restaurants.",
+     "sentence_zh": "市中心區域到處都是商業大樓和熱門餐廳。",
+     "synonyms": [
+      "business",
+      "trade"
+     ],
+     "collocations": [
+      "commercial vehicle",
+      "commercial flight"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "condition",
+     "pos": "n.",
+     "kk": "[kənˈdɪʃən]",
+     "meaning_zh": "狀況；狀態",
+     "definition_en": "the physical state that someone or something is in",
+     "sentence_en": "The used laptop is still in excellent condition and works very fast.",
+     "sentence_zh": "這台二手筆記型電腦狀況依然極佳，而且運作非常快。",
+     "synonyms": [
+      "state",
+      "shape"
+     ],
+     "collocations": [
+      "in good condition",
+      "living conditions"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-07/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-07/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-07/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-07/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-07/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-07/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-07/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-07/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-07/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-07/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-07/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-07/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-07/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-07/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-07/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-07/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-07/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-07/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-07/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-07/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-07/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-07/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-07/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-07/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-07/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-07/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-07/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-07/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-07/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-07/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-07/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-07/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-07/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-07/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-07/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-07/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-07/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-07/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-07/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-07/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-07/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-07/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-07/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-07/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-07/n5-w4-ex.mp3"
+ }
+}

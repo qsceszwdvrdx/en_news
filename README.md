@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-06（[中文版](news/2026-12-06.md)｜[English only](news_en/2026-12-06.md)）
+## 最新一期：2026-12-07（[中文版](news/2026-12-07.md)｜[English only](news_en/2026-12-07.md)）
 
-1. US executes Fort Hood shooter by military firing squad
-2. One Australian hostage killed by militants in Pakistan mine attack
-3. What you need to know about new White House press secretary Mike Waltz
-4. Trump renames California forest after film star John Wayne
-5. Highway tunnel fire in China kills 26, state media reports
+1. Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader
+2. Israeli strike kills Hamas military chief in Gaza
+3. Gadi Eisenkot set to become Israel's next prime minister: Here's what to know
+4. Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter
+5. F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says
 
 ## 歷史清單
 
+- 2026-12-07：[中文版](news/2026-12-07.md)｜[English only](news_en/2026-12-07.md)｜[Anki](anki/2026-12-07.csv)
 - 2026-12-06：[中文版](news/2026-12-06.md)｜[English only](news_en/2026-12-06.md)｜[Anki](anki/2026-12-06.csv)
 - 2026-12-05：[中文版](news/2026-12-05.md)｜[English only](news_en/2026-12-05.md)｜[Anki](anki/2026-12-05.csv)
 - 2026-12-04：[中文版](news/2026-12-04.md)｜[English only](news_en/2026-12-04.md)｜[Anki](anki/2026-12-04.csv)
@@ -29,7 +30,6 @@
 - 2026-11-24：[中文版](news/2026-11-24.md)｜[English only](news_en/2026-11-24.md)｜[Anki](anki/2026-11-24.csv)
 - 2026-11-23：[中文版](news/2026-11-23.md)｜[English only](news_en/2026-11-23.md)｜[Anki](anki/2026-11-23.csv)
 - 2026-11-22：[中文版](news/2026-11-22.md)｜[English only](news_en/2026-11-22.md)｜[Anki](anki/2026-11-22.csv)
-- 2026-11-21：[中文版](news/2026-11-21.md)｜[English only](news_en/2026-11-21.md)｜[Anki](anki/2026-11-21.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句
