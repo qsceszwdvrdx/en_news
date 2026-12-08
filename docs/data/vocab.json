@@ -1,5 +1,345 @@
 [
 {
+"w": "crash",
+"pos": "n.",
+"kk": "[kræʃ]",
+"zh": "墜毀、撞擊",
+"def": "An accident where a vehicle hits something.",
+"ex": "The car crash caused a lot of traffic.",
+"exzh": "那場車禍造成了嚴重的交通堵塞。",
+"a": "audio/2026-12-08/n4-w2.mp3",
+"d": [
+[
+"2026-12-08",
+4
+],
+[
+"2026-12-07",
+5
+],
+[
+"2026-11-26",
+1
+]
+]
+},
+{
+"w": "visit",
+"pos": "n.",
+"kk": "[ˈvɪzɪt]",
+"zh": "探視、訪問",
+"def": "A short time spent seeing someone or a place.",
+"ex": "I am planning a visit to my grandmother this weekend.",
+"exzh": "我計畫這個週末去探望我的祖母。",
+"a": "audio/2026-12-08/n3-w4.mp3",
+"d": [
+[
+"2026-12-08",
+3
+],
+[
+"2026-12-03",
+1
+],
+[
+"2026-12-02",
+1
+]
+]
+},
+{
+"w": "capture",
+"pos": "v.",
+"kk": "[ˈkæptʃər]",
+"zh": "捕捉、拍攝",
+"def": "To record something in a photo or video.",
+"ex": "The camera captured a beautiful sunset at the beach.",
+"exzh": "相機捕捉到了海邊美麗的日落。",
+"a": "audio/2026-12-08/n2-w3.mp3",
+"d": [
+[
+"2026-12-08",
+2
+],
+[
+"2026-11-23",
+4
+]
+]
+},
+{
+"w": "combination",
+"pos": "n.",
+"kk": "[ˌkɑːmbɪˈneɪʃn]",
+"zh": "結合、組合",
+"def": "The act of joining two or more things together.",
+"ex": "This sandwich is a great combination of cheese and ham.",
+"exzh": "這個三明治是起司與火腿的絕佳組合。",
+"a": "audio/2026-12-08/n1-w1.mp3",
+"d": [
+[
+"2026-12-08",
+1
+]
+]
+},
+{
+"w": "marked",
+"pos": "v.",
+"kk": "[mɑːrkt]",
+"zh": "標誌著、象徵",
+"def": "To show or represent an important event or stage.",
+"ex": "Today marked the end of our summer vacation.",
+"exzh": "今天標誌著我們暑假的結束。",
+"a": "audio/2026-12-08/n1-w2.mp3",
+"d": [
+[
+"2026-12-08",
+1
+]
+]
+},
+{
+"w": "history",
+"pos": "n.",
+"kk": "[ˈhɪstri]",
+"zh": "歷史",
+"def": "All the things that happened in the past.",
+"ex": "I love reading books about world history.",
+"exzh": "我喜歡閱讀關於世界歷史的書。",
+"a": "audio/2026-12-08/n1-w3.mp3",
+"d": [
+[
+"2026-12-08",
+1
+]
+]
+},
+{
+"w": "largest",
+"pos": "adj.",
+"kk": "[ˈlɑːrdʒɪst]",
+"zh": "最大的",
+"def": "The most big in size or amount.",
+"ex": "This is the largest office in our building.",
+"exzh": "這是我們大樓裡最大的辦公室。",
+"a": "audio/2026-12-08/n1-w4.mp3",
+"d": [
+[
+"2026-12-08",
+1
+]
+]
+},
+{
+"w": "release",
+"pos": "v.",
+"kk": "[rɪˈliːs]",
+"zh": "發布、公開",
+"def": "To make something available to the public.",
+"ex": "The company will release a new product next month.",
+"exzh": "公司下個月將會發布一項新產品。",
+"a": "audio/2026-12-08/n2-w1.mp3",
+"d": [
+[
+"2026-12-08",
+2
+]
+]
+},
+{
+"w": "universe",
+"pos": "n.",
+"kk": "[ˈjuːnɪvɜːrs]",
+"zh": "宇宙",
+"def": "Everything that exists, including space and planets.",
+"ex": "Scientists want to know how the universe started.",
+"exzh": "科學家想知道宇宙是如何開始的。",
+"a": "audio/2026-12-08/n2-w2.mp3",
+"d": [
+[
+"2026-12-08",
+2
+]
+]
+},
+{
+"w": "meeting",
+"pos": "n.",
+"kk": "[ˈmiːtɪŋ]",
+"zh": "會議",
+"def": "An event where people come together to talk.",
+"ex": "I have a staff meeting at ten o'clock.",
+"exzh": "我十點鐘有個員工會議。",
+"a": "audio/2026-12-08/n2-w4.mp3",
+"d": [
+[
+"2026-12-08",
+2
+]
+]
+},
+{
+"w": "prison",
+"pos": "n.",
+"kk": "[ˈprɪzn]",
+"zh": "監獄",
+"def": "A place where people are kept as punishment for crimes.",
+"ex": "He spent two years in prison for the crime.",
+"exzh": "他因那項罪行在監獄待了兩年。",
+"a": "audio/2026-12-08/n3-w1.mp3",
+"d": [
+[
+"2026-12-08",
+3
+]
+]
+},
+{
+"w": "swap",
+"pos": "v.",
+"kk": "[swɑːp]",
+"zh": "交換",
+"def": "To give something and receive something else.",
+"ex": "Can we swap seats so I can see the window?",
+"exzh": "我們可以交換座位嗎？這樣我就可以看到窗戶。",
+"a": "audio/2026-12-08/n3-w2.mp3",
+"d": [
+[
+"2026-12-08",
+3
+]
+]
+},
+{
+"w": "murder",
+"pos": "n.",
+"kk": "[ˈmɜːrdər]",
+"zh": "謀殺",
+"def": "The crime of killing someone on purpose.",
+"ex": "The detective is working on a murder case.",
+"exzh": "那位偵探正在處理一起謀殺案。",
+"a": "audio/2026-12-08/n3-w3.mp3",
+"d": [
+[
+"2026-12-08",
+3
+]
+]
+},
+{
+"w": "pilot",
+"pos": "n.",
+"kk": "[ˈpaɪlət]",
+"zh": "飛行員",
+"def": "A person who flies an airplane.",
+"ex": "The pilot told us the weather is good today.",
+"exzh": "飛行員告訴我們今天天氣很好。",
+"a": "audio/2026-12-08/n4-w1.mp3",
+"d": [
+[
+"2026-12-08",
+4
+]
+]
+},
+{
+"w": "active",
+"pos": "adj.",
+"kk": "[ˈæktɪv]",
+"zh": "活躍的",
+"def": "Doing things or being busy.",
+"ex": "She stays active by walking every morning.",
+"exzh": "她每天早上走路來保持活躍。",
+"a": "audio/2026-12-08/n4-w3.mp3",
+"d": [
+[
+"2026-12-08",
+4
+]
+]
+},
+{
+"w": "profile",
+"pos": "n.",
+"kk": "[ˈproʊfaɪl]",
+"zh": "個人檔案",
+"def": "A description of a person on a website.",
+"ex": "I updated my profile picture on social media.",
+"exzh": "我更新了社群媒體上的個人檔案照片。",
+"a": "audio/2026-12-08/n4-w4.mp3",
+"d": [
+[
+"2026-12-08",
+4
+]
+]
+},
+{
+"w": "modern",
+"pos": "adj.",
+"kk": "[ˈmɑːdərn]",
+"zh": "現代的",
+"def": "Relating to the present time or recent times.",
+"ex": "We live in a modern house with big windows.",
+"exzh": "我們住在一棟有大窗戶的現代化房子裡。",
+"a": "audio/2026-12-08/n5-w1.mp3",
+"d": [
+[
+"2026-12-08",
+5
+]
+]
+},
+{
+"w": "design",
+"pos": "v.",
+"kk": "[dɪˈzaɪn]",
+"zh": "設計",
+"def": "To draw or plan how something will look.",
+"ex": "She wants to design her own clothes.",
+"exzh": "她想要設計自己的衣服。",
+"a": "audio/2026-12-08/n5-w2.mp3",
+"d": [
+[
+"2026-12-08",
+5
+]
+]
+},
+{
+"w": "range",
+"pos": "n.",
+"kk": "[reɪndʒ]",
+"zh": "一系列、範圍",
+"def": "A group of different things of the same type.",
+"ex": "The store offers a wide range of shoes.",
+"exzh": "這家店提供一系列各式各樣的鞋子。",
+"a": "audio/2026-12-08/n5-w3.mp3",
+"d": [
+[
+"2026-12-08",
+5
+]
+]
+},
+{
+"w": "bright",
+"pos": "adj.",
+"kk": "[braɪt]",
+"zh": "明亮的",
+"def": "Having a lot of light or strong color.",
+"ex": "The room is very bright because of the sun.",
+"exzh": "因為太陽的關係，房間非常明亮。",
+"a": "audio/2026-12-08/n5-w4.mp3",
+"d": [
+[
+"2026-12-08",
+5
+]
+]
+},
+{
 "w": "confirm",
 "pos": "v.",
 "kk": "[kənˈfɝm]",
@@ -47,26 +387,6 @@
 ],
 [
 "2026-11-17",
-1
-]
-]
-},
-{
-"w": "crash",
-"pos": "v.",
-"kk": "[kræʃ]",
-"zh": "墜毀；撞毀",
-"def": "to hit something hard and cause serious damage",
-"ex": "The delivery van crashed into a tree on the icy road yesterday.",
-"exzh": "那輛貨車昨天在結冰的道路上撞上了一棵樹。",
-"a": "audio/2026-12-07/n5-w2.mp3",
-"d": [
-[
-"2026-12-07",
-5
-],
-[
-"2026-11-26",
 1
 ]
 ]
@@ -1412,26 +1732,6 @@
 ]
 },
 {
-"w": "visit",
-"pos": "n.",
-"kk": "[ˈvɪzɪt]",
-"zh": "訪問",
-"def": "A short stay in a place to see someone or something.",
-"ex": "I am planning a visit to my parents next month.",
-"exzh": "我計畫下個月去探望我的父母。",
-"a": "audio/2026-12-03/n1-w4.mp3",
-"d": [
-[
-"2026-12-03",
-1
-],
-[
-"2026-12-02",
-1
-]
-]
-},
-{
 "w": "leader",
 "pos": "n.",
 "kk": "[ˈlidɚ]",
@@ -2271,7 +2571,7 @@
 "def": "Having rules that must be followed exactly.",
 "ex": "My boss has a strict rule about being on time.",
 "exzh": "我的老闆對於準時有嚴格的規定。",
-"a": "audio/2026-11-30/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-30",
@@ -2287,7 +2587,7 @@
 "def": "To make something less difficult or less strict.",
 "ex": "This medicine will help ease your back pain.",
 "exzh": "這個藥會幫助減輕你的背痛。",
-"a": "audio/2026-11-30/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-30",
@@ -2307,7 +2607,7 @@
 "def": "Possible to happen or become real in the future.",
 "ex": "We are looking for potential customers for our new product.",
 "exzh": "我們正在為新產品尋找潛在客戶。",
-"a": "audio/2026-11-30/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-30",
@@ -2327,7 +2627,7 @@
 "def": "To talk about something with someone to reach a decision.",
 "ex": "Let's discuss the project details in the meeting tomorrow.",
 "exzh": "我們明天在會議上討論專案細節吧。",
-"a": "audio/2026-11-30/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-30",
@@ -2347,7 +2647,7 @@
 "def": "A person who starts a company or an organization.",
 "ex": "The founder of this company started it in a garage.",
 "exzh": "這家公司的創辦人在車庫裡創立了它。",
-"a": "audio/2026-11-30/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-30",
@@ -2363,7 +2663,7 @@
 "def": "Not likely to change or get worse.",
 "ex": "The internet connection is finally stable today.",
 "exzh": "今天的網路連線終於穩定了。",
-"a": "audio/2026-11-30/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-11-30",
@@ -2379,7 +2679,7 @@
 "def": "Physical harm caused to the body.",
 "ex": "He had some minor injuries after the bike accident.",
 "exzh": "他在腳踏車意外後受了一些輕傷。",
-"a": "audio/2026-11-30/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-11-30",
@@ -3604,22 +3904,6 @@
 [
 "2026-11-13",
 1
-]
-]
-},
-{
-"w": "capture",
-"pos": "v.",
-"kk": "[ˈkæptʃɚ]",
-"zh": "贏得；奪取",
-"def": "To succeed in getting something, like a prize or a position.",
-"ex": "Our team managed to capture the first prize in the competition.",
-"exzh": "我們的團隊成功贏得了比賽的第一名。",
-"a": "",
-"d": [
-[
-"2026-11-23",
-4
 ]
 ]
 },

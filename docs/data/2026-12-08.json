@@ -1,0 +1,488 @@
+{
+ "date": "2026-12-08",
+ "news": [
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "title_zh": "伊隆·馬斯克的特斯拉與 SpaceX 取消大型合併談判",
+   "summary_en": "Tesla and SpaceX decided not to merge their companies. This deal would have been one of the biggest in history. They stopped talking about it.",
+   "summary_zh": "特斯拉與 SpaceX 決定不合併。這項交易本來會是歷史上最大規模的合併案之一。雙方已停止相關談判。",
+   "why_important_en": "This merger would have changed the business world significantly. It shows how even huge companies change their plans.",
+   "why_important_zh": "這項合併案本會對商業世界產生重大影響。這顯示即使是大型企業也會改變計畫。",
+   "vocab": [
+    {
+     "word": "combination",
+     "pos": "n.",
+     "kk": "[ˌkɑːmbɪˈneɪʃn]",
+     "meaning_zh": "結合、組合",
+     "definition_en": "The act of joining two or more things together.",
+     "sentence_en": "This sandwich is a great combination of cheese and ham.",
+     "sentence_zh": "這個三明治是起司與火腿的絕佳組合。",
+     "synonyms": [
+      "mixture",
+      "union"
+     ],
+     "collocations": [
+      "a perfect combination",
+      "in combination with"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "marked",
+     "pos": "v.",
+     "kk": "[mɑːrkt]",
+     "meaning_zh": "標誌著、象徵",
+     "definition_en": "To show or represent an important event or stage.",
+     "sentence_en": "Today marked the end of our summer vacation.",
+     "sentence_zh": "今天標誌著我們暑假的結束。",
+     "synonyms": [
+      "signified",
+      "indicated"
+     ],
+     "collocations": [
+      "marked the beginning",
+      "marked the end"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "history",
+     "pos": "n.",
+     "kk": "[ˈhɪstri]",
+     "meaning_zh": "歷史",
+     "definition_en": "All the things that happened in the past.",
+     "sentence_en": "I love reading books about world history.",
+     "sentence_zh": "我喜歡閱讀關於世界歷史的書。",
+     "synonyms": [
+      "the past"
+     ],
+     "collocations": [
+      "in history",
+      "make history"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "largest",
+     "pos": "adj.",
+     "kk": "[ˈlɑːrdʒɪst]",
+     "meaning_zh": "最大的",
+     "definition_en": "The most big in size or amount.",
+     "sentence_en": "This is the largest office in our building.",
+     "sentence_zh": "這是我們大樓裡最大的辦公室。",
+     "synonyms": [
+      "biggest",
+      "greatest"
+     ],
+     "collocations": [
+      "the largest company",
+      "the largest market"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "First images from NASA's Roman Space Telescope capture the universe like never before",
+   "title_zh": "NASA 羅曼太空望遠鏡首批影像以前所未有的方式捕捉宇宙",
+   "summary_en": "NASA shared the first pictures from the Roman Space Telescope. These images show the universe in a new way. They were shown at a big meeting on Monday.",
+   "summary_zh": "NASA 分享了羅曼太空望遠鏡的首批照片。這些影像以全新的方式呈現宇宙。它們在週一的一場大型會議中公開。",
+   "why_important_en": "New technology helps scientists learn more about space. It gives us a better view of the universe.",
+   "why_important_zh": "新技術幫助科學家更了解太空，讓我們能更清楚地觀察宇宙。",
+   "vocab": [
+    {
+     "word": "release",
+     "pos": "v.",
+     "kk": "[rɪˈliːs]",
+     "meaning_zh": "發布、公開",
+     "definition_en": "To make something available to the public.",
+     "sentence_en": "The company will release a new product next month.",
+     "sentence_zh": "公司下個月將會發布一項新產品。",
+     "synonyms": [
+      "launch",
+      "publish"
+     ],
+     "collocations": [
+      "release a report",
+      "release information"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "universe",
+     "pos": "n.",
+     "kk": "[ˈjuːnɪvɜːrs]",
+     "meaning_zh": "宇宙",
+     "definition_en": "Everything that exists, including space and planets.",
+     "sentence_en": "Scientists want to know how the universe started.",
+     "sentence_zh": "科學家想知道宇宙是如何開始的。",
+     "synonyms": [
+      "cosmos",
+      "space"
+     ],
+     "collocations": [
+      "the whole universe",
+      "explore the universe"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "capture",
+     "pos": "v.",
+     "kk": "[ˈkæptʃər]",
+     "meaning_zh": "捕捉、拍攝",
+     "definition_en": "To record something in a photo or video.",
+     "sentence_en": "The camera captured a beautiful sunset at the beach.",
+     "sentence_zh": "相機捕捉到了海邊美麗的日落。",
+     "synonyms": [
+      "record",
+      "photograph"
+     ],
+     "collocations": [
+      "capture images",
+      "capture the moment"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "meeting",
+     "pos": "n.",
+     "kk": "[ˈmiːtɪŋ]",
+     "meaning_zh": "會議",
+     "definition_en": "An event where people come together to talk.",
+     "sentence_en": "I have a staff meeting at ten o'clock.",
+     "sentence_zh": "我十點鐘有個員工會議。",
+     "synonyms": [
+      "conference",
+      "gathering"
+     ],
+     "collocations": [
+      "attend a meeting",
+      "hold a meeting"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
+   "title_zh": "比利時女子殺夫後與女兒交換衣服逃獄",
+   "summary_en": "A woman in Belgium escaped from prison. She switched clothes with her daughter during a visit. Police are now looking for her.",
+   "summary_zh": "一名比利時女子從監獄逃脫。她在探視期間與女兒交換衣服。警方目前正在搜尋她。",
+   "why_important_en": "This is a serious security failure at a prison. It raises questions about how visitors are checked.",
+   "why_important_zh": "這是一起嚴重的監獄安全疏失，引發了對訪客檢查程序的質疑。",
+   "vocab": [
+    {
+     "word": "prison",
+     "pos": "n.",
+     "kk": "[ˈprɪzn]",
+     "meaning_zh": "監獄",
+     "definition_en": "A place where people are kept as punishment for crimes.",
+     "sentence_en": "He spent two years in prison for the crime.",
+     "sentence_zh": "他因那項罪行在監獄待了兩年。",
+     "synonyms": [
+      "jail",
+      "penitentiary"
+     ],
+     "collocations": [
+      "go to prison",
+      "escape from prison"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "swap",
+     "pos": "v.",
+     "kk": "[swɑːp]",
+     "meaning_zh": "交換",
+     "definition_en": "To give something and receive something else.",
+     "sentence_en": "Can we swap seats so I can see the window?",
+     "sentence_zh": "我們可以交換座位嗎？這樣我就可以看到窗戶。",
+     "synonyms": [
+      "exchange",
+      "trade"
+     ],
+     "collocations": [
+      "swap places",
+      "swap clothes"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "murder",
+     "pos": "n.",
+     "kk": "[ˈmɜːrdər]",
+     "meaning_zh": "謀殺",
+     "definition_en": "The crime of killing someone on purpose.",
+     "sentence_en": "The detective is working on a murder case.",
+     "sentence_zh": "那位偵探正在處理一起謀殺案。",
+     "synonyms": [
+      "killing",
+      "homicide"
+     ],
+     "collocations": [
+      "commit murder",
+      "murder case"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "visit",
+     "pos": "n.",
+     "kk": "[ˈvɪzɪt]",
+     "meaning_zh": "探視、訪問",
+     "definition_en": "A short time spent seeing someone or a place.",
+     "sentence_en": "I am planning a visit to my grandmother this weekend.",
+     "sentence_zh": "我計畫這個週末去探望我的祖母。",
+     "synonyms": [
+      "call",
+      "stay"
+     ],
+     "collocations": [
+      "a short visit",
+      "pay a visit"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+   "title_zh": "在古巴空投傳單的飛行員據報在佛州墜機後失蹤",
+   "summary_en": "A Canadian pilot is missing after a plane crash in Florida. Before this, he flew over Cuba to drop leaflets. Some people think he might still be active online.",
+   "summary_zh": "一名加拿大飛行員在佛羅里達州墜機後失蹤。在此之前，他曾飛越古巴空投傳單。有些人認為他可能還在網路上活動。",
+   "why_important_en": "The situation is confusing because of the pilot's online activity. It is a strange case for authorities to solve.",
+   "why_important_zh": "由於飛行員的網路活動，情況變得令人困惑。這對當局來說是一起奇怪的案件。",
+   "vocab": [
+    {
+     "word": "pilot",
+     "pos": "n.",
+     "kk": "[ˈpaɪlət]",
+     "meaning_zh": "飛行員",
+     "definition_en": "A person who flies an airplane.",
+     "sentence_en": "The pilot told us the weather is good today.",
+     "sentence_zh": "飛行員告訴我們今天天氣很好。",
+     "synonyms": [
+      "aviator",
+      "captain"
+     ],
+     "collocations": [
+      "airline pilot",
+      "the pilot of the plane"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "crash",
+     "pos": "n.",
+     "kk": "[kræʃ]",
+     "meaning_zh": "墜毀、撞擊",
+     "definition_en": "An accident where a vehicle hits something.",
+     "sentence_en": "The car crash caused a lot of traffic.",
+     "sentence_zh": "那場車禍造成了嚴重的交通堵塞。",
+     "synonyms": [
+      "accident",
+      "collision"
+     ],
+     "collocations": [
+      "plane crash",
+      "car crash"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "active",
+     "pos": "adj.",
+     "kk": "[ˈæktɪv]",
+     "meaning_zh": "活躍的",
+     "definition_en": "Doing things or being busy.",
+     "sentence_en": "She stays active by walking every morning.",
+     "sentence_zh": "她每天早上走路來保持活躍。",
+     "synonyms": [
+      "energetic",
+      "busy"
+     ],
+     "collocations": [
+      "stay active",
+      "active member"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "profile",
+     "pos": "n.",
+     "kk": "[ˈproʊfaɪl]",
+     "meaning_zh": "個人檔案",
+     "definition_en": "A description of a person on a website.",
+     "sentence_en": "I updated my profile picture on social media.",
+     "sentence_zh": "我更新了社群媒體上的個人檔案照片。",
+     "synonyms": [
+      "account",
+      "bio"
+     ],
+     "collocations": [
+      "social media profile",
+      "update profile"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Notre Dame in Paris unveils controversial new stained-glass windows",
+   "title_zh": "巴黎聖母院揭幕具爭議性的新彩繪玻璃窗",
+   "summary_en": "Notre Dame Cathedral added new modern windows. Some people like them, but others are angry. They were designed by a French painter.",
+   "summary_zh": "巴黎聖母院增加了新的現代窗戶。有些人喜歡，但也有人感到憤怒。這些窗戶是由一位法國畫家設計的。",
+   "why_important_en": "It shows the balance between keeping old history and adding new art. It is a big topic for architecture fans.",
+   "why_important_zh": "這展現了保留古老歷史與加入新藝術之間的平衡，是建築愛好者的熱門話題。",
+   "vocab": [
+    {
+     "word": "modern",
+     "pos": "adj.",
+     "kk": "[ˈmɑːdərn]",
+     "meaning_zh": "現代的",
+     "definition_en": "Relating to the present time or recent times.",
+     "sentence_en": "We live in a modern house with big windows.",
+     "sentence_zh": "我們住在一棟有大窗戶的現代化房子裡。",
+     "synonyms": [
+      "contemporary",
+      "new"
+     ],
+     "collocations": [
+      "modern art",
+      "modern technology"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "design",
+     "pos": "v.",
+     "kk": "[dɪˈzaɪn]",
+     "meaning_zh": "設計",
+     "definition_en": "To draw or plan how something will look.",
+     "sentence_en": "She wants to design her own clothes.",
+     "sentence_zh": "她想要設計自己的衣服。",
+     "synonyms": [
+      "create",
+      "plan"
+     ],
+     "collocations": [
+      "design a building",
+      "design a logo"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "range",
+     "pos": "n.",
+     "kk": "[reɪndʒ]",
+     "meaning_zh": "一系列、範圍",
+     "definition_en": "A group of different things of the same type.",
+     "sentence_en": "The store offers a wide range of shoes.",
+     "sentence_zh": "這家店提供一系列各式各樣的鞋子。",
+     "synonyms": [
+      "variety",
+      "selection"
+     ],
+     "collocations": [
+      "a wide range of",
+      "a range of products"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "bright",
+     "pos": "adj.",
+     "kk": "[braɪt]",
+     "meaning_zh": "明亮的",
+     "definition_en": "Having a lot of light or strong color.",
+     "sentence_en": "The room is very bright because of the sun.",
+     "sentence_zh": "因為太陽的關係，房間非常明亮。",
+     "synonyms": [
+      "shining",
+      "vivid"
+     ],
+     "collocations": [
+      "bright colors",
+      "bright light"
+     ],
+     "toeic_common": false
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-08/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-08/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-08/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-08/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-08/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-08/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-08/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-08/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-08/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-08/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-08/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-08/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-08/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-08/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-08/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-08/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-08/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-08/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-08/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-08/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-08/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-08/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-08/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-08/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-08/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-08/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-08/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-08/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-08/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-08/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-08/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-08/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-08/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-08/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-08/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-08/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-08/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-08/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-08/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-08/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-08/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-08/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-08/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-08/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-08/n5-w4-ex.mp3"
+ }
+}
