@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-09",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Far-right politician elected as German state premier for first time since 1945",
+   "title_zh": "自1945年以來，極右翼政治人物首次當選德國邦總理",
+   "summary_en": "A far-right candidate won the election to lead a German state for the first time since World War II. Lawmakers in Saxony-Anhalt chose the leader from the AfD party. Chancellor Friedrich Merz described this event as a major turning point for the nation.",
+   "summary_zh": "自二戰以來，極右翼候選人首次贏得選舉，成為德國一邦的領導人。薩克森-安哈特邦的議員選出了來自德國另類選擇黨（AfD）的領袖。總理梅爾茨稱此事件為該國的重大轉折點。",
+   "why_important_en": "This is a historic political shift in Germany that breaks decades of political tradition. It could change the balance of power across Europe.",
+   "why_important_zh": "這是德國打破數十年政治傳統的歷史性轉變，可能會改變整個歐洲的權力平衡。",
+   "vocab": [
+    {
+     "word": "elect",
+     "pos": "v.",
+     "kk": "[ɪˈlɛkt]",
+     "meaning_zh": "選舉；推選",
+     "definition_en": "to choose someone for an official position by voting",
+     "sentence_en": "The team will elect a new leader during tomorrow's meeting.",
+     "sentence_zh": "團隊將在明天的會議中選出一位新組長。",
+     "synonyms": [
+      "choose",
+      "vote for"
+     ],
+     "collocations": [
+      "elect a leader",
+      "elect by vote"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "candidate",
+     "pos": "n.",
+     "kk": "[ˈkændɪˌdet]",
+     "meaning_zh": "候選人；求職者",
+     "definition_en": "a person who is trying to be elected or get a job",
+     "sentence_en": "She was the best candidate for the customer service position.",
+     "sentence_zh": "她是這個顧客服務職位中最優秀的求職者。",
+     "synonyms": [
+      "applicant",
+      "contender"
+     ],
+     "collocations": [
+      "job candidate",
+      "strong candidate"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "maintain",
+     "pos": "v.",
+     "kk": "[menˈten]",
+     "meaning_zh": "保持；維持",
+     "definition_en": "to continue to have something or keep it in good condition",
+     "sentence_en": "Please maintain a safe distance while driving in the rain.",
+     "sentence_zh": "雨天開車時請保持安全距離。",
+     "synonyms": [
+      "keep",
+      "preserve"
+     ],
+     "collocations": [
+      "maintain standards",
+      "maintain contact"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "reduce",
+     "pos": "v.",
+     "kk": "[rɪˈdjus]",
+     "meaning_zh": "減少；降低",
+     "definition_en": "to make something smaller in size, amount, or price",
+     "sentence_en": "The store agreed to reduce the price of the damaged jacket.",
+     "sentence_zh": "店家同意降低那件有瑕疵夾克的售價。",
+     "synonyms": [
+      "decrease",
+      "lower"
+     ],
+     "collocations": [
+      "reduce costs",
+      "reduce waste"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats",
+   "title_zh": "亞歷山德里亞·歐加修-寇蒂茲參選參議員獲得知名民主黨人支持",
+   "summary_en": "Alexandria Ocasio-Cortez announced that she will run for the US Senate in 2028. Many well-known Democrats are supporting her campaign. This move may also change the ages of candidates running for higher office.",
+   "summary_zh": "亞歷山德里亞·歐加修-寇蒂茲宣布將於2028年競選美國參議員。許多知名民主黨人皆表態支持她的選戰。此舉也可能改變角逐高階職位候選人的年齡格局。",
+   "why_important_en": "Her decision will shape future Democratic leadership and influence the race for major US offices.",
+   "why_important_zh": "她的決定將塑造民主黨未來的領導格局，並影響美國重要公職的競逐。",
+   "vocab": [
+    {
+     "word": "prominent",
+     "pos": "adj.",
+     "kk": "[ˈprɑmənənt]",
+     "meaning_zh": "著名的；顯著的",
+     "definition_en": "important, famous, or easily seen",
+     "sentence_en": "He placed his business card in a prominent spot on the desk.",
+     "sentence_zh": "他把名片放在桌上一個顯眼的位置。",
+     "synonyms": [
+      "well-known",
+      "famous"
+     ],
+     "collocations": [
+      "prominent role",
+      "prominent position"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "profile",
+     "pos": "n.",
+     "kk": "[ˈprofaɪl]",
+     "meaning_zh": "輪廓；形象；基本概況",
+     "definition_en": "a short description that gives useful information about someone or something",
+     "sentence_en": "You should update your profile before applying for this job.",
+     "sentence_zh": "在應徵這份工作之前，你應該更新你的個人簡介。",
+     "synonyms": [
+      "description",
+      "summary"
+     ],
+     "collocations": [
+      "company profile",
+      "high profile"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "regularly",
+     "pos": "adv.",
+     "kk": "[ˈrɛɡjəlɚli]",
+     "meaning_zh": "規律地；經常地",
+     "definition_en": "often or at the same time each day, week, or month",
+     "sentence_en": "I check my work email regularly throughout the morning.",
+     "sentence_zh": "我整個上午都會定期檢查工作信箱。",
+     "synonyms": [
+      "frequently",
+      "often"
+     ],
+     "collocations": [
+      "check regularly",
+      "exercise regularly"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "potential",
+     "pos": "adj.",
+     "kk": "[pəˈtɛnʃəl]",
+     "meaning_zh": "潛在的；可能的",
+     "definition_en": "possible or likely to develop in the future",
+     "sentence_en": "We met several potential clients at the trade show yesterday.",
+     "sentence_zh": "我們昨天在商展上見到了幾位潛在客戶。",
+     "synonyms": [
+      "possible",
+      "prospective"
+     ],
+     "collocations": [
+      "potential customer",
+      "potential risk"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’",
+   "title_zh": "梅爾茨警告迎來「深刻轉折點」，極右翼自二戰以來首次在德國邦掌權",
+   "summary_en": "An AfD politician became the state premier in Saxony-Anhalt despite strong opposition. People protested outside the building, and chaos occurred inside the parliament hall. Security workers quickly took away equipment that a politician used to shout.",
+   "summary_zh": "儘管面臨強烈反對，一名另類選擇黨政客仍當選薩克森-安哈特邦總理。民眾在議會大樓外抗議，議場內也出現騷亂。安保人員隨即收繳了一名政客用來叫喊的設備。",
+   "why_important_en": "The election shows rising political conflict in Germany and highlights growing divisions inside regional governments.",
+   "why_important_zh": "這場選舉顯示德國日益加劇的政治衝突，並凸顯地方政府內部不斷擴大的分歧。",
+   "vocab": [
+    {
+     "word": "insist",
+     "pos": "v.",
+     "kk": "[ɪnˈsɪst]",
+     "meaning_zh": "堅持；堅決要求",
+     "definition_en": "to say firmly that something is true or must be done",
+     "sentence_en": "My manager insists on starting every morning meeting on time.",
+     "sentence_zh": "我的主管堅持每天早會都要準時開始。",
+     "synonyms": [
+      "demand",
+      "persist"
+     ],
+     "collocations": [
+      "insist on",
+      "insist that"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "building",
+     "pos": "n.",
+     "kk": "[ˈbɪldɪŋ]",
+     "meaning_zh": "建築物；大樓",
+     "definition_en": "a structure with a roof and walls, such as a house or factory",
+     "sentence_en": "Visitors must register at the front desk before entering the building.",
+     "sentence_zh": "訪客進入大樓前必須先在前台登記。",
+     "synonyms": [
+      "structure",
+      "facility"
+     ],
+     "collocations": [
+      "office building",
+      "enter the building"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "briefcase",
+     "pos": "n.",
+     "kk": "[ˈbrifˌkes]",
+     "meaning_zh": "公事包",
+     "definition_en": "a flat case used for carrying papers and documents",
+     "sentence_en": "He forgot his leather briefcase in the taxi this morning.",
+     "sentence_zh": "他今天早上把真皮公事包忘在計程車上了。",
+     "synonyms": [
+      "case",
+      "bag"
+     ],
+     "collocations": [
+      "leather briefcase",
+      "open a briefcase"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "immediately",
+     "pos": "adv.",
+     "kk": "[ɪˈmidɪətli]",
+     "meaning_zh": "立刻；馬上",
+     "definition_en": "now or without waiting",
+     "sentence_en": "Please reply immediately so we can confirm your hotel reservation.",
+     "sentence_zh": "請立即回覆，以便我們確認您的飯店預訂。",
+     "synonyms": [
+      "instantly",
+      "at once"
+     ],
+     "collocations": [
+      "respond immediately",
+      "immediately after"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+   "title_zh": "衣索比亞運動員菲雷希沃特·葛塞斯身亡，其丈夫被列為嫌疑人",
+   "summary_en": "A 20-year-old Ethiopian runner named Firehiwot Gesese was found dead inside her house. Police stated that her husband died by suicide. Officials now treat the husband as the person responsible for her death.",
+   "summary_zh": "一名名為菲雷希沃特·葛塞斯的20歲衣索比亞跑者被發現陳屍家中。警方表示其丈夫已自殺身亡。官員目前將該丈夫列為其死亡案的嫌疑人。",
+   "why_important_en": "The tragedy raises urgent international attention regarding the safety and protection of young female athletes.",
+   "why_important_zh": "這場悲劇引發國際間對年輕女性運動員安全與保障問題的迫切關注。",
+   "vocab": [
+    {
+     "word": "athlete",
+     "pos": "n.",
+     "kk": "[ˈæθlit]",
+     "meaning_zh": "運動員",
+     "definition_en": "a person who is very good at sports or exercises",
+     "sentence_en": "The professional athlete trains for four hours every single day.",
+     "sentence_zh": "這位職業運動員每天訓練整整四個小時。",
+     "synonyms": [
+      "player",
+      "sportsman"
+     ],
+     "collocations": [
+      "professional athlete",
+      "train like an athlete"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "murder",
+     "pos": "n.",
+     "kk": "[ˈmɝdɚ]",
+     "meaning_zh": "謀殺；殺人罪",
+     "definition_en": "the crime of intentionally killing a person",
+     "sentence_en": "The novel tells an exciting story about solving an old murder.",
+     "sentence_zh": "這本小說講述了一個偵破陳年命案的刺激故事。",
+     "synonyms": [
+      "killing",
+      "homicide"
+     ],
+     "collocations": [
+      "commit murder",
+      "solve a murder"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "capital",
+     "pos": "n.",
+     "kk": "[ˈkæpətl]",
+     "meaning_zh": "首都；資金",
+     "definition_en": "the most important city in a country where the government operates",
+     "sentence_en": "We plan to visit the capital city during our trip next week.",
+     "sentence_zh": "我們計劃在下週的旅行中造訪首都。",
+     "synonyms": [
+      "main city",
+      "center"
+     ],
+     "collocations": [
+      "capital city",
+      "raise capital"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "senior",
+     "pos": "adj.",
+     "kk": "[ˈsinjɚ]",
+     "meaning_zh": "資深的；高階的",
+     "definition_en": "having a higher rank or more important position in a company",
+     "sentence_en": "She works as a senior manager in our marketing department.",
+     "sentence_zh": "她在我們的行銷部門擔任資深經理。",
+     "synonyms": [
+      "higher-ranking",
+      "advanced"
+     ],
+     "collocations": [
+      "senior manager",
+      "senior position"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+   "title_zh": "中國執行長被控代表 Megaspeed 將 AI 晶片轉運至中國",
+   "summary_en": "US officials charged three individuals with sending servers with advanced chips to China illegally. One executive allegedly managed this action for a company in Singapore. The investigation connects this illegal plan to high-profile tech leaders.",
+   "summary_zh": "美國官員指控三人非法將裝有先進晶片的伺服器運往中國。一名高階主管據稱代表一家新加坡公司執行了這項行動。此項調查使這起非法計畫與知名科技領袖產生了牽連。",
+   "why_important_en": "This case highlights strict US tech export controls and rising international competition over artificial intelligence hardware.",
+   "why_important_zh": "此案凸顯美國嚴格的科技出口管制，以及圍繞人工智慧硬體日益激烈的國際競爭。",
+   "vocab": [
+    {
+     "word": "charge",
+     "pos": "v.",
+     "kk": "[tʃɑrdʒ]",
+     "meaning_zh": "指控；收費",
+     "definition_en": "to officially state that someone may be guilty of a crime",
+     "sentence_en": "The hotel did not charge us extra fees for checking in late.",
+     "sentence_zh": "這間飯店沒有因為我們延遲入住而收取額外費用。",
+     "synonyms": [
+      "accuse",
+      "bill"
+     ],
+     "collocations": [
+      "charge a fee",
+      "charge someone with"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "illegally",
+     "pos": "adv.",
+     "kk": "[ɪˈliɡəli]",
+     "meaning_zh": "非法地；違法地",
+     "definition_en": "in a way that is against the law",
+     "sentence_en": "The driver was fined because he parked illegally near the bus stop.",
+     "sentence_zh": "該名駕駛因在公車站附近違規停車而被罰款。",
+     "synonyms": [
+      "unlawfully",
+      "wrongfully"
+     ],
+     "collocations": [
+      "park illegally",
+      "copy illegally"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "executive",
+     "pos": "n.",
+     "kk": "[ɪɡˈzɛkjətɪv]",
+     "meaning_zh": "高階主管；經理",
+     "definition_en": "someone in a high position who makes decisions in an organization",
+     "sentence_en": "The chief executive signed the contract after the final presentation.",
+     "sentence_zh": "執行長在最後的簡報結束後簽署了合約。",
+     "synonyms": [
+      "director",
+      "manager"
+     ],
+     "collocations": [
+      "chief executive",
+      "business executive"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "affair",
+     "pos": "n.",
+     "kk": "[əˈfɛr]",
+     "meaning_zh": "事件；事務",
+     "definition_en": "an event, situation, or matter that is being discussed or handled",
+     "sentence_en": "Our department handles all customer service affairs with great care.",
+     "sentence_zh": "我們部門非常用心地處理所有顧客服務事務。",
+     "synonyms": [
+      "matter",
+      "event"
+     ],
+     "collocations": [
+      "current affairs",
+      "public affairs"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-09/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-09/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-09/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-09/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-09/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-09/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-09/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-09/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-09/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-09/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-09/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-09/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-09/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-09/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-09/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-09/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-09/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-09/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-09/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-09/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-09/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-09/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-09/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-09/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-09/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-09/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-09/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-09/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-09/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-09/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-09/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-09/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-09/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-09/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-09/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-09/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-09/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-09/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-09/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-09/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-09/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-09/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-09/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-09/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-09/n5-w4-ex.mp3"
+ }
+}
