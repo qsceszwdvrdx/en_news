@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-09（[中文版](news/2026-12-09.md)｜[English only](news_en/2026-12-09.md)）
+## 最新一期：2026-12-10（[中文版](news/2026-12-10.md)｜[English only](news_en/2026-12-10.md)）
 
-1. Far-right politician elected as German state premier for first time since 1945
-2. Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats
-3. Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’
-4. Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese
-5. Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed
+1. Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM
+2. Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker
+3. Has Australia's under-16s social media ban worked, one year on?
+4. Diana's iconic 'revenge dress' sells for $5.8m at New York auction
+5. US House approves stopgap funding measure to avert government shutdown
 
 ## 歷史清單
 
+- 2026-12-10：[中文版](news/2026-12-10.md)｜[English only](news_en/2026-12-10.md)｜[Anki](anki/2026-12-10.csv)
 - 2026-12-09：[中文版](news/2026-12-09.md)｜[English only](news_en/2026-12-09.md)｜[Anki](anki/2026-12-09.csv)
 - 2026-12-08：[中文版](news/2026-12-08.md)｜[English only](news_en/2026-12-08.md)｜[Anki](anki/2026-12-08.csv)
 - 2026-12-07：[中文版](news/2026-12-07.md)｜[English only](news_en/2026-12-07.md)｜[Anki](anki/2026-12-07.csv)
@@ -29,7 +30,6 @@
 - 2026-11-27：[中文版](news/2026-11-27.md)｜[English only](news_en/2026-11-27.md)｜[Anki](anki/2026-11-27.csv)
 - 2026-11-26：[中文版](news/2026-11-26.md)｜[English only](news_en/2026-11-26.md)｜[Anki](anki/2026-11-26.csv)
 - 2026-11-25：[中文版](news/2026-11-25.md)｜[English only](news_en/2026-11-25.md)｜[Anki](anki/2026-11-25.csv)
-- 2026-11-24：[中文版](news/2026-11-24.md)｜[English only](news_en/2026-11-24.md)｜[Anki](anki/2026-11-24.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句

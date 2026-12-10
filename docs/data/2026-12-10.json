@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-10",
+ "news": [
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+   "title_zh": "以色列國會預計批准新政府，由艾森科特取代納坦雅胡擔任總理",
+   "summary_en": "The Israeli parliament will hold a vote this Thursday. Gadi Eisenkot needs a simple majority to become the new prime minister. He hopes to replace the current leader.",
+   "summary_zh": "以色列國會將於本週四進行投票。艾森科特需要簡單多數票才能成為新任總理。他希望能取代現任領導人。",
+   "why_important_en": "This vote could end the term of Israel's longest-serving prime minister.",
+   "why_important_zh": "這次投票可能結束以色列任期最長的總理的職位。",
+   "vocab": [
+    {
+     "word": "parliament",
+     "pos": "n.",
+     "kk": "[ˈpɑːrləmənt]",
+     "meaning_zh": "國會，議會",
+     "definition_en": "A group of people who make the laws for a country.",
+     "sentence_en": "The parliament building is located in the city center.",
+     "sentence_zh": "國會大廈位於市中心。",
+     "synonyms": [
+      "congress",
+      "legislature"
+     ],
+     "collocations": [
+      "member of parliament",
+      "dissolve parliament"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "approve",
+     "pos": "v.",
+     "kk": "[əˈpruːv]",
+     "meaning_zh": "批准，贊成",
+     "definition_en": "To say that something is good or correct.",
+     "sentence_en": "My boss did not approve my vacation request.",
+     "sentence_zh": "我的老闆沒有批准我的休假申請。",
+     "synonyms": [
+      "authorize",
+      "consent"
+     ],
+     "collocations": [
+      "approve a plan",
+      "approve a budget"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "majority",
+     "pos": "n.",
+     "kk": "[məˈdʒɔːrəti]",
+     "meaning_zh": "多數",
+     "definition_en": "More than half of a group.",
+     "sentence_en": "The majority of the staff prefer working from home.",
+     "sentence_zh": "大多數員工更喜歡在家工作。",
+     "synonyms": [
+      "bulk",
+      "greater part"
+     ],
+     "collocations": [
+      "a large majority",
+      "win a majority"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "oust",
+     "pos": "v.",
+     "kk": "[aʊst]",
+     "meaning_zh": "驅逐，罷黜",
+     "definition_en": "To force someone out of a position of power.",
+     "sentence_en": "The board decided to oust the manager for poor performance.",
+     "sentence_zh": "董事會決定因表現不佳而罷黜該經理。",
+     "synonyms": [
+      "remove",
+      "expel"
+     ],
+     "collocations": [
+      "oust a leader",
+      "oust from office"
+     ],
+     "toeic_common": false
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+   "title_zh": "輝達在醜聞後將黃仁勳薪水減至 1 美元",
+   "summary_en": "Nvidia reduced CEO Jensen Huang's salary to one dollar. He also gave up 189 million dollars in company shares. The company is currently facing several legal investigations.",
+   "summary_zh": "輝達將執行長黃仁勳的薪水減至一美元。他也放棄了價值 1.89 億美元的公司股票。該公司目前面臨多項法律調查。",
+   "why_important_en": "This move follows a major scandal involving the company's leadership.",
+   "why_important_zh": "此舉是在涉及公司領導層的重大醜聞之後發生的。",
+   "vocab": [
+    {
+     "word": "salary",
+     "pos": "n.",
+     "kk": "[ˈsæləri]",
+     "meaning_zh": "薪水",
+     "definition_en": "Money that you are paid for your work.",
+     "sentence_en": "I am happy with my new salary and benefits.",
+     "sentence_zh": "我對我的新薪水和福利感到滿意。",
+     "synonyms": [
+      "pay",
+      "wages"
+     ],
+     "collocations": [
+      "annual salary",
+      "increase salary"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "share",
+     "pos": "n.",
+     "kk": "[ʃer]",
+     "meaning_zh": "股票，股份",
+     "definition_en": "A part of the ownership of a company.",
+     "sentence_en": "He bought some shares in a technology company.",
+     "sentence_zh": "他買了一些科技公司的股票。",
+     "synonyms": [
+      "stock",
+      "equity"
+     ],
+     "collocations": [
+      "buy shares",
+      "sell shares"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "regulatory",
+     "pos": "adj.",
+     "kk": "[ˈreɡjələtɔːri]",
+     "meaning_zh": "監管的",
+     "definition_en": "Related to controlling an industry or activity.",
+     "sentence_en": "The bank must follow strict regulatory rules.",
+     "sentence_zh": "銀行必須遵守嚴格的監管規則。",
+     "synonyms": [
+      "supervisory",
+      "official"
+     ],
+     "collocations": [
+      "regulatory body",
+      "regulatory framework"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "scandal",
+     "pos": "n.",
+     "kk": "[ˈskændl]",
+     "meaning_zh": "醜聞",
+     "definition_en": "An event that shocks people because it is morally wrong.",
+     "sentence_en": "The company faced a scandal after the news report.",
+     "sentence_zh": "該公司在新聞報導後面臨醜聞。",
+     "synonyms": [
+      "disgrace",
+      "shame"
+     ],
+     "collocations": [
+      "financial scandal",
+      "political scandal"
+     ],
+     "toeic_common": false
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Has Australia's under-16s social media ban worked, one year on?",
+   "title_zh": "澳洲禁止 16 歲以下使用社群媒體，一年後有效嗎？",
+   "summary_en": "It has been one year since Australia banned social media for children under 16. Experts are now checking if the new rule is working well.",
+   "summary_zh": "澳洲禁止 16 歲以下兒童使用社群媒體已經一年了。專家們現在正在檢查這項新規定是否運作良好。",
+   "why_important_en": "This is the first law of its kind in the world, and other countries are watching the results.",
+   "why_important_zh": "這是世界上第一項此類法律，其他國家都在關注結果。",
+   "vocab": [
+    {
+     "word": "ban",
+     "pos": "n.",
+     "kk": "[bæn]",
+     "meaning_zh": "禁令",
+     "definition_en": "An official rule that says something is not allowed.",
+     "sentence_en": "There is a smoking ban in this office building.",
+     "sentence_zh": "這棟辦公大樓有禁菸令。",
+     "synonyms": [
+      "prohibition",
+      "restriction"
+     ],
+     "collocations": [
+      "impose a ban",
+      "lift a ban"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "effective",
+     "pos": "adj.",
+     "kk": "[ɪˈfektɪv]",
+     "meaning_zh": "有效的",
+     "definition_en": "Working well and producing the result you want.",
+     "sentence_en": "This new software is very effective for organizing files.",
+     "sentence_zh": "這個新軟體對於整理檔案非常有效。",
+     "synonyms": [
+      "productive",
+      "efficient"
+     ],
+     "collocations": [
+      "highly effective",
+      "cost effective"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "expert",
+     "pos": "n.",
+     "kk": "[ˈekspɜːrt]",
+     "meaning_zh": "專家",
+     "definition_en": "A person who knows a lot about a specific subject.",
+     "sentence_en": "We need an expert to fix our computer network.",
+     "sentence_zh": "我們需要一位專家來修理我們的電腦網路。",
+     "synonyms": [
+      "specialist",
+      "professional"
+     ],
+     "collocations": [
+      "industry expert",
+      "consult an expert"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "rule",
+     "pos": "n.",
+     "kk": "[ruːl]",
+     "meaning_zh": "規則",
+     "definition_en": "A statement that tells you what you must or must not do.",
+     "sentence_en": "Please follow the safety rules in the laboratory.",
+     "sentence_zh": "請遵守實驗室的安全規則。",
+     "synonyms": [
+      "regulation",
+      "guideline"
+     ],
+     "collocations": [
+      "follow the rules",
+      "break the rules"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+   "title_zh": "黛安娜王妃標誌性的「復仇裙」在紐約拍賣會以 580 萬美元售出",
+   "summary_en": "Princess Diana's famous dress was sold at an auction in New York. It sold for 5.8 million dollars. She wore it after her husband admitted to an affair.",
+   "summary_zh": "黛安娜王妃著名的禮服在紐約拍賣會上售出。它以 580 萬美元的價格成交。她在丈夫承認外遇後穿過這件衣服。",
+   "why_important_en": "The sale of this dress set a new record for auction prices.",
+   "why_important_zh": "這件禮服的銷售創下了拍賣價格的新紀錄。",
+   "vocab": [
+    {
+     "word": "iconic",
+     "pos": "adj.",
+     "kk": "[aɪˈkɑːnɪk]",
+     "meaning_zh": "標誌性的",
+     "definition_en": "Very famous and representing a particular time or place.",
+     "sentence_en": "The Eiffel Tower is an iconic symbol of Paris.",
+     "sentence_zh": "艾菲爾鐵塔是巴黎的標誌性象徵。",
+     "synonyms": [
+      "famous",
+      "legendary"
+     ],
+     "collocations": [
+      "iconic status",
+      "iconic design"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "auction",
+     "pos": "n.",
+     "kk": "[ˈɔːkʃn]",
+     "meaning_zh": "拍賣",
+     "definition_en": "A public sale where things are sold to the person who offers the most money.",
+     "sentence_en": "I bought this antique chair at an online auction.",
+     "sentence_zh": "我在線上拍賣會買了這張古董椅。",
+     "synonyms": [
+      "sale",
+      "bidding"
+     ],
+     "collocations": [
+      "hold an auction",
+      "auction house"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "record",
+     "pos": "n.",
+     "kk": "[ˈrekərd]",
+     "meaning_zh": "紀錄",
+     "definition_en": "The best or highest level that has ever been reached.",
+     "sentence_en": "Our team set a new record for sales this month.",
+     "sentence_zh": "我們團隊這個月創下了銷售新紀錄。",
+     "synonyms": [
+      "best",
+      "peak"
+     ],
+     "collocations": [
+      "break a record",
+      "set a record"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "admit",
+     "pos": "v.",
+     "kk": "[ədˈmɪt]",
+     "meaning_zh": "承認",
+     "definition_en": "To say that something is true, often when you do not want to.",
+     "sentence_en": "He had to admit that he made a mistake.",
+     "sentence_zh": "他不得不承認他犯了一個錯誤。",
+     "synonyms": [
+      "confess",
+      "acknowledge"
+     ],
+     "collocations": [
+      "admit the truth",
+      "admit defeat"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "US House approves stopgap funding measure to avert government shutdown",
+   "title_zh": "美國眾議院批准臨時撥款措施以避免政府停擺",
+   "summary_en": "The US House approved a short-term funding plan. This will stop the government from closing down in two days. The Senate still needs to pass it.",
+   "summary_zh": "美國眾議院批准了一項短期撥款計畫。這將阻止政府在兩天內停擺。參議院仍需通過該法案。",
+   "why_important_en": "This measure is necessary to keep government services running while leaders negotiate a longer-term budget.",
+   "why_important_zh": "這項措施對於在領導人協商長期預算時維持政府服務運作是必要的。",
+   "vocab": [
+    {
+     "word": "measure",
+     "pos": "n.",
+     "kk": "[ˈmeʒər]",
+     "meaning_zh": "措施，法案",
+     "definition_en": "An official action taken to achieve a goal.",
+     "sentence_en": "The company took a new measure to improve safety.",
+     "sentence_zh": "公司採取了一項新措施來提升安全性。",
+     "synonyms": [
+      "action",
+      "step"
+     ],
+     "collocations": [
+      "take measures",
+      "security measure"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "prevent",
+     "pos": "v.",
+     "kk": "[prɪˈvent]",
+     "meaning_zh": "防止，預防",
+     "definition_en": "To stop something from happening.",
+     "sentence_en": "Regular exercise can help prevent many health problems.",
+     "sentence_zh": "規律運動可以幫助預防許多健康問題。",
+     "synonyms": [
+      "avoid",
+      "stop"
+     ],
+     "collocations": [
+      "prevent accidents",
+      "prevent delay"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "negotiate",
+     "pos": "v.",
+     "kk": "[nɪˈɡoʊʃieɪt]",
+     "meaning_zh": "協商，談判",
+     "definition_en": "To discuss something to reach an agreement.",
+     "sentence_en": "We need to negotiate the price before signing the contract.",
+     "sentence_zh": "我們在簽約前需要協商價格。",
+     "synonyms": [
+      "bargain",
+      "discuss"
+     ],
+     "collocations": [
+      "negotiate a deal",
+      "negotiate terms"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "legislation",
+     "pos": "n.",
+     "kk": "[ˌledʒɪˈsleɪʃn]",
+     "meaning_zh": "法律，法規",
+     "definition_en": "A law or set of laws suggested by a government.",
+     "sentence_en": "The new legislation will help protect the environment.",
+     "sentence_zh": "這項新法規將有助於保護環境。",
+     "synonyms": [
+      "law",
+      "act"
+     ],
+     "collocations": [
+      "pass legislation",
+      "propose legislation"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-10/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-10/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-10/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-10/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-10/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-10/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-10/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-10/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-10/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-10/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-10/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-10/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-10/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-10/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-10/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-10/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-10/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-10/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-10/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-10/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-10/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-10/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-10/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-10/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-10/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-10/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-10/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-10/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-10/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-10/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-10/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-10/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-10/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-10/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-10/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-10/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-10/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-10/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-10/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-10/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-10/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-10/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-10/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-10/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-10/n5-w4-ex.mp3"
+ }
+}
