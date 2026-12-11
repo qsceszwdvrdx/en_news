@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-11",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "'The damage to Israel is huge': Ehud Olmert on Netanyahu's legacy and hopes for Eisenkot",
+   "title_zh": "「對以色列的傷害巨大」：奧爾默特談納坦雅胡的遺產與對埃森科特的期望",
+   "summary_en": "Israel has a new government led by Prime Minister Gadi Eisenkot after weeks of talks. Benjamin Netanyahu is no longer in power after leading the country for nearly 20 years. People are watching to see what the new leader can achieve.",
+   "summary_zh": "經過數週的談判，以色列由新任總理加迪·埃森科特領導新政府。班傑明·納坦雅胡在執政近20年後不再掌權。人們正關注新領導人能取得什麼成就。",
+   "why_important_en": "This news is important because it marks a major political change in Israel after two decades of Netanyahu's leadership.",
+   "why_important_zh": "這則新聞很重要，因為它標誌著以色列在納坦雅胡執政二十年後的重大政治轉變。",
+   "vocab": [
+    {
+     "word": "shift",
+     "pos": "n.",
+     "kk": "[ʃɪft]",
+     "meaning_zh": "轉變、改變",
+     "definition_en": "a change in position, direction, or condition",
+     "sentence_en": "After a long discussion, there was a clear shift in her attitude.",
+     "sentence_zh": "經過長時間的討論，她的態度有了明顯的轉變。",
+     "synonyms": [
+      "change",
+      "transition"
+     ],
+     "collocations": [
+      "shift in",
+      "night shift"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "negotiation",
+     "pos": "n.",
+     "kk": "[nɪˌɡoʊʃiˈeɪʃn]",
+     "meaning_zh": "談判、協商",
+     "definition_en": "official discussion to reach an agreement",
+     "sentence_en": "The salary negotiation with the new manager went very well.",
+     "sentence_zh": "與新經理的薪資談判進展順利。",
+     "synonyms": [
+      "discussion",
+      "bargaining"
+     ],
+     "collocations": [
+      "contract negotiation",
+      "under negotiation"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "elect",
+     "pos": "v.",
+     "kk": "[ɪˈlɛkt]",
+     "meaning_zh": "選出、選舉",
+     "definition_en": "to choose someone for a position by voting",
+     "sentence_en": "The team decided to elect Sarah as their new leader.",
+     "sentence_zh": "團隊決定選出莎拉擔任他們的新領導人。",
+     "synonyms": [
+      "choose",
+      "select"
+     ],
+     "collocations": [
+      "elect a leader",
+      "democratically elect"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "achieve",
+     "pos": "v.",
+     "kk": "[əˈtʃiːv]",
+     "meaning_zh": "達到、完成",
+     "definition_en": "to succeed in reaching a goal",
+     "sentence_en": "You need hard work to achieve your career goals.",
+     "sentence_zh": "你需要努力工作才能實現職涯目標。",
+     "synonyms": [
+      "accomplish",
+      "attain"
+     ],
+     "collocations": [
+      "achieve a goal",
+      "achieve success"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Buyer of Diana's 'revenge dress' that sold at auction for $5.8m revealed",
+   "title_zh": "戴安娜以 580 萬美元拍賣出之「復仇之裙」買家身分曝光",
+   "summary_en": "A fashion museum in Chile bought Princess Diana's famous revenge dress for 5.8 million dollars. The museum wants to add the dress to its main collection. It also plans to show the dress in a Paris exhibition.",
+   "summary_zh": "智利一家時尚博物館以 580 萬美元買下了戴安娜王妃著名的「復仇之裙」。該博物館希望將這件衣服加入其常設館藏中。它還計劃在巴黎的展覽中展示這件衣服。",
+   "why_important_en": "It shows how famous historical fashion items can fetch huge prices and be shared in international museum displays.",
+   "why_important_zh": "這展示了著名的歷史時尚物品如何能賣出巨額高價，並在國際博物館展覽中聯合展出。",
+   "vocab": [
+    {
+     "word": "auction",
+     "pos": "n.",
+     "kk": "[ˈɔːkʃn]",
+     "meaning_zh": "拍賣",
+     "definition_en": "a public sale where items are sold to the highest bidder",
+     "sentence_en": "They sold their old painting at a local auction yesterday.",
+     "sentence_zh": "他們昨天在當地的拍賣會上賣掉了舊畫。",
+     "synonyms": [
+      "sale",
+      "bidding"
+     ],
+     "collocations": [
+      "put up for auction",
+      "auction house"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "acquire",
+     "pos": "v.",
+     "kk": "[əˈkwaɪər]",
+     "meaning_zh": "取得、獲得",
+     "definition_en": "to get or buy something",
+     "sentence_en": "The company plans to acquire a small software firm next month.",
+     "sentence_zh": "該公司計劃下個月收購一家小型軟體公司。",
+     "synonyms": [
+      "obtain",
+      "gain"
+     ],
+     "collocations": [
+      "acquire knowledge",
+      "acquire a company"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "confirm",
+     "pos": "v.",
+     "kk": "[kənˈfɜːrm]",
+     "meaning_zh": "確認",
+     "definition_en": "to state that something is definitely true or correct",
+     "sentence_en": "Please send an email to confirm your flight reservation today.",
+     "sentence_zh": "請今天發送電子郵件以確認您的航班預訂。",
+     "synonyms": [
+      "verify",
+      "check"
+     ],
+     "collocations": [
+      "confirm a reservation",
+      "confirm details"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "exhibition",
+     "pos": "n.",
+     "kk": "[ˌɛksɪˈbɪʃn]",
+     "meaning_zh": "展覽",
+     "definition_en": "an event where objects are shown to the public",
+     "sentence_en": "We visited a modern art exhibition at the city museum.",
+     "sentence_zh": "我們參觀了市立博物館的現代藝術展覽。",
+     "synonyms": [
+      "show",
+      "display"
+     ],
+     "collocations": [
+      "art exhibition",
+      "hold an exhibition"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+   "title_zh": "當俄羅斯民眾詢問戰爭何時結束時，普丁稱征服烏克蘭東部「不可避免」",
+   "summary_en": "Russian President Putin spoke during a long phone-in event about the war in Ukraine. He said that winning control of eastern Ukraine cannot be stopped. He promised to keep fighting until Russia wins.",
+   "summary_zh": "俄羅斯總統普丁在一場漫長的電話連線活動中談到了烏克蘭戰爭。他表示控制烏克蘭東部是不可避免的。他承諾將繼續戰鬥直到俄羅斯獲勝。",
+   "why_important_en": "This is important because it shows Russia intends to continue the war despite ongoing questions about when it will end.",
+   "why_important_zh": "這很重要，因為它表明儘管人們持續詢問戰爭何時結束，俄羅斯仍打算繼續戰爭。",
+   "vocab": [
+    {
+     "word": "conquest",
+     "pos": "n.",
+     "kk": "[ˈkɑːŋkwest]",
+     "meaning_zh": "征服、佔領",
+     "definition_en": "taking control of a country or area by force",
+     "sentence_en": "History books tell stories about the conquest of ancient empires.",
+     "sentence_zh": "歷史書講述了古代帝國征服的故事。",
+     "synonyms": [
+      "takeover",
+      "mastery"
+     ],
+     "collocations": [
+      "conquest of",
+      "make a conquest"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "inevitable",
+     "pos": "adj.",
+     "kk": "[ɪnˈevɪtəbl]",
+     "meaning_zh": "不可避免的",
+     "definition_en": "certain to happen and impossible to avoid",
+     "sentence_en": "Change is an inevitable part of growing up in life.",
+     "sentence_zh": "改變是人生成長中不可避免的一部分。",
+     "synonyms": [
+      "unavoidable",
+      "certain"
+     ],
+     "collocations": [
+      "inevitable result",
+      "seem inevitable"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "vow",
+     "pos": "v.",
+     "kk": "[vaʊ]",
+     "meaning_zh": "誓言、承諾",
+     "definition_en": "to make a serious promise to do something",
+     "sentence_en": "The CEO vowed to improve customer service quality this year.",
+     "sentence_zh": "執行長誓言今年要提升客戶服務品質。",
+     "synonyms": [
+      "promise",
+      "pledge"
+     ],
+     "collocations": [
+      "vow to do",
+      "make a vow"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "continue",
+     "pos": "v.",
+     "kk": "[kənˈtɪnjuː]",
+     "meaning_zh": "繼續",
+     "definition_en": "to keep happening or doing something without stopping",
+     "sentence_en": "We will continue our meeting after a short coffee break.",
+     "sentence_zh": "我們會在短暫的咖啡休息時間後繼續開會。",
+     "synonyms": [
+      "proceed",
+      "keep going"
+     ],
+     "collocations": [
+      "continue working",
+      "continue to grow"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Looking back at the career of American Pie singer Don McLean",
+   "title_zh": "回顧《美國派》歌手唐·麥克林的職業生涯",
+   "summary_en": "Don McLean, the famous American folk singer, has died at the age of 81. He was well known for his famous 1971 song American Pie. The news remembers his long and successful music career.",
+   "summary_zh": "著名的美國民謠歌手唐·麥克林逝世，享壽 81 歲。他以 1971 年的著名歌曲《美國派》而聞名。這則新聞回顧了他漫長而成功的音樂生涯。",
+   "why_important_en": "The death of Don McLean marks the end of an era for an influential figure in classic American pop music.",
+   "why_important_zh": "唐·麥克林的去世標誌著美國經典流行音樂界一個具影響力人物的時代結束。",
+   "vocab": [
+    {
+     "word": "career",
+     "pos": "n.",
+     "kk": "[kəˈrɪr]",
+     "meaning_zh": "職涯、事業",
+     "definition_en": "a job or profession that someone does for a long time",
+     "sentence_en": "She built a successful career in marketing over ten years.",
+     "sentence_zh": "十年來她在行銷領域建立了成功的事業。",
+     "synonyms": [
+      "profession",
+      "occupation"
+     ],
+     "collocations": [
+      "career path",
+      "career choice"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "hit",
+     "pos": "n.",
+     "kk": "[hɪt]",
+     "meaning_zh": "熱門作品、轟動一時的事物",
+     "definition_en": "a very successful song, movie, or product",
+     "sentence_en": "The band's new album became an instant hit worldwide.",
+     "sentence_zh": "這支樂團的新專輯迅速在全球掀起轟動。",
+     "synonyms": [
+      "success",
+      "bestseller"
+     ],
+     "collocations": [
+      "huge hit",
+      "hit song"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "include",
+     "pos": "v.",
+     "kk": "[ɪnˈkluːd]",
+     "meaning_zh": "包含、包括",
+     "definition_en": "to have someone or something as a part of a group",
+     "sentence_en": "The lunch price includes a drink and a small dessert.",
+     "sentence_zh": "午餐價格包含一杯飲料和一份小甜點。",
+     "synonyms": [
+      "contain",
+      "involve"
+     ],
+     "collocations": [
+      "include service",
+      "tax included"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "folk",
+     "pos": "adj.",
+     "kk": "[foʊk]",
+     "meaning_zh": "民俗的、民間的",
+     "definition_en": "traditional to the ordinary people of a culture",
+     "sentence_en": "My grandfather enjoys listening to traditional folk music at home.",
+     "sentence_zh": "我爺爺喜歡在家聽傳統民謠音樂。",
+     "synonyms": [
+      "traditional",
+      "popular"
+     ],
+     "collocations": [
+      "folk music",
+      "folk art"
+     ],
+     "toeic_common": false
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Who is Time Person of The Year Dario Amodei?",
+   "title_zh": "誰是《時代》年度風雲人物達里奧·阿莫代？",
+   "summary_en": "Dario Amodei was named Time Person of the Year due to his work in artificial intelligence. This comes at a time when rapid AI progress causes growing worries about technology. People are paying more attention to how AI affects society.",
+   "summary_zh": "達里奧·阿莫代因其在人工智慧領域的工作而被選為《時代》年度風雲人物。與此同時，人工智慧的快速發展引發了人們對科技日益增加的疑慮。人們正更加關注人工智慧對社會的影響。",
+   "why_important_en": "It highlights how central AI technology and its leaders have become to global news and societal debates.",
+   "why_important_zh": "這凸顯了人工智慧技術及其領導者在全球新聞與社會討論中已變得多麼重要。",
+   "vocab": [
+    {
+     "word": "advance",
+     "pos": "n.",
+     "kk": "[ədˈvæns]",
+     "meaning_zh": "進步、進展",
+     "definition_en": "forward movement or development in a field",
+     "sentence_en": "Medical advances have helped people live longer and healthier lives.",
+     "sentence_zh": "醫學的進步幫助人們生活得更長久、更健康。",
+     "synonyms": [
+      "progress",
+      "improvement"
+     ],
+     "collocations": [
+      "technological advance",
+      "scientific advance"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "trigger",
+     "pos": "v.",
+     "kk": "[ˈtrɪɡər]",
+     "meaning_zh": "引發、觸發",
+     "definition_en": "to cause an event or reaction to happen",
+     "sentence_en": "Cold weather can trigger health problems for older people.",
+     "sentence_zh": "寒冷的天氣可能會引發老年人的健康問題。",
+     "synonyms": [
+      "cause",
+      "spark"
+     ],
+     "collocations": [
+      "trigger an alarm",
+      "trigger a response"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "increase",
+     "pos": "v.",
+     "kk": "[ɪnˈkriːs]",
+     "meaning_zh": "增加、提高",
+     "definition_en": "to become or make something larger in size or number",
+     "sentence_en": "The store will increase prices starting next month.",
+     "sentence_zh": "該商店將從下個月開始調漲價格。",
+     "synonyms": [
+      "raise",
+      "boost"
+     ],
+     "collocations": [
+      "increase sales",
+      "increase value"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "technology",
+     "pos": "n.",
+     "kk": "[tekˈnɑːlədʒi]",
+     "meaning_zh": "科技、技術",
+     "definition_en": "knowledge, equipment, and methods used in science and industry",
+     "sentence_en": "Modern technology makes working from home much easier for everyone.",
+     "sentence_zh": "現代科技讓大家居家辦公變得更加容易。",
+     "synonyms": [
+      "tech",
+      "machinery"
+     ],
+     "collocations": [
+      "modern technology",
+      "information technology"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-11/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-11/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-11/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-11/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-11/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-11/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-11/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-11/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-11/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-11/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-11/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-11/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-11/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-11/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-11/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-11/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-11/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-11/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-11/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-11/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-11/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-11/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-11/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-11/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-11/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-11/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-11/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-11/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-11/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-11/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-11/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-11/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-11/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-11/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-11/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-11/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-11/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-11/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-11/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-11/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-11/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-11/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-11/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-11/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-11/n5-w4-ex.mp3"
+ }
+}

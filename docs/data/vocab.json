@@ -1,5 +1,349 @@
 [
 {
+"w": "auction",
+"pos": "n.",
+"kk": "[ˈɔːkʃn]",
+"zh": "拍賣",
+"def": "a public sale where items are sold to the highest bidder",
+"ex": "They sold their old painting at a local auction yesterday.",
+"exzh": "他們昨天在當地的拍賣會上賣掉了舊畫。",
+"a": "audio/2026-12-11/n2-w1.mp3",
+"d": [
+[
+"2026-12-11",
+2
+],
+[
+"2026-12-10",
+4
+]
+]
+},
+{
+"w": "elect",
+"pos": "v.",
+"kk": "[ɪˈlɛkt]",
+"zh": "選出、選舉",
+"def": "to choose someone for a position by voting",
+"ex": "The team decided to elect Sarah as their new leader.",
+"exzh": "團隊決定選出莎拉擔任他們的新領導人。",
+"a": "audio/2026-12-11/n1-w3.mp3",
+"d": [
+[
+"2026-12-11",
+1
+],
+[
+"2026-12-09",
+1
+]
+]
+},
+{
+"w": "confirm",
+"pos": "v.",
+"kk": "[kənˈfɜːrm]",
+"zh": "確認",
+"def": "to state that something is definitely true or correct",
+"ex": "Please send an email to confirm your flight reservation today.",
+"exzh": "請今天發送電子郵件以確認您的航班預訂。",
+"a": "audio/2026-12-11/n2-w3.mp3",
+"d": [
+[
+"2026-12-11",
+2
+],
+[
+"2026-12-07",
+1
+],
+[
+"2026-12-06",
+2
+],
+[
+"2026-11-24",
+3
+],
+[
+"2026-11-15",
+1
+]
+]
+},
+{
+"w": "shift",
+"pos": "n.",
+"kk": "[ʃɪft]",
+"zh": "轉變、改變",
+"def": "a change in position, direction, or condition",
+"ex": "After a long discussion, there was a clear shift in her attitude.",
+"exzh": "經過長時間的討論，她的態度有了明顯的轉變。",
+"a": "audio/2026-12-11/n1-w1.mp3",
+"d": [
+[
+"2026-12-11",
+1
+]
+]
+},
+{
+"w": "negotiation",
+"pos": "n.",
+"kk": "[nɪˌɡoʊʃiˈeɪʃn]",
+"zh": "談判、協商",
+"def": "official discussion to reach an agreement",
+"ex": "The salary negotiation with the new manager went very well.",
+"exzh": "與新經理的薪資談判進展順利。",
+"a": "audio/2026-12-11/n1-w2.mp3",
+"d": [
+[
+"2026-12-11",
+1
+]
+]
+},
+{
+"w": "achieve",
+"pos": "v.",
+"kk": "[əˈtʃiːv]",
+"zh": "達到、完成",
+"def": "to succeed in reaching a goal",
+"ex": "You need hard work to achieve your career goals.",
+"exzh": "你需要努力工作才能實現職涯目標。",
+"a": "audio/2026-12-11/n1-w4.mp3",
+"d": [
+[
+"2026-12-11",
+1
+]
+]
+},
+{
+"w": "acquire",
+"pos": "v.",
+"kk": "[əˈkwaɪər]",
+"zh": "取得、獲得",
+"def": "to get or buy something",
+"ex": "The company plans to acquire a small software firm next month.",
+"exzh": "該公司計劃下個月收購一家小型軟體公司。",
+"a": "audio/2026-12-11/n2-w2.mp3",
+"d": [
+[
+"2026-12-11",
+2
+]
+]
+},
+{
+"w": "exhibition",
+"pos": "n.",
+"kk": "[ˌɛksɪˈbɪʃn]",
+"zh": "展覽",
+"def": "an event where objects are shown to the public",
+"ex": "We visited a modern art exhibition at the city museum.",
+"exzh": "我們參觀了市立博物館的現代藝術展覽。",
+"a": "audio/2026-12-11/n2-w4.mp3",
+"d": [
+[
+"2026-12-11",
+2
+]
+]
+},
+{
+"w": "conquest",
+"pos": "n.",
+"kk": "[ˈkɑːŋkwest]",
+"zh": "征服、佔領",
+"def": "taking control of a country or area by force",
+"ex": "History books tell stories about the conquest of ancient empires.",
+"exzh": "歷史書講述了古代帝國征服的故事。",
+"a": "audio/2026-12-11/n3-w1.mp3",
+"d": [
+[
+"2026-12-11",
+3
+]
+]
+},
+{
+"w": "inevitable",
+"pos": "adj.",
+"kk": "[ɪnˈevɪtəbl]",
+"zh": "不可避免的",
+"def": "certain to happen and impossible to avoid",
+"ex": "Change is an inevitable part of growing up in life.",
+"exzh": "改變是人生成長中不可避免的一部分。",
+"a": "audio/2026-12-11/n3-w2.mp3",
+"d": [
+[
+"2026-12-11",
+3
+]
+]
+},
+{
+"w": "vow",
+"pos": "v.",
+"kk": "[vaʊ]",
+"zh": "誓言、承諾",
+"def": "to make a serious promise to do something",
+"ex": "The CEO vowed to improve customer service quality this year.",
+"exzh": "執行長誓言今年要提升客戶服務品質。",
+"a": "audio/2026-12-11/n3-w3.mp3",
+"d": [
+[
+"2026-12-11",
+3
+]
+]
+},
+{
+"w": "continue",
+"pos": "v.",
+"kk": "[kənˈtɪnjuː]",
+"zh": "繼續",
+"def": "to keep happening or doing something without stopping",
+"ex": "We will continue our meeting after a short coffee break.",
+"exzh": "我們會在短暫的咖啡休息時間後繼續開會。",
+"a": "audio/2026-12-11/n3-w4.mp3",
+"d": [
+[
+"2026-12-11",
+3
+]
+]
+},
+{
+"w": "career",
+"pos": "n.",
+"kk": "[kəˈrɪr]",
+"zh": "職涯、事業",
+"def": "a job or profession that someone does for a long time",
+"ex": "She built a successful career in marketing over ten years.",
+"exzh": "十年來她在行銷領域建立了成功的事業。",
+"a": "audio/2026-12-11/n4-w1.mp3",
+"d": [
+[
+"2026-12-11",
+4
+]
+]
+},
+{
+"w": "hit",
+"pos": "n.",
+"kk": "[hɪt]",
+"zh": "熱門作品、轟動一時的事物",
+"def": "a very successful song, movie, or product",
+"ex": "The band's new album became an instant hit worldwide.",
+"exzh": "這支樂團的新專輯迅速在全球掀起轟動。",
+"a": "audio/2026-12-11/n4-w2.mp3",
+"d": [
+[
+"2026-12-11",
+4
+]
+]
+},
+{
+"w": "include",
+"pos": "v.",
+"kk": "[ɪnˈkluːd]",
+"zh": "包含、包括",
+"def": "to have someone or something as a part of a group",
+"ex": "The lunch price includes a drink and a small dessert.",
+"exzh": "午餐價格包含一杯飲料和一份小甜點。",
+"a": "audio/2026-12-11/n4-w3.mp3",
+"d": [
+[
+"2026-12-11",
+4
+]
+]
+},
+{
+"w": "folk",
+"pos": "adj.",
+"kk": "[foʊk]",
+"zh": "民俗的、民間的",
+"def": "traditional to the ordinary people of a culture",
+"ex": "My grandfather enjoys listening to traditional folk music at home.",
+"exzh": "我爺爺喜歡在家聽傳統民謠音樂。",
+"a": "audio/2026-12-11/n4-w4.mp3",
+"d": [
+[
+"2026-12-11",
+4
+]
+]
+},
+{
+"w": "advance",
+"pos": "n.",
+"kk": "[ədˈvæns]",
+"zh": "進步、進展",
+"def": "forward movement or development in a field",
+"ex": "Medical advances have helped people live longer and healthier lives.",
+"exzh": "醫學的進步幫助人們生活得更長久、更健康。",
+"a": "audio/2026-12-11/n5-w1.mp3",
+"d": [
+[
+"2026-12-11",
+5
+]
+]
+},
+{
+"w": "trigger",
+"pos": "v.",
+"kk": "[ˈtrɪɡər]",
+"zh": "引發、觸發",
+"def": "to cause an event or reaction to happen",
+"ex": "Cold weather can trigger health problems for older people.",
+"exzh": "寒冷的天氣可能會引發老年人的健康問題。",
+"a": "audio/2026-12-11/n5-w2.mp3",
+"d": [
+[
+"2026-12-11",
+5
+]
+]
+},
+{
+"w": "increase",
+"pos": "v.",
+"kk": "[ɪnˈkriːs]",
+"zh": "增加、提高",
+"def": "to become or make something larger in size or number",
+"ex": "The store will increase prices starting next month.",
+"exzh": "該商店將從下個月開始調漲價格。",
+"a": "audio/2026-12-11/n5-w3.mp3",
+"d": [
+[
+"2026-12-11",
+5
+]
+]
+},
+{
+"w": "technology",
+"pos": "n.",
+"kk": "[tekˈnɑːlədʒi]",
+"zh": "科技、技術",
+"def": "knowledge, equipment, and methods used in science and industry",
+"ex": "Modern technology makes working from home much easier for everyone.",
+"exzh": "現代科技讓大家居家辦公變得更加容易。",
+"a": "audio/2026-12-11/n5-w4.mp3",
+"d": [
+[
+"2026-12-11",
+5
+]
+]
+},
+{
 "w": "scandal",
 "pos": "n.",
 "kk": "[ˈskændl]",
@@ -272,22 +616,6 @@
 ]
 },
 {
-"w": "auction",
-"pos": "n.",
-"kk": "[ˈɔːkʃn]",
-"zh": "拍賣",
-"def": "A public sale where things are sold to the person who offers the most money.",
-"ex": "I bought this antique chair at an online auction.",
-"exzh": "我在線上拍賣會買了這張古董椅。",
-"a": "audio/2026-12-10/n4-w2.mp3",
-"d": [
-[
-"2026-12-10",
-4
-]
-]
-},
-{
 "w": "measure",
 "pos": "n.",
 "kk": "[ˈmeʒər]",
@@ -471,22 +799,6 @@
 ],
 [
 "2026-11-13",
-1
-]
-]
-},
-{
-"w": "elect",
-"pos": "v.",
-"kk": "[ɪˈlɛkt]",
-"zh": "選舉；推選",
-"def": "to choose someone for an official position by voting",
-"ex": "The team will elect a new leader during tomorrow's meeting.",
-"exzh": "團隊將在明天的會議中選出一位新組長。",
-"a": "audio/2026-12-09/n1-w1.mp3",
-"d": [
-[
-"2026-12-09",
 1
 ]
 ]
@@ -1004,34 +1316,6 @@
 [
 "2026-12-08",
 5
-]
-]
-},
-{
-"w": "confirm",
-"pos": "v.",
-"kk": "[kənˈfɝm]",
-"zh": "證實；確認",
-"def": "to state that something is definitely true or correct",
-"ex": "Please check your email to confirm your hotel reservation.",
-"exzh": "請檢查您的電子郵件以確認飯店預訂。",
-"a": "audio/2026-12-07/n1-w2.mp3",
-"d": [
-[
-"2026-12-07",
-1
-],
-[
-"2026-12-06",
-2
-],
-[
-"2026-11-24",
-3
-],
-[
-"2026-11-15",
-1
 ]
 ]
 },
@@ -2319,7 +2603,7 @@
 "def": "The state of being safe and protected.",
 "ex": "The building has very tight security at the front door.",
 "exzh": "這棟大樓的前門有非常嚴密的保全。",
-"a": "audio/2026-12-03/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2351,7 +2635,7 @@
 "def": "A person who is in charge of a group or country.",
 "ex": "She is a great leader for our sales team.",
 "exzh": "她是我們銷售團隊很棒的領導者。",
-"a": "audio/2026-12-03/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2371,7 +2655,7 @@
 "def": "Something that is good or helpful for a person or group.",
 "ex": "The new law is in the best interest of the public.",
 "exzh": "這項新法律符合大眾的最佳利益。",
-"a": "audio/2026-12-03/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2391,7 +2675,7 @@
 "def": "To create or make something new.",
 "ex": "The team is working to develop a new mobile app.",
 "exzh": "團隊正在努力開發一款新的手機應用程式。",
-"a": "audio/2026-12-03/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2411,7 +2695,7 @@
 "def": "To cover a larger area or affect more people.",
 "ex": "The fire started to spread to the next building.",
 "exzh": "火勢開始蔓延到隔壁建築物。",
-"a": "audio/2026-12-03/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2431,7 +2715,7 @@
 "def": "The act of working together with others to achieve a goal.",
 "ex": "We need your cooperation to finish this project on time.",
 "exzh": "我們需要你的合作才能準時完成這個專案。",
-"a": "audio/2026-12-03/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2447,7 +2731,7 @@
 "def": "To make something stronger or more serious.",
 "ex": "They want to deepen their friendship over the summer.",
 "exzh": "他們想在夏天加深彼此的友誼。",
-"a": "audio/2026-12-03/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2463,7 +2747,7 @@
 "def": "To tell someone about a possible danger.",
 "ex": "The weather report warned us about the heavy rain.",
 "exzh": "天氣預報警告我們會有大雨。",
-"a": "audio/2026-12-03/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2479,7 +2763,7 @@
 "def": "Unfriendly or showing strong dislike.",
 "ex": "He had a hostile attitude toward the new rules.",
 "exzh": "他對新規定抱持敵對的態度。",
-"a": "audio/2026-12-03/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2495,7 +2779,7 @@
 "def": "Land that belongs to a specific country or group.",
 "ex": "The company is expanding into new sales territory.",
 "exzh": "公司正在擴展新的銷售領域。",
-"a": "audio/2026-12-03/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2511,7 +2795,7 @@
 "def": "The act of making something bigger.",
 "ex": "The company announced an expansion of its office space.",
 "exzh": "公司宣布擴大辦公空間。",
-"a": "audio/2026-12-03/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2527,7 +2811,7 @@
 "def": "The power to change how someone thinks or acts.",
 "ex": "She has a lot of influence on her younger brother.",
 "exzh": "她對她弟弟有很大的影響力。",
-"a": "audio/2026-12-03/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2543,7 +2827,7 @@
 "def": "Having a large number of people living in an area.",
 "ex": "Tokyo is one of the most populous cities in the world.",
 "exzh": "東京是世界上人口最稠密的城市之一。",
-"a": "audio/2026-12-03/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2559,7 +2843,7 @@
 "def": "Not the same for everyone; unfair.",
 "ex": "The team felt the rules were unequal for new members.",
 "exzh": "團隊覺得這些規則對新成員來說是不平等的。",
-"a": "audio/2026-12-03/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2575,7 +2859,7 @@
 "def": "A person who puts money into a business to make a profit.",
 "ex": "The investor decided to buy shares in the new startup.",
 "exzh": "那位投資者決定購買這家新創公司的股票。",
-"a": "audio/2026-12-03/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2591,7 +2875,7 @@
 "def": "A person who has at least one billion dollars.",
 "ex": "The billionaire donated money to build a new library.",
 "exzh": "那位億萬富翁捐錢蓋了一座新圖書館。",
-"a": "audio/2026-12-03/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2607,7 +2891,7 @@
 "def": "Something said or done to show respect for someone.",
 "ex": "The concert was a tribute to the famous singer.",
 "exzh": "這場音樂會是向那位知名歌手致敬。",
-"a": "audio/2026-12-03/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",
@@ -2623,7 +2907,7 @@
 "def": "Known by many people.",
 "ex": "This restaurant is famous for its delicious pizza.",
 "exzh": "這家餐廳以美味的披薩聞名。",
-"a": "audio/2026-12-03/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-03",

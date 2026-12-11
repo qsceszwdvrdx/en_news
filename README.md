@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-10（[中文版](news/2026-12-10.md)｜[English only](news_en/2026-12-10.md)）
+## 最新一期：2026-12-11（[中文版](news/2026-12-11.md)｜[English only](news_en/2026-12-11.md)）
 
-1. Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM
-2. Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker
-3. Has Australia's under-16s social media ban worked, one year on?
-4. Diana's iconic 'revenge dress' sells for $5.8m at New York auction
-5. US House approves stopgap funding measure to avert government shutdown
+1. 'The damage to Israel is huge': Ehud Olmert on Netanyahu's legacy and hopes for Eisenkot
+2. Buyer of Diana's 'revenge dress' that sold at auction for $5.8m revealed
+3. Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end
+4. Looking back at the career of American Pie singer Don McLean
+5. Who is Time Person of The Year Dario Amodei?
 
 ## 歷史清單
 
+- 2026-12-11：[中文版](news/2026-12-11.md)｜[English only](news_en/2026-12-11.md)｜[Anki](anki/2026-12-11.csv)
 - 2026-12-10：[中文版](news/2026-12-10.md)｜[English only](news_en/2026-12-10.md)｜[Anki](anki/2026-12-10.csv)
 - 2026-12-09：[中文版](news/2026-12-09.md)｜[English only](news_en/2026-12-09.md)｜[Anki](anki/2026-12-09.csv)
 - 2026-12-08：[中文版](news/2026-12-08.md)｜[English only](news_en/2026-12-08.md)｜[Anki](anki/2026-12-08.csv)
@@ -29,7 +30,6 @@
 - 2026-11-28：[中文版](news/2026-11-28.md)｜[English only](news_en/2026-11-28.md)｜[Anki](anki/2026-11-28.csv)
 - 2026-11-27：[中文版](news/2026-11-27.md)｜[English only](news_en/2026-11-27.md)｜[Anki](anki/2026-11-27.csv)
 - 2026-11-26：[中文版](news/2026-11-26.md)｜[English only](news_en/2026-11-26.md)｜[Anki](anki/2026-11-26.csv)
-- 2026-11-25：[中文版](news/2026-11-25.md)｜[English only](news_en/2026-11-25.md)｜[Anki](anki/2026-11-25.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句
