@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-11（[中文版](news/2026-12-11.md)｜[English only](news_en/2026-12-11.md)）
+## 最新一期：2026-12-12（[中文版](news/2026-12-12.md)｜[English only](news_en/2026-12-12.md)）
 
-1. 'The damage to Israel is huge': Ehud Olmert on Netanyahu's legacy and hopes for Eisenkot
-2. Buyer of Diana's 'revenge dress' that sold at auction for $5.8m revealed
-3. Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end
-4. Looking back at the career of American Pie singer Don McLean
-5. Who is Time Person of The Year Dario Amodei?
+1. Senate passes short-term spending bill to avert government shutdown
+2. Eritrea condemns UK’s visa ban after clash over migrant returns
+3. One person dead and another injured in ‘targeted attack’ on Milwaukee mosque
+4. Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings
+5. What we know about the Milwaukee Islamic center shooting
 
 ## 歷史清單
 
+- 2026-12-12：[中文版](news/2026-12-12.md)｜[English only](news_en/2026-12-12.md)｜[Anki](anki/2026-12-12.csv)
 - 2026-12-11：[中文版](news/2026-12-11.md)｜[English only](news_en/2026-12-11.md)｜[Anki](anki/2026-12-11.csv)
 - 2026-12-10：[中文版](news/2026-12-10.md)｜[English only](news_en/2026-12-10.md)｜[Anki](anki/2026-12-10.csv)
 - 2026-12-09：[中文版](news/2026-12-09.md)｜[English only](news_en/2026-12-09.md)｜[Anki](anki/2026-12-09.csv)
@@ -29,7 +30,6 @@
 - 2026-11-29：[中文版](news/2026-11-29.md)｜[English only](news_en/2026-11-29.md)｜[Anki](anki/2026-11-29.csv)
 - 2026-11-28：[中文版](news/2026-11-28.md)｜[English only](news_en/2026-11-28.md)｜[Anki](anki/2026-11-28.csv)
 - 2026-11-27：[中文版](news/2026-11-27.md)｜[English only](news_en/2026-11-27.md)｜[Anki](anki/2026-11-27.csv)
-- 2026-11-26：[中文版](news/2026-11-26.md)｜[English only](news_en/2026-11-26.md)｜[Anki](anki/2026-11-26.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句

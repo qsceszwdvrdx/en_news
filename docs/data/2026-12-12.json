@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-12",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Senate passes short-term spending bill to avert government shutdown",
+   "title_zh": "美參議院通過短期支出法案以避免政府關門",
+   "summary_en": "The US Senate passed a short-term bill to avoid a government shutdown. A court also ruled to protect a senator's free speech rights after he urged troops to refuse unlawful orders.",
+   "summary_zh": "美國參議院通過了一項短期支出法案以避免政府停擺。同時，法院也裁定保護一名參議員的言論自由，該議員曾呼籲軍人拒絕違法命令。",
+   "why_important_en": "This temporary bill keeps the government running and prevents important public services from stopping.",
+   "why_important_zh": "這項臨時法案讓政府能維持運作，避免重要的公共服務中斷。",
+   "vocab": [
+    {
+     "word": "pass",
+     "pos": "v.",
+     "kk": "[pæs]",
+     "meaning_zh": "通過（法案、考試等）",
+     "definition_en": "to officially approve a law or succeed in a test",
+     "sentence_en": "I hope all the new employees will pass the final training test.",
+     "sentence_zh": "我希望所有新員工都能通過最後的培訓測驗。",
+     "synonyms": [
+      "approve",
+      "succeed"
+     ],
+     "collocations": [
+      "pass a bill",
+      "pass a test"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "measure",
+     "pos": "n.",
+     "kk": "[ˈmɛʒɚ]",
+     "meaning_zh": "措施，辦法",
+     "definition_en": "an action taken to achieve a goal or solve a problem",
+     "sentence_en": "Our office took a new safety measure to protect customer data.",
+     "sentence_zh": "我們辦公室採取了新的安全措施來保護客戶資料。",
+     "synonyms": [
+      "action",
+      "step"
+     ],
+     "collocations": [
+      "take measures",
+      "safety measure"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "avoid",
+     "pos": "v.",
+     "kk": "[əˈvɔɪd]",
+     "meaning_zh": "避免，避開",
+     "definition_en": "to stay away from someone or something",
+     "sentence_en": "Please book early to avoid the heavy holiday traffic.",
+     "sentence_zh": "請提早預訂以避開擁擠的假期車潮。",
+     "synonyms": [
+      "prevent",
+      "escape"
+     ],
+     "collocations": [
+      "avoid problems",
+      "avoid mistakes"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "refuse",
+     "pos": "v.",
+     "kk": "[rɪˈfjuz]",
+     "meaning_zh": "拒絕",
+     "definition_en": "to say firmly that you will not do or accept something",
+     "sentence_en": "The manager had to refuse our request for a longer vacation.",
+     "sentence_zh": "經理不得不拒絕我們延長假期的請求。",
+     "synonyms": [
+      "decline",
+      "reject"
+     ],
+     "collocations": [
+      "refuse an offer",
+      "refuse to pay"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+   "title_zh": "在移民遣返衝突後，厄利垂亞譴責英國實施簽證禁令",
+   "summary_en": "The UK stopped giving visas to visitors from Eritrea because Eritrea refused to take back rejected asylum seekers. The government of Eritrea strongly criticized this decision.",
+   "summary_zh": "由於厄利垂亞拒絕接收被遣返的庇護申請者，英國暫停向該國訪客發放簽證。厄利垂亞政府強烈批評了這項決定。",
+   "why_important_en": "This dispute makes travel between the two countries difficult and shows growing diplomatic tensions over migration.",
+   "why_important_zh": "這場爭端使兩國之間的往來變得困難，並凸顯出在移民議題上日益緊張的外交關係。",
+   "vocab": [
+    {
+     "word": "ban",
+     "pos": "v.",
+     "kk": "[bæn]",
+     "meaning_zh": "禁止",
+     "definition_en": "to forbid people from doing something officially",
+     "sentence_en": "The company decided to ban personal phone calls during work hours.",
+     "sentence_zh": "公司決定在上班時間禁止打私人電話。",
+     "synonyms": [
+      "forbid",
+      "prohibit"
+     ],
+     "collocations": [
+      "ban visitors",
+      "ban smoking"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "visitor",
+     "pos": "n.",
+     "kk": "[ˈvɪzɪtɚ]",
+     "meaning_zh": "訪客，參觀者",
+     "definition_en": "a person who goes to visit a person or place",
+     "sentence_en": "All visitors must sign their names at the front reception desk.",
+     "sentence_zh": "所有訪客都必須在前端接待處簽名登記。",
+     "synonyms": [
+      "guest",
+      "caller"
+     ],
+     "collocations": [
+      "welcome visitors",
+      "foreign visitor"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "reject",
+     "pos": "v.",
+     "kk": "[rɪˈdʒɛkt]",
+     "meaning_zh": "拒絕，不接受",
+     "definition_en": "to not accept an idea, product, or application",
+     "sentence_en": "The bank decided to reject his loan application this morning.",
+     "sentence_zh": "銀行今天早上決定拒絕他的貸款申請。",
+     "synonyms": [
+      "turn down",
+      "decline"
+     ],
+     "collocations": [
+      "reject an application",
+      "reject an offer"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "suspend",
+     "pos": "v.",
+     "kk": "[səˈspɛnd]",
+     "meaning_zh": "暫停，中止",
+     "definition_en": "to stop something for a short period of time",
+     "sentence_en": "The airline had to suspend flights because of the bad weather.",
+     "sentence_zh": "因為天氣惡劣，航空公司不得不暫停航班。",
+     "synonyms": [
+      "pause",
+      "halt"
+     ],
+     "collocations": [
+      "suspend service",
+      "suspend an account"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+   "title_zh": "密爾瓦基清真寺遭「針對性襲擊」，釀一死一傷",
+   "summary_en": "An attacker opened fire at a mosque in Milwaukee on Friday afternoon. Police said one person was killed and another was wounded in the attack.",
+   "summary_zh": "一名攻擊者於週五下午在密爾瓦基的一座清真寺開火。警方表示，該襲擊造成一人死亡、另一人受傷。",
+   "why_important_en": "This violent incident raises serious safety concerns for religious places and local communities.",
+   "why_important_zh": "這起暴力事件引發了對宗教場所和當地社群安全的嚴重擔憂。",
+   "vocab": [
+    {
+     "word": "target",
+     "pos": "v.",
+     "kk": "[ˈtɑrɡɪt]",
+     "meaning_zh": "把……作為目標",
+     "definition_en": "to direct an action, attack, or product at someone",
+     "sentence_en": "Our new advertising campaign will target young college students.",
+     "sentence_zh": "我們的新廣告活動將把年輕大學生作為目標客群。",
+     "synonyms": [
+      "aim at",
+      "focus on"
+     ],
+     "collocations": [
+      "target a market",
+      "target customers"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "attack",
+     "pos": "n.",
+     "kk": "[əˈtæk]",
+     "meaning_zh": "襲擊，攻擊",
+     "definition_en": "an act of violence intended to hurt someone or something",
+     "sentence_en": "The company system was protected against a serious computer attack.",
+     "sentence_zh": "公司系統受到了保護，免於一場嚴重的電腦攻擊。",
+     "synonyms": [
+      "assault",
+      "strike"
+     ],
+     "collocations": [
+      "launch an attack",
+      "prevent an attack"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "community",
+     "pos": "n.",
+     "kk": "[kəˈmjunətɪ]",
+     "meaning_zh": "社群，社區",
+     "definition_en": "a group of people living in the same area or sharing interests",
+     "sentence_en": "We want to build a friendly community for all our members.",
+     "sentence_zh": "我們想為所有成員建立一個友善的社群。",
+     "synonyms": [
+      "society",
+      "neighborhood"
+     ],
+     "collocations": [
+      "local community",
+      "community center"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "appear",
+     "pos": "v.",
+     "kk": "[əˈpɪr]",
+     "meaning_zh": "似乎，看來",
+     "definition_en": "to seem to be a particular way",
+     "sentence_en": "The client appears very satisfied with our presentation today.",
+     "sentence_zh": "客戶今天看來對我們的簡報非常滿意。",
+     "synonyms": [
+      "seem",
+      "look"
+     ],
+     "collocations": [
+      "appear likely",
+      "appear happy"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings",
+   "title_zh": "塞爾維亞炸藥工廠巨大爆炸波及房屋建築，數百人受傷",
+   "summary_en": "A huge explosion happened at an explosives factory in Serbia, causing damage to many nearby houses. Many people were hurt in the blast, and officials expressed sympathy for the victims.",
+   "summary_zh": "塞爾維亞一間炸藥工廠發生巨大爆炸，導致附近多處房屋受損。許多人在爆炸中受傷，官員已向受害者表達慰問。",
+   "why_important_en": "Industrial accidents can cause severe damage to workers and nearby residents, showing the need for strict factory safety rules.",
+   "why_important_zh": "工業意外可能對工人和周邊居民造成嚴重損害，突顯出嚴格工廠安全規範的必要性。",
+   "vocab": [
+    {
+     "word": "facility",
+     "pos": "n.",
+     "kk": "[fəˈsɪlətɪ]",
+     "meaning_zh": "設施，場所",
+     "definition_en": "a place or building used for a particular purpose or activity",
+     "sentence_en": "The hotel provides a modern fitness facility for all staying guests.",
+     "sentence_zh": "這家飯店為所有入住旅客提供現代化的健身設施。",
+     "synonyms": [
+      "center",
+      "building"
+     ],
+     "collocations": [
+      "manufacturing facility",
+      "sports facility"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "production",
+     "pos": "n.",
+     "kk": "[prəˈdʌkʃən]",
+     "meaning_zh": "生產，製造",
+     "definition_en": "the process of making or growing things in large amounts",
+     "sentence_en": "Our car factory will increase production next month to meet demand.",
+     "sentence_zh": "我們的汽車工廠下個月將提高產量以滿足需求。",
+     "synonyms": [
+      "manufacturing",
+      "output"
+     ],
+     "collocations": [
+      "production line",
+      "mass production"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "powerful",
+     "pos": "adj.",
+     "kk": "[ˈpaʊɚfəl]",
+     "meaning_zh": "功能強大的，強有力的",
+     "definition_en": "having great power, force, or effect",
+     "sentence_en": "This small laptop has a very powerful battery that lasts all day.",
+     "sentence_zh": "這台小型筆電擁有功能強大的電池，可維持一整天。",
+     "synonyms": [
+      "strong",
+      "effective"
+     ],
+     "collocations": [
+      "powerful tool",
+      "powerful engine"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "victim",
+     "pos": "n.",
+     "kk": "[ˈvɪktɪm]",
+     "meaning_zh": "受害者，受難者",
+     "definition_en": "someone who has been hurt or suffered because of an accident or crime",
+     "sentence_en": "The charity collected food and clothes to help flood victims.",
+     "sentence_zh": "該慈善機構收集了食物與衣物來幫助水災受害者。",
+     "synonyms": [
+      "sufferer",
+      "casualty"
+     ],
+     "collocations": [
+      "help victims",
+      "accident victim"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "What we know about the Milwaukee Islamic center shooting",
+   "title_zh": "關於密爾瓦基伊斯蘭中心槍擊案，目前已知的情況",
+   "summary_en": "A shooting took place at the Islamic Da'wa Center in Milwaukee. Local police reported that at least two people, including the shooter, have died.",
+   "summary_zh": "密爾瓦基的伊斯蘭中心發生了一起槍擊事件。當地警方通報，包括槍手在內至少已有兩人死亡。",
+   "why_important_en": "This news provides key updates on an active police investigation into a deadly public shooting.",
+   "why_important_zh": "這則新聞提供了警方對此致命公共槍擊案調查進展的關鍵最新消息。",
+   "vocab": [
+    {
+     "word": "least",
+     "pos": "adj.",
+     "kk": "[list]",
+     "meaning_zh": "最少的（at least 為至少）",
+     "definition_en": "the smallest in amount, size, or importance",
+     "sentence_en": "You should spend at least thirty minutes exercising every day.",
+     "sentence_zh": "你每天應該花至少三十分鐘運動。",
+     "synonyms": [
+      "minimum",
+      "smallest"
+     ],
+     "collocations": [
+      "at least",
+      "least expensive"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "include",
+     "pos": "v.",
+     "kk": "[ɪnˈklud]",
+     "meaning_zh": "包含，包括",
+     "definition_en": "to make someone or something part of a larger group",
+     "sentence_en": "The hotel room price does not include breakfast or parking fees.",
+     "sentence_zh": "飯店房價不包含早餐或停車費。",
+     "synonyms": [
+      "contain",
+      "involve"
+     ],
+     "collocations": [
+      "include breakfast",
+      "include tax"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "dead",
+     "pos": "adj.",
+     "kk": "[dɛd]",
+     "meaning_zh": "沒電的，不運行的；死的",
+     "definition_en": "not living, or no longer working because of having no power",
+     "sentence_en": "My smartphone is completely dead, so I cannot call a taxi.",
+     "sentence_zh": "我的智慧型手機完全沒電了，所以我無法叫計程車。",
+     "synonyms": [
+      "lifeless",
+      "inactive"
+     ],
+     "collocations": [
+      "dead battery",
+      "completely dead"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "law",
+     "pos": "n.",
+     "kk": "[lɔ]",
+     "meaning_zh": "法律，法規",
+     "definition_en": "a rule made by a government that everyone must follow",
+     "sentence_en": "Every company must follow the labor law when hiring workers.",
+     "sentence_zh": "每家公司在僱用勞工時都必須遵守勞動基準法。",
+     "synonyms": [
+      "rule",
+      "regulation"
+     ],
+     "collocations": [
+      "break the law",
+      "follow the law"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-12/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-12/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-12/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-12/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-12/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-12/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-12/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-12/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-12/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-12/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-12/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-12/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-12/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-12/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-12/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-12/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-12/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-12/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-12/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-12/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-12/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-12/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-12/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-12/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-12/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-12/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-12/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-12/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-12/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-12/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-12/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-12/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-12/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-12/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-12/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-12/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-12/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-12/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-12/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-12/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-12/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-12/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-12/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-12/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-12/n5-w4-ex.mp3"
+ }
+}

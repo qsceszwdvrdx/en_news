@@ -1,5 +1,389 @@
 [
 {
+"w": "include",
+"pos": "v.",
+"kk": "[ɪnˈklud]",
+"zh": "包含，包括",
+"def": "to make someone or something part of a larger group",
+"ex": "The hotel room price does not include breakfast or parking fees.",
+"exzh": "飯店房價不包含早餐或停車費。",
+"a": "audio/2026-12-12/n5-w2.mp3",
+"d": [
+[
+"2026-12-12",
+5
+],
+[
+"2026-12-11",
+4
+]
+]
+},
+{
+"w": "ban",
+"pos": "v.",
+"kk": "[bæn]",
+"zh": "禁止",
+"def": "to forbid people from doing something officially",
+"ex": "The company decided to ban personal phone calls during work hours.",
+"exzh": "公司決定在上班時間禁止打私人電話。",
+"a": "audio/2026-12-12/n2-w1.mp3",
+"d": [
+[
+"2026-12-12",
+2
+],
+[
+"2026-12-10",
+3
+],
+[
+"2026-11-21",
+5
+]
+]
+},
+{
+"w": "measure",
+"pos": "n.",
+"kk": "[ˈmɛʒɚ]",
+"zh": "措施，辦法",
+"def": "an action taken to achieve a goal or solve a problem",
+"ex": "Our office took a new safety measure to protect customer data.",
+"exzh": "我們辦公室採取了新的安全措施來保護客戶資料。",
+"a": "audio/2026-12-12/n1-w2.mp3",
+"d": [
+[
+"2026-12-12",
+1
+],
+[
+"2026-12-10",
+5
+]
+]
+},
+{
+"w": "reject",
+"pos": "v.",
+"kk": "[rɪˈdʒɛkt]",
+"zh": "拒絕，不接受",
+"def": "to not accept an idea, product, or application",
+"ex": "The bank decided to reject his loan application this morning.",
+"exzh": "銀行今天早上決定拒絕他的貸款申請。",
+"a": "audio/2026-12-12/n2-w3.mp3",
+"d": [
+[
+"2026-12-12",
+2
+],
+[
+"2026-12-06",
+1
+],
+[
+"2026-11-29",
+2
+],
+[
+"2026-11-23",
+1
+]
+]
+},
+{
+"w": "facility",
+"pos": "n.",
+"kk": "[fəˈsɪlətɪ]",
+"zh": "設施，場所",
+"def": "a place or building used for a particular purpose or activity",
+"ex": "The hotel provides a modern fitness facility for all staying guests.",
+"exzh": "這家飯店為所有入住旅客提供現代化的健身設施。",
+"a": "audio/2026-12-12/n4-w1.mp3",
+"d": [
+[
+"2026-12-12",
+4
+],
+[
+"2026-12-05",
+1
+],
+[
+"2026-11-22",
+4
+]
+]
+},
+{
+"w": "powerful",
+"pos": "adj.",
+"kk": "[ˈpaʊɚfəl]",
+"zh": "功能強大的，強有力的",
+"def": "having great power, force, or effect",
+"ex": "This small laptop has a very powerful battery that lasts all day.",
+"exzh": "這台小型筆電擁有功能強大的電池，可維持一整天。",
+"a": "audio/2026-12-12/n4-w3.mp3",
+"d": [
+[
+"2026-12-12",
+4
+],
+[
+"2026-12-05",
+5
+]
+]
+},
+{
+"w": "attack",
+"pos": "n.",
+"kk": "[əˈtæk]",
+"zh": "襲擊，攻擊",
+"def": "an act of violence intended to hurt someone or something",
+"ex": "The company system was protected against a serious computer attack.",
+"exzh": "公司系統受到了保護，免於一場嚴重的電腦攻擊。",
+"a": "audio/2026-12-12/n3-w2.mp3",
+"d": [
+[
+"2026-12-12",
+3
+],
+[
+"2026-12-02",
+2
+],
+[
+"2026-11-22",
+5
+],
+[
+"2026-11-18",
+2
+]
+]
+},
+{
+"w": "production",
+"pos": "n.",
+"kk": "[prəˈdʌkʃən]",
+"zh": "生產，製造",
+"def": "the process of making or growing things in large amounts",
+"ex": "Our car factory will increase production next month to meet demand.",
+"exzh": "我們的汽車工廠下個月將提高產量以滿足需求。",
+"a": "audio/2026-12-12/n4-w2.mp3",
+"d": [
+[
+"2026-12-12",
+4
+],
+[
+"2026-12-02",
+3
+]
+]
+},
+{
+"w": "victim",
+"pos": "n.",
+"kk": "[ˈvɪktɪm]",
+"zh": "受害者，受難者",
+"def": "someone who has been hurt or suffered because of an accident or crime",
+"ex": "The charity collected food and clothes to help flood victims.",
+"exzh": "該慈善機構收集了食物與衣物來幫助水災受害者。",
+"a": "audio/2026-12-12/n4-w4.mp3",
+"d": [
+[
+"2026-12-12",
+4
+],
+[
+"2026-11-29",
+4
+]
+]
+},
+{
+"w": "target",
+"pos": "v.",
+"kk": "[ˈtɑrɡɪt]",
+"zh": "把……作為目標",
+"def": "to direct an action, attack, or product at someone",
+"ex": "Our new advertising campaign will target young college students.",
+"exzh": "我們的新廣告活動將把年輕大學生作為目標客群。",
+"a": "audio/2026-12-12/n3-w1.mp3",
+"d": [
+[
+"2026-12-12",
+3
+],
+[
+"2026-11-20",
+2
+]
+]
+},
+{
+"w": "pass",
+"pos": "v.",
+"kk": "[pæs]",
+"zh": "通過（法案、考試等）",
+"def": "to officially approve a law or succeed in a test",
+"ex": "I hope all the new employees will pass the final training test.",
+"exzh": "我希望所有新員工都能通過最後的培訓測驗。",
+"a": "audio/2026-12-12/n1-w1.mp3",
+"d": [
+[
+"2026-12-12",
+1
+]
+]
+},
+{
+"w": "avoid",
+"pos": "v.",
+"kk": "[əˈvɔɪd]",
+"zh": "避免，避開",
+"def": "to stay away from someone or something",
+"ex": "Please book early to avoid the heavy holiday traffic.",
+"exzh": "請提早預訂以避開擁擠的假期車潮。",
+"a": "audio/2026-12-12/n1-w3.mp3",
+"d": [
+[
+"2026-12-12",
+1
+]
+]
+},
+{
+"w": "refuse",
+"pos": "v.",
+"kk": "[rɪˈfjuz]",
+"zh": "拒絕",
+"def": "to say firmly that you will not do or accept something",
+"ex": "The manager had to refuse our request for a longer vacation.",
+"exzh": "經理不得不拒絕我們延長假期的請求。",
+"a": "audio/2026-12-12/n1-w4.mp3",
+"d": [
+[
+"2026-12-12",
+1
+]
+]
+},
+{
+"w": "visitor",
+"pos": "n.",
+"kk": "[ˈvɪzɪtɚ]",
+"zh": "訪客，參觀者",
+"def": "a person who goes to visit a person or place",
+"ex": "All visitors must sign their names at the front reception desk.",
+"exzh": "所有訪客都必須在前端接待處簽名登記。",
+"a": "audio/2026-12-12/n2-w2.mp3",
+"d": [
+[
+"2026-12-12",
+2
+]
+]
+},
+{
+"w": "suspend",
+"pos": "v.",
+"kk": "[səˈspɛnd]",
+"zh": "暫停，中止",
+"def": "to stop something for a short period of time",
+"ex": "The airline had to suspend flights because of the bad weather.",
+"exzh": "因為天氣惡劣，航空公司不得不暫停航班。",
+"a": "audio/2026-12-12/n2-w4.mp3",
+"d": [
+[
+"2026-12-12",
+2
+]
+]
+},
+{
+"w": "community",
+"pos": "n.",
+"kk": "[kəˈmjunətɪ]",
+"zh": "社群，社區",
+"def": "a group of people living in the same area or sharing interests",
+"ex": "We want to build a friendly community for all our members.",
+"exzh": "我們想為所有成員建立一個友善的社群。",
+"a": "audio/2026-12-12/n3-w3.mp3",
+"d": [
+[
+"2026-12-12",
+3
+]
+]
+},
+{
+"w": "appear",
+"pos": "v.",
+"kk": "[əˈpɪr]",
+"zh": "似乎，看來",
+"def": "to seem to be a particular way",
+"ex": "The client appears very satisfied with our presentation today.",
+"exzh": "客戶今天看來對我們的簡報非常滿意。",
+"a": "audio/2026-12-12/n3-w4.mp3",
+"d": [
+[
+"2026-12-12",
+3
+]
+]
+},
+{
+"w": "least",
+"pos": "adj.",
+"kk": "[list]",
+"zh": "最少的（at least 為至少）",
+"def": "the smallest in amount, size, or importance",
+"ex": "You should spend at least thirty minutes exercising every day.",
+"exzh": "你每天應該花至少三十分鐘運動。",
+"a": "audio/2026-12-12/n5-w1.mp3",
+"d": [
+[
+"2026-12-12",
+5
+]
+]
+},
+{
+"w": "dead",
+"pos": "adj.",
+"kk": "[dɛd]",
+"zh": "沒電的，不運行的；死的",
+"def": "not living, or no longer working because of having no power",
+"ex": "My smartphone is completely dead, so I cannot call a taxi.",
+"exzh": "我的智慧型手機完全沒電了，所以我無法叫計程車。",
+"a": "audio/2026-12-12/n5-w3.mp3",
+"d": [
+[
+"2026-12-12",
+5
+]
+]
+},
+{
+"w": "law",
+"pos": "n.",
+"kk": "[lɔ]",
+"zh": "法律，法規",
+"def": "a rule made by a government that everyone must follow",
+"ex": "Every company must follow the labor law when hiring workers.",
+"exzh": "每家公司在僱用勞工時都必須遵守勞動基準法。",
+"a": "audio/2026-12-12/n5-w4.mp3",
+"d": [
+[
+"2026-12-12",
+5
+]
+]
+},
+{
 "w": "auction",
 "pos": "n.",
 "kk": "[ˈɔːkʃn]",
@@ -248,22 +632,6 @@
 ]
 },
 {
-"w": "include",
-"pos": "v.",
-"kk": "[ɪnˈkluːd]",
-"zh": "包含、包括",
-"def": "to have someone or something as a part of a group",
-"ex": "The lunch price includes a drink and a small dessert.",
-"exzh": "午餐價格包含一杯飲料和一份小甜點。",
-"a": "audio/2026-12-11/n4-w3.mp3",
-"d": [
-[
-"2026-12-11",
-4
-]
-]
-},
-{
 "w": "folk",
 "pos": "adj.",
 "kk": "[foʊk]",
@@ -408,26 +776,6 @@
 [
 "2026-11-27",
 3
-]
-]
-},
-{
-"w": "ban",
-"pos": "n.",
-"kk": "[bæn]",
-"zh": "禁令",
-"def": "An official rule that says something is not allowed.",
-"ex": "There is a smoking ban in this office building.",
-"exzh": "這棟辦公大樓有禁菸令。",
-"a": "audio/2026-12-10/n3-w1.mp3",
-"d": [
-[
-"2026-12-10",
-3
-],
-[
-"2026-11-21",
-5
 ]
 ]
 },
@@ -612,22 +960,6 @@
 [
 "2026-12-10",
 4
-]
-]
-},
-{
-"w": "measure",
-"pos": "n.",
-"kk": "[ˈmeʒər]",
-"zh": "措施，法案",
-"def": "An official action taken to achieve a goal.",
-"ex": "The company took a new measure to improve safety.",
-"exzh": "公司採取了一項新措施來提升安全性。",
-"a": "audio/2026-12-10/n5-w1.mp3",
-"d": [
-[
-"2026-12-10",
-5
 ]
 ]
 },
@@ -1656,30 +1988,6 @@
 ]
 },
 {
-"w": "reject",
-"pos": "v.",
-"kk": "[rɪˈdʒɛkt]",
-"zh": "拒絕，駁回",
-"def": "to say no to an offer, proposal, or request",
-"ex": "The manager had to reject my request for extra vacation time.",
-"exzh": "經理不得不拒絕我增加休假時間的請求。",
-"a": "audio/2026-12-06/n1-w3.mp3",
-"d": [
-[
-"2026-12-06",
-1
-],
-[
-"2026-11-29",
-2
-],
-[
-"2026-11-23",
-1
-]
-]
-},
-{
 "w": "execute",
 "pos": "v.",
 "kk": "[ˈɛksɪˌkjut]",
@@ -2048,26 +2356,6 @@
 ]
 },
 {
-"w": "facility",
-"pos": "n.",
-"kk": "[fəˈsɪləti]",
-"zh": "場所、設施",
-"def": "a place or building used for a particular activity",
-"ex": "Our company just opened a new training facility downtown.",
-"exzh": "我們公司剛在市中心設立了一處新的培訓中心。",
-"a": "audio/2026-12-05/n1-w1.mp3",
-"d": [
-[
-"2026-12-05",
-1
-],
-[
-"2026-11-22",
-4
-]
-]
-},
-{
 "w": "judge",
 "pos": "n.",
 "kk": "[dʒʌdʒ]",
@@ -2232,22 +2520,6 @@
 ]
 },
 {
-"w": "powerful",
-"pos": "adj.",
-"kk": "[ˈpaʊɚfəl]",
-"zh": "有影響力的、強大的",
-"def": "having great power, strength, or influence",
-"ex": "This small tablet has a very powerful battery and screen.",
-"exzh": "這台小型平板電腦擁有非常強勁的電池與螢幕。",
-"a": "audio/2026-12-05/n5-w2.mp3",
-"d": [
-[
-"2026-12-05",
-5
-]
-]
-},
-{
 "w": "protect",
 "pos": "v.",
 "kk": "[prəˈtɛkt]",
@@ -2271,7 +2543,7 @@
 "def": "The process of choosing a person for a position by voting.",
 "ex": "The company held an election to choose the new team leader.",
 "exzh": "公司舉辦了一場選舉來選出新的團隊負責人。",
-"a": "audio/2026-12-04/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2291,7 +2563,7 @@
 "def": "To hit or attack someone or something.",
 "ex": "The storm struck the coast early this morning.",
 "exzh": "暴風雨在今天清晨襲擊了海岸。",
-"a": "audio/2026-12-04/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2311,7 +2583,7 @@
 "def": "To act in accordance with a rule or request.",
 "ex": "All employees must comply with the new safety rules.",
 "exzh": "所有員工都必須遵守新的安全規定。",
-"a": "audio/2026-12-04/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2331,7 +2603,7 @@
 "def": "Having the power to govern a country.",
 "ex": "The ruling party promised to lower taxes next year.",
 "exzh": "執政黨承諾明年會減稅。",
-"a": "audio/2026-12-04/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2347,7 +2619,7 @@
 "def": "Never having happened or existed before.",
 "ex": "The company saw an unprecedented rise in sales this month.",
 "exzh": "這家公司本月的銷售額出現了史無前例的成長。",
-"a": "audio/2026-12-04/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2363,7 +2635,7 @@
 "def": "The act of choosing someone for a job or position.",
 "ex": "His appointment as manager was a great surprise to everyone.",
 "exzh": "他被任命為經理，讓每個人都感到非常驚訝。",
-"a": "audio/2026-12-04/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2379,7 +2651,7 @@
 "def": "To come to an end or stop being valid.",
 "ex": "My gym membership will expire at the end of May.",
 "exzh": "我的健身房會員資格將在五月底到期。",
-"a": "audio/2026-12-04/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2395,7 +2667,7 @@
 "def": "To decide that something is not important enough to consider.",
 "ex": "The boss dismissed my idea because it was too expensive.",
 "exzh": "老闆不理會我的想法，因為那太昂貴了。",
-"a": "audio/2026-12-04/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2411,7 +2683,7 @@
 "def": "A written record of words that were spoken.",
 "ex": "I need a transcript of the meeting for my records.",
 "exzh": "我需要一份會議的文字紀錄來存檔。",
-"a": "audio/2026-12-04/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2427,7 +2699,7 @@
 "def": "To claim to be something, often falsely.",
 "ex": "The website purports to offer free travel advice.",
 "exzh": "該網站聲稱提供免費的旅遊建議。",
-"a": "audio/2026-12-04/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2443,7 +2715,7 @@
 "def": "A talk between two or more people.",
 "ex": "We had a long conversation about our future plans.",
 "exzh": "我們針對未來的計畫進行了一場長談。",
-"a": "audio/2026-12-04/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2459,7 +2731,7 @@
 "def": "To support someone or something, especially with money or approval.",
 "ex": "The investors decided to back his new business idea.",
 "exzh": "投資者決定支持他的新創業點子。",
-"a": "audio/2026-12-04/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2475,7 +2747,7 @@
 "def": "The way in which parts are arranged or organized.",
 "ex": "The company changed its management structure to work faster.",
 "exzh": "公司改變了管理結構以提高工作效率。",
-"a": "audio/2026-12-04/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2491,7 +2763,7 @@
 "def": "To perform duties for a period of time in a job.",
 "ex": "She will serve as the head of the department for two years.",
 "exzh": "她將擔任該部門主管兩年。",
-"a": "audio/2026-12-04/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2507,7 +2779,7 @@
 "def": "Extreme anger.",
 "ex": "The customer expressed his fury when the flight was cancelled.",
 "exzh": "當航班被取消時，顧客表達了他的憤怒。",
-"a": "audio/2026-12-04/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2523,7 +2795,7 @@
 "def": "To ask someone a lot of questions for a long time.",
 "ex": "The manager grilled the team about why the project failed.",
 "exzh": "經理嚴厲盤問團隊為什麼專案會失敗。",
-"a": "audio/2026-12-04/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2539,7 +2811,7 @@
 "def": "The business of selling goods to another country.",
 "ex": "The company wants to increase its export of electronic parts.",
 "exzh": "公司想要增加電子零件的出口。",
-"a": "audio/2026-12-04/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2555,7 +2827,7 @@
 "def": "Following one after another without interruption.",
 "ex": "It rained for five consecutive days last week.",
 "exzh": "上週連續下了五天的雨。",
-"a": "audio/2026-12-04/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2571,7 +2843,7 @@
 "def": "Medical care given to a patient.",
 "ex": "He is receiving treatment for his back pain.",
 "exzh": "他正在接受背痛的治療。",
-"a": "audio/2026-12-04/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -2587,7 +2859,7 @@
 "def": "A statement or sign that something bad may happen.",
 "ex": "The weather report gave a warning about the heavy snow.",
 "exzh": "氣象報告針對大雪發布了警告。",
-"a": "audio/2026-12-04/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-04",
@@ -3008,30 +3280,6 @@
 ]
 },
 {
-"w": "attack",
-"pos": "v.",
-"kk": "[əˈtæk]",
-"zh": "攻擊，襲擊",
-"def": "to use violence against someone or something",
-"ex": "The stray dog tried to attack the mailman.",
-"exzh": "那隻流浪狗試圖攻擊郵差。",
-"a": "",
-"d": [
-[
-"2026-12-02",
-2
-],
-[
-"2026-11-22",
-5
-],
-[
-"2026-11-18",
-2
-]
-]
-},
-{
 "w": "local",
 "pos": "adj.",
 "kk": "[ˈloʊkəl]",
@@ -3112,22 +3360,6 @@
 [
 "2026-12-02",
 2
-]
-]
-},
-{
-"w": "production",
-"pos": "n.",
-"kk": "[prəˈdʌkʃən]",
-"zh": "生產，製造",
-"def": "the process of making or growing things",
-"ex": "The factory increased the production of smartphones this month.",
-"exzh": "這家工廠這個月增加了智慧型手機的產量。",
-"a": "",
-"d": [
-[
-"2026-12-02",
-3
 ]
 ]
 },
@@ -3703,22 +3935,6 @@
 "def": "to damage a part of the body, usually cutting the skin",
 "ex": "She wounded her arm on a sharp corner of the desk.",
 "exzh": "她的手臂在桌子的尖角上被弄傷了。",
-"a": "",
-"d": [
-[
-"2026-11-29",
-4
-]
-]
-},
-{
-"w": "victim",
-"pos": "n.",
-"kk": "[ˈvɪktɪm]",
-"zh": "受害者",
-"def": "someone who has suffered harm, damage, or death",
-"ex": "The bank offers quick support to victims of online credit fraud.",
-"exzh": "銀行為線上信用卡詐騙的受害者提供迅速的協助。",
 "a": "",
 "d": [
 [
@@ -5140,22 +5356,6 @@
 [
 "2026-11-20",
 1
-]
-]
-},
-{
-"w": "target",
-"pos": "v.",
-"kk": "[ˈtɑːrɡɪt]",
-"zh": "把……作為目標；瞄準",
-"def": "to aim an action, product, or plan at a particular person or group",
-"ex": "The new marketing campaign will target young people who love online shopping.",
-"exzh": "新的行銷活動將鎖定喜愛網路購物的年輕人。",
-"a": "",
-"d": [
-[
-"2026-11-20",
-2
 ]
 ]
 },
