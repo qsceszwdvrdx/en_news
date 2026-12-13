@@ -1,5 +1,357 @@
 [
 {
+"w": "target",
+"pos": "v.",
+"kk": "[ˈtɑrɡɪt]",
+"zh": "以…為目標，鎖定",
+"def": "to aim an attack or an action at someone or something",
+"ex": "The new advertisement is targeted at young college students.",
+"exzh": "這則新廣告的目標受眾是年輕的大學生。",
+"a": "audio/2026-12-13/n4-w1.mp3",
+"d": [
+[
+"2026-12-13",
+4
+],
+[
+"2026-12-12",
+3
+],
+[
+"2026-11-20",
+2
+]
+]
+},
+{
+"w": "leader",
+"pos": "n.",
+"kk": "[ˈlidɚ]",
+"zh": "領導者，領袖",
+"def": "a person who guides or is in charge of a group or country",
+"ex": "She proved to be an inspiring leader during the difficult project.",
+"exzh": "在那個艱難的專案期間，她展現出鼓舞人心的領導能力。",
+"a": "audio/2026-12-13/n5-w1.mp3",
+"d": [
+[
+"2026-12-13",
+5
+],
+[
+"2026-12-03",
+1
+],
+[
+"2026-12-02",
+1
+]
+]
+},
+{
+"w": "alleged",
+"pos": "adj.",
+"kk": "[əˈlɛdʒd]",
+"zh": "涉嫌的，據稱的",
+"def": "believed to be true, but not yet proved",
+"ex": "The alleged thief was caught on the store security camera.",
+"exzh": "涉嫌行竊者被店內的監視錄影機拍了下來。",
+"a": "audio/2026-12-13/n4-w3.mp3",
+"d": [
+[
+"2026-12-13",
+4
+],
+[
+"2026-11-27",
+3
+]
+]
+},
+{
+"w": "resign",
+"pos": "v.",
+"kk": "[rɪˈzaɪn]",
+"zh": "辭職",
+"def": "to officially announce that you have decided to leave your job",
+"ex": "Our marketing manager decided to resign and start her own company.",
+"exzh": "我們的行銷經理決定辭職並創立自己的公司。",
+"a": "audio/2026-12-13/n2-w1.mp3",
+"d": [
+[
+"2026-12-13",
+2
+],
+[
+"2026-11-23",
+3
+],
+[
+"2026-11-13",
+1
+]
+]
+},
+{
+"w": "emergency",
+"pos": "n.",
+"kk": "[ɪˈmɝdʒənsi]",
+"zh": "緊急情況，突發事件",
+"def": "a dangerous situation that happens suddenly and needs quick action",
+"ex": "In case of emergency, please call this number immediately.",
+"exzh": "如遇緊急狀況，請立即撥打這個號碼。",
+"a": "audio/2026-12-13/n3-w1.mp3",
+"d": [
+[
+"2026-12-13",
+3
+],
+[
+"2026-11-20",
+3
+]
+]
+},
+{
+"w": "return",
+"pos": "v.",
+"kk": "[rɪˈtɝn]",
+"zh": "返回，歸還",
+"def": "to come or go back to a place",
+"ex": "I need to return this book to the library tomorrow.",
+"exzh": "我明天需要把這本書還給圖書館。",
+"a": "audio/2026-12-13/n1-w1.mp3",
+"d": [
+[
+"2026-12-13",
+1
+]
+]
+},
+{
+"w": "justice",
+"pos": "n.",
+"kk": "[ˈdʒʌstɪs]",
+"zh": "司法，正義",
+"def": "the legal system or the fair treatment of people",
+"ex": "The police work hard to bring justice to the community.",
+"exzh": "警方努力為社區維護正義。",
+"a": "audio/2026-12-13/n1-w2.mp3",
+"d": [
+[
+"2026-12-13",
+1
+]
+]
+},
+{
+"w": "recently",
+"pos": "adv.",
+"kk": "[ˈrisntli]",
+"zh": "最近，近來",
+"def": "not long ago",
+"ex": "Have you seen any good movies recently?",
+"exzh": "你最近有看什麼好看的電影嗎？",
+"a": "audio/2026-12-13/n1-w3.mp3",
+"d": [
+[
+"2026-12-13",
+1
+]
+]
+},
+{
+"w": "declare",
+"pos": "v.",
+"kk": "[dɪˈklɛr]",
+"zh": "宣布，聲明",
+"def": "to say something clearly and officially",
+"ex": "You must declare any food items at the airport.",
+"exzh": "你在機場必須申報攜帶的任何食品。",
+"a": "audio/2026-12-13/n1-w4.mp3",
+"d": [
+[
+"2026-12-13",
+1
+]
+]
+},
+{
+"w": "budget",
+"pos": "n.",
+"kk": "[ˈbʌdʒɪt]",
+"zh": "預算",
+"def": "a plan showing how much money a person or group will earn and spend",
+"ex": "We must plan our travel budget carefully before booking hotels.",
+"exzh": "在預訂飯店之前，我們必須仔細規劃旅行預算。",
+"a": "audio/2026-12-13/n2-w2.mp3",
+"d": [
+[
+"2026-12-13",
+2
+]
+]
+},
+{
+"w": "express",
+"pos": "v.",
+"kk": "[ɪkˈsprɛs]",
+"zh": "表達，陳述",
+"def": "to show a feeling or opinion in words or actions",
+"ex": "I want to express my thanks for your kind help today.",
+"exzh": "我想對你今天的熱心協助表達感謝。",
+"a": "audio/2026-12-13/n2-w3.mp3",
+"d": [
+[
+"2026-12-13",
+2
+]
+]
+},
+{
+"w": "deadline",
+"pos": "n.",
+"kk": "[ˈdɛdˌlaɪn]",
+"zh": "截止期限",
+"def": "a time or day by which something must be done",
+"ex": "The team worked late to finish the report before the deadline.",
+"exzh": "團隊加班以在截止期限前完成這份報告。",
+"a": "audio/2026-12-13/n2-w4.mp3",
+"d": [
+[
+"2026-12-13",
+2
+]
+]
+},
+{
+"w": "deliver",
+"pos": "v.",
+"kk": "[dɪˈlɪvɚ]",
+"zh": "接生，投遞",
+"def": "to help a baby be born, or to take things to a person or place",
+"ex": "The store will deliver your new sofa on Friday morning.",
+"exzh": "店家會在週五上午送達您的新沙發。",
+"a": "audio/2026-12-13/n3-w2.mp3",
+"d": [
+[
+"2026-12-13",
+3
+]
+]
+},
+{
+"w": "staff",
+"pos": "n.",
+"kk": "[stæf]",
+"zh": "員工，全體工作人員",
+"def": "the group of people who work for an organization or business",
+"ex": "The hotel staff were very friendly and polite to all guests.",
+"exzh": "這家飯店的員工對所有客人都非常親切有禮貌。",
+"a": "audio/2026-12-13/n3-w3.mp3",
+"d": [
+[
+"2026-12-13",
+3
+]
+]
+},
+{
+"w": "perform",
+"pos": "v.",
+"kk": "[pɚˈfɔrm]",
+"zh": "執行，表演",
+"def": "to do an action or piece of work",
+"ex": "Our technicians perform regular checks on all office computers.",
+"exzh": "我們的技術人員定期對辦公室所有電腦進行檢查。",
+"a": "audio/2026-12-13/n3-w4.mp3",
+"d": [
+[
+"2026-12-13",
+3
+]
+]
+},
+{
+"w": "scene",
+"pos": "n.",
+"kk": "[sin]",
+"zh": "現場，場景",
+"def": "the place where an event or action happens",
+"ex": "The police arrived at the scene within five minutes.",
+"exzh": "警方在五分鐘內抵達了現場。",
+"a": "audio/2026-12-13/n4-w2.mp3",
+"d": [
+[
+"2026-12-13",
+4
+]
+]
+},
+{
+"w": "police",
+"pos": "n.",
+"kk": "[pəˈlis]",
+"zh": "警察，警方",
+"def": "the official organization that protects people and makes sure laws are followed",
+"ex": "If you see anything suspicious, please notify the police right away.",
+"exzh": "如果你看到任何可疑事物，請立刻通知警方。",
+"a": "audio/2026-12-13/n4-w4.mp3",
+"d": [
+[
+"2026-12-13",
+4
+]
+]
+},
+{
+"w": "arrive",
+"pos": "v.",
+"kk": "[əˈraɪv]",
+"zh": "到達，抵達",
+"def": "to get to a place at the end of a journey",
+"ex": "Please call me as soon as your flight arrives at the airport.",
+"exzh": "你的班機一抵達機場，請立刻打電話給我。",
+"a": "audio/2026-12-13/n5-w2.mp3",
+"d": [
+[
+"2026-12-13",
+5
+]
+]
+},
+{
+"w": "trade",
+"pos": "n.",
+"kk": "[tred]",
+"zh": "貿易，買賣",
+"def": "the activity of buying and selling goods and services",
+"ex": "International trade has grown quickly because of online shopping.",
+"exzh": "由於網路購物的普及，國際貿易快速成長。",
+"a": "audio/2026-12-13/n5-w3.mp3",
+"d": [
+[
+"2026-12-13",
+5
+]
+]
+},
+{
+"w": "resort",
+"pos": "n.",
+"kk": "[rɪˈzɔrt]",
+"zh": "度假村，勝地",
+"def": "a place where many people go on vacation to relax",
+"ex": "They spent a relaxing weekend at a beach resort in Hawaii.",
+"exzh": "他們在夏威夷的海灘度假村度過了一個放鬆的週末。",
+"a": "audio/2026-12-13/n5-w4.mp3",
+"d": [
+[
+"2026-12-13",
+5
+]
+]
+},
+{
 "w": "include",
 "pos": "v.",
 "kk": "[ɪnˈklud]",
@@ -200,26 +552,6 @@
 [
 "2026-11-29",
 4
-]
-]
-},
-{
-"w": "target",
-"pos": "v.",
-"kk": "[ˈtɑrɡɪt]",
-"zh": "把……作為目標",
-"def": "to direct an action, attack, or product at someone",
-"ex": "Our new advertising campaign will target young college students.",
-"exzh": "我們的新廣告活動將把年輕大學生作為目標客群。",
-"a": "audio/2026-12-12/n3-w1.mp3",
-"d": [
-[
-"2026-12-12",
-3
-],
-[
-"2026-11-20",
-2
 ]
 ]
 },
@@ -2251,7 +2583,7 @@
 "def": "an object used for fighting, or a tool used to win an advantage",
 "ex": "Great customer service is our store's best weapon against competition.",
 "exzh": "卓越的客戶服務是我們店家對抗競爭的最佳利器。",
-"a": "audio/2026-12-05/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2271,7 +2603,7 @@
 "def": "to officially give something to people or make an announcement",
 "ex": "The bank will issue a new credit card to you soon.",
 "exzh": "銀行很快就會發行一張新的信用卡給你。",
-"a": "audio/2026-12-05/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2299,7 +2631,7 @@
 "def": "to arrange that an event will happen at a particular time",
 "ex": "We scheduled an online interview with the candidate for tomorrow morning.",
 "exzh": "我們安排了明天早上與求職者進行線上線試。",
-"a": "audio/2026-12-05/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2319,7 +2651,7 @@
 "def": "to stop something harmful from spreading or getting worse",
 "ex": "The team worked hard to contain costs during the project.",
 "exzh": "該團隊在專案期間努力控制成本支出。",
-"a": "audio/2026-12-05/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2339,7 +2671,7 @@
 "def": "something that is likely to cause harm or trouble",
 "ex": "Bad weather poses a serious threat to our weekend travel plans.",
 "exzh": "壞天氣對我們週末的旅行計畫構成了嚴重威脅。",
-"a": "audio/2026-12-05/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2363,7 +2695,7 @@
 "def": "a person in a court who has the power to make legal decisions",
 "ex": "The judge asked both lawyers to present their evidence clearly.",
 "exzh": "法官要求兩位律師清楚呈現他們的證據。",
-"a": "audio/2026-12-05/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2383,7 +2715,7 @@
 "def": "an event, especially one that is unusual or unpleasant",
 "ex": "The manager apologized for the minor incident at the hotel reception.",
 "exzh": "經理為飯店櫃檯發生的這起小插曲表示歉意。",
-"a": "audio/2026-12-05/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2399,7 +2731,7 @@
 "def": "not carrying any weapons",
 "ex": "The security guards at this entrance are completely unarmed.",
 "exzh": "這個入口處的警衛完全沒有配戴武器。",
-"a": "audio/2026-12-05/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2415,7 +2747,7 @@
 "def": "a place where an organization or army works and keeps equipment",
 "ex": "The tech firm moved its main customer service base to Chicago.",
 "exzh": "這家科技公司將其主要的客戶服務據點遷至芝加哥。",
-"a": "audio/2026-12-05/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2431,7 +2763,7 @@
 "def": "to stop something from continuing or moving forward",
 "ex": "Heavy rain forced the airline to halt all outgoing flights.",
 "exzh": "大雨迫使航空公司暫停所有出境航班。",
-"a": "audio/2026-12-05/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2447,7 +2779,7 @@
 "def": "the process of creating or developing something",
 "ex": "The rapid formation of this new sales team surprised everyone.",
 "exzh": "這個新業務團隊的迅速建立令大家感到驚訝。",
-"a": "audio/2026-12-05/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2463,7 +2795,7 @@
 "def": "the act of repairing and improving a building",
 "ex": "The office will be closed on Friday for building renovations.",
 "exzh": "辦公室週五將關閉以進行大樓整修。",
-"a": "audio/2026-12-05/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2479,7 +2811,7 @@
 "def": "the money someone has, or the way money is managed",
 "ex": "She took a weekend course to manage her personal finances better.",
 "exzh": "她上了一堂週末課程以更好地管理個人財務。",
-"a": "audio/2026-12-05/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2495,7 +2827,7 @@
 "def": "the permanent or temporary shutting of a place or business",
 "ex": "Commuters were frustrated by the sudden road closure this morning.",
 "exzh": "通勤族對今天早上的突然封路感到很沮喪。",
-"a": "audio/2026-12-05/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2511,7 +2843,7 @@
 "def": "to protect someone or something against attack or criticism",
 "ex": "The supervisor spoke up to defend her team against customer complaints.",
 "exzh": "主管出面替團隊說話，為他們抵擋顧客的抱怨。",
-"a": "audio/2026-12-05/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2527,7 +2859,7 @@
 "def": "to keep someone or something safe from harm, damage, or loss",
 "ex": "You need to change your password often to protect your account.",
 "exzh": "你需要經常更改密碼以保護你的帳號安全。",
-"a": "audio/2026-12-05/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-05",
@@ -2896,26 +3228,6 @@
 [
 "2026-11-17",
 5
-]
-]
-},
-{
-"w": "leader",
-"pos": "n.",
-"kk": "[ˈlidɚ]",
-"zh": "領導者",
-"def": "A person who is in charge of a group or country.",
-"ex": "She is a great leader for our sales team.",
-"exzh": "她是我們銷售團隊很棒的領導者。",
-"a": "",
-"d": [
-[
-"2026-12-03",
-1
-],
-[
-"2026-12-02",
-1
 ]
 ]
 },
@@ -4412,22 +4724,6 @@
 ]
 },
 {
-"w": "alleged",
-"pos": "adj.",
-"kk": "[əˈlɛdʒd]",
-"zh": "被指控的、聲稱的（尚未證實）",
-"def": "stated to be true, although not yet proven",
-"ex": "Police are looking into the alleged theft at the jewelry store.",
-"exzh": "警方正在調查那起涉嫌發生在珠寶店的竊案。",
-"a": "",
-"d": [
-[
-"2026-11-27",
-3
-]
-]
-},
-{
 "w": "skeptical",
 "pos": "adj.",
 "kk": "[ˈskɛptɪkl]",
@@ -4964,26 +5260,6 @@
 ]
 },
 {
-"w": "resign",
-"pos": "v.",
-"kk": "[rɪˈzaɪn]",
-"zh": "辭職",
-"def": "To officially stop working for an organization.",
-"ex": "The CEO decided to resign after ten years of service.",
-"exzh": "執行長在任職十年後決定辭職。",
-"a": "",
-"d": [
-[
-"2026-11-23",
-3
-],
-[
-"2026-11-13",
-1
-]
-]
-},
-{
 "w": "promise",
 "pos": "n.",
 "kk": "[ˈprɑmɪs]",
@@ -5444,22 +5720,6 @@
 [
 "2026-11-11",
 2
-]
-]
-},
-{
-"w": "emergency",
-"pos": "n.",
-"kk": "[ɪˈmɜːrdʒənsi]",
-"zh": "緊急情況；突發事件",
-"def": "a sudden, serious situation that needs immediate action",
-"ex": "In case of emergency, please leave the building through the nearest exit.",
-"exzh": "發生緊急狀況時，請經由最近的出口離開建築物。",
-"a": "",
-"d": [
-[
-"2026-11-20",
-3
 ]
 ]
 },

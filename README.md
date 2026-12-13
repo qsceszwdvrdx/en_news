@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-12（[中文版](news/2026-12-12.md)｜[English only](news_en/2026-12-12.md)）
+## 最新一期：2026-12-13（[中文版](news/2026-12-13.md)｜[English only](news_en/2026-12-13.md)）
 
-1. Senate passes short-term spending bill to avert government shutdown
-2. Eritrea condemns UK’s visa ban after clash over migrant returns
-3. One person dead and another injured in ‘targeted attack’ on Milwaukee mosque
-4. Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings
-5. What we know about the Milwaukee Islamic center shooting
+1. Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile
+2. Belgian prime minister resigns after failure to agree cost-cutting budget
+3. Gaza baby saved by C-section after Israeli airstrike kills mother
+4. Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say
+5. World leaders arrive in Miami for G20 summit hosted by an embattled Trump
 
 ## 歷史清單
 
+- 2026-12-13：[中文版](news/2026-12-13.md)｜[English only](news_en/2026-12-13.md)｜[Anki](anki/2026-12-13.csv)
 - 2026-12-12：[中文版](news/2026-12-12.md)｜[English only](news_en/2026-12-12.md)｜[Anki](anki/2026-12-12.csv)
 - 2026-12-11：[中文版](news/2026-12-11.md)｜[English only](news_en/2026-12-11.md)｜[Anki](anki/2026-12-11.csv)
 - 2026-12-10：[中文版](news/2026-12-10.md)｜[English only](news_en/2026-12-10.md)｜[Anki](anki/2026-12-10.csv)
@@ -29,7 +30,6 @@
 - 2026-11-30：[中文版](news/2026-11-30.md)｜[English only](news_en/2026-11-30.md)｜[Anki](anki/2026-11-30.csv)
 - 2026-11-29：[中文版](news/2026-11-29.md)｜[English only](news_en/2026-11-29.md)｜[Anki](anki/2026-11-29.csv)
 - 2026-11-28：[中文版](news/2026-11-28.md)｜[English only](news_en/2026-11-28.md)｜[Anki](anki/2026-11-28.csv)
-- 2026-11-27：[中文版](news/2026-11-27.md)｜[English only](news_en/2026-11-27.md)｜[Anki](anki/2026-11-27.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句

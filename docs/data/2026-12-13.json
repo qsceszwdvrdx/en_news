@@ -1,0 +1,482 @@
+{
+ "date": "2026-12-13",
+ "news": [
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+   "title_zh": "加泰隆尼亞獨立派領袖普伊格蒙特流亡 9 年後返回西班牙",
+   "summary_en": "A Catalan leader named Puigdemont returned to Spain after living in exile for nine years. He ran away to Belgium in 2017 because of an illegal independence vote. Before his return, he was wanted by the Spanish government.",
+   "summary_zh": "加泰隆尼亞領袖普伊格蒙特在流亡九年後返回西班牙。他在 2017 年因一場合法的獨立公投爭議逃往比利時。在返回之前，他一直是西班牙司法機關通緝的對象。",
+   "why_important_en": "His return could change Spanish politics and bring new tensions between Spain and Catalonia.",
+   "why_important_zh": "他的回歸可能會改變西班牙政局，並為西班牙與加泰隆尼亞地區帶來新的緊張關係。",
+   "vocab": [
+    {
+     "word": "return",
+     "pos": "v.",
+     "kk": "[rɪˈtɝn]",
+     "meaning_zh": "返回，歸還",
+     "definition_en": "to come or go back to a place",
+     "sentence_en": "I need to return this book to the library tomorrow.",
+     "sentence_zh": "我明天需要把這本書還給圖書館。",
+     "synonyms": [
+      "come back",
+      "go back"
+     ],
+     "collocations": [
+      "return home",
+      "return to work"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "justice",
+     "pos": "n.",
+     "kk": "[ˈdʒʌstɪs]",
+     "meaning_zh": "司法，正義",
+     "definition_en": "the legal system or the fair treatment of people",
+     "sentence_en": "The police work hard to bring justice to the community.",
+     "sentence_zh": "警方努力為社區維護正義。",
+     "synonyms": [
+      "fairness"
+     ],
+     "collocations": [
+      "seek justice",
+      "system of justice"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "recently",
+     "pos": "adv.",
+     "kk": "[ˈrisntli]",
+     "meaning_zh": "最近，近來",
+     "definition_en": "not long ago",
+     "sentence_en": "Have you seen any good movies recently?",
+     "sentence_zh": "你最近有看什麼好看的電影嗎？",
+     "synonyms": [
+      "lately"
+     ],
+     "collocations": [
+      "until recently",
+      "just recently"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "declare",
+     "pos": "v.",
+     "kk": "[dɪˈklɛr]",
+     "meaning_zh": "宣布，聲明",
+     "definition_en": "to say something clearly and officially",
+     "sentence_en": "You must declare any food items at the airport.",
+     "sentence_zh": "你在機場必須申報攜帶的任何食品。",
+     "synonyms": [
+      "state",
+      "proclaim"
+     ],
+     "collocations": [
+      "declare bankruptcy",
+      "declare publicly"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+   "title_zh": "預算削減談判破局，比利時總理宣布辭職",
+   "summary_en": "The prime minister of Belgium has quit his job. His government could not reach an agreement on a money-saving budget after months of talks. He showed deep sadness and gave his resignation to the king.",
+   "summary_zh": "比利時總理宣布辭職。經過數月的談判，他的政府仍無法就削減支出的預算達成共識。他表示深感失望，並向國王正式遞交了辭呈。",
+   "why_important_en": "This sudden resignation leaves Belgium without a leader and may cause economic uncertainty.",
+   "why_important_zh": "這次突如其來的辭職使比利時失去政府領導人，可能引發經濟上的不確定性。",
+   "vocab": [
+    {
+     "word": "resign",
+     "pos": "v.",
+     "kk": "[rɪˈzaɪn]",
+     "meaning_zh": "辭職",
+     "definition_en": "to officially announce that you have decided to leave your job",
+     "sentence_en": "Our marketing manager decided to resign and start her own company.",
+     "sentence_zh": "我們的行銷經理決定辭職並創立自己的公司。",
+     "synonyms": [
+      "quit",
+      "step down"
+     ],
+     "collocations": [
+      "resign from",
+      "hand in one's resignation"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "budget",
+     "pos": "n.",
+     "kk": "[ˈbʌdʒɪt]",
+     "meaning_zh": "預算",
+     "definition_en": "a plan showing how much money a person or group will earn and spend",
+     "sentence_en": "We must plan our travel budget carefully before booking hotels.",
+     "sentence_zh": "在預訂飯店之前，我們必須仔細規劃旅行預算。",
+     "synonyms": [
+      "financial plan"
+     ],
+     "collocations": [
+      "within budget",
+      "budget proposal"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "express",
+     "pos": "v.",
+     "kk": "[ɪkˈsprɛs]",
+     "meaning_zh": "表達，陳述",
+     "definition_en": "to show a feeling or opinion in words or actions",
+     "sentence_en": "I want to express my thanks for your kind help today.",
+     "sentence_zh": "我想對你今天的熱心協助表達感謝。",
+     "synonyms": [
+      "state",
+      "voice"
+     ],
+     "collocations": [
+      "express concern",
+      "express interest"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "deadline",
+     "pos": "n.",
+     "kk": "[ˈdɛdˌlaɪn]",
+     "meaning_zh": "截止期限",
+     "definition_en": "a time or day by which something must be done",
+     "sentence_en": "The team worked late to finish the report before the deadline.",
+     "sentence_zh": "團隊加班以在截止期限前完成這份報告。",
+     "synonyms": [
+      "due date"
+     ],
+     "collocations": [
+      "meet a deadline",
+      "tight deadline"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+   "title_zh": "以色列空襲奪走母親性命，加薩嬰兒經剖腹產奇蹟獲救",
+   "summary_en": "Doctors in Gaza performed an emergency operation to deliver a baby successfully. Both of the baby's parents were killed during an overnight airstrike on their house. Hospital workers acted quickly after finding that the baby was still alive.",
+   "summary_zh": "加薩的醫生緊急為一名孕婦進行剖腹手術，成功接生嬰兒。這名嬰兒的雙親在夜間對其住所的空襲中喪生。醫護人員在發現嬰兒仍有生命跡象後迅速採取行動。",
+   "why_important_en": "This tragic story shows the severe human cost and ongoing pain of the war on innocent families.",
+   "why_important_zh": "這起悲劇凸顯了戰爭給無辜家庭帶來的巨大代價與持續苦痛。",
+   "vocab": [
+    {
+     "word": "emergency",
+     "pos": "n.",
+     "kk": "[ɪˈmɝdʒənsi]",
+     "meaning_zh": "緊急情況，突發事件",
+     "definition_en": "a dangerous situation that happens suddenly and needs quick action",
+     "sentence_en": "In case of emergency, please call this number immediately.",
+     "sentence_zh": "如遇緊急狀況，請立即撥打這個號碼。",
+     "synonyms": [
+      "crisis"
+     ],
+     "collocations": [
+      "emergency exit",
+      "emergency room"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "deliver",
+     "pos": "v.",
+     "kk": "[dɪˈlɪvɚ]",
+     "meaning_zh": "接生，投遞",
+     "definition_en": "to help a baby be born, or to take things to a person or place",
+     "sentence_en": "The store will deliver your new sofa on Friday morning.",
+     "sentence_zh": "店家會在週五上午送達您的新沙發。",
+     "synonyms": [
+      "send",
+      "bring"
+     ],
+     "collocations": [
+      "deliver a package",
+      "deliver a speech"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "staff",
+     "pos": "n.",
+     "kk": "[stæf]",
+     "meaning_zh": "員工，全體工作人員",
+     "definition_en": "the group of people who work for an organization or business",
+     "sentence_en": "The hotel staff were very friendly and polite to all guests.",
+     "sentence_zh": "這家飯店的員工對所有客人都非常親切有禮貌。",
+     "synonyms": [
+      "employees",
+      "personnel"
+     ],
+     "collocations": [
+      "staff member",
+      "hotel staff"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "perform",
+     "pos": "v.",
+     "kk": "[pɚˈfɔrm]",
+     "meaning_zh": "執行，表演",
+     "definition_en": "to do an action or piece of work",
+     "sentence_en": "Our technicians perform regular checks on all office computers.",
+     "sentence_zh": "我們的技術人員定期對辦公室所有電腦進行檢查。",
+     "synonyms": [
+      "execute",
+      "carry out"
+     ],
+     "collocations": [
+      "perform well",
+      "perform a task"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+   "title_zh": "密爾瓦基清真寺槍擊案為鎖定目標的攻擊；警方稱嫌犯當場被擊斃",
+   "summary_en": "A shooting happened at a mosque in Milwaukee, Wisconsin on Friday. Police said this was a planned attack aimed at a specific target. The person who carried out the shooting died at the location.",
+   "summary_zh": "週五在威斯康辛州密爾瓦基的一座清真寺發生槍擊事件。警方表示這是一起針對特定目標的預謀攻擊。涉嫌開槍的人已在現場死亡。",
+   "why_important_en": "Attacks on places of worship raise serious safety worries for religious communities across the nation.",
+   "why_important_zh": "對宗教場所的襲擊引發了全國各宗教社群對自身安全的嚴重擔憂。",
+   "vocab": [
+    {
+     "word": "target",
+     "pos": "v.",
+     "kk": "[ˈtɑrɡɪt]",
+     "meaning_zh": "以…為目標，鎖定",
+     "definition_en": "to aim an attack or an action at someone or something",
+     "sentence_en": "The new advertisement is targeted at young college students.",
+     "sentence_zh": "這則新廣告的目標受眾是年輕的大學生。",
+     "synonyms": [
+      "aim at",
+      "focus on"
+     ],
+     "collocations": [
+      "target audience",
+      "sales target"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "scene",
+     "pos": "n.",
+     "kk": "[sin]",
+     "meaning_zh": "現場，場景",
+     "definition_en": "the place where an event or action happens",
+     "sentence_en": "The police arrived at the scene within five minutes.",
+     "sentence_zh": "警方在五分鐘內抵達了現場。",
+     "synonyms": [
+      "site",
+      "spot"
+     ],
+     "collocations": [
+      "at the scene",
+      "crime scene"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "alleged",
+     "pos": "adj.",
+     "kk": "[əˈlɛdʒd]",
+     "meaning_zh": "涉嫌的，據稱的",
+     "definition_en": "believed to be true, but not yet proved",
+     "sentence_en": "The alleged thief was caught on the store security camera.",
+     "sentence_zh": "涉嫌行竊者被店內的監視錄影機拍了下來。",
+     "synonyms": [
+      "supposed",
+      "suspected"
+     ],
+     "collocations": [
+      "alleged crime",
+      "alleged fraud"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "police",
+     "pos": "n.",
+     "kk": "[pəˈlis]",
+     "meaning_zh": "警察，警方",
+     "definition_en": "the official organization that protects people and makes sure laws are followed",
+     "sentence_en": "If you see anything suspicious, please notify the police right away.",
+     "sentence_zh": "如果你看到任何可疑事物，請立刻通知警方。",
+     "synonyms": [
+      "law enforcement"
+     ],
+     "collocations": [
+      "police officer",
+      "call the police"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+   "title_zh": "世界各國領袖抵達邁阿密參加由川普主持的 G20 高峰會",
+   "summary_en": "Leaders from about 35 countries are arriving in Florida for the G20 meeting. They plan to talk about trade, technology, and international wars. The summit starts with early meetings before official events at a resort on Monday.",
+   "summary_zh": "約 35 個國家的領袖正陸續抵達佛羅里達州參加 G20 峰會。他們計劃討論貿易、科技與國際衝突等議題。峰會在週一於度假村舉行正式活動前已展開前期協商。",
+   "why_important_en": "The summit brings together key global players to shape future economic rules and international trade.",
+   "why_important_zh": "這場峰會匯集了全球主要大國，將對未來的經濟規則與國際貿易產生重要影響。",
+   "vocab": [
+    {
+     "word": "leader",
+     "pos": "n.",
+     "kk": "[ˈlidɚ]",
+     "meaning_zh": "領導者，領袖",
+     "definition_en": "a person who guides or is in charge of a group or country",
+     "sentence_en": "She proved to be an inspiring leader during the difficult project.",
+     "sentence_zh": "在那個艱難的專案期間，她展現出鼓舞人心的領導能力。",
+     "synonyms": [
+      "head",
+      "director"
+     ],
+     "collocations": [
+      "team leader",
+      "world leader"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "arrive",
+     "pos": "v.",
+     "kk": "[əˈraɪv]",
+     "meaning_zh": "到達，抵達",
+     "definition_en": "to get to a place at the end of a journey",
+     "sentence_en": "Please call me as soon as your flight arrives at the airport.",
+     "sentence_zh": "你的班機一抵達機場，請立刻打電話給我。",
+     "synonyms": [
+      "reach"
+     ],
+     "collocations": [
+      "arrive on time",
+      "arrive at"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "trade",
+     "pos": "n.",
+     "kk": "[tred]",
+     "meaning_zh": "貿易，買賣",
+     "definition_en": "the activity of buying and selling goods and services",
+     "sentence_en": "International trade has grown quickly because of online shopping.",
+     "sentence_zh": "由於網路購物的普及，國際貿易快速成長。",
+     "synonyms": [
+      "commerce",
+      "business"
+     ],
+     "collocations": [
+      "trade agreement",
+      "foreign trade"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "resort",
+     "pos": "n.",
+     "kk": "[rɪˈzɔrt]",
+     "meaning_zh": "度假村，勝地",
+     "definition_en": "a place where many people go on vacation to relax",
+     "sentence_en": "They spent a relaxing weekend at a beach resort in Hawaii.",
+     "sentence_zh": "他們在夏威夷的海灘度假村度過了一個放鬆的週末。",
+     "synonyms": [
+      "retreat",
+      "vacation spot"
+     ],
+     "collocations": [
+      "beach resort",
+      "luxury resort"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-13/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-13/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-13/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-13/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-13/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-13/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-13/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-13/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-13/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-13/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-13/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-13/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-13/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-13/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-13/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-13/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-13/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-13/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-13/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-13/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-13/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-13/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-13/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-13/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-13/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-13/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-13/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-13/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-13/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-13/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-13/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-13/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-13/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-13/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-13/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-13/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-13/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-13/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-13/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-13/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-13/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-13/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-13/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-13/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-13/n5-w4-ex.mp3"
+ }
+}
