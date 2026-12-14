@@ -1,5 +1,365 @@
 [
 {
+"w": "include",
+"pos": "v.",
+"kk": "[ɪnˈklud]",
+"zh": "包含；包括",
+"def": "to have someone or something as part of a group",
+"ex": "The hotel room price does not include breakfast or free parking.",
+"exzh": "這間飯店的房價不包含早餐或免費停車位。",
+"a": "audio/2026-12-14/n5-w4.mp3",
+"d": [
+[
+"2026-12-14",
+5
+],
+[
+"2026-12-12",
+5
+],
+[
+"2026-12-11",
+4
+]
+]
+},
+{
+"w": "serve",
+"pos": "v.",
+"kk": "[sɝv]",
+"zh": "任職；擔任（職務）",
+"def": "to work or do a job for an organization or country",
+"ex": "He will serve as the team manager starting next Monday.",
+"exzh": "他將從下週一開始擔任團隊經理。",
+"a": "audio/2026-12-14/n2-w4.mp3",
+"d": [
+[
+"2026-12-14",
+2
+],
+[
+"2026-12-04",
+3
+]
+]
+},
+{
+"w": "content",
+"pos": "n.",
+"kk": "[ˈkɑntɛnt]",
+"zh": "內容（文章、圖片或影片）",
+"def": "information, writing, or images shared on a website",
+"ex": "The company creates interesting content to attract more followers online.",
+"exzh": "這家公司製作有趣的內容以在網路上吸引更多粉絲。",
+"a": "audio/2026-12-14/n4-w4.mp3",
+"d": [
+[
+"2026-12-14",
+4
+],
+[
+"2026-12-01",
+4
+]
+]
+},
+{
+"w": "access",
+"pos": "v.",
+"kk": "[ˈæksɛs]",
+"zh": "存取；登入；進入",
+"def": "to open or use something, especially on a computer",
+"ex": "You need an employee password to access the company database.",
+"exzh": "你需要員工密碼才能存取公司資料庫。",
+"a": "audio/2026-12-14/n4-w2.mp3",
+"d": [
+[
+"2026-12-14",
+4
+],
+[
+"2026-11-28",
+2
+],
+[
+"2026-11-15",
+2
+],
+[
+"2026-11-13",
+5
+]
+]
+},
+{
+"w": "summit",
+"pos": "n.",
+"kk": "[ˈsʌmɪt]",
+"zh": "高峰會；首腦會議",
+"def": "an important official meeting between leaders",
+"ex": "The business summit will bring together company heads from across the region.",
+"exzh": "這場商業高峰會將聚集該地區各公司的領導人。",
+"a": "audio/2026-12-14/n2-w3.mp3",
+"d": [
+[
+"2026-12-14",
+2
+],
+[
+"2026-11-20",
+4
+]
+]
+},
+{
+"w": "race",
+"pos": "v.",
+"kk": "[res]",
+"zh": "全速進行；急忙趕往",
+"def": "to move or do something very fast",
+"ex": "I have to race to the airport right now to catch my flight.",
+"exzh": "我現在得趕去機場搭飛機了。",
+"a": "audio/2026-12-14/n1-w1.mp3",
+"d": [
+[
+"2026-12-14",
+1
+],
+[
+"2026-11-19",
+5
+]
+]
+},
+{
+"w": "collapse",
+"pos": "v.",
+"kk": "[kəˈlæps]",
+"zh": "倒塌；崩塌",
+"def": "to fall down suddenly",
+"ex": "The wooden chair collapsed after the heavy box was placed on it.",
+"exzh": "把沉重的箱子放上去後，木椅就塌掉了。",
+"a": "audio/2026-12-14/n1-w4.mp3",
+"d": [
+[
+"2026-12-14",
+1
+],
+[
+"2026-11-12",
+4
+]
+]
+},
+{
+"w": "temperature",
+"pos": "n.",
+"kk": "[ˈtɛmprətʃɚ]",
+"zh": "溫度；氣溫",
+"def": "how hot or cold something is",
+"ex": "Please check the room temperature before turning on the air conditioner.",
+"exzh": "開啟冷氣前，請先確認室溫。",
+"a": "audio/2026-12-14/n1-w2.mp3",
+"d": [
+[
+"2026-12-14",
+1
+]
+]
+},
+{
+"w": "rural",
+"pos": "adj.",
+"kk": "[ˈrʊrəl]",
+"zh": "鄉村的；農村的",
+"def": "related to the countryside, not the city",
+"ex": "They prefer living in a quiet rural area rather than a big city.",
+"exzh": "比起大城市，他們更喜歡住在安靜的鄉村地區。",
+"a": "audio/2026-12-14/n1-w3.mp3",
+"d": [
+[
+"2026-12-14",
+1
+]
+]
+},
+{
+"w": "former",
+"pos": "adj.",
+"kk": "[ˈfɔrmɚ]",
+"zh": "前任的；先前的",
+"def": "having a specific role or position in the past",
+"ex": "My former boss called me yesterday to offer a new job opportunity.",
+"exzh": "我的前老闆昨天打給我，提供了一個新的工作機會。",
+"a": "audio/2026-12-14/n2-w1.mp3",
+"d": [
+[
+"2026-12-14",
+2
+]
+]
+},
+{
+"w": "creation",
+"pos": "n.",
+"kk": "[kriˈeʃən]",
+"zh": "創建；創立",
+"def": "the act of making or starting something new",
+"ex": "The creation of a new website helped boost our sales this year.",
+"exzh": "新網站的建立協助提升了我們今年的銷售量。",
+"a": "audio/2026-12-14/n2-w2.mp3",
+"d": [
+[
+"2026-12-14",
+2
+]
+]
+},
+{
+"w": "join",
+"pos": "v.",
+"kk": "[dʒɔɪn]",
+"zh": "參加；加入",
+"def": "to take part in a meeting, event, or group",
+"ex": "Would you like to join us for lunch at the new Italian restaurant?",
+"exzh": "你想和我們一起去新開的義大利餐廳吃午餐嗎？",
+"a": "audio/2026-12-14/n3-w1.mp3",
+"d": [
+[
+"2026-12-14",
+3
+]
+]
+},
+{
+"w": "video",
+"pos": "n.",
+"kk": "[ˈvɪdɪo]",
+"zh": "視訊；錄影",
+"def": "a recording or moving pictures shown on a screen",
+"ex": "We can set up a video call if you cannot visit our office.",
+"exzh": "如果你無法親自來我們辦公室，我們可以安排視訊通話。",
+"a": "audio/2026-12-14/n3-w2.mp3",
+"d": [
+[
+"2026-12-14",
+3
+]
+]
+},
+{
+"w": "immediate",
+"pos": "adj.",
+"kk": "[ɪˈmidɪət]",
+"zh": "立即的；即刻的",
+"def": "happening right now without waiting",
+"ex": "The manager asked for an immediate reply to the client's email.",
+"exzh": "經理要求立即回覆客戶的電子郵件。",
+"a": "audio/2026-12-14/n3-w3.mp3",
+"d": [
+[
+"2026-12-14",
+3
+]
+]
+},
+{
+"w": "ceasefire",
+"pos": "n.",
+"kk": "[ˈsisˌfaɪr]",
+"zh": "停火；停戰",
+"def": "an agreement between two sides to stop fighting",
+"ex": "Both groups signed a temporary ceasefire to talk about peace terms.",
+"exzh": "雙方簽署了臨時停火協議以商討和平條件。",
+"a": "audio/2026-12-14/n3-w4.mp3",
+"d": [
+[
+"2026-12-14",
+3
+]
+]
+},
+{
+"w": "trouble",
+"pos": "n.",
+"kk": "[ˈtrʌbəl]",
+"zh": "困難；麻煩",
+"def": "problems, difficulties, or worries",
+"ex": "I am having trouble connecting my laptop to the office Wi-Fi.",
+"exzh": "我的筆記型電腦在連線辦公室 Wi-Fi 時遇到困難。",
+"a": "audio/2026-12-14/n4-w1.mp3",
+"d": [
+[
+"2026-12-14",
+4
+]
+]
+},
+{
+"w": "platform",
+"pos": "n.",
+"kk": "[ˈplætfɔrm]",
+"zh": "平台（科技系統或服務）",
+"def": "an online service or system used to run software",
+"ex": "Our marketing team plans to advertise on a new social media platform.",
+"exzh": "我們的行銷團隊計劃在一個新的社群媒體平台上刊登廣告。",
+"a": "audio/2026-12-14/n4-w3.mp3",
+"d": [
+[
+"2026-12-14",
+4
+]
+]
+},
+{
+"w": "name",
+"pos": "v.",
+"kk": "[nem]",
+"zh": "任命；提名",
+"def": "to choose someone for an official job or role",
+"ex": "The board decided to name Sarah as the new project leader.",
+"exzh": "董事會決定任命莎拉為新專案的負責人。",
+"a": "audio/2026-12-14/n5-w1.mp3",
+"d": [
+[
+"2026-12-14",
+5
+]
+]
+},
+{
+"w": "first",
+"pos": "adj.",
+"kk": "[fɝst]",
+"zh": "最初的；第一的",
+"def": "coming before all others in time or order",
+"ex": "This is our first team meeting since opening the new branch office.",
+"exzh": "這是我們自開設新分公司以來的第一次團隊會議。",
+"a": "audio/2026-12-14/n5-w2.mp3",
+"d": [
+[
+"2026-12-14",
+5
+]
+]
+},
+{
+"w": "among",
+"pos": "prep.",
+"kk": "[əˈmʌŋ]",
+"zh": "在……之中；身為……之一",
+"def": "in the middle of or included in a group",
+"ex": "Coffee and milk tea are among the most popular drinks in this cafe.",
+"exzh": "咖啡與奶茶是這間咖啡廳最受歡迎的飲品之一。",
+"a": "audio/2026-12-14/n5-w3.mp3",
+"d": [
+[
+"2026-12-14",
+5
+]
+]
+},
+{
 "w": "target",
 "pos": "v.",
 "kk": "[ˈtɑrɡɪt]",
@@ -348,26 +708,6 @@
 [
 "2026-12-13",
 5
-]
-]
-},
-{
-"w": "include",
-"pos": "v.",
-"kk": "[ɪnˈklud]",
-"zh": "包含，包括",
-"def": "to make someone or something part of a larger group",
-"ex": "The hotel room price does not include breakfast or parking fees.",
-"exzh": "飯店房價不包含早餐或停車費。",
-"a": "audio/2026-12-12/n5-w2.mp3",
-"d": [
-[
-"2026-12-12",
-5
-],
-[
-"2026-12-11",
-4
 ]
 ]
 },
@@ -2299,7 +2639,7 @@
 "def": "to officially state in court that someone is guilty of a crime",
 "ex": "The jury took only two hours to convict the thief.",
 "exzh": "陪審團只花了兩個小時就判定那名小偷有罪。",
-"a": "audio/2026-12-06/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2327,7 +2667,7 @@
 "def": "to do or complete a planned action",
 "ex": "Our team needs to execute this marketing plan carefully.",
 "exzh": "我們團隊需要小心執行這項行銷計畫。",
-"a": "audio/2026-12-06/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2343,7 +2683,7 @@
 "def": "in a firm way so that something does not move or come loose",
 "ex": "Please close the bottle cap tightly so water does not leak.",
 "exzh": "請把瓶蓋轉緊，水才不會漏出來。",
-"a": "audio/2026-12-06/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2359,7 +2699,7 @@
 "def": "a citizen of a particular country",
 "ex": "Foreign nationals must show their passports at the hotel desk.",
 "exzh": "外國籍人士在飯店櫃台必須出示護照。",
-"a": "audio/2026-12-06/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2375,7 +2715,7 @@
 "def": "who a person is",
 "ex": "The bank needs two forms of identification to verify your identity.",
 "exzh": "銀行需要兩份身分證明文件來核對您的身分。",
-"a": "audio/2026-12-06/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2391,7 +2731,7 @@
 "def": "to make secret or private information known to the public",
 "ex": "The company refused to disclose the price of the new phone.",
 "exzh": "該公司拒絕透露這款新手機的售價。",
-"a": "audio/2026-12-06/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2407,7 +2747,7 @@
 "def": "the position or purpose that someone has in an organization",
 "ex": "Her main role in the company is to help new customers.",
 "exzh": "她在公司裡的主要職責是協助新客戶。",
-"a": "audio/2026-12-06/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2423,7 +2763,7 @@
 "def": "not filled, used, or occupied by anyone",
 "ex": "We have two vacant rooms available for guests tonight.",
 "exzh": "我們今晚有兩間空房可供客人入住。",
-"a": "audio/2026-12-06/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2439,7 +2779,7 @@
 "def": "a person who gives professional advice to someone",
 "ex": "You should speak with a financial adviser before buying a house.",
 "exzh": "買房前你應該先諮詢財務顧問。",
-"a": "audio/2026-12-06/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2455,7 +2795,7 @@
 "def": "to give a new name to someone or something",
 "ex": "The city decided to rename the main street next month.",
 "exzh": "市府決定下個月為這條主要街道重新命名。",
-"a": "audio/2026-12-06/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2471,7 +2811,7 @@
 "def": "a large area of land covered with trees and plants",
 "ex": "We took a peaceful walk through the pine forest yesterday.",
 "exzh": "我們昨天在松樹林裡悠閒漫步。",
-"a": "audio/2026-12-06/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2487,7 +2827,7 @@
 "def": "a person who performs in movies, plays, or TV shows",
 "ex": "My favorite actor won an award for his role in the comedy.",
 "exzh": "我最喜歡的演員因他在該部喜劇中的角色獲了獎。",
-"a": "audio/2026-12-06/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2503,7 +2843,7 @@
 "def": "to take away a title, right, or honor from someone",
 "ex": "The committee decided to strip the player of his title.",
 "exzh": "委員會決定剝奪該選手的頭銜。",
-"a": "audio/2026-12-06/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2519,7 +2859,7 @@
 "def": "a public road that connects towns or cities",
 "ex": "Traffic on the highway is always heavy on Friday afternoon.",
 "exzh": "星期五下午公路上的交通總是很繁忙。",
-"a": "audio/2026-12-06/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2535,7 +2875,7 @@
 "def": "a long path built under the ground or through a mountain",
 "ex": "The train slowed down as it entered the long tunnel.",
 "exzh": "火車在進入長隧道時減慢了速度。",
-"a": "audio/2026-12-06/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2551,7 +2891,7 @@
 "def": "television, radio, newspapers, and websites that share information",
 "ex": "Social media helps local businesses reach more young buyers.",
 "exzh": "社群媒體能幫助在地商家觸及更多年輕買家。",
-"a": "audio/2026-12-06/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -2567,7 +2907,7 @@
 "def": "one of the large parts into which a country is divided",
 "ex": "She moved to another province to start her new job.",
 "exzh": "她搬到了另一個省份去展開新工作。",
-"a": "audio/2026-12-06/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-06",
@@ -3079,22 +3419,6 @@
 "def": "The way in which parts are arranged or organized.",
 "ex": "The company changed its management structure to work faster.",
 "exzh": "公司改變了管理結構以提高工作效率。",
-"a": "",
-"d": [
-[
-"2026-12-04",
-3
-]
-]
-},
-{
-"w": "serve",
-"pos": "v.",
-"kk": "[sɜːrv]",
-"zh": "任職",
-"def": "To perform duties for a period of time in a job.",
-"ex": "She will serve as the head of the department for two years.",
-"exzh": "她將擔任該部門主管兩年。",
 "a": "",
 "d": [
 [
@@ -3892,22 +4216,6 @@
 ]
 },
 {
-"w": "content",
-"pos": "n.",
-"kk": "[ˈkɑntɛnt]",
-"zh": "內容",
-"def": "The information, articles, or images contained in a website or media.",
-"ex": "The website has a lot of useful content for students.",
-"exzh": "這個網站有許多對學生很有用的內容。",
-"a": "",
-"d": [
-[
-"2026-12-01",
-4
-]
-]
-},
-{
 "w": "controversy",
 "pos": "n.",
 "kk": "[ˈkɑntrəˌvɝsi]",
@@ -4428,30 +4736,6 @@
 [
 "2026-11-28",
 2
-]
-]
-},
-{
-"w": "access",
-"pos": "n.",
-"kk": "[ˈæksɛs]",
-"zh": "使用權限，存取途徑",
-"def": "the right or opportunity to use or enter something",
-"ex": "Do you have access to the building after six in the evening?",
-"exzh": "晚上六點之後你有進入大樓的權限嗎？",
-"a": "",
-"d": [
-[
-"2026-11-28",
-2
-],
-[
-"2026-11-15",
-2
-],
-[
-"2026-11-13",
-5
 ]
 ]
 },
@@ -5724,22 +6008,6 @@
 ]
 },
 {
-"w": "summit",
-"pos": "n.",
-"kk": "[ˈsʌmɪt]",
-"zh": "高峰會；首腦會議",
-"def": "an important formal meeting between leaders of governments",
-"ex": "The managers will attend the annual sales summit in Singapore next week.",
-"exzh": "經理們下週將出席在新加坡舉辦的年度銷售高峰會。",
-"a": "",
-"d": [
-[
-"2026-11-20",
-4
-]
-]
-},
-{
 "w": "restore",
 "pos": "v.",
 "kk": "[rɪˈstɔːr]",
@@ -5884,22 +6152,6 @@
 [
 "2026-11-19",
 3
-]
-]
-},
-{
-"w": "race",
-"pos": "n.",
-"kk": "[reɪs]",
-"zh": "競賽；選舉",
-"def": "A competition to win a position or election.",
-"ex": "She is preparing for the upcoming marathon race.",
-"exzh": "她正在為即將到來的馬拉松比賽做準備。",
-"a": "",
-"d": [
-[
-"2026-11-19",
-5
 ]
 ]
 },
@@ -6708,22 +6960,6 @@
 [
 "2026-11-12",
 3
-]
-]
-},
-{
-"w": "collapse",
-"pos": "v.",
-"kk": "[kəˈlæps]",
-"zh": "倒塌；崩潰",
-"def": "to fall down suddenly",
-"ex": "The old bridge might collapse during the heavy rain.",
-"exzh": "這座舊橋可能會在大雨中倒塌。",
-"a": "",
-"d": [
-[
-"2026-11-12",
-4
 ]
 ]
 },

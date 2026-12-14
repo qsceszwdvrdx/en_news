@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-14",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+   "title_zh": "中國地震造成至少61人喪生，搜救人員在零下低溫中全力搶救生還者",
+   "summary_en": "A 5.4 magnitude earthquake hit north-west China on Monday. At least 61 people died and about 90 were injured. Rescue teams are working in freezing weather to save people trapped under fallen buildings.",
+   "summary_zh": "週一中國西北部發生芮氏規模 5.4 的地震。至少 61 人不幸身亡、約 90 人受傷。搜救團隊正在酷寒的天氣中努力營救受困於倒塌建築物下的人群。",
+   "why_important_en": "Natural disasters cause serious harm to human lives and buildings. Fast rescue efforts are needed to save lives in freezing conditions.",
+   "why_important_zh": "天災會對人命和建築造成嚴重危害。在酷寒條件下，需要迅速展開救援以拯救生命。",
+   "vocab": [
+    {
+     "word": "race",
+     "pos": "v.",
+     "kk": "[res]",
+     "meaning_zh": "全速進行；急忙趕往",
+     "definition_en": "to move or do something very fast",
+     "sentence_en": "I have to race to the airport right now to catch my flight.",
+     "sentence_zh": "我現在得趕去機場搭飛機了。",
+     "synonyms": [
+      "rush",
+      "hurry"
+     ],
+     "collocations": [
+      "race against time",
+      "race to do something"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "temperature",
+     "pos": "n.",
+     "kk": "[ˈtɛmprətʃɚ]",
+     "meaning_zh": "溫度；氣溫",
+     "definition_en": "how hot or cold something is",
+     "sentence_en": "Please check the room temperature before turning on the air conditioner.",
+     "sentence_zh": "開啟冷氣前，請先確認室溫。",
+     "synonyms": [
+      "heat",
+      "warmth"
+     ],
+     "collocations": [
+      "low temperature",
+      "room temperature"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "rural",
+     "pos": "adj.",
+     "kk": "[ˈrʊrəl]",
+     "meaning_zh": "鄉村的；農村的",
+     "definition_en": "related to the countryside, not the city",
+     "sentence_en": "They prefer living in a quiet rural area rather than a big city.",
+     "sentence_zh": "比起大城市，他們更喜歡住在安靜的鄉村地區。",
+     "synonyms": [
+      "countryside",
+      "rustic"
+     ],
+     "collocations": [
+      "rural area",
+      "rural life"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "collapse",
+     "pos": "v.",
+     "kk": "[kəˈlæps]",
+     "meaning_zh": "倒塌；崩塌",
+     "definition_en": "to fall down suddenly",
+     "sentence_en": "The wooden chair collapsed after the heavy box was placed on it.",
+     "sentence_zh": "把沉重的箱子放上去後，木椅就塌掉了。",
+     "synonyms": [
+      "fall down",
+      "break down"
+     ],
+     "collocations": [
+      "collapse completely",
+      "suddenly collapse"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+   "title_zh": "加拿大前總理暨「G20 之父」保羅·馬丁逝世，享壽 88 歲",
+   "summary_en": "Former Canadian Prime Minister Paul Martin has passed away at age 88. He helped create the international G20 group of world leaders. He was Canada's prime minister from 2003 to 2006.",
+   "summary_zh": "加拿大前總理保羅·馬丁逝世，享壽 88 歲。他協助建立了由世界領袖組成的 G20 國際組織。他曾於 2003 年至 2006 年擔任加拿大總理。",
+   "why_important_en": "Paul Martin was an important international leader who helped build global economic partnerships.",
+   "why_important_zh": "保羅·馬丁是一位重要的國際領袖，曾協助促進全球經濟合作關係。",
+   "vocab": [
+    {
+     "word": "former",
+     "pos": "adj.",
+     "kk": "[ˈfɔrmɚ]",
+     "meaning_zh": "前任的；先前的",
+     "definition_en": "having a specific role or position in the past",
+     "sentence_en": "My former boss called me yesterday to offer a new job opportunity.",
+     "sentence_zh": "我的前老闆昨天打給我，提供了一個新的工作機會。",
+     "synonyms": [
+      "previous",
+      "ex-"
+     ],
+     "collocations": [
+      "former employee",
+      "former president"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "creation",
+     "pos": "n.",
+     "kk": "[kriˈeʃən]",
+     "meaning_zh": "創建；創立",
+     "definition_en": "the act of making or starting something new",
+     "sentence_en": "The creation of a new website helped boost our sales this year.",
+     "sentence_zh": "新網站的建立協助提升了我們今年的銷售量。",
+     "synonyms": [
+      "establishment",
+      "development"
+     ],
+     "collocations": [
+      "job creation",
+      "creation of"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "summit",
+     "pos": "n.",
+     "kk": "[ˈsʌmɪt]",
+     "meaning_zh": "高峰會；首腦會議",
+     "definition_en": "an important official meeting between leaders",
+     "sentence_en": "The business summit will bring together company heads from across the region.",
+     "sentence_zh": "這場商業高峰會將聚集該地區各公司的領導人。",
+     "synonyms": [
+      "conference",
+      "meeting"
+     ],
+     "collocations": [
+      "annual summit",
+      "business summit"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "serve",
+     "pos": "v.",
+     "kk": "[sɝv]",
+     "meaning_zh": "任職；擔任（職務）",
+     "definition_en": "to work or do a job for an organization or country",
+     "sentence_en": "He will serve as the team manager starting next Monday.",
+     "sentence_zh": "他將從下週一開始擔任團隊經理。",
+     "synonyms": [
+      "work as",
+      "act as"
+     ],
+     "collocations": [
+      "serve as",
+      "serve the public"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Burnham will call out Putin if he joins G20 via video",
+   "title_zh": "若普丁透過視訊出席 G20，伯納姆將公開批評並施壓",
+   "summary_en": "The prime minister states he will challenge President Putin if Putin attends the G20 meeting by video. He plans to demand an immediate end to fighting in Ukraine.",
+   "summary_zh": "該總理表示，如果普丁總統透過視訊出席 G20 會議，他將對其提出質疑與批評。他計劃要求烏克蘭立即停火。",
+   "why_important_en": "World leaders use international meetings to discuss war and push for peace.",
+   "why_important_zh": "各國領袖利用國際會議討論戰爭並推動和平。",
+   "vocab": [
+    {
+     "word": "join",
+     "pos": "v.",
+     "kk": "[dʒɔɪn]",
+     "meaning_zh": "參加；加入",
+     "definition_en": "to take part in a meeting, event, or group",
+     "sentence_en": "Would you like to join us for lunch at the new Italian restaurant?",
+     "sentence_zh": "你想和我們一起去新開的義大利餐廳吃午餐嗎？",
+     "synonyms": [
+      "participate",
+      "attend"
+     ],
+     "collocations": [
+      "join a meeting",
+      "join a club"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "video",
+     "pos": "n.",
+     "kk": "[ˈvɪdɪo]",
+     "meaning_zh": "視訊；錄影",
+     "definition_en": "a recording or moving pictures shown on a screen",
+     "sentence_en": "We can set up a video call if you cannot visit our office.",
+     "sentence_zh": "如果你無法親自來我們辦公室，我們可以安排視訊通話。",
+     "synonyms": [
+      "recording",
+      "broadcast"
+     ],
+     "collocations": [
+      "video call",
+      "video conference"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "immediate",
+     "pos": "adj.",
+     "kk": "[ɪˈmidɪət]",
+     "meaning_zh": "立即的；即刻的",
+     "definition_en": "happening right now without waiting",
+     "sentence_en": "The manager asked for an immediate reply to the client's email.",
+     "sentence_zh": "經理要求立即回覆客戶的電子郵件。",
+     "synonyms": [
+      "instant",
+      "prompt"
+     ],
+     "collocations": [
+      "immediate attention",
+      "immediate action"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "ceasefire",
+     "pos": "n.",
+     "kk": "[ˈsisˌfaɪr]",
+     "meaning_zh": "停火；停戰",
+     "definition_en": "an agreement between two sides to stop fighting",
+     "sentence_en": "Both groups signed a temporary ceasefire to talk about peace terms.",
+     "sentence_zh": "雙方簽署了臨時停火協議以商討和平條件。",
+     "synonyms": [
+      "truce",
+      "armistice"
+     ],
+     "collocations": [
+      "call for a ceasefire",
+      "ceasefire agreement"
+     ],
+     "toeic_common": false
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
+   "title_zh": "全球 Meta 用戶面臨連線困難，無法順利使用 Instagram、Facebook 及 WhatsApp",
+   "summary_en": "Tens of thousands of people around the world reported problems with Meta apps. Users had trouble opening Instagram, Facebook, and WhatsApp on Monday morning. Many could not see their feeds or post new content.",
+   "summary_zh": "全球數萬名用戶回報 Meta 旗下應用程式出現問題。週一上午，用戶在開啟 Instagram、Facebook 與 WhatsApp 時遇到困難。許多人無法查看動態牆或發佈新內容。",
+   "why_important_en": "Millions of people and businesses rely on these social media tools every day for communication.",
+   "why_important_zh": "每天有數百萬人和企業依賴這些社群媒體工具進行日常溝通。",
+   "vocab": [
+    {
+     "word": "trouble",
+     "pos": "n.",
+     "kk": "[ˈtrʌbəl]",
+     "meaning_zh": "困難；麻煩",
+     "definition_en": "problems, difficulties, or worries",
+     "sentence_en": "I am having trouble connecting my laptop to the office Wi-Fi.",
+     "sentence_zh": "我的筆記型電腦在連線辦公室 Wi-Fi 時遇到困難。",
+     "synonyms": [
+      "difficulty",
+      "problem"
+     ],
+     "collocations": [
+      "have trouble",
+      "run into trouble"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "access",
+     "pos": "v.",
+     "kk": "[ˈæksɛs]",
+     "meaning_zh": "存取；登入；進入",
+     "definition_en": "to open or use something, especially on a computer",
+     "sentence_en": "You need an employee password to access the company database.",
+     "sentence_zh": "你需要員工密碼才能存取公司資料庫。",
+     "synonyms": [
+      "enter",
+      "reach"
+     ],
+     "collocations": [
+      "access the Internet",
+      "access files"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "platform",
+     "pos": "n.",
+     "kk": "[ˈplætfɔrm]",
+     "meaning_zh": "平台（科技系統或服務）",
+     "definition_en": "an online service or system used to run software",
+     "sentence_en": "Our marketing team plans to advertise on a new social media platform.",
+     "sentence_zh": "我們的行銷團隊計劃在一個新的社群媒體平台上刊登廣告。",
+     "synonyms": [
+      "system",
+      "network"
+     ],
+     "collocations": [
+      "online platform",
+      "social media platform"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "content",
+     "pos": "n.",
+     "kk": "[ˈkɑntɛnt]",
+     "meaning_zh": "內容（文章、圖片或影片）",
+     "definition_en": "information, writing, or images shared on a website",
+     "sentence_en": "The company creates interesting content to attract more followers online.",
+     "sentence_zh": "這家公司製作有趣的內容以在網路上吸引更多粉絲。",
+     "synonyms": [
+      "material",
+      "media"
+     ],
+     "collocations": [
+      "digital content",
+      "content creation"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "New York Archbishop named among Pope Leo's first new cardinals",
+   "title_zh": "紐約總主教名列教宗良任命的首批新樞機主教名單",
+   "summary_en": "Pope Leo XIV announced that seven men will become cardinals in February. The list includes New York Archbishop Ronald Hicks. These leaders will take on key roles in the church.",
+   "summary_zh": "教宗良十四世宣佈將在二月份任命七名新樞機主教。名單包括紐約總主教羅納德·希克斯。這些領袖將在教會中擔任關鍵職務。",
+   "why_important_en": "Cardinals are top Catholic leaders who help advise the Pope and choose the next leader.",
+   "why_important_zh": "樞機主教是天主教最高層級的領袖，負責向教宗提供建言並選出下一任領導人。",
+   "vocab": [
+    {
+     "word": "name",
+     "pos": "v.",
+     "kk": "[nem]",
+     "meaning_zh": "任命；提名",
+     "definition_en": "to choose someone for an official job or role",
+     "sentence_en": "The board decided to name Sarah as the new project leader.",
+     "sentence_zh": "董事會決定任命莎拉為新專案的負責人。",
+     "synonyms": [
+      "appoint",
+      "designate"
+     ],
+     "collocations": [
+      "name as",
+      "be named to"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "first",
+     "pos": "adj.",
+     "kk": "[fɝst]",
+     "meaning_zh": "最初的；第一的",
+     "definition_en": "coming before all others in time or order",
+     "sentence_en": "This is our first team meeting since opening the new branch office.",
+     "sentence_zh": "這是我們自開設新分公司以來的第一次團隊會議。",
+     "synonyms": [
+      "initial",
+      "earliest"
+     ],
+     "collocations": [
+      "first step",
+      "first priority"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "among",
+     "pos": "prep.",
+     "kk": "[əˈmʌŋ]",
+     "meaning_zh": "在……之中；身為……之一",
+     "definition_en": "in the middle of or included in a group",
+     "sentence_en": "Coffee and milk tea are among the most popular drinks in this cafe.",
+     "sentence_zh": "咖啡與奶茶是這間咖啡廳最受歡迎的飲品之一。",
+     "synonyms": [
+      "amid",
+      "surrounded by"
+     ],
+     "collocations": [
+      "among others",
+      "popular among"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "include",
+     "pos": "v.",
+     "kk": "[ɪnˈklud]",
+     "meaning_zh": "包含；包括",
+     "definition_en": "to have someone or something as part of a group",
+     "sentence_en": "The hotel room price does not include breakfast or free parking.",
+     "sentence_zh": "這間飯店的房價不包含早餐或免費停車位。",
+     "synonyms": [
+      "contain",
+      "cover"
+     ],
+     "collocations": [
+      "include tax",
+      "include details"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-14/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-14/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-14/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-14/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-14/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-14/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-14/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-14/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-14/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-14/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-14/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-14/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-14/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-14/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-14/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-14/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-14/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-14/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-14/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-14/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-14/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-14/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-14/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-14/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-14/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-14/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-14/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-14/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-14/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-14/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-14/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-14/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-14/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-14/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-14/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-14/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-14/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-14/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-14/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-14/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-14/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-14/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-14/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-14/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-14/n5-w4-ex.mp3"
+ }
+}
