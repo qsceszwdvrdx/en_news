@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-15",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/15/first-thing-european-leaders-rebuke-putin-at-g20-summit-criticised-for-enriching-trump"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Russia and Ukraine to exchange more than 3,400 prisoners over two days",
+   "title_zh": "俄羅斯與烏克蘭將在兩天內交換超過 3,400 名戰俘",
+   "summary_en": "Russia and Ukraine are starting a large prisoner swap. Over 3,400 people will be able to go home. This happened after talks between the leaders.",
+   "summary_zh": "俄羅斯與烏克蘭正展開大規模的戰俘交換。超過 3,400 人將能返回家園。這是兩國領導人會談後的結果。",
+   "why_important_en": "This is the biggest prisoner exchange since the war started. It shows a rare moment of agreement between the two countries.",
+   "why_important_zh": "這是戰爭爆發以來規模最大的戰俘交換，顯示兩國之間難得達成了共識。",
+   "vocab": [
+    {
+     "word": "concrete",
+     "pos": "adj.",
+     "kk": "[ˈkɑːŋkriːt]",
+     "meaning_zh": "具體的",
+     "definition_en": "Clear and based on facts, not just ideas.",
+     "sentence_en": "We need a concrete plan before we start the project.",
+     "sentence_zh": "在開始這個專案之前，我們需要一個具體的計畫。",
+     "synonyms": [
+      "definite",
+      "real"
+     ],
+     "collocations": [
+      "concrete plan",
+      "concrete evidence"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "outcome",
+     "pos": "n.",
+     "kk": "[ˈaʊtkʌm]",
+     "meaning_zh": "結果",
+     "definition_en": "The final result of a meeting or process.",
+     "sentence_en": "I am happy with the outcome of the job interview.",
+     "sentence_zh": "我對這次面試的結果感到滿意。",
+     "synonyms": [
+      "result",
+      "consequence"
+     ],
+     "collocations": [
+      "positive outcome",
+      "final outcome"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "secure",
+     "pos": "v.",
+     "kk": "[sɪˈkjʊr]",
+     "meaning_zh": "獲得",
+     "definition_en": "To get or achieve something with difficulty.",
+     "sentence_en": "She worked hard to secure a seat on the train.",
+     "sentence_zh": "她努力爭取到了一個火車座位。",
+     "synonyms": [
+      "obtain",
+      "gain"
+     ],
+     "collocations": [
+      "secure a deal",
+      "secure a position"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "release",
+     "pos": "v.",
+     "kk": "[rɪˈliːs]",
+     "meaning_zh": "釋放",
+     "definition_en": "To let someone go free.",
+     "sentence_en": "The company will release the new product next month.",
+     "sentence_zh": "公司下個月將會發布新產品。",
+     "synonyms": [
+      "free",
+      "let go"
+     ],
+     "collocations": [
+      "release a statement",
+      "release a prisoner"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Three people injured in plane collision on the ground at New York’s JFK airport",
+   "title_zh": "紐約甘迺迪機場發生飛機地面碰撞，造成三人受傷",
+   "summary_en": "Two planes hit each other on the ground at JFK airport. There was heavy fog when the accident happened. Three people were hurt during the event.",
+   "summary_zh": "兩架飛機在甘迺迪機場地面發生碰撞。事故發生時有濃霧，事件造成三人受傷。",
+   "why_important_en": "This is another safety incident in the aviation industry. It highlights the importance of ground safety.",
+   "why_important_zh": "這是航空業又一起安全事故，凸顯了地面安全的重要性。",
+   "vocab": [
+    {
+     "word": "collision",
+     "pos": "n.",
+     "kk": "[kəˈlɪʒn]",
+     "meaning_zh": "碰撞",
+     "definition_en": "An accident where two things hit each other.",
+     "sentence_en": "The collision caused a lot of traffic on the road.",
+     "sentence_zh": "那場碰撞導致道路上交通嚴重堵塞。",
+     "synonyms": [
+      "crash",
+      "accident"
+     ],
+     "collocations": [
+      "avoid a collision",
+      "car collision"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "total",
+     "pos": "n.",
+     "kk": "[ˈtoʊtl]",
+     "meaning_zh": "總數",
+     "definition_en": "The full amount of something.",
+     "sentence_en": "The total cost of the dinner was fifty dollars.",
+     "sentence_zh": "晚餐的總費用是五十美元。",
+     "synonyms": [
+      "sum",
+      "amount"
+     ],
+     "collocations": [
+      "total amount",
+      "in total"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "series",
+     "pos": "n.",
+     "kk": "[ˈsɪriːz]",
+     "meaning_zh": "一系列",
+     "definition_en": "A number of similar things happening one after another.",
+     "sentence_en": "I watched a series of videos to learn cooking.",
+     "sentence_zh": "我看了系列影片來學習烹飪。",
+     "synonyms": [
+      "sequence",
+      "chain"
+     ],
+     "collocations": [
+      "a series of",
+      "a TV series"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "condition",
+     "pos": "n.",
+     "kk": "[kənˈdɪʃn]",
+     "meaning_zh": "狀況",
+     "definition_en": "The state or situation of something.",
+     "sentence_en": "The car is in very good condition for its age.",
+     "sentence_zh": "這輛車以它的車齡來說狀況非常好。",
+     "synonyms": [
+      "state",
+      "situation"
+     ],
+     "collocations": [
+      "working condition",
+      "weather conditions"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
+   "title_zh": "衛報民調：澳洲人以悲觀情緒結束 2026 年，過半數擔憂 AI 與基本生活開銷",
+   "summary_en": "A new poll shows Australians feel unhappy about the future. Many people are worried about the cost of groceries. They also feel the country is going in the wrong direction.",
+   "summary_zh": "一項新民調顯示澳洲人對未來感到不滿。許多人擔心雜貨開銷，也認為國家正往錯誤的方向前進。",
+   "why_important_en": "This poll reflects the public's mood regarding the economy and new technology. It shows a lack of confidence in current leadership.",
+   "why_important_zh": "這項民調反映了公眾對經濟與新科技的情緒，顯示出對現任領導層缺乏信心。",
+   "vocab": [
+    {
+     "word": "pessimistic",
+     "pos": "adj.",
+     "kk": "[ˌpesəˈmɪstɪk]",
+     "meaning_zh": "悲觀的",
+     "definition_en": "Thinking that bad things will happen.",
+     "sentence_en": "Don't be so pessimistic about the exam results.",
+     "sentence_zh": "別對考試結果這麼悲觀。",
+     "synonyms": [
+      "negative",
+      "gloomy"
+     ],
+     "collocations": [
+      "be pessimistic about",
+      "pessimistic view"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "worried",
+     "pos": "adj.",
+     "kk": "[ˈwɜːrid]",
+     "meaning_zh": "擔心的",
+     "definition_en": "Feeling unhappy because you think something bad might happen.",
+     "sentence_en": "I am worried about missing my flight tomorrow.",
+     "sentence_zh": "我很擔心明天會錯過班機。",
+     "synonyms": [
+      "anxious",
+      "concerned"
+     ],
+     "collocations": [
+      "worried about",
+      "look worried"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "basic",
+     "pos": "adj.",
+     "kk": "[ˈbeɪsɪk]",
+     "meaning_zh": "基本的",
+     "definition_en": "Simple and necessary for everyone.",
+     "sentence_en": "He has a basic understanding of how computers work.",
+     "sentence_zh": "他對電腦如何運作有基本的了解。",
+     "synonyms": [
+      "essential",
+      "fundamental"
+     ],
+     "collocations": [
+      "basic needs",
+      "basic skills"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "anticipate",
+     "pos": "v.",
+     "kk": "[ænˈtɪsɪpeɪt]",
+     "meaning_zh": "預期",
+     "definition_en": "To expect something to happen.",
+     "sentence_en": "We anticipate a lot of customers this weekend.",
+     "sentence_zh": "我們預期這個週末會有許多顧客。",
+     "synonyms": [
+      "expect",
+      "foresee"
+     ],
+     "collocations": [
+      "anticipate a problem",
+      "anticipate the result"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "European leaders rebuke Putin at G20 summit criticised for enriching Trump",
+   "title_zh": "歐洲領袖在 G20 高峰會上指責普丁，該峰會因讓川普獲利而受批評",
+   "summary_en": "European leaders met with Putin at the G20 summit. The event is held at a golf club owned by Donald Trump. Some people are unhappy that Trump is making money from this.",
+   "summary_zh": "歐洲領袖在 G20 高峰會上與普丁會面。活動在川普擁有的高爾夫球俱樂部舉行，有些人對川普從中獲利感到不滿。",
+   "why_important_en": "The summit highlights political tensions between Europe and Russia. It also raises questions about business and politics.",
+   "why_important_zh": "這次峰會凸顯了歐洲與俄羅斯之間的政治緊張關係，也引發了關於商業與政治的爭議。",
+   "vocab": [
+    {
+     "word": "rebuke",
+     "pos": "v.",
+     "kk": "[rɪˈbjuːk]",
+     "meaning_zh": "指責",
+     "definition_en": "To speak to someone severely because they did something wrong.",
+     "sentence_en": "The manager had to rebuke the employee for being late.",
+     "sentence_zh": "經理必須指責那位遲到的員工。",
+     "synonyms": [
+      "criticize",
+      "scold"
+     ],
+     "collocations": [
+      "rebuke someone for",
+      "public rebuke"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "summit",
+     "pos": "n.",
+     "kk": "[ˈsʌmɪt]",
+     "meaning_zh": "高峰會",
+     "definition_en": "An important meeting between leaders of countries.",
+     "sentence_en": "The leaders will attend a summit to discuss trade.",
+     "sentence_zh": "各國領袖將參加高峰會討論貿易問題。",
+     "synonyms": [
+      "meeting",
+      "conference"
+     ],
+     "collocations": [
+      "attend a summit",
+      "global summit"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "scrutiny",
+     "pos": "n.",
+     "kk": "[ˈskruːtəni]",
+     "meaning_zh": "審查",
+     "definition_en": "Careful and close examination of something.",
+     "sentence_en": "The new policy is under close scrutiny by the public.",
+     "sentence_zh": "這項新政策正受到公眾的密切審查。",
+     "synonyms": [
+      "examination",
+      "inspection"
+     ],
+     "collocations": [
+      "under scrutiny",
+      "public scrutiny"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "gather",
+     "pos": "v.",
+     "kk": "[ˈɡæðər]",
+     "meaning_zh": "聚集",
+     "definition_en": "To come together in one place.",
+     "sentence_en": "The family will gather for dinner on Sunday.",
+     "sentence_zh": "家人將在週日聚在一起吃晚餐。",
+     "synonyms": [
+      "collect",
+      "assemble"
+     ],
+     "collocations": [
+      "gather information",
+      "gather together"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Tesla's self-driving system approved for whole of EU",
+   "title_zh": "特斯拉自動駕駛系統獲准在歐盟全境使用",
+   "summary_en": "Tesla's self-driving technology is now approved in the EU. Tesla hopes to bring this to the UK soon. However, some people are worried about safety.",
+   "summary_zh": "特斯拉的自動駕駛技術現已在歐盟獲得批准。特斯拉希望很快能將其引進英國。然而，有些人對安全性感到擔憂。",
+   "why_important_en": "This is a big step for self-driving cars in Europe. It shows how technology is changing transportation.",
+   "why_important_zh": "這是歐洲自動駕駛汽車的一大進展，顯示了科技如何改變交通運輸。",
+   "vocab": [
+    {
+     "word": "approve",
+     "pos": "v.",
+     "kk": "[əˈpruːv]",
+     "meaning_zh": "核准",
+     "definition_en": "To give official permission for something.",
+     "sentence_en": "The bank did not approve my loan request.",
+     "sentence_zh": "銀行沒有核准我的貸款申請。",
+     "synonyms": [
+      "authorize",
+      "accept"
+     ],
+     "collocations": [
+      "approve a plan",
+      "get approved"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "technology",
+     "pos": "n.",
+     "kk": "[tekˈnɑːlədʒi]",
+     "meaning_zh": "科技",
+     "definition_en": "New machines or methods based on science.",
+     "sentence_en": "Modern technology makes our lives much easier.",
+     "sentence_zh": "現代科技讓我們的生活方便許多。",
+     "synonyms": [
+      "innovation",
+      "engineering"
+     ],
+     "collocations": [
+      "new technology",
+      "use technology"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "campaigner",
+     "pos": "n.",
+     "kk": "[kæmˈpeɪnər]",
+     "meaning_zh": "活動家",
+     "definition_en": "A person who works hard to change something.",
+     "sentence_en": "The campaigner spoke about protecting the environment.",
+     "sentence_zh": "那位活動家談到了保護環境的問題。",
+     "synonyms": [
+      "activist",
+      "advocate"
+     ],
+     "collocations": [
+      "safety campaigner",
+      "political campaigner"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "positive",
+     "pos": "adj.",
+     "kk": "[ˈpɑːzətɪv]",
+     "meaning_zh": "正面的",
+     "definition_en": "Good, helpful, or hopeful.",
+     "sentence_en": "I received positive feedback on my presentation.",
+     "sentence_zh": "我對我的簡報收到了正面的回饋。",
+     "synonyms": [
+      "good",
+      "favorable"
+     ],
+     "collocations": [
+      "positive attitude",
+      "positive result"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-15/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-15/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-15/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-15/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-15/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-15/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-15/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-15/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-15/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-15/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-15/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-15/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-15/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-15/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-15/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-15/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-15/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-15/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-15/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-15/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-15/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-15/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-15/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-15/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-15/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-15/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-15/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-15/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-15/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-15/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-15/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-15/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-15/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-15/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-15/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-15/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-15/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-15/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-15/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-15/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-15/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-15/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-15/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-15/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-15/n5-w4-ex.mp3"
+ }
+}

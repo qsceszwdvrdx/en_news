@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-14（[中文版](news/2026-12-14.md)｜[English only](news_en/2026-12-14.md)）
+## 最新一期：2026-12-15（[中文版](news/2026-12-15.md)｜[English only](news_en/2026-12-15.md)）
 
-1. China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures
-2. Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88
-3. Burnham will call out Putin if he joins G20 via video
-4. Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world
-5. New York Archbishop named among Pope Leo's first new cardinals
+1. Russia and Ukraine to exchange more than 3,400 prisoners over two days
+2. Three people injured in plane collision on the ground at New York’s JFK airport
+3. Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics
+4. European leaders rebuke Putin at G20 summit criticised for enriching Trump
+5. Tesla's self-driving system approved for whole of EU
 
 ## 歷史清單
 
+- 2026-12-15：[中文版](news/2026-12-15.md)｜[English only](news_en/2026-12-15.md)｜[Anki](anki/2026-12-15.csv)
 - 2026-12-14：[中文版](news/2026-12-14.md)｜[English only](news_en/2026-12-14.md)｜[Anki](anki/2026-12-14.csv)
 - 2026-12-13：[中文版](news/2026-12-13.md)｜[English only](news_en/2026-12-13.md)｜[Anki](anki/2026-12-13.csv)
 - 2026-12-12：[中文版](news/2026-12-12.md)｜[English only](news_en/2026-12-12.md)｜[Anki](anki/2026-12-12.csv)
@@ -29,7 +30,6 @@
 - 2026-12-02：[中文版](news/2026-12-02.md)｜[English only](news_en/2026-12-02.md)｜[Anki](anki/2026-12-02.csv)
 - 2026-12-01：[中文版](news/2026-12-01.md)｜[English only](news_en/2026-12-01.md)｜[Anki](anki/2026-12-01.csv)
 - 2026-11-30：[中文版](news/2026-11-30.md)｜[English only](news_en/2026-11-30.md)｜[Anki](anki/2026-11-30.csv)
-- 2026-11-29：[中文版](news/2026-11-29.md)｜[English only](news_en/2026-11-29.md)｜[Anki](anki/2026-11-29.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句

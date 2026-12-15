@@ -1,5 +1,357 @@
 [
 {
+"w": "summit",
+"pos": "n.",
+"kk": "[ˈsʌmɪt]",
+"zh": "高峰會",
+"def": "An important meeting between leaders of countries.",
+"ex": "The leaders will attend a summit to discuss trade.",
+"exzh": "各國領袖將參加高峰會討論貿易問題。",
+"a": "audio/2026-12-15/n4-w2.mp3",
+"d": [
+[
+"2026-12-15",
+4
+],
+[
+"2026-12-14",
+2
+],
+[
+"2026-11-20",
+4
+]
+]
+},
+{
+"w": "technology",
+"pos": "n.",
+"kk": "[tekˈnɑːlədʒi]",
+"zh": "科技",
+"def": "New machines or methods based on science.",
+"ex": "Modern technology makes our lives much easier.",
+"exzh": "現代科技讓我們的生活方便許多。",
+"a": "audio/2026-12-15/n5-w2.mp3",
+"d": [
+[
+"2026-12-15",
+5
+],
+[
+"2026-12-11",
+5
+]
+]
+},
+{
+"w": "approve",
+"pos": "v.",
+"kk": "[əˈpruːv]",
+"zh": "核准",
+"def": "To give official permission for something.",
+"ex": "The bank did not approve my loan request.",
+"exzh": "銀行沒有核准我的貸款申請。",
+"a": "audio/2026-12-15/n5-w1.mp3",
+"d": [
+[
+"2026-12-15",
+5
+],
+[
+"2026-12-10",
+1
+]
+]
+},
+{
+"w": "release",
+"pos": "v.",
+"kk": "[rɪˈliːs]",
+"zh": "釋放",
+"def": "To let someone go free.",
+"ex": "The company will release the new product next month.",
+"exzh": "公司下個月將會發布新產品。",
+"a": "audio/2026-12-15/n1-w4.mp3",
+"d": [
+[
+"2026-12-15",
+1
+],
+[
+"2026-12-08",
+2
+]
+]
+},
+{
+"w": "secure",
+"pos": "v.",
+"kk": "[sɪˈkjʊr]",
+"zh": "獲得",
+"def": "To get or achieve something with difficulty.",
+"ex": "She worked hard to secure a seat on the train.",
+"exzh": "她努力爭取到了一個火車座位。",
+"a": "audio/2026-12-15/n1-w3.mp3",
+"d": [
+[
+"2026-12-15",
+1
+],
+[
+"2026-12-07",
+3
+],
+[
+"2026-11-15",
+3
+]
+]
+},
+{
+"w": "condition",
+"pos": "n.",
+"kk": "[kənˈdɪʃn]",
+"zh": "狀況",
+"def": "The state or situation of something.",
+"ex": "The car is in very good condition for its age.",
+"exzh": "這輛車以它的車齡來說狀況非常好。",
+"a": "audio/2026-12-15/n2-w4.mp3",
+"d": [
+[
+"2026-12-15",
+2
+],
+[
+"2026-12-07",
+5
+]
+]
+},
+{
+"w": "concrete",
+"pos": "adj.",
+"kk": "[ˈkɑːŋkriːt]",
+"zh": "具體的",
+"def": "Clear and based on facts, not just ideas.",
+"ex": "We need a concrete plan before we start the project.",
+"exzh": "在開始這個專案之前，我們需要一個具體的計畫。",
+"a": "audio/2026-12-15/n1-w1.mp3",
+"d": [
+[
+"2026-12-15",
+1
+]
+]
+},
+{
+"w": "outcome",
+"pos": "n.",
+"kk": "[ˈaʊtkʌm]",
+"zh": "結果",
+"def": "The final result of a meeting or process.",
+"ex": "I am happy with the outcome of the job interview.",
+"exzh": "我對這次面試的結果感到滿意。",
+"a": "audio/2026-12-15/n1-w2.mp3",
+"d": [
+[
+"2026-12-15",
+1
+]
+]
+},
+{
+"w": "collision",
+"pos": "n.",
+"kk": "[kəˈlɪʒn]",
+"zh": "碰撞",
+"def": "An accident where two things hit each other.",
+"ex": "The collision caused a lot of traffic on the road.",
+"exzh": "那場碰撞導致道路上交通嚴重堵塞。",
+"a": "audio/2026-12-15/n2-w1.mp3",
+"d": [
+[
+"2026-12-15",
+2
+]
+]
+},
+{
+"w": "total",
+"pos": "n.",
+"kk": "[ˈtoʊtl]",
+"zh": "總數",
+"def": "The full amount of something.",
+"ex": "The total cost of the dinner was fifty dollars.",
+"exzh": "晚餐的總費用是五十美元。",
+"a": "audio/2026-12-15/n2-w2.mp3",
+"d": [
+[
+"2026-12-15",
+2
+]
+]
+},
+{
+"w": "series",
+"pos": "n.",
+"kk": "[ˈsɪriːz]",
+"zh": "一系列",
+"def": "A number of similar things happening one after another.",
+"ex": "I watched a series of videos to learn cooking.",
+"exzh": "我看了系列影片來學習烹飪。",
+"a": "audio/2026-12-15/n2-w3.mp3",
+"d": [
+[
+"2026-12-15",
+2
+]
+]
+},
+{
+"w": "pessimistic",
+"pos": "adj.",
+"kk": "[ˌpesəˈmɪstɪk]",
+"zh": "悲觀的",
+"def": "Thinking that bad things will happen.",
+"ex": "Don't be so pessimistic about the exam results.",
+"exzh": "別對考試結果這麼悲觀。",
+"a": "audio/2026-12-15/n3-w1.mp3",
+"d": [
+[
+"2026-12-15",
+3
+]
+]
+},
+{
+"w": "worried",
+"pos": "adj.",
+"kk": "[ˈwɜːrid]",
+"zh": "擔心的",
+"def": "Feeling unhappy because you think something bad might happen.",
+"ex": "I am worried about missing my flight tomorrow.",
+"exzh": "我很擔心明天會錯過班機。",
+"a": "audio/2026-12-15/n3-w2.mp3",
+"d": [
+[
+"2026-12-15",
+3
+]
+]
+},
+{
+"w": "basic",
+"pos": "adj.",
+"kk": "[ˈbeɪsɪk]",
+"zh": "基本的",
+"def": "Simple and necessary for everyone.",
+"ex": "He has a basic understanding of how computers work.",
+"exzh": "他對電腦如何運作有基本的了解。",
+"a": "audio/2026-12-15/n3-w3.mp3",
+"d": [
+[
+"2026-12-15",
+3
+]
+]
+},
+{
+"w": "anticipate",
+"pos": "v.",
+"kk": "[ænˈtɪsɪpeɪt]",
+"zh": "預期",
+"def": "To expect something to happen.",
+"ex": "We anticipate a lot of customers this weekend.",
+"exzh": "我們預期這個週末會有許多顧客。",
+"a": "audio/2026-12-15/n3-w4.mp3",
+"d": [
+[
+"2026-12-15",
+3
+]
+]
+},
+{
+"w": "rebuke",
+"pos": "v.",
+"kk": "[rɪˈbjuːk]",
+"zh": "指責",
+"def": "To speak to someone severely because they did something wrong.",
+"ex": "The manager had to rebuke the employee for being late.",
+"exzh": "經理必須指責那位遲到的員工。",
+"a": "audio/2026-12-15/n4-w1.mp3",
+"d": [
+[
+"2026-12-15",
+4
+]
+]
+},
+{
+"w": "scrutiny",
+"pos": "n.",
+"kk": "[ˈskruːtəni]",
+"zh": "審查",
+"def": "Careful and close examination of something.",
+"ex": "The new policy is under close scrutiny by the public.",
+"exzh": "這項新政策正受到公眾的密切審查。",
+"a": "audio/2026-12-15/n4-w3.mp3",
+"d": [
+[
+"2026-12-15",
+4
+]
+]
+},
+{
+"w": "gather",
+"pos": "v.",
+"kk": "[ˈɡæðər]",
+"zh": "聚集",
+"def": "To come together in one place.",
+"ex": "The family will gather for dinner on Sunday.",
+"exzh": "家人將在週日聚在一起吃晚餐。",
+"a": "audio/2026-12-15/n4-w4.mp3",
+"d": [
+[
+"2026-12-15",
+4
+]
+]
+},
+{
+"w": "campaigner",
+"pos": "n.",
+"kk": "[kæmˈpeɪnər]",
+"zh": "活動家",
+"def": "A person who works hard to change something.",
+"ex": "The campaigner spoke about protecting the environment.",
+"exzh": "那位活動家談到了保護環境的問題。",
+"a": "audio/2026-12-15/n5-w3.mp3",
+"d": [
+[
+"2026-12-15",
+5
+]
+]
+},
+{
+"w": "positive",
+"pos": "adj.",
+"kk": "[ˈpɑːzətɪv]",
+"zh": "正面的",
+"def": "Good, helpful, or hopeful.",
+"ex": "I received positive feedback on my presentation.",
+"exzh": "我對我的簡報收到了正面的回饋。",
+"a": "audio/2026-12-15/n5-w4.mp3",
+"d": [
+[
+"2026-12-15",
+5
+]
+]
+},
+{
 "w": "include",
 "pos": "v.",
 "kk": "[ɪnˈklud]",
@@ -88,26 +440,6 @@
 [
 "2026-11-13",
 5
-]
-]
-},
-{
-"w": "summit",
-"pos": "n.",
-"kk": "[ˈsʌmɪt]",
-"zh": "高峰會；首腦會議",
-"def": "an important official meeting between leaders",
-"ex": "The business summit will bring together company heads from across the region.",
-"exzh": "這場商業高峰會將聚集該地區各公司的領導人。",
-"a": "audio/2026-12-14/n2-w3.mp3",
-"d": [
-[
-"2026-12-14",
-2
-],
-[
-"2026-11-20",
-4
 ]
 ]
 },
@@ -1368,22 +1700,6 @@
 ]
 },
 {
-"w": "technology",
-"pos": "n.",
-"kk": "[tekˈnɑːlədʒi]",
-"zh": "科技、技術",
-"def": "knowledge, equipment, and methods used in science and industry",
-"ex": "Modern technology makes working from home much easier for everyone.",
-"exzh": "現代科技讓大家居家辦公變得更加容易。",
-"a": "audio/2026-12-11/n5-w4.mp3",
-"d": [
-[
-"2026-12-11",
-5
-]
-]
-},
-{
 "w": "scandal",
 "pos": "n.",
 "kk": "[ˈskændl]",
@@ -1500,22 +1816,6 @@
 "ex": "The parliament building is located in the city center.",
 "exzh": "國會大廈位於市中心。",
 "a": "audio/2026-12-10/n1-w1.mp3",
-"d": [
-[
-"2026-12-10",
-1
-]
-]
-},
-{
-"w": "approve",
-"pos": "v.",
-"kk": "[əˈpruːv]",
-"zh": "批准，贊成",
-"def": "To say that something is good or correct.",
-"ex": "My boss did not approve my vacation request.",
-"exzh": "我的老闆沒有批准我的休假申請。",
-"a": "audio/2026-12-10/n1-w2.mp3",
 "d": [
 [
 "2026-12-10",
@@ -2148,22 +2448,6 @@
 ]
 },
 {
-"w": "release",
-"pos": "v.",
-"kk": "[rɪˈliːs]",
-"zh": "發布、公開",
-"def": "To make something available to the public.",
-"ex": "The company will release a new product next month.",
-"exzh": "公司下個月將會發布一項新產品。",
-"a": "audio/2026-12-08/n2-w1.mp3",
-"d": [
-[
-"2026-12-08",
-2
-]
-]
-},
-{
 "w": "universe",
 "pos": "n.",
 "kk": "[ˈjuːnɪvɜːrs]",
@@ -2331,7 +2615,7 @@
 "def": "to try to find or get something",
 "ex": "Many young people move to big cities to seek better job opportunities.",
 "exzh": "許多年輕人搬到大城市尋求更好的工作機會。",
-"a": "audio/2026-12-07/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2355,7 +2639,7 @@
 "def": "to try to do something, especially something difficult",
 "ex": "Do not attempt to fix the machine while it is still running.",
 "exzh": "機器仍在運轉時，請勿嘗試進行維修。",
-"a": "audio/2026-12-07/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2368,26 +2652,6 @@
 ]
 },
 {
-"w": "secure",
-"pos": "v.",
-"kk": "[sɪˈkjʊr]",
-"zh": "獲得；確保",
-"def": "to get or achieve something after making an effort",
-"ex": "Our sales team managed to secure a major contract this morning.",
-"exzh": "我們的業務團隊今天早上成功爭取到了一份大合約。",
-"a": "audio/2026-12-07/n3-w1.mp3",
-"d": [
-[
-"2026-12-07",
-3
-],
-[
-"2026-11-15",
-3
-]
-]
-},
-{
 "w": "form",
 "pos": "v.",
 "kk": "[fɔrm]",
@@ -2395,7 +2659,7 @@
 "def": "to start, organize, or bring something into existence",
 "ex": "The manager asked the employees to form small groups for the project.",
 "exzh": "經理請員工們分組以進行該專案。",
-"a": "audio/2026-12-07/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2415,7 +2679,7 @@
 "def": "to stop working because you have reached a certain age",
 "ex": "My father plans to retire next year and travel around the world.",
 "exzh": "我父親計畫明年退休並去環遊世界。",
-"a": "audio/2026-12-07/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2431,7 +2695,7 @@
 "def": "more important, strong, or noticeable than others",
 "ex": "Smartphone sales play a dominant role in the company's total profits.",
 "exzh": "智慧型手機銷售在該公司的總利潤中佔有主導地位。",
-"a": "audio/2026-12-07/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2447,7 +2711,7 @@
 "def": "connected with soldiers or the armed forces",
 "ex": "He left university to begin his military service last month.",
 "exzh": "他上個月離開大學開始服兵役。",
-"a": "audio/2026-12-07/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2463,7 +2727,7 @@
 "def": "a person who is in charge of a group or organization",
 "ex": "She met with the police chief to discuss traffic safety in town.",
 "exzh": "她與警長會面以討論鎮上的交通安全。",
-"a": "audio/2026-12-07/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2479,7 +2743,7 @@
 "def": "to move back or take something away from a place",
 "ex": "I need to find an ATM to withdraw some cash before lunch.",
 "exzh": "午餐前我需要找一台自動提款機領點現金。",
-"a": "audio/2026-12-07/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2495,7 +2759,7 @@
 "def": "a group of people or organizations working together for a goal",
 "ex": "Several local charities built a coalition to help homeless families.",
 "exzh": "數個當地慈善團體組成聯盟來幫助無家可歸的家庭。",
-"a": "audio/2026-12-07/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2511,7 +2775,7 @@
 "def": "a formal choice made by a group to make a decision",
 "ex": "The board members will take a vote on the new proposal tomorrow.",
 "exzh": "董事會成員明天將對這項新提案進行表決。",
-"a": "audio/2026-12-07/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2527,7 +2791,7 @@
 "def": "a large group of people who are gathered together",
 "ex": "A large crowd waited outside the department store before opening hours.",
 "exzh": "開店前，大批人群在百貨公司外面等候。",
-"a": "audio/2026-12-07/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2543,7 +2807,7 @@
 "def": "a special social event organized for an important day or reason",
 "ex": "Our office is planning a celebration for the team's record sales.",
 "exzh": "我們辦公室正計畫舉辦一場慶祝活動，慶祝團隊創紀錄的銷售額。",
-"a": "audio/2026-12-07/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2559,7 +2823,7 @@
 "def": "a meeting of people for a particular purpose",
 "ex": "We had a small family gathering at my grandmother's house last Sunday.",
 "exzh": "上週日我們在祖母家舉辦了一個小型的家庭聚會。",
-"a": "audio/2026-12-07/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2575,7 +2839,7 @@
 "def": "a planned public or social occasion",
 "ex": "The marketing team organized a successful event to launch the new car.",
 "exzh": "行銷團隊舉辦了一場成功的活動來發表這款新車。",
-"a": "audio/2026-12-07/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2591,7 +2855,7 @@
 "def": "any vehicle that can fly, such as an airplane or helicopter",
 "ex": "All passengers must remain seated until the aircraft comes to a complete stop.",
 "exzh": "在飛機完全停穩之前，所有乘客都必須留在座位上。",
-"a": "audio/2026-12-07/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
@@ -2607,23 +2871,7 @@
 "def": "related to buying and selling goods or services for business",
 "ex": "The downtown district is filled with commercial buildings and popular restaurants.",
 "exzh": "市中心區域到處都是商業大樓和熱門餐廳。",
-"a": "audio/2026-12-07/n5-w3.mp3",
-"d": [
-[
-"2026-12-07",
-5
-]
-]
-},
-{
-"w": "condition",
-"pos": "n.",
-"kk": "[kənˈdɪʃən]",
-"zh": "狀況；狀態",
-"def": "the physical state that someone or something is in",
-"ex": "The used laptop is still in excellent condition and works very fast.",
-"exzh": "這台二手筆記型電腦狀況依然極佳，而且運作非常快。",
-"a": "audio/2026-12-07/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-07",
