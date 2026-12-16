@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-15（[中文版](news/2026-12-15.md)｜[English only](news_en/2026-12-15.md)）
+## 最新一期：2026-12-16（[中文版](news/2026-12-16.md)｜[English only](news_en/2026-12-16.md)）
 
-1. Russia and Ukraine to exchange more than 3,400 prisoners over two days
-2. Three people injured in plane collision on the ground at New York’s JFK airport
-3. Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics
-4. European leaders rebuke Putin at G20 summit criticised for enriching Trump
-5. Tesla's self-driving system approved for whole of EU
+1. Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
+2. BBC lawyers to question Trump under oath next month in defamation case
+3. Venezuela announces presidential pardon for more than 1,000 political prisoners
+4. Morning news brief
+5. G20 exposes rifts between Trump and allies on Russia
 
 ## 歷史清單
 
+- 2026-12-16：[中文版](news/2026-12-16.md)｜[English only](news_en/2026-12-16.md)｜[Anki](anki/2026-12-16.csv)
 - 2026-12-15：[中文版](news/2026-12-15.md)｜[English only](news_en/2026-12-15.md)｜[Anki](anki/2026-12-15.csv)
 - 2026-12-14：[中文版](news/2026-12-14.md)｜[English only](news_en/2026-12-14.md)｜[Anki](anki/2026-12-14.csv)
 - 2026-12-13：[中文版](news/2026-12-13.md)｜[English only](news_en/2026-12-13.md)｜[Anki](anki/2026-12-13.csv)
@@ -29,7 +30,6 @@
 - 2026-12-03：[中文版](news/2026-12-03.md)｜[English only](news_en/2026-12-03.md)｜[Anki](anki/2026-12-03.csv)
 - 2026-12-02：[中文版](news/2026-12-02.md)｜[English only](news_en/2026-12-02.md)｜[Anki](anki/2026-12-02.csv)
 - 2026-12-01：[中文版](news/2026-12-01.md)｜[English only](news_en/2026-12-01.md)｜[Anki](anki/2026-12-01.csv)
-- 2026-11-30：[中文版](news/2026-11-30.md)｜[English only](news_en/2026-11-30.md)｜[Anki](anki/2026-11-30.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句

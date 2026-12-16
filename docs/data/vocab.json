@@ -3,12 +3,16 @@
 "w": "summit",
 "pos": "n.",
 "kk": "[ˈsʌmɪt]",
-"zh": "高峰會",
-"def": "An important meeting between leaders of countries.",
-"ex": "The leaders will attend a summit to discuss trade.",
-"exzh": "各國領袖將參加高峰會討論貿易問題。",
-"a": "audio/2026-12-15/n4-w2.mp3",
+"zh": "高峰會；峰會",
+"def": "an important official meeting between leaders of governments",
+"ex": "The company will hold a global sales summit in Tokyo next month.",
+"exzh": "該公司下個月將在東京舉行全球業務高峰會。",
+"a": "audio/2026-12-16/n1-w1.mp3",
 "d": [
+[
+"2026-12-16",
+1
+],
 [
 "2026-12-15",
 4
@@ -20,6 +24,330 @@
 [
 "2026-11-20",
 4
+]
+]
+},
+{
+"w": "serve",
+"pos": "v.",
+"kk": "[sɝv]",
+"zh": "任職；服務",
+"def": "to spend time working for an organization or doing official duties",
+"ex": "David served as the branch manager for more than five years.",
+"exzh": "大衛擔任分行經理超過五年。",
+"a": "audio/2026-12-16/n2-w4.mp3",
+"d": [
+[
+"2026-12-16",
+2
+],
+[
+"2026-12-14",
+2
+],
+[
+"2026-12-04",
+3
+]
+]
+},
+{
+"w": "announce",
+"pos": "v.",
+"kk": "[əˈnaʊns]",
+"zh": "宣佈；宣告",
+"def": "to tell people something officially or publicly",
+"ex": "The flight attendant announced that our plane would land soon.",
+"exzh": "空服員宣布我們的飛機即將降落。",
+"a": "audio/2026-12-16/n3-w1.mp3",
+"d": [
+[
+"2026-12-16",
+3
+],
+[
+"2026-11-24",
+1
+],
+[
+"2026-11-17",
+3
+]
+]
+},
+{
+"w": "promise",
+"pos": "v.",
+"kk": "[ˈprɑmɪs]",
+"zh": "承諾；答應",
+"def": "to say definitely that you will do something",
+"ex": "I promise to return your laptop first thing tomorrow morning.",
+"exzh": "我保證明天一早第一件事就是歸還你的筆電。",
+"a": "audio/2026-12-16/n3-w3.mp3",
+"d": [
+[
+"2026-12-16",
+3
+],
+[
+"2026-11-23",
+4
+]
+]
+},
+{
+"w": "host",
+"pos": "v.",
+"kk": "[host]",
+"zh": "主辦；主持",
+"def": "to organize an event and invite people to it",
+"ex": "Our department will host the welcome party for new employees tomorrow.",
+"exzh": "我們部門明天將主辦新進員工的迎新派對。",
+"a": "audio/2026-12-16/n1-w2.mp3",
+"d": [
+[
+"2026-12-16",
+1
+]
+]
+},
+{
+"w": "dominate",
+"pos": "v.",
+"kk": "[ˈdɑmɪˌnet]",
+"zh": "佔據主導地位；支配",
+"def": "to be the most important or noticeable feature of something",
+"ex": "Discussion about budget cuts dominated the morning staff meeting.",
+"exzh": "預算刪減的討論主導了早上的全體員工會議。",
+"a": "audio/2026-12-16/n1-w3.mp3",
+"d": [
+[
+"2026-12-16",
+1
+]
+]
+},
+{
+"w": "progress",
+"pos": "n.",
+"kk": "[ˈprɑɡrɛs]",
+"zh": "進展；進步",
+"def": "the process of improving or getting closer to a goal",
+"ex": "We made great progress on the marketing plan this afternoon.",
+"exzh": "今天下午我們在行銷企劃上有很大的進展。",
+"a": "audio/2026-12-16/n1-w4.mp3",
+"d": [
+[
+"2026-12-16",
+1
+]
+]
+},
+{
+"w": "lawyer",
+"pos": "n.",
+"kk": "[ˈlɔjɚ]",
+"zh": "律師",
+"def": "a person whose job is to give advice about the law and represent people in court",
+"ex": "You should ask a lawyer to review the contract before signing it.",
+"exzh": "簽署合約之前，你應該請律師審核一下。",
+"a": "audio/2026-12-16/n2-w1.mp3",
+"d": [
+[
+"2026-12-16",
+2
+]
+]
+},
+{
+"w": "case",
+"pos": "n.",
+"kk": "[kes]",
+"zh": "案件；事例",
+"def": "a matter that is decided by a court of law",
+"ex": "The police closed the case after finding the missing wallet.",
+"exzh": "警方在找到失竊的皮夾後結案了。",
+"a": "audio/2026-12-16/n2-w2.mp3",
+"d": [
+[
+"2026-12-16",
+2
+]
+]
+},
+{
+"w": "numerous",
+"pos": "adj.",
+"kk": "[ˈnumərəs]",
+"zh": "許多的",
+"def": "existing in large numbers",
+"ex": "She received numerous calls from customers asking about the special discount.",
+"exzh": "她接到了許多顧客詢問特價折扣的電話。",
+"a": "audio/2026-12-16/n2-w3.mp3",
+"d": [
+[
+"2026-12-16",
+2
+]
+]
+},
+{
+"w": "prisoner",
+"pos": "n.",
+"kk": "[ˈprɪzənɚ]",
+"zh": "囚犯；犯人",
+"def": "a person who is kept in prison as a punishment",
+"ex": "The guard checked each prisoner before unlocking the main door.",
+"exzh": "警衛在打開大門前逐一清點每名犯人。",
+"a": "audio/2026-12-16/n3-w2.mp3",
+"d": [
+[
+"2026-12-16",
+3
+]
+]
+},
+{
+"w": "due",
+"pos": "adj.",
+"kk": "[du]",
+"zh": "預期的；預定的",
+"def": "expected to happen or arrive at a particular time",
+"ex": "The train to London is due to leave in ten minutes.",
+"exzh": "開往倫敦的火車預定在十分鐘後出發。",
+"a": "audio/2026-12-16/n3-w4.mp3",
+"d": [
+[
+"2026-12-16",
+3
+]
+]
+},
+{
+"w": "morning",
+"pos": "n.",
+"kk": "[ˈmɔrnɪŋ]",
+"zh": "早晨；上午",
+"def": "the early part of the day from sunrise until noon",
+"ex": "I always drink a hot cup of coffee every morning.",
+"exzh": "我每天早晨總是會喝一杯熱咖啡。",
+"a": "audio/2026-12-16/n4-w1.mp3",
+"d": [
+[
+"2026-12-16",
+4
+]
+]
+},
+{
+"w": "brief",
+"pos": "n.",
+"kk": "[brif]",
+"zh": "簡要簡報；短訊",
+"def": "a short summary or statement of basic facts",
+"ex": "The manager gave us a quick project brief before the meeting.",
+"exzh": "經理在開會前給了我們一份簡短的專案摘要說明。",
+"a": "audio/2026-12-16/n4-w2.mp3",
+"d": [
+[
+"2026-12-16",
+4
+]
+]
+},
+{
+"w": "news",
+"pos": "n.",
+"kk": "[nuz]",
+"zh": "新聞；消息",
+"def": "information about recent events reported in newspapers, TV, or radio",
+"ex": "She shared the good news about her new job with her family.",
+"exzh": "她向家人分享了獲得新工作的好消息。",
+"a": "audio/2026-12-16/n4-w3.mp3",
+"d": [
+[
+"2026-12-16",
+4
+]
+]
+},
+{
+"w": "summary",
+"pos": "n.",
+"kk": "[ˈsʌməri]",
+"zh": "摘要；概要",
+"def": "a short statement giving the main points of something",
+"ex": "Please write a one-page summary of the sales report by Friday.",
+"exzh": "請在星期五之前寫一份該業務報告的一頁摘要。",
+"a": "audio/2026-12-16/n4-w4.mp3",
+"d": [
+[
+"2026-12-16",
+4
+]
+]
+},
+{
+"w": "expose",
+"pos": "v.",
+"kk": "[ɪkˈspoz]",
+"zh": "揭露；使顯露",
+"def": "to show something that is usually hidden",
+"ex": "The audit exposed several serious errors in our company account books.",
+"exzh": "該次審計揭露了我們公司帳本中的幾處嚴重錯誤。",
+"a": "audio/2026-12-16/n5-w1.mp3",
+"d": [
+[
+"2026-12-16",
+5
+]
+]
+},
+{
+"w": "rift",
+"pos": "n.",
+"kk": "[rɪft]",
+"zh": "分歧；裂痕",
+"def": "a serious disagreement that stops people or groups from having a good relationship",
+"ex": "Money problems caused a deep rift between the two business partners.",
+"exzh": "金錢問題導致這兩位事業夥伴之間產生嚴重的裂痕。",
+"a": "audio/2026-12-16/n5-w2.mp3",
+"d": [
+[
+"2026-12-16",
+5
+]
+]
+},
+{
+"w": "ally",
+"pos": "n.",
+"kk": "[ˈælaɪ]",
+"zh": "盟友；支持者",
+"def": "a country or person that helps and supports another in a difficult situation",
+"ex": "She found a strong ally in her coworker during the office dispute.",
+"exzh": "在辦公室爭議中，她在同事中找到了一位有力的支持者。",
+"a": "audio/2026-12-16/n5-w3.mp3",
+"d": [
+[
+"2026-12-16",
+5
+]
+]
+},
+{
+"w": "highlight",
+"pos": "v.",
+"kk": "[ˈhaɪˌlaɪt]",
+"zh": "強調；凸顯",
+"def": "to attract attention to an important point or fact",
+"ex": "The teacher used red ink to highlight the key rules on the test.",
+"exzh": "老師用紅筆在測驗卷上強調重點規則。",
+"a": "audio/2026-12-16/n5-w4.mp3",
+"d": [
+[
+"2026-12-16",
+5
 ]
 ]
 },
@@ -372,26 +700,6 @@
 [
 "2026-12-11",
 4
-]
-]
-},
-{
-"w": "serve",
-"pos": "v.",
-"kk": "[sɝv]",
-"zh": "任職；擔任（職務）",
-"def": "to work or do a job for an organization or country",
-"ex": "He will serve as the team manager starting next Monday.",
-"exzh": "他將從下週一開始擔任團隊經理。",
-"a": "audio/2026-12-14/n2-w4.mp3",
-"d": [
-[
-"2026-12-14",
-2
-],
-[
-"2026-12-04",
-3
 ]
 ]
 },
@@ -2323,7 +2631,7 @@
 "def": "An accident where a vehicle hits something.",
 "ex": "The car crash caused a lot of traffic.",
 "exzh": "那場車禍造成了嚴重的交通堵塞。",
-"a": "audio/2026-12-08/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2347,7 +2655,7 @@
 "def": "A short time spent seeing someone or a place.",
 "ex": "I am planning a visit to my grandmother this weekend.",
 "exzh": "我計畫這個週末去探望我的祖母。",
-"a": "audio/2026-12-08/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2371,7 +2679,7 @@
 "def": "To record something in a photo or video.",
 "ex": "The camera captured a beautiful sunset at the beach.",
 "exzh": "相機捕捉到了海邊美麗的日落。",
-"a": "audio/2026-12-08/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2391,7 +2699,7 @@
 "def": "The act of joining two or more things together.",
 "ex": "This sandwich is a great combination of cheese and ham.",
 "exzh": "這個三明治是起司與火腿的絕佳組合。",
-"a": "audio/2026-12-08/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2407,7 +2715,7 @@
 "def": "To show or represent an important event or stage.",
 "ex": "Today marked the end of our summer vacation.",
 "exzh": "今天標誌著我們暑假的結束。",
-"a": "audio/2026-12-08/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2423,7 +2731,7 @@
 "def": "All the things that happened in the past.",
 "ex": "I love reading books about world history.",
 "exzh": "我喜歡閱讀關於世界歷史的書。",
-"a": "audio/2026-12-08/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2439,7 +2747,7 @@
 "def": "The most big in size or amount.",
 "ex": "This is the largest office in our building.",
 "exzh": "這是我們大樓裡最大的辦公室。",
-"a": "audio/2026-12-08/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2455,7 +2763,7 @@
 "def": "Everything that exists, including space and planets.",
 "ex": "Scientists want to know how the universe started.",
 "exzh": "科學家想知道宇宙是如何開始的。",
-"a": "audio/2026-12-08/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2471,7 +2779,7 @@
 "def": "An event where people come together to talk.",
 "ex": "I have a staff meeting at ten o'clock.",
 "exzh": "我十點鐘有個員工會議。",
-"a": "audio/2026-12-08/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2487,7 +2795,7 @@
 "def": "A place where people are kept as punishment for crimes.",
 "ex": "He spent two years in prison for the crime.",
 "exzh": "他因那項罪行在監獄待了兩年。",
-"a": "audio/2026-12-08/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2503,7 +2811,7 @@
 "def": "To give something and receive something else.",
 "ex": "Can we swap seats so I can see the window?",
 "exzh": "我們可以交換座位嗎？這樣我就可以看到窗戶。",
-"a": "audio/2026-12-08/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2519,7 +2827,7 @@
 "def": "A person who flies an airplane.",
 "ex": "The pilot told us the weather is good today.",
 "exzh": "飛行員告訴我們今天天氣很好。",
-"a": "audio/2026-12-08/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2535,7 +2843,7 @@
 "def": "Doing things or being busy.",
 "ex": "She stays active by walking every morning.",
 "exzh": "她每天早上走路來保持活躍。",
-"a": "audio/2026-12-08/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2551,7 +2859,7 @@
 "def": "Relating to the present time or recent times.",
 "ex": "We live in a modern house with big windows.",
 "exzh": "我們住在一棟有大窗戶的現代化房子裡。",
-"a": "audio/2026-12-08/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2567,7 +2875,7 @@
 "def": "To draw or plan how something will look.",
 "ex": "She wants to design her own clothes.",
 "exzh": "她想要設計自己的衣服。",
-"a": "audio/2026-12-08/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2583,7 +2891,7 @@
 "def": "A group of different things of the same type.",
 "ex": "The store offers a wide range of shoes.",
 "exzh": "這家店提供一系列各式各樣的鞋子。",
-"a": "audio/2026-12-08/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -2599,7 +2907,7 @@
 "def": "Having a lot of light or strong color.",
 "ex": "The room is very bright because of the sun.",
 "exzh": "因為太陽的關係，房間非常明亮。",
-"a": "audio/2026-12-08/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-08",
@@ -5612,26 +5920,6 @@
 ]
 },
 {
-"w": "announce",
-"pos": "v.",
-"kk": "[əˈnaʊns]",
-"zh": "宣布",
-"def": "To tell people about something officially.",
-"ex": "The manager will announce the new office hours today.",
-"exzh": "經理今天會宣布新的辦公時間。",
-"a": "",
-"d": [
-[
-"2026-11-24",
-1
-],
-[
-"2026-11-17",
-3
-]
-]
-},
-{
 "w": "obtain",
 "pos": "v.",
 "kk": "[əbˈteɪn]",
@@ -5788,22 +6076,6 @@
 [
 "2026-11-23",
 2
-]
-]
-},
-{
-"w": "promise",
-"pos": "n.",
-"kk": "[ˈprɑmɪs]",
-"zh": "承諾",
-"def": "A statement that you will definitely do something.",
-"ex": "I made a promise to finish the report by Friday.",
-"exzh": "我承諾會在週五前完成報告。",
-"a": "",
-"d": [
-[
-"2026-11-23",
-4
 ]
 ]
 },

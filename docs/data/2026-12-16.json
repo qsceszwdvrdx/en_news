@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-16",
+ "news": [
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "title_zh": "川普為 G20 峰會劃下句點，稱普丁想達成協議但澤倫斯基不想",
+   "summary_en": "The two-day G20 summit in Miami has ended. Leaders mainly talked about the war in Ukraine during the meeting. However, they made very little progress on AI regulation rules.",
+   "summary_zh": "在邁阿密舉行的為期兩天 G20 峰會已經閉幕。各國領袖在會議期間主要討論了烏克蘭戰爭。然而，他們在人工智慧監管方面進展甚微。",
+   "why_important_en": "This meeting shows the current positions of world leaders on international conflicts and modern technology rules.",
+   "why_important_zh": "這場會議展現了各國領袖在國際衝突及現代科技規範上的最新立場。",
+   "vocab": [
+    {
+     "word": "summit",
+     "pos": "n.",
+     "kk": "[ˈsʌmɪt]",
+     "meaning_zh": "高峰會；峰會",
+     "definition_en": "an important official meeting between leaders of governments",
+     "sentence_en": "The company will hold a global sales summit in Tokyo next month.",
+     "sentence_zh": "該公司下個月將在東京舉行全球業務高峰會。",
+     "synonyms": [
+      "conference",
+      "meeting"
+     ],
+     "collocations": [
+      "attend a summit",
+      "annual summit"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "host",
+     "pos": "v.",
+     "kk": "[host]",
+     "meaning_zh": "主辦；主持",
+     "definition_en": "to organize an event and invite people to it",
+     "sentence_en": "Our department will host the welcome party for new employees tomorrow.",
+     "sentence_zh": "我們部門明天將主辦新進員工的迎新派對。",
+     "synonyms": [
+      "organize",
+      "hold"
+     ],
+     "collocations": [
+      "host an event",
+      "host a dinner"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "dominate",
+     "pos": "v.",
+     "kk": "[ˈdɑmɪˌnet]",
+     "meaning_zh": "佔據主導地位；支配",
+     "definition_en": "to be the most important or noticeable feature of something",
+     "sentence_en": "Discussion about budget cuts dominated the morning staff meeting.",
+     "sentence_zh": "預算刪減的討論主導了早上的全體員工會議。",
+     "synonyms": [
+      "control",
+      "rule"
+     ],
+     "collocations": [
+      "dominate the market",
+      "dominate the conversation"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "progress",
+     "pos": "n.",
+     "kk": "[ˈprɑɡrɛs]",
+     "meaning_zh": "進展；進步",
+     "definition_en": "the process of improving or getting closer to a goal",
+     "sentence_en": "We made great progress on the marketing plan this afternoon.",
+     "sentence_zh": "今天下午我們在行銷企劃上有很大的進展。",
+     "synonyms": [
+      "advance",
+      "improvement"
+     ],
+     "collocations": [
+      "make progress",
+      "steady progress"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "BBC lawyers to question Trump under oath next month in defamation case",
+   "title_zh": "BBC 律師將於下個月在誹謗案中宣誓對川普進行質詢",
+   "summary_en": "BBC lawyers plan to question Donald Trump under oath next month for a defamation lawsuit. Trump has answered legal questions before. However, this is his first time being deposed while working as president.",
+   "summary_zh": "BBC 律師計畫於下個月在一場誹謗訴訟中宣誓對川普進行訊問。川普以前曾回答過法律問題，但這將是他擔任總統期間首次接受作證質詢。",
+   "why_important_en": "It is rare and legally significant for a sitting US president to give formal testimony in a lawsuit.",
+   "why_important_zh": "現任美國總統在訴訟中提供正式宣誓證詞是相當罕見且具法律重要性的事件。",
+   "vocab": [
+    {
+     "word": "lawyer",
+     "pos": "n.",
+     "kk": "[ˈlɔjɚ]",
+     "meaning_zh": "律師",
+     "definition_en": "a person whose job is to give advice about the law and represent people in court",
+     "sentence_en": "You should ask a lawyer to review the contract before signing it.",
+     "sentence_zh": "簽署合約之前，你應該請律師審核一下。",
+     "synonyms": [
+      "attorney",
+      "counsel"
+     ],
+     "collocations": [
+      "hire a lawyer",
+      "consult a lawyer"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "case",
+     "pos": "n.",
+     "kk": "[kes]",
+     "meaning_zh": "案件；事例",
+     "definition_en": "a matter that is decided by a court of law",
+     "sentence_en": "The police closed the case after finding the missing wallet.",
+     "sentence_zh": "警方在找到失竊的皮夾後結案了。",
+     "synonyms": [
+      "lawsuit",
+      "instance"
+     ],
+     "collocations": [
+      "court case",
+      "win a case"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "numerous",
+     "pos": "adj.",
+     "kk": "[ˈnumərəs]",
+     "meaning_zh": "許多的",
+     "definition_en": "existing in large numbers",
+     "sentence_en": "She received numerous calls from customers asking about the special discount.",
+     "sentence_zh": "她接到了許多顧客詢問特價折扣的電話。",
+     "synonyms": [
+      "many",
+      "countless"
+     ],
+     "collocations": [
+      "numerous times",
+      "numerous examples"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "serve",
+     "pos": "v.",
+     "kk": "[sɝv]",
+     "meaning_zh": "任職；服務",
+     "definition_en": "to spend time working for an organization or doing official duties",
+     "sentence_en": "David served as the branch manager for more than five years.",
+     "sentence_zh": "大衛擔任分行經理超過五年。",
+     "synonyms": [
+      "work",
+      "function"
+     ],
+     "collocations": [
+      "serve as",
+      "serve the community"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+   "title_zh": "委內瑞拉宣布對 1000 多名政治犯實施總統特赦",
+   "summary_en": "Venezuela's interim leader Delcy Rodríguez announced a presidential pardon for around 1,200 political prisoners. She had promised this action two weeks ago. The releases were planned to begin on Monday night.",
+   "summary_zh": "委內瑞拉臨時領導人德爾西·羅德里格斯宣布特赦約 1200 名政治犯。她兩週前就承諾了這項行動，釋放程序預計於週一晚間展開。",
+   "why_important_en": "Releasing political prisoners can bring major political changes to Venezuela and improve relations with other countries.",
+   "why_important_zh": "釋放政治犯可能會為委內瑞拉帶來重大的政治變革，並改善與其他國家的外交關係。",
+   "vocab": [
+    {
+     "word": "announce",
+     "pos": "v.",
+     "kk": "[əˈnaʊns]",
+     "meaning_zh": "宣佈；宣告",
+     "definition_en": "to tell people something officially or publicly",
+     "sentence_en": "The flight attendant announced that our plane would land soon.",
+     "sentence_zh": "空服員宣布我們的飛機即將降落。",
+     "synonyms": [
+      "declare",
+      "state"
+     ],
+     "collocations": [
+      "announce a plan",
+      "officially announce"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "prisoner",
+     "pos": "n.",
+     "kk": "[ˈprɪzənɚ]",
+     "meaning_zh": "囚犯；犯人",
+     "definition_en": "a person who is kept in prison as a punishment",
+     "sentence_en": "The guard checked each prisoner before unlocking the main door.",
+     "sentence_zh": "警衛在打開大門前逐一清點每名犯人。",
+     "synonyms": [
+      "inmate",
+      "captive"
+     ],
+     "collocations": [
+      "hold a prisoner",
+      "take prisoner"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "promise",
+     "pos": "v.",
+     "kk": "[ˈprɑmɪs]",
+     "meaning_zh": "承諾；答應",
+     "definition_en": "to say definitely that you will do something",
+     "sentence_en": "I promise to return your laptop first thing tomorrow morning.",
+     "sentence_zh": "我保證明天一早第一件事就是歸還你的筆電。",
+     "synonyms": [
+      "pledge",
+      "guarantee"
+     ],
+     "collocations": [
+      "promise to",
+      "make a promise"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "due",
+     "pos": "adj.",
+     "kk": "[du]",
+     "meaning_zh": "預期的；預定的",
+     "definition_en": "expected to happen or arrive at a particular time",
+     "sentence_en": "The train to London is due to leave in ten minutes.",
+     "sentence_zh": "開往倫敦的火車預定在十分鐘後出發。",
+     "synonyms": [
+      "expected",
+      "scheduled"
+     ],
+     "collocations": [
+      "due to arrive",
+      "payment is due"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Morning news brief",
+   "title_zh": "早間新聞摘要",
+   "summary_en": "This is a short morning news report from NPR News. It gives listeners a quick update on current events. No further details were provided in the text.",
+   "summary_zh": "這是來自 NPR 新聞的早間新聞簡報。它為聽眾提供當前事件的快速摘要。內文未提供更多詳細資訊。",
+   "why_important_en": "Brief morning updates help people quickly learn about major daily events before they start their workday.",
+   "why_important_zh": "簡短的晨間快訊有助於民眾在開始工作前迅速了解當天的重大要聞。",
+   "vocab": [
+    {
+     "word": "morning",
+     "pos": "n.",
+     "kk": "[ˈmɔrnɪŋ]",
+     "meaning_zh": "早晨；上午",
+     "definition_en": "the early part of the day from sunrise until noon",
+     "sentence_en": "I always drink a hot cup of coffee every morning.",
+     "sentence_zh": "我每天早晨總是會喝一杯熱咖啡。",
+     "synonyms": [
+      "dawn",
+      "daybreak"
+     ],
+     "collocations": [
+      "early morning",
+      "this morning"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "brief",
+     "pos": "n.",
+     "kk": "[brif]",
+     "meaning_zh": "簡要簡報；短訊",
+     "definition_en": "a short summary or statement of basic facts",
+     "sentence_en": "The manager gave us a quick project brief before the meeting.",
+     "sentence_zh": "經理在開會前給了我們一份簡短的專案摘要說明。",
+     "synonyms": [
+      "summary",
+      "overview"
+     ],
+     "collocations": [
+      "news brief",
+      "give a brief"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "news",
+     "pos": "n.",
+     "kk": "[nuz]",
+     "meaning_zh": "新聞；消息",
+     "definition_en": "information about recent events reported in newspapers, TV, or radio",
+     "sentence_en": "She shared the good news about her new job with her family.",
+     "sentence_zh": "她向家人分享了獲得新工作的好消息。",
+     "synonyms": [
+      "report",
+      "information"
+     ],
+     "collocations": [
+      "break the news",
+      "good news"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "summary",
+     "pos": "n.",
+     "kk": "[ˈsʌməri]",
+     "meaning_zh": "摘要；概要",
+     "definition_en": "a short statement giving the main points of something",
+     "sentence_en": "Please write a one-page summary of the sales report by Friday.",
+     "sentence_zh": "請在星期五之前寫一份該業務報告的一頁摘要。",
+     "synonyms": [
+      "abstract",
+      "outline"
+     ],
+     "collocations": [
+      "in summary",
+      "brief summary"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "G20 exposes rifts between Trump and allies on Russia",
+   "title_zh": "G20 峰會暴露出川普與盟友在俄羅斯問題上的裂痕",
+   "summary_en": "The recent G20 summit showed clear disagreements between the US and its key partner countries. Donald Trump and close allies hold different opinions regarding Russia. The BBC noted several important moments where these conflicts became clear.",
+   "summary_zh": "最近的 G20 峰會展現了美國與其重要盟邦之間的明顯分歧。川普與緊密盟友在俄羅斯議題上持不同看法。BBC 指出了這些衝突浮上檯面的關鍵時刻。",
+   "why_important_en": "Disagreements among traditional allies can change international policies and impact global security.",
+   "why_important_zh": "傳統盟友之間的分歧可能會改變國際政策，並對全球安全產生影響。",
+   "vocab": [
+    {
+     "word": "expose",
+     "pos": "v.",
+     "kk": "[ɪkˈspoz]",
+     "meaning_zh": "揭露；使顯露",
+     "definition_en": "to show something that is usually hidden",
+     "sentence_en": "The audit exposed several serious errors in our company account books.",
+     "sentence_zh": "該次審計揭露了我們公司帳本中的幾處嚴重錯誤。",
+     "synonyms": [
+      "reveal",
+      "uncover"
+     ],
+     "collocations": [
+      "expose a problem",
+      "expose the truth"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "rift",
+     "pos": "n.",
+     "kk": "[rɪft]",
+     "meaning_zh": "分歧；裂痕",
+     "definition_en": "a serious disagreement that stops people or groups from having a good relationship",
+     "sentence_en": "Money problems caused a deep rift between the two business partners.",
+     "sentence_zh": "金錢問題導致這兩位事業夥伴之間產生嚴重的裂痕。",
+     "synonyms": [
+      "split",
+      "division"
+     ],
+     "collocations": [
+      "heal a rift",
+      "growing rift"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "ally",
+     "pos": "n.",
+     "kk": "[ˈælaɪ]",
+     "meaning_zh": "盟友；支持者",
+     "definition_en": "a country or person that helps and supports another in a difficult situation",
+     "sentence_en": "She found a strong ally in her coworker during the office dispute.",
+     "sentence_zh": "在辦公室爭議中，她在同事中找到了一位有力的支持者。",
+     "synonyms": [
+      "partner",
+      "supporter"
+     ],
+     "collocations": [
+      "close ally",
+      "firm ally"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "highlight",
+     "pos": "v.",
+     "kk": "[ˈhaɪˌlaɪt]",
+     "meaning_zh": "強調；凸顯",
+     "definition_en": "to attract attention to an important point or fact",
+     "sentence_en": "The teacher used red ink to highlight the key rules on the test.",
+     "sentence_zh": "老師用紅筆在測驗卷上強調重點規則。",
+     "synonyms": [
+      "emphasize",
+      "stress"
+     ],
+     "collocations": [
+      "highlight the importance",
+      "highlight an issue"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-16/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-16/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-16/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-16/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-16/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-16/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-16/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-16/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-16/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-16/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-16/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-16/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-16/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-16/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-16/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-16/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-16/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-16/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-16/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-16/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-16/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-16/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-16/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-16/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-16/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-16/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-16/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-16/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-16/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-16/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-16/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-16/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-16/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-16/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-16/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-16/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-16/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-16/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-16/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-16/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-16/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-16/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-16/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-16/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-16/n5-w4-ex.mp3"
+ }
+}
