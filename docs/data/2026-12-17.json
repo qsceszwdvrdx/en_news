@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-17",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "title_zh": "以色列在敘利亞南部空襲中「不慎」擊斃四名聯合國維和人員",
+   "summary_en": "The Israeli military hit a UN post in southern Syria by mistake. Four peacekeepers from Nepal died and ten others were hurt. The Israeli government is now looking into what happened.",
+   "summary_zh": "以色列軍隊誤擊了敘利亞南部的一個聯合國哨所。四名尼泊爾籍維和人員死亡，另有十人受傷。以色列政府目前正在調查事件經過。",
+   "why_important_en": "This incident involves international peacekeepers and raises concerns about safety in conflict zones.",
+   "why_important_zh": "此事件涉及國際維和人員，引發了對衝突地區安全問題的關注。",
+   "vocab": [
+    {
+     "word": "strike",
+     "pos": "n.",
+     "kk": "[straɪk]",
+     "meaning_zh": "攻擊、空襲",
+     "definition_en": "A sudden attack, often from the air.",
+     "sentence_en": "The workers went on strike for better pay.",
+     "sentence_zh": "工人們為了爭取更好的薪資而罷工。",
+     "synonyms": [
+      "attack",
+      "assault"
+     ],
+     "collocations": [
+      "air strike",
+      "launch a strike"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "military",
+     "pos": "n.",
+     "kk": "[ˈmɪləˌtɛri]",
+     "meaning_zh": "軍隊",
+     "definition_en": "The armed forces of a country.",
+     "sentence_en": "He decided to join the military after graduation.",
+     "sentence_zh": "他畢業後決定加入軍隊。",
+     "synonyms": [
+      "armed forces",
+      "army"
+     ],
+     "collocations": [
+      "military base",
+      "military service"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "wounded",
+     "pos": "adj.",
+     "kk": "[ˈwundɪd]",
+     "meaning_zh": "受傷的",
+     "definition_en": "Hurt by a weapon or in an accident.",
+     "sentence_en": "The wounded player had to leave the field.",
+     "sentence_zh": "受傷的球員必須離開球場。",
+     "synonyms": [
+      "injured",
+      "hurt"
+     ],
+     "collocations": [
+      "severely wounded",
+      "wounded soldier"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "maintain",
+     "pos": "v.",
+     "kk": "[menˈten]",
+     "meaning_zh": "維持、保持",
+     "definition_en": "To keep something in its current state.",
+     "sentence_en": "It is hard to maintain a healthy diet.",
+     "sentence_zh": "要維持健康的飲食習慣很困難。",
+     "synonyms": [
+      "keep",
+      "preserve"
+     ],
+     "collocations": [
+      "maintain order",
+      "maintain contact"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+   "title_zh": "最高法院將審理川普對 E. Jean Carroll 誹謗判決的上訴",
+   "summary_en": "The Supreme Court will look at President Trump's case again. He is fighting a large money payment ordered by a jury. This follows a legal case about defamation.",
+   "summary_zh": "最高法院將重新審理川普總統的案件。他正在對陪審團裁定的高額賠償金提出異議。這是一起關於誹謗的法律訴訟。",
+   "why_important_en": "This case involves a high-profile legal battle between a former president and a private citizen.",
+   "why_important_zh": "此案涉及前總統與平民之間備受矚目的法律鬥爭。",
+   "vocab": [
+    {
+     "word": "appeal",
+     "pos": "n.",
+     "kk": "[əˈpil]",
+     "meaning_zh": "上訴",
+     "definition_en": "A formal request to a higher court to change a decision.",
+     "sentence_en": "The lawyer filed an appeal against the court's decision.",
+     "sentence_zh": "律師針對法院的判決提出了上訴。",
+     "synonyms": [
+      "petition",
+      "plea"
+     ],
+     "collocations": [
+      "file an appeal",
+      "win an appeal"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "verdict",
+     "pos": "n.",
+     "kk": "[ˈvɜrdɪkt]",
+     "meaning_zh": "判決、裁決",
+     "definition_en": "A decision made by a jury or judge in a court.",
+     "sentence_en": "The jury reached a verdict after three days.",
+     "sentence_zh": "陪審團在三天後做出了裁決。",
+     "synonyms": [
+      "judgment",
+      "decision"
+     ],
+     "collocations": [
+      "reach a verdict",
+      "guilty verdict"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "jury",
+     "pos": "n.",
+     "kk": "[ˈdʒʊri]",
+     "meaning_zh": "陪審團",
+     "definition_en": "A group of people who decide if someone is guilty in court.",
+     "sentence_en": "The jury listened to all the evidence carefully.",
+     "sentence_zh": "陪審團仔細聽取了所有證據。",
+     "synonyms": [
+      "panel",
+      "judges"
+     ],
+     "collocations": [
+      "jury member",
+      "serve on a jury"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "award",
+     "pos": "n.",
+     "kk": "[əˈwɔrd]",
+     "meaning_zh": "裁定金額、獎項",
+     "definition_en": "Money or a prize given to someone by a court or organization.",
+     "sentence_en": "She won an award for her excellent work.",
+     "sentence_zh": "她因出色的工作表現獲得了獎項。",
+     "synonyms": [
+      "prize",
+      "compensation"
+     ],
+     "collocations": [
+      "cash award",
+      "win an award"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "title_zh": "美國特使庫許納與威特科夫出席烏俄最大規模換囚行動",
+   "summary_en": "Over 2,000 prisoners were exchanged between Russia and Ukraine. This happened in Belarus. It is the biggest prisoner swap since the war began.",
+   "summary_zh": "超過 2,000 名戰俘在俄羅斯與烏克蘭之間進行了交換。此事發生在白俄羅斯。這是自戰爭開始以來最大規模的換囚行動。",
+   "why_important_en": "Large-scale prisoner swaps are rare and show diplomatic efforts during ongoing conflicts.",
+   "why_important_zh": "大規模換囚行動相當罕見，顯示了衝突期間的外交努力。",
+   "vocab": [
+    {
+     "word": "envoy",
+     "pos": "n.",
+     "kk": "[ˈɛnvɔɪ]",
+     "meaning_zh": "特使、使節",
+     "definition_en": "A person sent to represent their country in another place.",
+     "sentence_en": "The special envoy arrived to talk about peace.",
+     "sentence_zh": "特使抵達以商討和平事宜。",
+     "synonyms": [
+      "representative",
+      "delegate"
+     ],
+     "collocations": [
+      "special envoy",
+      "diplomatic envoy"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "attend",
+     "pos": "v.",
+     "kk": "[əˈtɛnd]",
+     "meaning_zh": "出席、參加",
+     "definition_en": "To go to an event or meeting.",
+     "sentence_en": "Please attend the meeting at ten o'clock.",
+     "sentence_zh": "請在十點鐘出席會議。",
+     "synonyms": [
+      "participate",
+      "be present at"
+     ],
+     "collocations": [
+      "attend a meeting",
+      "attend a conference"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "swap",
+     "pos": "n.",
+     "kk": "[swɑp]",
+     "meaning_zh": "交換",
+     "definition_en": "The act of giving one thing and getting another.",
+     "sentence_en": "Let's swap seats so you can see better.",
+     "sentence_zh": "我們交換座位吧，這樣你看得比較清楚。",
+     "synonyms": [
+      "exchange",
+      "trade"
+     ],
+     "collocations": [
+      "prisoner swap",
+      "make a swap"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "start",
+     "pos": "n.",
+     "kk": "[stɑrt]",
+     "meaning_zh": "開始",
+     "definition_en": "The beginning of something.",
+     "sentence_en": "The start of the project is next Monday.",
+     "sentence_zh": "專案的開始日期是下週一。",
+     "synonyms": [
+      "beginning",
+      "commencement"
+     ],
+     "collocations": [
+      "at the start",
+      "get a good start"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+   "title_zh": "英國外交官呼籲公開聯合國關於阿聯酋在蘇丹內戰中角色的報告",
+   "summary_en": "The UK wants the UN to publish a report. The report says the UAE is giving weapons to groups in Sudan. This goes against UN rules.",
+   "summary_zh": "英國希望聯合國公開一份報告。報告指出阿聯酋正在向蘇丹的武裝團體提供武器，這違反了聯合國的規定。",
+   "why_important_en": "The report highlights potential violations of international arms embargoes by a major nation.",
+   "why_important_zh": "該報告突顯了一個大國可能違反國際武器禁運的行為。",
+   "vocab": [
+    {
+     "word": "release",
+     "pos": "n.",
+     "kk": "[rɪˈlis]",
+     "meaning_zh": "發布、公開",
+     "definition_en": "The act of making information available to the public.",
+     "sentence_en": "The company will release a new product soon.",
+     "sentence_zh": "公司很快會發布一項新產品。",
+     "synonyms": [
+      "publication",
+      "launch"
+     ],
+     "collocations": [
+      "press release",
+      "release a report"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "role",
+     "pos": "n.",
+     "kk": "[rol]",
+     "meaning_zh": "角色、作用",
+     "definition_en": "The job or function someone or something has.",
+     "sentence_en": "She plays an important role in our team.",
+     "sentence_zh": "她在我們團隊中扮演重要角色。",
+     "synonyms": [
+      "function",
+      "part"
+     ],
+     "collocations": [
+      "play a role",
+      "key role"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "urgent",
+     "pos": "adj.",
+     "kk": "[ˈɜrdʒənt]",
+     "meaning_zh": "緊急的",
+     "definition_en": "Needing attention right away.",
+     "sentence_en": "I have an urgent message for the manager.",
+     "sentence_zh": "我有一則緊急訊息要給經理。",
+     "synonyms": [
+      "pressing",
+      "immediate"
+     ],
+     "collocations": [
+      "urgent matter",
+      "urgent need"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "expert",
+     "pos": "n.",
+     "kk": "[ˈɛkspɜrt]",
+     "meaning_zh": "專家",
+     "definition_en": "A person with a lot of knowledge about a subject.",
+     "sentence_en": "Ask the computer expert to fix your laptop.",
+     "sentence_zh": "請電腦專家來修理你的筆電。",
+     "synonyms": [
+      "specialist",
+      "professional"
+     ],
+     "collocations": [
+      "industry expert",
+      "technical expert"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+   "title_zh": "川普的一項命令導致聯邦選民登記表僅限英文版，並引發訴訟",
+   "summary_en": "Trump officials removed voter forms in other languages. Now, civil rights groups are suing them. They say this is unfair to naturalized citizens.",
+   "summary_zh": "川普政府官員移除了其他語言的選民登記表。現在，民權團體正對他們提起訴訟，認為這對歸化公民不公平。",
+   "why_important_en": "This case addresses issues of equal access to voting for naturalized citizens.",
+   "why_important_zh": "此案探討了歸化公民在投票權利上的平等獲取問題。",
+   "vocab": [
+    {
+     "word": "order",
+     "pos": "n.",
+     "kk": "[ˈɔrdər]",
+     "meaning_zh": "命令",
+     "definition_en": "A formal instruction to do something.",
+     "sentence_en": "The boss gave an order to finish the report.",
+     "sentence_zh": "老闆下令要完成那份報告。",
+     "synonyms": [
+      "command",
+      "instruction"
+     ],
+     "collocations": [
+      "executive order",
+      "follow an order"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "lawsuit",
+     "pos": "n.",
+     "kk": "[ˈlɔˌsut]",
+     "meaning_zh": "訴訟",
+     "definition_en": "A case brought to a court of law.",
+     "sentence_en": "The company faces a lawsuit from its customers.",
+     "sentence_zh": "該公司面臨來自客戶的訴訟。",
+     "synonyms": [
+      "case",
+      "legal action"
+     ],
+     "collocations": [
+      "file a lawsuit",
+      "win a lawsuit"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "unfair",
+     "pos": "adj.",
+     "kk": "[ʌnˈfɛr]",
+     "meaning_zh": "不公平的",
+     "definition_en": "Not treating people in an equal way.",
+     "sentence_en": "It is unfair to work on the weekend.",
+     "sentence_zh": "週末還要工作是不公平的。",
+     "synonyms": [
+      "unjust",
+      "biased"
+     ],
+     "collocations": [
+      "unfair treatment",
+      "unfair advantage"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "citizen",
+     "pos": "n.",
+     "kk": "[ˈsɪtəzən]",
+     "meaning_zh": "公民",
+     "definition_en": "A person who is a legal member of a country.",
+     "sentence_en": "Every citizen has the right to vote.",
+     "sentence_zh": "每一位公民都有投票權。",
+     "synonyms": [
+      "national",
+      "resident"
+     ],
+     "collocations": [
+      "senior citizen",
+      "become a citizen"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-17/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-17/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-17/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-17/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-17/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-17/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-17/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-17/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-17/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-17/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-17/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-17/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-17/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-17/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-17/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-17/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-17/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-17/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-17/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-17/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-17/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-17/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-17/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-17/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-17/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-17/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-17/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-17/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-17/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-17/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-17/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-17/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-17/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-17/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-17/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-17/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-17/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-17/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-17/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-17/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-17/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-17/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-17/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-17/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-17/n5-w4-ex.mp3"
+ }
+}

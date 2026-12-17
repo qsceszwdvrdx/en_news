@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-16（[中文版](news/2026-12-16.md)｜[English only](news_en/2026-12-16.md)）
+## 最新一期：2026-12-17（[中文版](news/2026-12-17.md)｜[English only](news_en/2026-12-17.md)）
 
-1. Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
-2. BBC lawyers to question Trump under oath next month in defamation case
-3. Venezuela announces presidential pardon for more than 1,000 political prisoners
-4. Morning news brief
-5. G20 exposes rifts between Trump and allies on Russia
+1. Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria
+2. Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict
+3. US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap
+4. UK diplomats call for release of UN report on UAE’s role in Sudan civil war
+5. A Trump order led to an English-only federal voter registration form and a lawsuit
 
 ## 歷史清單
 
+- 2026-12-17：[中文版](news/2026-12-17.md)｜[English only](news_en/2026-12-17.md)｜[Anki](anki/2026-12-17.csv)
 - 2026-12-16：[中文版](news/2026-12-16.md)｜[English only](news_en/2026-12-16.md)｜[Anki](anki/2026-12-16.csv)
 - 2026-12-15：[中文版](news/2026-12-15.md)｜[English only](news_en/2026-12-15.md)｜[Anki](anki/2026-12-15.csv)
 - 2026-12-14：[中文版](news/2026-12-14.md)｜[English only](news_en/2026-12-14.md)｜[Anki](anki/2026-12-14.csv)
@@ -29,7 +30,6 @@
 - 2026-12-04：[中文版](news/2026-12-04.md)｜[English only](news_en/2026-12-04.md)｜[Anki](anki/2026-12-04.csv)
 - 2026-12-03：[中文版](news/2026-12-03.md)｜[English only](news_en/2026-12-03.md)｜[Anki](anki/2026-12-03.csv)
 - 2026-12-02：[中文版](news/2026-12-02.md)｜[English only](news_en/2026-12-02.md)｜[Anki](anki/2026-12-02.csv)
-- 2026-12-01：[中文版](news/2026-12-01.md)｜[English only](news_en/2026-12-01.md)｜[Anki](anki/2026-12-01.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句
