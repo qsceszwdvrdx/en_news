@@ -1,5 +1,425 @@
 [
 {
+"w": "citizen",
+"pos": "n.",
+"kk": "[ˈsɪtəzən]",
+"zh": "公民；國民",
+"def": "a person who is legally recognized as a member of a country",
+"ex": "Every citizen over eighteen has the right to vote in this country.",
+"exzh": "在這個國家，每位年滿十八歲的公民都有投票權。",
+"a": "audio/2026-12-18/n2-w3.mp3",
+"d": [
+[
+"2026-12-18",
+2
+],
+[
+"2026-12-17",
+5
+]
+]
+},
+{
+"w": "former",
+"pos": "adj.",
+"kk": "[ˈfɔrmɚ]",
+"zh": "前任的；以前的",
+"def": "happening or existing in an earlier time; having a position in the past",
+"ex": "She met her former coworker for coffee over the weekend.",
+"exzh": "她週末時和前同事一起喝咖啡碰面。",
+"a": "audio/2026-12-18/n2-w1.mp3",
+"d": [
+[
+"2026-12-18",
+2
+],
+[
+"2026-12-14",
+2
+]
+]
+},
+{
+"w": "ban",
+"pos": "v.",
+"kk": "[bæn]",
+"zh": "禁止",
+"def": "to say that something must not be done, seen, or used",
+"ex": "The hotel decided to ban smoking in all guest rooms.",
+"exzh": "這間飯店決定在所有客房內全面禁菸。",
+"a": "audio/2026-12-18/n5-w4.mp3",
+"d": [
+[
+"2026-12-18",
+5
+],
+[
+"2026-12-12",
+2
+],
+[
+"2026-12-10",
+3
+],
+[
+"2026-11-21",
+5
+]
+]
+},
+{
+"w": "measure",
+"pos": "n.",
+"kk": "[ˈmɛʒɚ]",
+"zh": "措施；法案",
+"def": "an official action or law intended to deal with a problem",
+"ex": "The company introduced a new safety measure to protect office workers.",
+"exzh": "公司推出了一項新的安全措施來保護辦公室員工。",
+"a": "audio/2026-12-18/n1-w1.mp3",
+"d": [
+[
+"2026-12-18",
+1
+],
+[
+"2026-12-12",
+1
+],
+[
+"2026-12-10",
+5
+]
+]
+},
+{
+"w": "confirm",
+"pos": "v.",
+"kk": "[kənˈfɝm]",
+"zh": "確認；證實",
+"def": "to say or prove that something is definitely true or correct",
+"ex": "Please reply to this email to confirm your hotel reservation.",
+"exzh": "請回覆此電子郵件以確認您的飯店預訂。",
+"a": "audio/2026-12-18/n2-w2.mp3",
+"d": [
+[
+"2026-12-18",
+2
+],
+[
+"2026-12-11",
+2
+],
+[
+"2026-12-07",
+1
+],
+[
+"2026-12-06",
+2
+],
+[
+"2026-11-24",
+3
+],
+[
+"2026-11-15",
+1
+]
+]
+},
+{
+"w": "record",
+"pos": "adj.",
+"kk": "[ˈrɛkɚd]",
+"zh": "創紀錄的",
+"def": "higher, lower, or bigger than anything achieved before",
+"ex": "The store reached record sales during the holiday weekend.",
+"exzh": "這家商店在連假週末創下了創紀錄的銷售額。",
+"a": "audio/2026-12-18/n4-w2.mp3",
+"d": [
+[
+"2026-12-18",
+4
+],
+[
+"2026-12-10",
+4
+],
+[
+"2026-12-05",
+3
+],
+[
+"2026-11-18",
+3
+]
+]
+},
+{
+"w": "charge",
+"pos": "n.",
+"kk": "[tʃɑrdʒ]",
+"zh": "指控；控訴",
+"def": "an official statement by the police saying that someone has done something illegal",
+"ex": "The company faced a serious charge of unfair business practices.",
+"exzh": "該公司面臨不公平商業行為的嚴重指控。",
+"a": "audio/2026-12-18/n2-w4.mp3",
+"d": [
+[
+"2026-12-18",
+2
+],
+[
+"2026-12-09",
+5
+],
+[
+"2026-12-05",
+3
+]
+]
+},
+{
+"w": "convict",
+"pos": "v.",
+"kk": "[kənˈvɪkt]",
+"zh": "判定…有罪",
+"def": "to officially state in court that someone is guilty of a crime",
+"ex": "The judge decided to convict the shoplifter after seeing the video.",
+"exzh": "看過監視器影片後，法官判定該扒手有罪。",
+"a": "audio/2026-12-18/n5-w2.mp3",
+"d": [
+[
+"2026-12-18",
+5
+],
+[
+"2026-12-06",
+1
+],
+[
+"2026-12-01",
+1
+],
+[
+"2026-11-28",
+3
+],
+[
+"2026-11-22",
+2
+]
+]
+},
+{
+"w": "schedule",
+"pos": "v.",
+"kk": "[ˈskɛdʒʊl]",
+"zh": "安排；預定",
+"def": "to arrange that something will happen at a particular time",
+"ex": "We scheduled the team lunch for next Friday afternoon.",
+"exzh": "我們把團隊午餐時間排在下週五下午。",
+"a": "audio/2026-12-18/n1-w4.mp3",
+"d": [
+[
+"2026-12-18",
+1
+],
+[
+"2026-12-05",
+2
+],
+[
+"2026-12-01",
+1
+]
+]
+},
+{
+"w": "fine",
+"pos": "n.",
+"kk": "[faɪn]",
+"zh": "罰款；罰金",
+"def": "an amount of money that you must pay as a punishment for breaking a rule or law",
+"ex": "He had to pay a small parking fine because he stayed too long.",
+"exzh": "因為停車時間太久，他不得不繳納一小筆違規停車罰金。",
+"a": "audio/2026-12-18/n4-w3.mp3",
+"d": [
+[
+"2026-12-18",
+4
+],
+[
+"2026-12-02",
+5
+]
+]
+},
+{
+"w": "court",
+"pos": "n.",
+"kk": "[kort]",
+"zh": "法院；法庭",
+"def": "the place where legal trials happen and judges make decisions",
+"ex": "She had to go to court yesterday as a witness.",
+"exzh": "她昨天必須以證人身分出庭。",
+"a": "audio/2026-12-18/n5-w1.mp3",
+"d": [
+[
+"2026-12-18",
+5
+],
+[
+"2026-11-19",
+2
+]
+]
+},
+{
+"w": "approval",
+"pos": "n.",
+"kk": "[əˈpruvəl]",
+"zh": "批准；同意",
+"def": "permission or agreement for something",
+"ex": "I need my manager's approval before I can book the flight.",
+"exzh": "在訂機票之前，我需要得到主管的批准。",
+"a": "audio/2026-12-18/n1-w2.mp3",
+"d": [
+[
+"2026-12-18",
+1
+]
+]
+},
+{
+"w": "debate",
+"pos": "n.",
+"kk": "[dɪˈbet]",
+"zh": "辯論；正式討論",
+"def": "a serious discussion on a topic where people express different opinions",
+"ex": "There was a long debate in the meeting about reducing costs.",
+"exzh": "會議中針對降低成本進行了冗長的討論與辯論。",
+"a": "audio/2026-12-18/n1-w3.mp3",
+"d": [
+[
+"2026-12-18",
+1
+]
+]
+},
+{
+"w": "agreement",
+"pos": "n.",
+"kk": "[əˈgrimənt]",
+"zh": "協定；協議",
+"def": "a formal decision between two or more people or groups",
+"ex": "Both sides signed a lease agreement before moving into the apartment.",
+"exzh": "雙方在搬進公寓前簽署了租賃協議。",
+"a": "audio/2026-12-18/n3-w1.mp3",
+"d": [
+[
+"2026-12-18",
+3
+]
+]
+},
+{
+"w": "establish",
+"pos": "v.",
+"kk": "[əˈstæblɪʃ]",
+"zh": "建立；設立",
+"def": "to start or create an organization, system, or relationship",
+"ex": "The school hopes to establish a new science club this semester.",
+"exzh": "學校希望在這個學期成立一個新的科學社團。",
+"a": "audio/2026-12-18/n3-w2.mp3",
+"d": [
+[
+"2026-12-18",
+3
+]
+]
+},
+{
+"w": "replace",
+"pos": "v.",
+"kk": "[rɪˈples]",
+"zh": "取代；替換",
+"def": "to take the place of someone or something else",
+"ex": "We need to replace the old printer with a faster model.",
+"exzh": "我們需要換掉這台舊印表機，改用速度更快的新機種。",
+"a": "audio/2026-12-18/n3-w3.mp3",
+"d": [
+[
+"2026-12-18",
+3
+]
+]
+},
+{
+"w": "recruitment",
+"pos": "n.",
+"kk": "[rɪˈkrutmənt]",
+"zh": "招聘；招募",
+"def": "the process of finding people to join a company or an organization",
+"ex": "The HR department started recruitment for new sales staff this week.",
+"exzh": "人力資源部門本週展開了新業務人員的招聘工作。",
+"a": "audio/2026-12-18/n3-w4.mp3",
+"d": [
+[
+"2026-12-18",
+3
+]
+]
+},
+{
+"w": "regulator",
+"pos": "n.",
+"kk": "[ˈrɛgjəˌletɚ]",
+"zh": "監管機構；監督者",
+"def": "an official person or organization that makes sure rules are followed",
+"ex": "The safety regulator visited our factory to check the working conditions.",
+"exzh": "安全監管人員參訪了我們的工廠，以檢查工作環境。",
+"a": "audio/2026-12-18/n4-w1.mp3",
+"d": [
+[
+"2026-12-18",
+4
+]
+]
+},
+{
+"w": "feature",
+"pos": "n.",
+"kk": "[ˈfitʃɚ]",
+"zh": "特色；功能",
+"def": "an interesting or typical quality, part, or function of something",
+"ex": "The most useful feature on this smartphone is its long battery life.",
+"exzh": "這款智慧型手機最實用的功能是其長效的電池壽命。",
+"a": "audio/2026-12-18/n4-w4.mp3",
+"d": [
+[
+"2026-12-18",
+4
+]
+]
+},
+{
+"w": "wealth",
+"pos": "n.",
+"kk": "[wɛlθ]",
+"zh": "財富；資產",
+"def": "a large amount of money, property, or valuable things",
+"ex": "The successful writer used his wealth to help poor students.",
+"exzh": "這位成功的作家利用他的財富來幫助貧困學生。",
+"a": "audio/2026-12-18/n5-w3.mp3",
+"d": [
+[
+"2026-12-18",
+5
+]
+]
+},
+{
 "w": "release",
 "pos": "n.",
 "kk": "[rɪˈlis]",
@@ -352,22 +772,6 @@
 "ex": "It is unfair to work on the weekend.",
 "exzh": "週末還要工作是不公平的。",
 "a": "audio/2026-12-17/n5-w3.mp3",
-"d": [
-[
-"2026-12-17",
-5
-]
-]
-},
-{
-"w": "citizen",
-"pos": "n.",
-"kk": "[ˈsɪtəzən]",
-"zh": "公民",
-"def": "A person who is a legal member of a country.",
-"ex": "Every citizen has the right to vote.",
-"exzh": "每一位公民都有投票權。",
-"a": "audio/2026-12-17/n5-w4.mp3",
 "d": [
 [
 "2026-12-17",
@@ -1180,22 +1584,6 @@
 ]
 },
 {
-"w": "former",
-"pos": "adj.",
-"kk": "[ˈfɔrmɚ]",
-"zh": "前任的；先前的",
-"def": "having a specific role or position in the past",
-"ex": "My former boss called me yesterday to offer a new job opportunity.",
-"exzh": "我的前老闆昨天打給我，提供了一個新的工作機會。",
-"a": "audio/2026-12-14/n2-w1.mp3",
-"d": [
-[
-"2026-12-14",
-2
-]
-]
-},
-{
 "w": "creation",
 "pos": "n.",
 "kk": "[kriˈeʃən]",
@@ -1708,50 +2096,6 @@
 ]
 },
 {
-"w": "ban",
-"pos": "v.",
-"kk": "[bæn]",
-"zh": "禁止",
-"def": "to forbid people from doing something officially",
-"ex": "The company decided to ban personal phone calls during work hours.",
-"exzh": "公司決定在上班時間禁止打私人電話。",
-"a": "audio/2026-12-12/n2-w1.mp3",
-"d": [
-[
-"2026-12-12",
-2
-],
-[
-"2026-12-10",
-3
-],
-[
-"2026-11-21",
-5
-]
-]
-},
-{
-"w": "measure",
-"pos": "n.",
-"kk": "[ˈmɛʒɚ]",
-"zh": "措施，辦法",
-"def": "an action taken to achieve a goal or solve a problem",
-"ex": "Our office took a new safety measure to protect customer data.",
-"exzh": "我們辦公室採取了新的安全措施來保護客戶資料。",
-"a": "audio/2026-12-12/n1-w2.mp3",
-"d": [
-[
-"2026-12-12",
-1
-],
-[
-"2026-12-10",
-5
-]
-]
-},
-{
 "w": "reject",
 "pos": "v.",
 "kk": "[rɪˈdʒɛkt]",
@@ -2092,38 +2436,6 @@
 ]
 },
 {
-"w": "confirm",
-"pos": "v.",
-"kk": "[kənˈfɜːrm]",
-"zh": "確認",
-"def": "to state that something is definitely true or correct",
-"ex": "Please send an email to confirm your flight reservation today.",
-"exzh": "請今天發送電子郵件以確認您的航班預訂。",
-"a": "audio/2026-12-11/n2-w3.mp3",
-"d": [
-[
-"2026-12-11",
-2
-],
-[
-"2026-12-07",
-1
-],
-[
-"2026-12-06",
-2
-],
-[
-"2026-11-24",
-3
-],
-[
-"2026-11-15",
-1
-]
-]
-},
-{
 "w": "shift",
 "pos": "n.",
 "kk": "[ʃɪft]",
@@ -2371,7 +2683,7 @@
 "def": "An event that shocks people because it is morally wrong.",
 "ex": "The company faced a scandal after the news report.",
 "exzh": "該公司在新聞報導後面臨醜聞。",
-"a": "audio/2026-12-10/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2388,30 +2700,6 @@
 ]
 },
 {
-"w": "record",
-"pos": "n.",
-"kk": "[ˈrekərd]",
-"zh": "紀錄",
-"def": "The best or highest level that has ever been reached.",
-"ex": "Our team set a new record for sales this month.",
-"exzh": "我們團隊這個月創下了銷售新紀錄。",
-"a": "audio/2026-12-10/n4-w3.mp3",
-"d": [
-[
-"2026-12-10",
-4
-],
-[
-"2026-12-05",
-3
-],
-[
-"2026-11-18",
-3
-]
-]
-},
-{
 "w": "rule",
 "pos": "n.",
 "kk": "[ruːl]",
@@ -2419,7 +2707,7 @@
 "def": "A statement that tells you what you must or must not do.",
 "ex": "Please follow the safety rules in the laboratory.",
 "exzh": "請遵守實驗室的安全規則。",
-"a": "audio/2026-12-10/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2439,7 +2727,7 @@
 "def": "A part of the ownership of a company.",
 "ex": "He bought some shares in a technology company.",
 "exzh": "他買了一些科技公司的股票。",
-"a": "audio/2026-12-10/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2459,7 +2747,7 @@
 "def": "To say that something is true, often when you do not want to.",
 "ex": "He had to admit that he made a mistake.",
 "exzh": "他不得不承認他犯了一個錯誤。",
-"a": "audio/2026-12-10/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2479,7 +2767,7 @@
 "def": "A group of people who make the laws for a country.",
 "ex": "The parliament building is located in the city center.",
 "exzh": "國會大廈位於市中心。",
-"a": "audio/2026-12-10/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2495,7 +2783,7 @@
 "def": "More than half of a group.",
 "ex": "The majority of the staff prefer working from home.",
 "exzh": "大多數員工更喜歡在家工作。",
-"a": "audio/2026-12-10/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2511,7 +2799,7 @@
 "def": "To force someone out of a position of power.",
 "ex": "The board decided to oust the manager for poor performance.",
 "exzh": "董事會決定因表現不佳而罷黜該經理。",
-"a": "audio/2026-12-10/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2527,7 +2815,7 @@
 "def": "Money that you are paid for your work.",
 "ex": "I am happy with my new salary and benefits.",
 "exzh": "我對我的新薪水和福利感到滿意。",
-"a": "audio/2026-12-10/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2543,7 +2831,7 @@
 "def": "Related to controlling an industry or activity.",
 "ex": "The bank must follow strict regulatory rules.",
 "exzh": "銀行必須遵守嚴格的監管規則。",
-"a": "audio/2026-12-10/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2559,7 +2847,7 @@
 "def": "Working well and producing the result you want.",
 "ex": "This new software is very effective for organizing files.",
 "exzh": "這個新軟體對於整理檔案非常有效。",
-"a": "audio/2026-12-10/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2575,7 +2863,7 @@
 "def": "Very famous and representing a particular time or place.",
 "ex": "The Eiffel Tower is an iconic symbol of Paris.",
 "exzh": "艾菲爾鐵塔是巴黎的標誌性象徵。",
-"a": "audio/2026-12-10/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2591,7 +2879,7 @@
 "def": "To stop something from happening.",
 "ex": "Regular exercise can help prevent many health problems.",
 "exzh": "規律運動可以幫助預防許多健康問題。",
-"a": "audio/2026-12-10/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2607,7 +2895,7 @@
 "def": "To discuss something to reach an agreement.",
 "ex": "We need to negotiate the price before signing the contract.",
 "exzh": "我們在簽約前需要協商價格。",
-"a": "audio/2026-12-10/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2623,7 +2911,7 @@
 "def": "A law or set of laws suggested by a government.",
 "ex": "The new legislation will help protect the environment.",
 "exzh": "這項新法規將有助於保護環境。",
-"a": "audio/2026-12-10/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-10",
@@ -2668,26 +2956,6 @@
 [
 "2026-12-08",
 4
-]
-]
-},
-{
-"w": "charge",
-"pos": "v.",
-"kk": "[tʃɑrdʒ]",
-"zh": "指控；收費",
-"def": "to officially state that someone may be guilty of a crime",
-"ex": "The hotel did not charge us extra fees for checking in late.",
-"exzh": "這間飯店沒有因為我們延遲入住而收取額外費用。",
-"a": "",
-"d": [
-[
-"2026-12-09",
-5
-],
-[
-"2026-12-05",
-3
 ]
 ]
 },
@@ -3480,34 +3748,6 @@
 ]
 },
 {
-"w": "convict",
-"pos": "v.",
-"kk": "[kənˈvɪkt]",
-"zh": "宣判有罪",
-"def": "to officially state in court that someone is guilty of a crime",
-"ex": "The jury took only two hours to convict the thief.",
-"exzh": "陪審團只花了兩個小時就判定那名小偷有罪。",
-"a": "",
-"d": [
-[
-"2026-12-06",
-1
-],
-[
-"2026-12-01",
-1
-],
-[
-"2026-11-28",
-3
-],
-[
-"2026-11-22",
-2
-]
-]
-},
-{
 "w": "execute",
 "pos": "v.",
 "kk": "[ˈɛksɪˌkjut]",
@@ -3791,26 +4031,6 @@
 ],
 [
 "2026-11-14",
-1
-]
-]
-},
-{
-"w": "schedule",
-"pos": "v.",
-"kk": "[ˈskɛdʒʊl]",
-"zh": "排定、預定",
-"def": "to arrange that an event will happen at a particular time",
-"ex": "We scheduled an online interview with the candidate for tomorrow morning.",
-"exzh": "我們安排了明天早上與求職者進行線上線試。",
-"a": "",
-"d": [
-[
-"2026-12-05",
-2
-],
-[
-"2026-12-01",
 1
 ]
 ]
@@ -4824,22 +5044,6 @@
 [
 "2026-12-02",
 3
-]
-]
-},
-{
-"w": "fine",
-"pos": "n.",
-"kk": "[faɪn]",
-"zh": "罰款，罰金",
-"def": "money that you have to pay as a punishment",
-"ex": "He had to pay a fine for parking in the wrong zone.",
-"exzh": "他因為停錯區域而必須繳納罰款。",
-"a": "",
-"d": [
-[
-"2026-12-02",
-5
 ]
 ]
 },
@@ -6844,22 +7048,6 @@
 [
 "2026-11-19",
 1
-]
-]
-},
-{
-"w": "court",
-"pos": "n.",
-"kk": "[kɔːrt]",
-"zh": "法庭",
-"def": "A place where legal cases are decided by a judge.",
-"ex": "I have to go to court next week for jury duty.",
-"exzh": "我下週必須去法庭履行陪審員義務。",
-"a": "",
-"d": [
-[
-"2026-11-19",
-2
 ]
 ]
 },
