@@ -1,5 +1,365 @@
 [
 {
+"w": "release",
+"pos": "n.",
+"kk": "[rɪˈlis]",
+"zh": "公布；發布",
+"def": "the act of making something available to the public",
+"ex": "The release of the new software was pushed back.",
+"exzh": "新軟體的公開發布被延後了。",
+"a": "audio/2026-12-19/n3-w4.mp3",
+"d": [
+[
+"2026-12-19",
+3
+],
+[
+"2026-12-17",
+4
+],
+[
+"2026-12-15",
+1
+],
+[
+"2026-12-08",
+2
+]
+]
+},
+{
+"w": "prison",
+"pos": "n.",
+"kk": "[ˈprɪzn]",
+"zh": "監獄",
+"def": "a building where criminals are kept as a punishment",
+"ex": "He had to spend five years in prison for stealing.",
+"exzh": "他因行竊必須在監獄服刑五年。",
+"a": "audio/2026-12-19/n1-w2.mp3",
+"d": [
+[
+"2026-12-19",
+1
+],
+[
+"2026-12-08",
+3
+]
+]
+},
+{
+"w": "warn",
+"pos": "v.",
+"kk": "[wɔrn]",
+"zh": "警告；提醒",
+"def": "to tell someone about possible danger or a problem",
+"ex": "The weather report warned people about the icy road conditions.",
+"exzh": "天氣預報提醒民眾路面可能結冰的危險。",
+"a": "audio/2026-12-19/n5-w4.mp3",
+"d": [
+[
+"2026-12-19",
+5
+],
+[
+"2026-12-03",
+2
+]
+]
+},
+{
+"w": "temporarily",
+"pos": "adv.",
+"kk": "[ˌtɛmpəˈrɛrəli]",
+"zh": "暫時地",
+"def": "for a limited time only; not permanently",
+"ex": "The office elevator is temporarily closed for repairs today.",
+"exzh": "辦公室電梯今天因維修暫時關閉。",
+"a": "audio/2026-12-19/n2-w3.mp3",
+"d": [
+[
+"2026-12-19",
+2
+],
+[
+"2026-11-21",
+3
+],
+[
+"2026-11-19",
+4
+]
+]
+},
+{
+"w": "sentence",
+"pos": "v.",
+"kk": "[ˈsɛntəns]",
+"zh": "判刑",
+"def": "to officially state the punishment for someone in a court",
+"ex": "The judge will sentence the criminal tomorrow morning.",
+"exzh": "法官將在明天上午對該罪犯宣判處罰。",
+"a": "audio/2026-12-19/n1-w1.mp3",
+"d": [
+[
+"2026-12-19",
+1
+],
+[
+"2026-11-16",
+4
+],
+[
+"2026-11-12",
+5
+],
+[
+"2026-11-10",
+3
+]
+]
+},
+{
+"w": "expect",
+"pos": "v.",
+"kk": "[ɪkˈspɛkt]",
+"zh": "預期；料想",
+"def": "to think that something will happen",
+"ex": "We expect the client to arrive at three o'clock.",
+"exzh": "我們預期客戶會在三點抵達。",
+"a": "audio/2026-12-19/n1-w3.mp3",
+"d": [
+[
+"2026-12-19",
+1
+]
+]
+},
+{
+"w": "attire",
+"pos": "n.",
+"kk": "[əˈtaɪr]",
+"zh": "服裝；著裝",
+"def": "clothes, especially of a particular or formal type",
+"ex": "Business attire is required for the dinner meeting.",
+"exzh": "出席這場商務晚宴需要穿著正式服裝。",
+"a": "audio/2026-12-19/n1-w4.mp3",
+"d": [
+[
+"2026-12-19",
+1
+]
+]
+},
+{
+"w": "link",
+"pos": "v.",
+"kk": "[lɪŋk]",
+"zh": "連結；連接",
+"def": "to connect two or more people or things",
+"ex": "A new bus line links the airport to the city center.",
+"exzh": "一條新的公車路線連接了機場與市中心。",
+"a": "audio/2026-12-19/n2-w1.mp3",
+"d": [
+[
+"2026-12-19",
+2
+]
+]
+},
+{
+"w": "traffic",
+"pos": "n.",
+"kk": "[ˈtræfɪk]",
+"zh": "交通；車流",
+"def": "vehicles moving on a road or along a route",
+"ex": "There is always heavy traffic during the morning rush hour.",
+"exzh": "早晨尖峰時段總是交通非常繁忙。",
+"a": "audio/2026-12-19/n2-w2.mp3",
+"d": [
+[
+"2026-12-19",
+2
+]
+]
+},
+{
+"w": "severe",
+"pos": "adj.",
+"kk": "[səˈvɪr]",
+"zh": "嚴重的",
+"def": "very bad, serious, or extreme",
+"ex": "She had a severe headache and went home early.",
+"exzh": "她頭痛得很厲害，所以提早回家了。",
+"a": "audio/2026-12-19/n2-w4.mp3",
+"d": [
+[
+"2026-12-19",
+2
+]
+]
+},
+{
+"w": "override",
+"pos": "v.",
+"kk": "[ˌoʊvɚˈraɪd]",
+"zh": "推翻；否決（已有的決定）",
+"def": "to use official power to reject or change an earlier decision",
+"ex": "The manager can override the system to approve this order.",
+"exzh": "經理可以藉由系統權限手動批准這筆訂單。",
+"a": "audio/2026-12-19/n3-w1.mp3",
+"d": [
+[
+"2026-12-19",
+3
+]
+]
+},
+{
+"w": "bill",
+"pos": "n.",
+"kk": "[bɪl]",
+"zh": "議案；法案",
+"def": "a formal statement of a planned new law that is discussed before voting",
+"ex": "Lawmakers will vote on the new tax bill next week.",
+"exzh": "立法者下週將就新的稅務法案進行表決。",
+"a": "audio/2026-12-19/n3-w2.mp3",
+"d": [
+[
+"2026-12-19",
+3
+]
+]
+},
+{
+"w": "compel",
+"pos": "v.",
+"kk": "[kəmˈpɛl]",
+"zh": "強迫；迫使",
+"def": "to make someone do something, usually by law or pressure",
+"ex": "The contract will compel the company to finish on time.",
+"exzh": "這份合約將迫使該公司按時完工。",
+"a": "audio/2026-12-19/n3-w3.mp3",
+"d": [
+[
+"2026-12-19",
+3
+]
+]
+},
+{
+"w": "appoint",
+"pos": "v.",
+"kk": "[əˈpɔɪnt]",
+"zh": "指派；任命",
+"def": "to choose someone officially for a job or responsibility",
+"ex": "The board plans to appoint a new director next month.",
+"exzh": "董事會計劃下個月任命一位新主管。",
+"a": "audio/2026-12-19/n4-w1.mp3",
+"d": [
+[
+"2026-12-19",
+4
+]
+]
+},
+{
+"w": "examine",
+"pos": "v.",
+"kk": "[ɪɡˈzæmɪn]",
+"zh": "檢視；審查",
+"def": "to look at or consider a person or thing carefully",
+"ex": "Please examine the contract carefully before you sign it.",
+"exzh": "請在簽名之前仔細審查這份合約。",
+"a": "audio/2026-12-19/n4-w2.mp3",
+"d": [
+[
+"2026-12-19",
+4
+]
+]
+},
+{
+"w": "prohibition",
+"pos": "n.",
+"kk": "[ˌproʊhəˈbɪʃən]",
+"zh": "禁止；禁令",
+"def": "the act of officially stopping something from being done",
+"ex": "There is a strict prohibition against smoking in this hotel.",
+"exzh": "這家飯店嚴格禁止吸菸。",
+"a": "audio/2026-12-19/n4-w3.mp3",
+"d": [
+[
+"2026-12-19",
+4
+]
+]
+},
+{
+"w": "bolster",
+"pos": "v.",
+"kk": "[ˈboʊlstɚ]",
+"zh": "增強；提升",
+"def": "to support or improve something or make it stronger",
+"ex": "The company hired extra staff to bolster its customer service.",
+"exzh": "該公司增聘人手以增強其客戶服務。",
+"a": "audio/2026-12-19/n4-w4.mp3",
+"d": [
+[
+"2026-12-19",
+4
+]
+]
+},
+{
+"w": "refuge",
+"pos": "n.",
+"kk": "[ˈrɛfjudʒ]",
+"zh": "庇護；避難所",
+"def": "protection or shelter from danger, trouble, or bad weather",
+"ex": "Many travelers sought refuge in the café during the heavy storm.",
+"exzh": "暴風雨期間，許多旅客在咖啡館裡避雨尋求庇護。",
+"a": "audio/2026-12-19/n5-w1.mp3",
+"d": [
+[
+"2026-12-19",
+5
+]
+]
+},
+{
+"w": "grant",
+"pos": "v.",
+"kk": "[ɡrænt]",
+"zh": "准許；授予",
+"def": "to give or allow someone what they asked for",
+"ex": "The manager decided to grant her three days of leave.",
+"exzh": "經理決定准許她三天的休假。",
+"a": "audio/2026-12-19/n5-w2.mp3",
+"d": [
+[
+"2026-12-19",
+5
+]
+]
+},
+{
+"w": "authority",
+"pos": "n.",
+"kk": "[əˈθɔrəti]",
+"zh": "官方；當局",
+"def": "the official group of people who have power to make decisions",
+"ex": "You need permission from the local authority to open a shop.",
+"exzh": "你需要取得地方當局的許可才能開店。",
+"a": "audio/2026-12-19/n5-w3.mp3",
+"d": [
+[
+"2026-12-19",
+5
+]
+]
+},
+{
 "w": "citizen",
 "pos": "n.",
 "kk": "[ˈsɪtəzən]",
@@ -416,30 +776,6 @@
 [
 "2026-12-18",
 5
-]
-]
-},
-{
-"w": "release",
-"pos": "n.",
-"kk": "[rɪˈlis]",
-"zh": "發布、公開",
-"def": "The act of making information available to the public.",
-"ex": "The company will release a new product soon.",
-"exzh": "公司很快會發布一項新產品。",
-"a": "audio/2026-12-17/n4-w1.mp3",
-"d": [
-[
-"2026-12-17",
-4
-],
-[
-"2026-12-15",
-1
-],
-[
-"2026-12-08",
-2
 ]
 ]
 },
@@ -2403,7 +2739,7 @@
 "def": "a public sale where items are sold to the highest bidder",
 "ex": "They sold their old painting at a local auction yesterday.",
 "exzh": "他們昨天在當地的拍賣會上賣掉了舊畫。",
-"a": "audio/2026-12-11/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2423,7 +2759,7 @@
 "def": "to choose someone for a position by voting",
 "ex": "The team decided to elect Sarah as their new leader.",
 "exzh": "團隊決定選出莎拉擔任他們的新領導人。",
-"a": "audio/2026-12-11/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2443,7 +2779,7 @@
 "def": "a change in position, direction, or condition",
 "ex": "After a long discussion, there was a clear shift in her attitude.",
 "exzh": "經過長時間的討論，她的態度有了明顯的轉變。",
-"a": "audio/2026-12-11/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2459,7 +2795,7 @@
 "def": "official discussion to reach an agreement",
 "ex": "The salary negotiation with the new manager went very well.",
 "exzh": "與新經理的薪資談判進展順利。",
-"a": "audio/2026-12-11/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2475,7 +2811,7 @@
 "def": "to succeed in reaching a goal",
 "ex": "You need hard work to achieve your career goals.",
 "exzh": "你需要努力工作才能實現職涯目標。",
-"a": "audio/2026-12-11/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2491,7 +2827,7 @@
 "def": "to get or buy something",
 "ex": "The company plans to acquire a small software firm next month.",
 "exzh": "該公司計劃下個月收購一家小型軟體公司。",
-"a": "audio/2026-12-11/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2507,7 +2843,7 @@
 "def": "an event where objects are shown to the public",
 "ex": "We visited a modern art exhibition at the city museum.",
 "exzh": "我們參觀了市立博物館的現代藝術展覽。",
-"a": "audio/2026-12-11/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2523,7 +2859,7 @@
 "def": "taking control of a country or area by force",
 "ex": "History books tell stories about the conquest of ancient empires.",
 "exzh": "歷史書講述了古代帝國征服的故事。",
-"a": "audio/2026-12-11/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2539,7 +2875,7 @@
 "def": "certain to happen and impossible to avoid",
 "ex": "Change is an inevitable part of growing up in life.",
 "exzh": "改變是人生成長中不可避免的一部分。",
-"a": "audio/2026-12-11/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2555,7 +2891,7 @@
 "def": "to make a serious promise to do something",
 "ex": "The CEO vowed to improve customer service quality this year.",
 "exzh": "執行長誓言今年要提升客戶服務品質。",
-"a": "audio/2026-12-11/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2571,7 +2907,7 @@
 "def": "to keep happening or doing something without stopping",
 "ex": "We will continue our meeting after a short coffee break.",
 "exzh": "我們會在短暫的咖啡休息時間後繼續開會。",
-"a": "audio/2026-12-11/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2587,7 +2923,7 @@
 "def": "a job or profession that someone does for a long time",
 "ex": "She built a successful career in marketing over ten years.",
 "exzh": "十年來她在行銷領域建立了成功的事業。",
-"a": "audio/2026-12-11/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2603,7 +2939,7 @@
 "def": "a very successful song, movie, or product",
 "ex": "The band's new album became an instant hit worldwide.",
 "exzh": "這支樂團的新專輯迅速在全球掀起轟動。",
-"a": "audio/2026-12-11/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2619,7 +2955,7 @@
 "def": "traditional to the ordinary people of a culture",
 "ex": "My grandfather enjoys listening to traditional folk music at home.",
 "exzh": "我爺爺喜歡在家聽傳統民謠音樂。",
-"a": "audio/2026-12-11/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2635,7 +2971,7 @@
 "def": "forward movement or development in a field",
 "ex": "Medical advances have helped people live longer and healthier lives.",
 "exzh": "醫學的進步幫助人們生活得更長久、更健康。",
-"a": "audio/2026-12-11/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2651,7 +2987,7 @@
 "def": "to cause an event or reaction to happen",
 "ex": "Cold weather can trigger health problems for older people.",
 "exzh": "寒冷的天氣可能會引發老年人的健康問題。",
-"a": "audio/2026-12-11/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -2667,7 +3003,7 @@
 "def": "to become or make something larger in size or number",
 "ex": "The store will increase prices starting next month.",
 "exzh": "該商店將從下個月開始調漲價格。",
-"a": "audio/2026-12-11/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-11",
@@ -3376,22 +3712,6 @@
 [
 "2026-12-08",
 2
-]
-]
-},
-{
-"w": "prison",
-"pos": "n.",
-"kk": "[ˈprɪzn]",
-"zh": "監獄",
-"def": "A place where people are kept as punishment for crimes.",
-"ex": "He spent two years in prison for the crime.",
-"exzh": "他因那項罪行在監獄待了兩年。",
-"a": "",
-"d": [
-[
-"2026-12-08",
-3
 ]
 ]
 },
@@ -4676,22 +4996,6 @@
 [
 "2026-12-03",
 1
-]
-]
-},
-{
-"w": "warn",
-"pos": "v.",
-"kk": "[wɔrn]",
-"zh": "警告",
-"def": "To tell someone about a possible danger.",
-"ex": "The weather report warned us about the heavy rain.",
-"exzh": "天氣預報警告我們會有大雨。",
-"a": "",
-"d": [
-[
-"2026-12-03",
-2
 ]
 ]
 },
@@ -6728,26 +7032,6 @@
 ]
 },
 {
-"w": "temporarily",
-"pos": "adv.",
-"kk": "[ˌtɛmpəˈrɛrəli]",
-"zh": "暫時地",
-"def": "for a limited time only; not permanently",
-"ex": "Our office is temporarily closed for repairs until Friday morning.",
-"exzh": "我們的辦公室暫時關閉維修，直到週五早上。",
-"a": "",
-"d": [
-[
-"2026-11-21",
-3
-],
-[
-"2026-11-19",
-4
-]
-]
-},
-{
 "w": "accuse",
 "pos": "v.",
 "kk": "[əˈkjuz]",
@@ -7508,30 +7792,6 @@
 [
 "2026-11-16",
 4
-]
-]
-},
-{
-"w": "sentence",
-"pos": "v.",
-"kk": "[ˈsɛntəns]",
-"zh": "判刑；宣判",
-"def": "to give a punishment to someone in a law court",
-"ex": "The judge will sentence the thief tomorrow morning.",
-"exzh": "法官將在明天上午對該竊賊進行宣判。",
-"a": "",
-"d": [
-[
-"2026-11-16",
-4
-],
-[
-"2026-11-12",
-5
-],
-[
-"2026-11-10",
-3
 ]
 ]
 },

@@ -1,0 +1,485 @@
+{
+ "date": "2026-12-19",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO",
+   "title_zh": "涉嫌殺害醫療保健公司執行長，魯吉·曼吉歐尼被判處 35 年有期徒刑",
+   "summary_en": "Luigi Mangione was sentenced to 35 years in prison for killing a healthcare CEO. The sentencing happened at a courthouse in Manhattan. Mangione was expected to wear normal clothes instead of prison clothes to court.",
+   "summary_zh": "魯吉·曼吉歐尼因殺害一名醫療保健公司執行長，被判處 35 年有期徒刑。宣判在曼哈頓的一家法院進行。預計他在出庭時會穿普通衣服而非囚服。",
+   "why_important_en": "This case was widely followed because it involved the murder of a major business executive.",
+   "why_important_zh": "這起案件備受關注，因為它涉及了一名大型企業高階主管的謀殺案。",
+   "vocab": [
+    {
+     "word": "sentence",
+     "pos": "v.",
+     "kk": "[ˈsɛntəns]",
+     "meaning_zh": "判刑",
+     "definition_en": "to officially state the punishment for someone in a court",
+     "sentence_en": "The judge will sentence the criminal tomorrow morning.",
+     "sentence_zh": "法官將在明天上午對該罪犯宣判處罰。",
+     "synonyms": [
+      "punish",
+      "judge"
+     ],
+     "collocations": [
+      "sentence someone to",
+      "prison sentence"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "prison",
+     "pos": "n.",
+     "kk": "[ˈprɪzn]",
+     "meaning_zh": "監獄",
+     "definition_en": "a building where criminals are kept as a punishment",
+     "sentence_en": "He had to spend five years in prison for stealing.",
+     "sentence_zh": "他因行竊必須在監獄服刑五年。",
+     "synonyms": [
+      "jail"
+     ],
+     "collocations": [
+      "in prison",
+      "send to prison"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "expect",
+     "pos": "v.",
+     "kk": "[ɪkˈspɛkt]",
+     "meaning_zh": "預期；料想",
+     "definition_en": "to think that something will happen",
+     "sentence_en": "We expect the client to arrive at three o'clock.",
+     "sentence_zh": "我們預期客戶會在三點抵達。",
+     "synonyms": [
+      "anticipate",
+      "await"
+     ],
+     "collocations": [
+      "expect to",
+      "as expected"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "attire",
+     "pos": "n.",
+     "kk": "[əˈtaɪr]",
+     "meaning_zh": "服裝；著裝",
+     "definition_en": "clothes, especially of a particular or formal type",
+     "sentence_en": "Business attire is required for the dinner meeting.",
+     "sentence_zh": "出席這場商務晚宴需要穿著正式服裝。",
+     "synonyms": [
+      "clothing",
+      "outfit"
+     ],
+     "collocations": [
+      "formal attire",
+      "business attire"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+   "title_zh": "烏克蘭襲擊連接被併吞克里米亞與俄羅斯的克赤鐵路橋",
+   "summary_en": "Ukrainian drones attacked the Kerch rail bridge that connects Crimea to Russia. The attack caused train traffic to stop for a few hours, but the damage was not severe. Russia's transport ministry said trains have already started running again.",
+   "summary_zh": "烏克蘭無人機襲擊了連接克里米亞與俄羅斯的克赤鐵路橋。這次攻擊導致火車交通中斷了數小時，但損害並不嚴重。俄羅斯交通部表示，火車目前已恢復運行。",
+   "why_important_en": "The bridge is a key transport route between Russia and Crimea during the conflict.",
+   "why_important_zh": "在衝突期間，這座橋樑是連接俄羅斯與克里米亞的重要交通要道。",
+   "vocab": [
+    {
+     "word": "link",
+     "pos": "v.",
+     "kk": "[lɪŋk]",
+     "meaning_zh": "連結；連接",
+     "definition_en": "to connect two or more people or things",
+     "sentence_en": "A new bus line links the airport to the city center.",
+     "sentence_zh": "一條新的公車路線連接了機場與市中心。",
+     "synonyms": [
+      "connect",
+      "join"
+     ],
+     "collocations": [
+      "link to",
+      "directly linked"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "traffic",
+     "pos": "n.",
+     "kk": "[ˈtræfɪk]",
+     "meaning_zh": "交通；車流",
+     "definition_en": "vehicles moving on a road or along a route",
+     "sentence_en": "There is always heavy traffic during the morning rush hour.",
+     "sentence_zh": "早晨尖峰時段總是交通非常繁忙。",
+     "synonyms": [
+      "vehicles"
+     ],
+     "collocations": [
+      "heavy traffic",
+      "traffic jam"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "temporarily",
+     "pos": "adv.",
+     "kk": "[ˌtɛmpəˈrɛrəli]",
+     "meaning_zh": "暫時地",
+     "definition_en": "for a limited time only; not permanently",
+     "sentence_en": "The office elevator is temporarily closed for repairs today.",
+     "sentence_zh": "辦公室電梯今天因維修暫時關閉。",
+     "synonyms": [
+      "briefly"
+     ],
+     "collocations": [
+      "temporarily closed",
+      "temporarily unavailable"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "severe",
+     "pos": "adj.",
+     "kk": "[səˈvɪr]",
+     "meaning_zh": "嚴重的",
+     "definition_en": "very bad, serious, or extreme",
+     "sentence_en": "She had a severe headache and went home early.",
+     "sentence_zh": "她頭痛得很厲害，所以提早回家了。",
+     "synonyms": [
+      "serious",
+      "harsh"
+     ],
+     "collocations": [
+      "severe weather",
+      "severe pain"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+   "title_zh": "國會推翻川普對艾普斯坦法案的否決權；此外，魯吉·曼吉歐尼面臨判刑",
+   "summary_en": "The US Congress voted to override a veto from Trump. This means a bill to release more Epstein documents will become law. In other news, Luigi Mangione faces possible life in prison for a high-profile killing.",
+   "summary_zh": "美國國會投票推翻了川普的否決權。這代表一項要求公開更多艾普斯坦文件的法案將成為法律。另外，魯吉·曼吉歐尼因涉及一起重大命案，可能面臨終身監禁。",
+   "why_important_en": "Overriding a president's veto is rare and shows strong cooperation across political parties.",
+   "why_important_zh": "推翻總統的否決權相當罕見，這顯示出跨黨派間的強大合作。",
+   "vocab": [
+    {
+     "word": "override",
+     "pos": "v.",
+     "kk": "[ˌoʊvɚˈraɪd]",
+     "meaning_zh": "推翻；否決（已有的決定）",
+     "definition_en": "to use official power to reject or change an earlier decision",
+     "sentence_en": "The manager can override the system to approve this order.",
+     "sentence_zh": "經理可以藉由系統權限手動批准這筆訂單。",
+     "synonyms": [
+      "overrule"
+     ],
+     "collocations": [
+      "override a veto",
+      "override a decision"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "bill",
+     "pos": "n.",
+     "kk": "[bɪl]",
+     "meaning_zh": "議案；法案",
+     "definition_en": "a formal statement of a planned new law that is discussed before voting",
+     "sentence_en": "Lawmakers will vote on the new tax bill next week.",
+     "sentence_zh": "立法者下週將就新的稅務法案進行表決。",
+     "synonyms": [
+      "measure",
+      "draft law"
+     ],
+     "collocations": [
+      "pass a bill",
+      "introduce a bill"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "compel",
+     "pos": "v.",
+     "kk": "[kəmˈpɛl]",
+     "meaning_zh": "強迫；迫使",
+     "definition_en": "to make someone do something, usually by law or pressure",
+     "sentence_en": "The contract will compel the company to finish on time.",
+     "sentence_zh": "這份合約將迫使該公司按時完工。",
+     "synonyms": [
+      "oblige",
+      "require"
+     ],
+     "collocations": [
+      "compel someone to",
+      "feel compelled"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "release",
+     "pos": "n.",
+     "kk": "[rɪˈlis]",
+     "meaning_zh": "公布；發布",
+     "definition_en": "the act of making something available to the public",
+     "sentence_en": "The release of the new software was pushed back.",
+     "sentence_zh": "新軟體的公開發布被延後了。",
+     "synonyms": [
+      "publication",
+      "launch"
+     ],
+     "collocations": [
+      "press release",
+      "public release"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "German states appoint working group to examine possible AfD ban",
+   "title_zh": "德國各邦任命工作小組以審查禁止德國另類選擇黨的可能性",
+   "summary_en": "Most German federal states voted to check if they can legally ban the far-right AfD party. Twelve states supported the plan because they worry about the party's extreme ideas. However, some people worry this action could actually give the party more support.",
+   "summary_zh": "德國大多數聯邦邦投票決定，審查是否能合法禁止極右翼的德國另類選擇黨。有十二個邦支持這項計畫，因為他們擔憂該黨的極端思想。然而，也有人擔心此舉可能會讓該黨獲得更多支持。",
+   "why_important_en": "Banning a major political party is an extreme step in a democratic country.",
+   "why_important_zh": "在民主國家中，禁止一個主要政黨是一項非常極端的舉措。",
+   "vocab": [
+    {
+     "word": "appoint",
+     "pos": "v.",
+     "kk": "[əˈpɔɪnt]",
+     "meaning_zh": "指派；任命",
+     "definition_en": "to choose someone officially for a job or responsibility",
+     "sentence_en": "The board plans to appoint a new director next month.",
+     "sentence_zh": "董事會計劃下個月任命一位新主管。",
+     "synonyms": [
+      "name",
+      "assign"
+     ],
+     "collocations": [
+      "appoint someone as",
+      "appoint a committee"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "examine",
+     "pos": "v.",
+     "kk": "[ɪɡˈzæmɪn]",
+     "meaning_zh": "檢視；審查",
+     "definition_en": "to look at or consider a person or thing carefully",
+     "sentence_en": "Please examine the contract carefully before you sign it.",
+     "sentence_zh": "請在簽名之前仔細審查這份合約。",
+     "synonyms": [
+      "inspect",
+      "check"
+     ],
+     "collocations": [
+      "examine closely",
+      "examine the facts"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "prohibition",
+     "pos": "n.",
+     "kk": "[ˌproʊhəˈbɪʃən]",
+     "meaning_zh": "禁止；禁令",
+     "definition_en": "the act of officially stopping something from being done",
+     "sentence_en": "There is a strict prohibition against smoking in this hotel.",
+     "sentence_zh": "這家飯店嚴格禁止吸菸。",
+     "synonyms": [
+      "ban",
+      "restriction"
+     ],
+     "collocations": [
+      "strict prohibition",
+      "prohibition of"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "bolster",
+     "pos": "v.",
+     "kk": "[ˈboʊlstɚ]",
+     "meaning_zh": "增強；提升",
+     "definition_en": "to support or improve something or make it stronger",
+     "sentence_en": "The company hired extra staff to bolster its customer service.",
+     "sentence_zh": "該公司增聘人手以增強其客戶服務。",
+     "synonyms": [
+      "strengthen",
+      "boost"
+     ],
+     "collocations": [
+      "bolster confidence",
+      "bolster support"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+   "title_zh": "聯合國警告：赤道幾內亞可能會將遭美國驅逐出境的男子送回厄利垂亞",
+   "summary_en": "A man named Filimon Ghirmay sought safety in the US but was deported to Equatorial Guinea. Now, that country says it will send him back to Eritrea, his home country. UN experts warned about this because a US judge had previously ruled he faces danger there.",
+   "summary_zh": "一名名叫菲利蒙·吉爾梅的男子在美國尋求庇護，但卻被驅逐到赤道幾內亞。現在，該國表示將把他送回母國厄利垂亞。聯合國專家對此提出警告，因為先前美國法官曾裁定他在母國面臨危險。",
+   "why_important_en": "It raises serious human rights concerns about the treatment of people seeking refuge.",
+   "why_important_zh": "這引發了對尋求庇護者待遇的重大國際人權關切。",
+   "vocab": [
+    {
+     "word": "refuge",
+     "pos": "n.",
+     "kk": "[ˈrɛfjudʒ]",
+     "meaning_zh": "庇護；避難所",
+     "definition_en": "protection or shelter from danger, trouble, or bad weather",
+     "sentence_en": "Many travelers sought refuge in the café during the heavy storm.",
+     "sentence_zh": "暴風雨期間，許多旅客在咖啡館裡避雨尋求庇護。",
+     "synonyms": [
+      "shelter",
+      "protection"
+     ],
+     "collocations": [
+      "seek refuge",
+      "safe refuge"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "grant",
+     "pos": "v.",
+     "kk": "[ɡrænt]",
+     "meaning_zh": "准許；授予",
+     "definition_en": "to give or allow someone what they asked for",
+     "sentence_en": "The manager decided to grant her three days of leave.",
+     "sentence_zh": "經理決定准許她三天的休假。",
+     "synonyms": [
+      "allow",
+      "give"
+     ],
+     "collocations": [
+      "grant permission",
+      "grant access"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "authority",
+     "pos": "n.",
+     "kk": "[əˈθɔrəti]",
+     "meaning_zh": "官方；當局",
+     "definition_en": "the official group of people who have power to make decisions",
+     "sentence_en": "You need permission from the local authority to open a shop.",
+     "sentence_zh": "你需要取得地方當局的許可才能開店。",
+     "synonyms": [
+      "administration",
+      "officials"
+     ],
+     "collocations": [
+      "local authority",
+      "have the authority to"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "warn",
+     "pos": "v.",
+     "kk": "[wɔrn]",
+     "meaning_zh": "警告；提醒",
+     "definition_en": "to tell someone about possible danger or a problem",
+     "sentence_en": "The weather report warned people about the icy road conditions.",
+     "sentence_zh": "天氣預報提醒民眾路面可能結冰的危險。",
+     "synonyms": [
+      "alert",
+      "caution"
+     ],
+     "collocations": [
+      "warn someone about",
+      "warn against"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-19/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-19/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-19/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-19/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-19/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-19/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-19/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-19/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-19/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-19/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-19/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-19/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-19/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-19/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-19/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-19/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-19/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-19/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-19/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-19/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-19/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-19/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-19/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-19/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-19/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-19/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-19/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-19/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-19/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-19/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-19/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-19/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-19/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-19/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-19/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-19/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-19/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-19/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-19/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-19/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-19/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-19/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-19/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-19/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-19/n5-w4-ex.mp3"
+ }
+}
