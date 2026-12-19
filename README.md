@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-19（[中文版](news/2026-12-19.md)｜[English only](news_en/2026-12-19.md)）
+## 最新一期：2026-12-20（[中文版](news/2026-12-20.md)｜[English only](news_en/2026-12-20.md)）
 
-1. Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO
-2. Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia
-3. Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing
-4. German states appoint working group to examine possible AfD ban
-5. Equatorial Guinea could send man deported by US back to Eritrea, UN warns
+1. Rubio says Somali refugees in US without permanent residence status can be deported
+2. First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'
+3. Ukraine charges man over Kyiv car bomb that killed military commander
+4. Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage
+5. MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed
 
 ## 歷史清單
 
+- 2026-12-20：[中文版](news/2026-12-20.md)｜[English only](news_en/2026-12-20.md)｜[Anki](anki/2026-12-20.csv)
 - 2026-12-19：[中文版](news/2026-12-19.md)｜[English only](news_en/2026-12-19.md)｜[Anki](anki/2026-12-19.csv)
 - 2026-12-18：[中文版](news/2026-12-18.md)｜[English only](news_en/2026-12-18.md)｜[Anki](anki/2026-12-18.csv)
 - 2026-12-17：[中文版](news/2026-12-17.md)｜[English only](news_en/2026-12-17.md)｜[Anki](anki/2026-12-17.csv)
@@ -29,7 +30,6 @@
 - 2026-12-07：[中文版](news/2026-12-07.md)｜[English only](news_en/2026-12-07.md)｜[Anki](anki/2026-12-07.csv)
 - 2026-12-06：[中文版](news/2026-12-06.md)｜[English only](news_en/2026-12-06.md)｜[Anki](anki/2026-12-06.csv)
 - 2026-12-05：[中文版](news/2026-12-05.md)｜[English only](news_en/2026-12-05.md)｜[Anki](anki/2026-12-05.csv)
-- 2026-12-04：[中文版](news/2026-12-04.md)｜[English only](news_en/2026-12-04.md)｜[Anki](anki/2026-12-04.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句

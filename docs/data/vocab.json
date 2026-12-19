@@ -1,5 +1,365 @@
 [
 {
+"w": "charge",
+"pos": "v.",
+"kk": "[tʃɑrdʒ]",
+"zh": "指控；控告",
+"def": "to officially say that someone is guilty of a crime",
+"ex": "The police decided to charge him with stealing money from the shop.",
+"exzh": "警方決定指控他從店家偷竊金錢。",
+"a": "audio/2026-12-20/n3-w1.mp3",
+"d": [
+[
+"2026-12-20",
+3
+],
+[
+"2026-12-18",
+2
+],
+[
+"2026-12-09",
+5
+],
+[
+"2026-12-05",
+3
+]
+]
+},
+{
+"w": "military",
+"pos": "adj.",
+"kk": "[ˈmɪləˌtɛri]",
+"zh": "軍事的；軍隊的",
+"def": "relating to soldiers, weapons, or the armed forces",
+"ex": "He left university and decided to enter a military academy.",
+"exzh": "他離開大學，決定進入軍事學院就讀。",
+"a": "audio/2026-12-20/n3-w2.mp3",
+"d": [
+[
+"2026-12-20",
+3
+],
+[
+"2026-12-17",
+1
+],
+[
+"2026-12-07",
+2
+]
+]
+},
+{
+"w": "order",
+"pos": "n.",
+"kk": "[ˈɔrdɚ]",
+"zh": "命令；指示",
+"def": "an instruction given by someone in authority that you must obey",
+"ex": "The staff members followed the direct orders of their team leader.",
+"exzh": "組員們遵循了他們組長的直接指示。",
+"a": "audio/2026-12-20/n3-w4.mp3",
+"d": [
+[
+"2026-12-20",
+3
+],
+[
+"2026-12-17",
+5
+]
+]
+},
+{
+"w": "potential",
+"pos": "adj.",
+"kk": "[pəˈtɛnʃəl]",
+"zh": "潛在的；可能的",
+"def": "possible or likely to develop in the future",
+"ex": "The manager wants to meet several potential clients this afternoon.",
+"exzh": "經理今天下午想和幾位潛在客戶見面。",
+"a": "audio/2026-12-20/n1-w3.mp3",
+"d": [
+[
+"2026-12-20",
+1
+],
+[
+"2026-12-09",
+2
+],
+[
+"2026-11-30",
+2
+],
+[
+"2026-11-21",
+1
+]
+]
+},
+{
+"w": "celebration",
+"pos": "n.",
+"kk": "[ˌsɛləˈbreʃən]",
+"zh": "慶祝活動；慶典",
+"def": "a special social event, such as a party, when you celebrate something",
+"ex": "We organized a small celebration for our boss's birthday yesterday.",
+"exzh": "我們昨天為老闆的生日舉辦了一個小型的慶祝活動。",
+"a": "audio/2026-12-20/n5-w3.mp3",
+"d": [
+[
+"2026-12-20",
+5
+],
+[
+"2026-12-07",
+4
+]
+]
+},
+{
+"w": "contain",
+"pos": "v.",
+"kk": "[kənˈten]",
+"zh": "包含；容納",
+"def": "to have something inside",
+"ex": "This box contains fragile glasses, so please carry it carefully.",
+"exzh": "這個盒子裝有易碎的玻璃杯，請小心搬運。",
+"a": "audio/2026-12-20/n2-w3.mp3",
+"d": [
+[
+"2026-12-20",
+2
+],
+[
+"2026-12-05",
+1
+],
+[
+"2026-11-27",
+1
+]
+]
+},
+{
+"w": "accuse",
+"pos": "v.",
+"kk": "[əˈkjuz]",
+"zh": "指責；控告",
+"def": "to say that someone has done something wrong",
+"ex": "My coworker accused me of taking his favorite coffee mug.",
+"exzh": "我的同事指責我拿了他最喜歡的馬克杯。",
+"a": "audio/2026-12-20/n2-w2.mp3",
+"d": [
+[
+"2026-12-20",
+2
+],
+[
+"2026-11-21",
+4
+],
+[
+"2026-11-10",
+1
+]
+]
+},
+{
+"w": "permanent",
+"pos": "adj.",
+"kk": "[ˈpɝmənənt]",
+"zh": "永久的；長期的",
+"def": "lasting for a very long time or forever",
+"ex": "After three months, she got a permanent job at the company.",
+"exzh": "三個月後，她獲得了這家公司的正職工作。",
+"a": "audio/2026-12-20/n1-w1.mp3",
+"d": [
+[
+"2026-12-20",
+1
+]
+]
+},
+{
+"w": "status",
+"pos": "n.",
+"kk": "[ˈstætəs]",
+"zh": "身分；狀態",
+"def": "an official position or the state of something",
+"ex": "You can check the delivery status of your order online.",
+"exzh": "你可以在網路上查詢你訂單的運送狀態。",
+"a": "audio/2026-12-20/n1-w2.mp3",
+"d": [
+[
+"2026-12-20",
+1
+]
+]
+},
+{
+"w": "allow",
+"pos": "v.",
+"kk": "[əˈlaʊ]",
+"zh": "允許",
+"def": "to give permission for someone to do something",
+"ex": "The hotel does not allow guests to smoke inside the rooms.",
+"exzh": "這家飯店不允許房客在房間內吸菸。",
+"a": "audio/2026-12-20/n1-w4.mp3",
+"d": [
+[
+"2026-12-20",
+1
+]
+]
+},
+{
+"w": "allegation",
+"pos": "n.",
+"kk": "[ˌæləˈɡeʃən]",
+"zh": "指控；宣稱",
+"def": "a statement saying someone did something wrong without proof",
+"ex": "The company denied the serious allegation made by its former worker.",
+"exzh": "該公司否認了前員工提出的嚴重指控。",
+"a": "audio/2026-12-20/n2-w1.mp3",
+"d": [
+[
+"2026-12-20",
+2
+]
+]
+},
+{
+"w": "embarrassing",
+"pos": "adj.",
+"kk": "[ɪmˈbærəsɪŋ]",
+"zh": "令人尷尬的；難堪的",
+"def": "making you feel shy, uncomfortable, or ashamed",
+"ex": "It was very embarrassing when my phone rang during the meeting.",
+"exzh": "開會時我的手機響起，真的非常尷尬。",
+"a": "audio/2026-12-20/n2-w4.mp3",
+"d": [
+[
+"2026-12-20",
+2
+]
+]
+},
+{
+"w": "statement",
+"pos": "n.",
+"kk": "[ˈstetmənt]",
+"zh": "聲明；陳述",
+"def": "something that someone says or writes officially",
+"ex": "The airline released a public statement about the cancelled flights.",
+"exzh": "航空公司針對取消航班發表了公開聲明。",
+"a": "audio/2026-12-20/n3-w3.mp3",
+"d": [
+[
+"2026-12-20",
+3
+]
+]
+},
+{
+"w": "suspension",
+"pos": "n.",
+"kk": "[səˈspɛnʃən]",
+"zh": "暫停；中止",
+"def": "the temporary stopping of an activity or service",
+"ex": "Heavy snow caused the suspension of all train services this morning.",
+"exzh": "大雪導致今天早上所有火車服務暫停。",
+"a": "audio/2026-12-20/n4-w1.mp3",
+"d": [
+[
+"2026-12-20",
+4
+]
+]
+},
+{
+"w": "environmental",
+"pos": "adj.",
+"kk": "[ɪnˌvaɪrənˈmɛntəl]",
+"zh": "環境的；環保的",
+"def": "relating to the natural world of land, air, and water",
+"ex": "Electric cars help reduce environmental pollution in large cities.",
+"exzh": "電動車有助於減少大城市的環境污染。",
+"a": "audio/2026-12-20/n4-w2.mp3",
+"d": [
+[
+"2026-12-20",
+4
+]
+]
+},
+{
+"w": "mine",
+"pos": "n.",
+"kk": "[maɪn]",
+"zh": "礦場；礦坑",
+"def": "a deep hole or system of holes in the ground where minerals are taken out",
+"ex": "Many people in this small town work at the local coal mine.",
+"exzh": "這個小鎮上的許多人在當地的煤礦場工作。",
+"a": "audio/2026-12-20/n4-w4.mp3",
+"d": [
+[
+"2026-12-20",
+4
+]
+]
+},
+{
+"w": "memo",
+"pos": "n.",
+"kk": "[ˈmɛmo]",
+"zh": "備忘錄；公文便條",
+"def": "a short written message sent to people in an office or organization",
+"ex": "The manager sent a memo reminding everyone about the staff meeting.",
+"exzh": "經理發送了一份備忘錄，提醒大家參加員工會議。",
+"a": "audio/2026-12-20/n5-w1.mp3",
+"d": [
+[
+"2026-12-20",
+5
+]
+]
+},
+{
+"w": "uniform",
+"pos": "n.",
+"kk": "[ˈjunəˌfɔrm]",
+"zh": "制服",
+"def": "a special set of clothes worn by people belonging to the same organization",
+"ex": "All hotel front desk workers must wear a neat uniform.",
+"exzh": "所有飯店櫃檯人員都必須穿著整齊的制服。",
+"a": "audio/2026-12-20/n5-w2.mp3",
+"d": [
+[
+"2026-12-20",
+5
+]
+]
+},
+{
+"w": "special",
+"pos": "adj.",
+"kk": "[ˈspɛʃəl]",
+"zh": "特別的；專門的",
+"def": "not ordinary or usual; different from others",
+"ex": "Today is a special day because our grandparents are visiting us.",
+"exzh": "今天是個特別的日子，因為我們的祖父母要來拜訪我們。",
+"a": "audio/2026-12-20/n5-w4.mp3",
+"d": [
+[
+"2026-12-20",
+5
+]
+]
+},
+{
 "w": "release",
 "pos": "n.",
 "kk": "[rɪˈlis]",
@@ -516,30 +876,6 @@
 ]
 },
 {
-"w": "charge",
-"pos": "n.",
-"kk": "[tʃɑrdʒ]",
-"zh": "指控；控訴",
-"def": "an official statement by the police saying that someone has done something illegal",
-"ex": "The company faced a serious charge of unfair business practices.",
-"exzh": "該公司面臨不公平商業行為的嚴重指控。",
-"a": "audio/2026-12-18/n2-w4.mp3",
-"d": [
-[
-"2026-12-18",
-2
-],
-[
-"2026-12-09",
-5
-],
-[
-"2026-12-05",
-3
-]
-]
-},
-{
 "w": "convict",
 "pos": "v.",
 "kk": "[kənˈvɪkt]",
@@ -840,26 +1176,6 @@
 ]
 },
 {
-"w": "military",
-"pos": "n.",
-"kk": "[ˈmɪləˌtɛri]",
-"zh": "軍隊",
-"def": "The armed forces of a country.",
-"ex": "He decided to join the military after graduation.",
-"exzh": "他畢業後決定加入軍隊。",
-"a": "audio/2026-12-17/n1-w2.mp3",
-"d": [
-[
-"2026-12-17",
-1
-],
-[
-"2026-12-07",
-2
-]
-]
-},
-{
 "w": "role",
 "pos": "n.",
 "kk": "[rol]",
@@ -1080,22 +1396,6 @@
 [
 "2026-12-17",
 4
-]
-]
-},
-{
-"w": "order",
-"pos": "n.",
-"kk": "[ˈɔrdər]",
-"zh": "命令",
-"def": "A formal instruction to do something.",
-"ex": "The boss gave an order to finish the report.",
-"exzh": "老闆下令要完成那份報告。",
-"a": "audio/2026-12-17/n5-w1.mp3",
-"d": [
-[
-"2026-12-17",
-5
 ]
 ]
 },
@@ -2439,7 +2739,7 @@
 "def": "to not accept an idea, product, or application",
 "ex": "The bank decided to reject his loan application this morning.",
 "exzh": "銀行今天早上決定拒絕他的貸款申請。",
-"a": "audio/2026-12-12/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2467,7 +2767,7 @@
 "def": "a place or building used for a particular purpose or activity",
 "ex": "The hotel provides a modern fitness facility for all staying guests.",
 "exzh": "這家飯店為所有入住旅客提供現代化的健身設施。",
-"a": "audio/2026-12-12/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2491,7 +2791,7 @@
 "def": "having great power, force, or effect",
 "ex": "This small laptop has a very powerful battery that lasts all day.",
 "exzh": "這台小型筆電擁有功能強大的電池，可維持一整天。",
-"a": "audio/2026-12-12/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2511,7 +2811,7 @@
 "def": "an act of violence intended to hurt someone or something",
 "ex": "The company system was protected against a serious computer attack.",
 "exzh": "公司系統受到了保護，免於一場嚴重的電腦攻擊。",
-"a": "audio/2026-12-12/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2539,7 +2839,7 @@
 "def": "the process of making or growing things in large amounts",
 "ex": "Our car factory will increase production next month to meet demand.",
 "exzh": "我們的汽車工廠下個月將提高產量以滿足需求。",
-"a": "audio/2026-12-12/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2559,7 +2859,7 @@
 "def": "someone who has been hurt or suffered because of an accident or crime",
 "ex": "The charity collected food and clothes to help flood victims.",
 "exzh": "該慈善機構收集了食物與衣物來幫助水災受害者。",
-"a": "audio/2026-12-12/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2579,7 +2879,7 @@
 "def": "to officially approve a law or succeed in a test",
 "ex": "I hope all the new employees will pass the final training test.",
 "exzh": "我希望所有新員工都能通過最後的培訓測驗。",
-"a": "audio/2026-12-12/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2595,7 +2895,7 @@
 "def": "to stay away from someone or something",
 "ex": "Please book early to avoid the heavy holiday traffic.",
 "exzh": "請提早預訂以避開擁擠的假期車潮。",
-"a": "audio/2026-12-12/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2611,7 +2911,7 @@
 "def": "to say firmly that you will not do or accept something",
 "ex": "The manager had to refuse our request for a longer vacation.",
 "exzh": "經理不得不拒絕我們延長假期的請求。",
-"a": "audio/2026-12-12/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2627,7 +2927,7 @@
 "def": "a person who goes to visit a person or place",
 "ex": "All visitors must sign their names at the front reception desk.",
 "exzh": "所有訪客都必須在前端接待處簽名登記。",
-"a": "audio/2026-12-12/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2643,7 +2943,7 @@
 "def": "to stop something for a short period of time",
 "ex": "The airline had to suspend flights because of the bad weather.",
 "exzh": "因為天氣惡劣，航空公司不得不暫停航班。",
-"a": "audio/2026-12-12/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2659,7 +2959,7 @@
 "def": "a group of people living in the same area or sharing interests",
 "ex": "We want to build a friendly community for all our members.",
 "exzh": "我們想為所有成員建立一個友善的社群。",
-"a": "audio/2026-12-12/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2675,7 +2975,7 @@
 "def": "to seem to be a particular way",
 "ex": "The client appears very satisfied with our presentation today.",
 "exzh": "客戶今天看來對我們的簡報非常滿意。",
-"a": "audio/2026-12-12/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2691,7 +2991,7 @@
 "def": "the smallest in amount, size, or importance",
 "ex": "You should spend at least thirty minutes exercising every day.",
 "exzh": "你每天應該花至少三十分鐘運動。",
-"a": "audio/2026-12-12/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2707,7 +3007,7 @@
 "def": "not living, or no longer working because of having no power",
 "ex": "My smartphone is completely dead, so I cannot call a taxi.",
 "exzh": "我的智慧型手機完全沒電了，所以我無法叫計程車。",
-"a": "audio/2026-12-12/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -2723,7 +3023,7 @@
 "def": "a rule made by a government that everyone must follow",
 "ex": "Every company must follow the labor law when hiring workers.",
 "exzh": "每家公司在僱用勞工時都必須遵守勞動基準法。",
-"a": "audio/2026-12-12/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-12",
@@ -3292,30 +3592,6 @@
 [
 "2026-12-08",
 4
-]
-]
-},
-{
-"w": "potential",
-"pos": "adj.",
-"kk": "[pəˈtɛnʃəl]",
-"zh": "潛在的；可能的",
-"def": "possible or likely to develop in the future",
-"ex": "We met several potential clients at the trade show yesterday.",
-"exzh": "我們昨天在商展上見到了幾位潛在客戶。",
-"a": "",
-"d": [
-[
-"2026-12-09",
-2
-],
-[
-"2026-11-30",
-2
-],
-[
-"2026-11-21",
-1
 ]
 ]
 },
@@ -3988,22 +4264,6 @@
 ]
 },
 {
-"w": "celebration",
-"pos": "n.",
-"kk": "[ˌsɛləˈbreɪʃən]",
-"zh": "慶祝活動；慶祝",
-"def": "a special social event organized for an important day or reason",
-"ex": "Our office is planning a celebration for the team's record sales.",
-"exzh": "我們辦公室正計畫舉辦一場慶祝活動，慶祝團隊創紀錄的銷售額。",
-"a": "",
-"d": [
-[
-"2026-12-07",
-4
-]
-]
-},
-{
 "w": "gathering",
 "pos": "n.",
 "kk": "[ˈɡæðərɪŋ]",
@@ -4351,26 +4611,6 @@
 ],
 [
 "2026-11-14",
-1
-]
-]
-},
-{
-"w": "contain",
-"pos": "v.",
-"kk": "[kənˈten]",
-"zh": "控制、遏制",
-"def": "to stop something harmful from spreading or getting worse",
-"ex": "The team worked hard to contain costs during the project.",
-"exzh": "該團隊在專案期間努力控制成本支出。",
-"a": "",
-"d": [
-[
-"2026-12-05",
-1
-],
-[
-"2026-11-27",
 1
 ]
 ]
@@ -7028,26 +7268,6 @@
 [
 "2026-11-10",
 2
-]
-]
-},
-{
-"w": "accuse",
-"pos": "v.",
-"kk": "[əˈkjuz]",
-"zh": "指責；指控",
-"def": "to say that someone has done something wrong",
-"ex": "Do not accuse him of taking the files without clear proof.",
-"exzh": "在沒有明確證據的情況下，不要指控他拿走了文件。",
-"a": "",
-"d": [
-[
-"2026-11-21",
-4
-],
-[
-"2026-11-10",
-1
 ]
 ]
 },

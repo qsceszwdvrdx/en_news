@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-20",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+  },
+  {
+   "source": "Reuters (Google News)",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Rubio says Somali refugees in US without permanent residence status can be deported",
+   "title_zh": "盧比歐表示未取得永久居留身分的在美索馬利亞難民可遭驅逐出境",
+   "summary_en": "US Secretary of State Marco Rubio said thousands of Somali refugees without permanent residence status might be deported. He stated that they pose a national security threat to the country. This choice allows the government to start the process of sending them back.",
+   "summary_zh": "美國國務卿盧比歐表示，數千名未取得永久居留身分的索馬利亞難民可能會被驅逐出境。他指出這些難民對國家安全構成威脅。這項決定讓政府可以開始啟動遣返程序。",
+   "why_important_en": "This policy may directly change the lives of thousands of refugees living in the United States.",
+   "why_important_zh": "這項政策可能會直接改變數千名生活在美國的難民的生活。",
+   "vocab": [
+    {
+     "word": "permanent",
+     "pos": "adj.",
+     "kk": "[ˈpɝmənənt]",
+     "meaning_zh": "永久的；長期的",
+     "definition_en": "lasting for a very long time or forever",
+     "sentence_en": "After three months, she got a permanent job at the company.",
+     "sentence_zh": "三個月後，她獲得了這家公司的正職工作。",
+     "synonyms": [
+      "lasting",
+      "stable"
+     ],
+     "collocations": [
+      "permanent address",
+      "permanent job"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "status",
+     "pos": "n.",
+     "kk": "[ˈstætəs]",
+     "meaning_zh": "身分；狀態",
+     "definition_en": "an official position or the state of something",
+     "sentence_en": "You can check the delivery status of your order online.",
+     "sentence_zh": "你可以在網路上查詢你訂單的運送狀態。",
+     "synonyms": [
+      "condition",
+      "position"
+     ],
+     "collocations": [
+      "current status",
+      "legal status"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "potential",
+     "pos": "adj.",
+     "kk": "[pəˈtɛnʃəl]",
+     "meaning_zh": "潛在的；可能的",
+     "definition_en": "possible or likely to develop in the future",
+     "sentence_en": "The manager wants to meet several potential clients this afternoon.",
+     "sentence_zh": "經理今天下午想和幾位潛在客戶見面。",
+     "synonyms": [
+      "possible",
+      "likely"
+     ],
+     "collocations": [
+      "potential customer",
+      "potential risk"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "allow",
+     "pos": "v.",
+     "kk": "[əˈlaʊ]",
+     "meaning_zh": "允許",
+     "definition_en": "to give permission for someone to do something",
+     "sentence_en": "The hotel does not allow guests to smoke inside the rooms.",
+     "sentence_zh": "這家飯店不允許房客在房間內吸菸。",
+     "synonyms": [
+      "permit",
+      "let"
+     ],
+     "collocations": [
+      "allow someone to",
+      "allow time"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "title_zh": "第一夫人梅蘭妮亞稱反川普共和黨議員對艾普斯坦案的指控為「謊言」",
+   "summary_en": "First Lady Melania Trump strongly denied allegations made by a Republican lawmaker. The lawmaker said Donald Trump tried to hide files related to Jeffrey Epstein to protect his wife. Melania Trump called these statements complete lies.",
+   "summary_zh": "第一夫人梅蘭妮亞強烈否認一位共和黨議員的指控。該議員表示唐納·川普為了保護妻子而試圖隱瞞與艾普斯坦有關的檔案。梅蘭妮亞則稱這些說法完全是謊言。",
+   "why_important_en": "It shows continuing political debates and public interest in the release of sensitive files.",
+   "why_important_zh": "這顯示出外界對於公開敏感檔案的持續政治爭辯與公眾關注。",
+   "vocab": [
+    {
+     "word": "allegation",
+     "pos": "n.",
+     "kk": "[ˌæləˈɡeʃən]",
+     "meaning_zh": "指控；宣稱",
+     "definition_en": "a statement saying someone did something wrong without proof",
+     "sentence_en": "The company denied the serious allegation made by its former worker.",
+     "sentence_zh": "該公司否認了前員工提出的嚴重指控。",
+     "synonyms": [
+      "claim",
+      "accusation"
+     ],
+     "collocations": [
+      "deny an allegation",
+      "false allegation"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "accuse",
+     "pos": "v.",
+     "kk": "[əˈkjuz]",
+     "meaning_zh": "指責；控告",
+     "definition_en": "to say that someone has done something wrong",
+     "sentence_en": "My coworker accused me of taking his favorite coffee mug.",
+     "sentence_zh": "我的同事指責我拿了他最喜歡的馬克杯。",
+     "synonyms": [
+      "blame",
+      "charge"
+     ],
+     "collocations": [
+      "accuse someone of",
+      "falsely accuse"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "contain",
+     "pos": "v.",
+     "kk": "[kənˈten]",
+     "meaning_zh": "包含；容納",
+     "definition_en": "to have something inside",
+     "sentence_en": "This box contains fragile glasses, so please carry it carefully.",
+     "sentence_zh": "這個盒子裝有易碎的玻璃杯，請小心搬運。",
+     "synonyms": [
+      "include",
+      "hold"
+     ],
+     "collocations": [
+      "contain information",
+      "contain ingredients"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "embarrassing",
+     "pos": "adj.",
+     "kk": "[ɪmˈbærəsɪŋ]",
+     "meaning_zh": "令人尷尬的；難堪的",
+     "definition_en": "making you feel shy, uncomfortable, or ashamed",
+     "sentence_en": "It was very embarrassing when my phone rang during the meeting.",
+     "sentence_zh": "開會時我的手機響起，真的非常尷尬。",
+     "synonyms": [
+      "awkward",
+      "uncomfortable"
+     ],
+     "collocations": [
+      "embarrassing situation",
+      "embarrassing mistake"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Ukraine charges man over Kyiv car bomb that killed military commander",
+   "title_zh": "烏克蘭起訴一名男子，涉嫌在基輔汽車炸彈案中殺害軍事指揮官",
+   "summary_en": "Ukraine has charged a 66-year-old man for a car bombing in Kyiv that killed a military commander and three others. Officials said the man acted on orders from Russian intelligence services. He is suspected of leaving the country and going to Belarus after the attack.",
+   "summary_zh": "烏克蘭起訴了一名66歲男子，涉嫌在基輔製造汽車炸彈爆炸，導致一名軍事指揮官和其他三人死亡。官員表示該男子是奉俄羅斯情報機構命令行動。他涉嫌在襲擊後逃往白俄羅斯。",
+   "why_important_en": "This case highlights the ongoing security threats and intelligence conflicts inside Ukrainian cities.",
+   "why_important_zh": "本案凸顯出烏克蘭城市內部持續面臨的安全威脅與情報衝突。",
+   "vocab": [
+    {
+     "word": "charge",
+     "pos": "v.",
+     "kk": "[tʃɑrdʒ]",
+     "meaning_zh": "指控；控告",
+     "definition_en": "to officially say that someone is guilty of a crime",
+     "sentence_en": "The police decided to charge him with stealing money from the shop.",
+     "sentence_zh": "警方決定指控他從店家偷竊金錢。",
+     "synonyms": [
+      "accuse",
+      "blame"
+     ],
+     "collocations": [
+      "charge someone with",
+      "face a charge"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "military",
+     "pos": "adj.",
+     "kk": "[ˈmɪləˌtɛri]",
+     "meaning_zh": "軍事的；軍隊的",
+     "definition_en": "relating to soldiers, weapons, or the armed forces",
+     "sentence_en": "He left university and decided to enter a military academy.",
+     "sentence_zh": "他離開大學，決定進入軍事學院就讀。",
+     "synonyms": [
+      "armed",
+      "defense"
+     ],
+     "collocations": [
+      "military base",
+      "military service"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "statement",
+     "pos": "n.",
+     "kk": "[ˈstetmənt]",
+     "meaning_zh": "聲明；陳述",
+     "definition_en": "something that someone says or writes officially",
+     "sentence_en": "The airline released a public statement about the cancelled flights.",
+     "sentence_zh": "航空公司針對取消航班發表了公開聲明。",
+     "synonyms": [
+      "announcement",
+      "declaration"
+     ],
+     "collocations": [
+      "official statement",
+      "issue a statement"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "order",
+     "pos": "n.",
+     "kk": "[ˈɔrdɚ]",
+     "meaning_zh": "命令；指示",
+     "definition_en": "an instruction given by someone in authority that you must obey",
+     "sentence_en": "The staff members followed the direct orders of their team leader.",
+     "sentence_zh": "組員們遵循了他們組長的直接指示。",
+     "synonyms": [
+      "instruction",
+      "command"
+     ],
+     "collocations": [
+      "follow an order",
+      "under the orders of"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
+   "title_zh": "因環境損害，智利下令暫停英美資源集團旗下洛斯布隆塞斯銅礦作業",
+   "summary_en": "Chile has ordered Anglo American to stop operations at its Los Bronces copper mine. The decision was made because of environmental harm caused by the mine. The company must now pause its mining work in that area.",
+   "summary_zh": "智利已下令英美資源集團停止其洛斯布隆塞斯銅礦的營運。這項決定是由於該礦場造成的環境損害。該公司現在必須暫停在該地區的採礦作業。",
+   "why_important_en": "The suspension could affect the global copper supply and shows stricter environmental rules for big companies.",
+   "why_important_zh": "暫停作業可能會影響全球銅礦供應，並顯示出針對大企業更嚴格的環境規範。",
+   "vocab": [
+    {
+     "word": "suspension",
+     "pos": "n.",
+     "kk": "[səˈspɛnʃən]",
+     "meaning_zh": "暫停；中止",
+     "definition_en": "the temporary stopping of an activity or service",
+     "sentence_en": "Heavy snow caused the suspension of all train services this morning.",
+     "sentence_zh": "大雪導致今天早上所有火車服務暫停。",
+     "synonyms": [
+      "pause",
+      "stop"
+     ],
+     "collocations": [
+      "temporary suspension",
+      "suspension of service"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "environmental",
+     "pos": "adj.",
+     "kk": "[ɪnˌvaɪrənˈmɛntəl]",
+     "meaning_zh": "環境的；環保的",
+     "definition_en": "relating to the natural world of land, air, and water",
+     "sentence_en": "Electric cars help reduce environmental pollution in large cities.",
+     "sentence_zh": "電動車有助於減少大城市的環境污染。",
+     "synonyms": [
+      "ecological",
+      "green"
+     ],
+     "collocations": [
+      "environmental protection",
+      "environmental impact"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "order",
+     "pos": "v.",
+     "kk": "[ˈɔrdɚ]",
+     "meaning_zh": "命令；指示",
+     "definition_en": "to tell someone that they must do something",
+     "sentence_en": "The doctor ordered him to take a full week of bed rest.",
+     "sentence_zh": "醫生要求他必須臥床休息整整一週。",
+     "synonyms": [
+      "command",
+      "instruct"
+     ],
+     "collocations": [
+      "order someone to",
+      "strictly order"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "mine",
+     "pos": "n.",
+     "kk": "[maɪn]",
+     "meaning_zh": "礦場；礦坑",
+     "definition_en": "a deep hole or system of holes in the ground where minerals are taken out",
+     "sentence_en": "Many people in this small town work at the local coal mine.",
+     "sentence_zh": "這個小鎮上的許多人在當地的煤礦場工作。",
+     "synonyms": [
+      "pit",
+      "quarry"
+     ],
+     "collocations": [
+      "coal mine",
+      "gold mine"
+     ],
+     "toeic_common": false
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+   "title_zh": "MLB主席曼佛瑞發備忘錄給各球團：不再允許穿著彩虹驕傲夜特別球衣",
+   "summary_en": "Major League Baseball told its teams they can no longer wear special Pride Night uniforms or hats. Some teams had been doing this since 2023. This rule change was announced through a memo sent by the league commissioner.",
+   "summary_zh": "美國職棒大聯盟通知各隊伍，不再允許穿著特別的彩虹驕傲之夜球衣或帽子。部分球隊自2023年以來一直有這樣做。這項規則變更是透過大聯盟主席發送的備忘錄宣布的。",
+   "why_important_en": "It shows a policy change in how professional sports leagues handle social and cultural theme events.",
+   "why_important_zh": "這顯示出職業體育聯盟在處理社會與文化主題活動時的政策轉變。",
+   "vocab": [
+    {
+     "word": "memo",
+     "pos": "n.",
+     "kk": "[ˈmɛmo]",
+     "meaning_zh": "備忘錄；公文便條",
+     "definition_en": "a short written message sent to people in an office or organization",
+     "sentence_en": "The manager sent a memo reminding everyone about the staff meeting.",
+     "sentence_zh": "經理發送了一份備忘錄，提醒大家參加員工會議。",
+     "synonyms": [
+      "note",
+      "notice"
+     ],
+     "collocations": [
+      "internal memo",
+      "send a memo"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "uniform",
+     "pos": "n.",
+     "kk": "[ˈjunəˌfɔrm]",
+     "meaning_zh": "制服",
+     "definition_en": "a special set of clothes worn by people belonging to the same organization",
+     "sentence_en": "All hotel front desk workers must wear a neat uniform.",
+     "sentence_zh": "所有飯店櫃檯人員都必須穿著整齊的制服。",
+     "synonyms": [
+      "costume",
+      "outfit"
+     ],
+     "collocations": [
+      "school uniform",
+      "wear a uniform"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "celebration",
+     "pos": "n.",
+     "kk": "[ˌsɛləˈbreʃən]",
+     "meaning_zh": "慶祝活動；慶典",
+     "definition_en": "a special social event, such as a party, when you celebrate something",
+     "sentence_en": "We organized a small celebration for our boss's birthday yesterday.",
+     "sentence_zh": "我們昨天為老闆的生日舉辦了一個小型的慶祝活動。",
+     "synonyms": [
+      "party",
+      "festival"
+     ],
+     "collocations": [
+      "birthday celebration",
+      "join the celebration"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "special",
+     "pos": "adj.",
+     "kk": "[ˈspɛʃəl]",
+     "meaning_zh": "特別的；專門的",
+     "definition_en": "not ordinary or usual; different from others",
+     "sentence_en": "Today is a special day because our grandparents are visiting us.",
+     "sentence_zh": "今天是個特別的日子，因為我們的祖父母要來拜訪我們。",
+     "synonyms": [
+      "particular",
+      "unique"
+     ],
+     "collocations": [
+      "special offer",
+      "special occasion"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-20/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-20/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-20/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-20/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-20/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-20/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-20/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-20/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-20/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-20/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-20/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-20/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-20/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-20/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-20/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-20/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-20/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-20/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-20/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-20/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-20/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-20/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-20/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-20/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-20/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-20/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-20/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-20/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-20/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-20/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-20/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-20/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-20/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-20/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-20/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-20/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-20/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-20/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-20/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-20/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-20/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-20/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-20/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-20/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-20/n5-w4-ex.mp3"
+ }
+}
