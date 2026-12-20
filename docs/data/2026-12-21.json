@@ -1,0 +1,488 @@
+{
+ "date": "2026-12-21",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "title_zh": "澳洲內政部、Aldi 與 Kmart 遭受網路攻擊，澳洲正準備應對更多威脅",
+   "summary_en": "Cyber-attacks have hit several Australian companies and a government department. Because of these attacks, some online forms and website services were taken offline. Officials apologized for the trouble and are working to protect important systems.",
+   "summary_zh": "網路攻擊影響了數家澳洲企業和一個政府部門。由於這些攻擊，部分線上表單和網站服務被迫下線。官員為造成的不便致歉，並正在努力保護重要系統。",
+   "why_important_en": "Cyber-attacks can shut down websites and affect everyday services that people use. It is important to see how businesses and governments protect their systems.",
+   "why_important_zh": "網路攻擊可能導致網站關閉並影響人們日常使用的服務。了解企業與政府如何保護其系統非常重要。",
+   "vocab": [
+    {
+     "word": "department",
+     "pos": "n.",
+     "kk": "[dɪˈpɑrtmənt]",
+     "meaning_zh": "部門；部門機構",
+     "definition_en": "one part of a large business, university, or government",
+     "sentence_en": "Please contact our customer service department if you need any help.",
+     "sentence_zh": "如果您需要任何協助，請聯絡我們的客戶服務部門。",
+     "synonyms": [
+      "division",
+      "section"
+     ],
+     "collocations": [
+      "sales department",
+      "head of department"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "responsible",
+     "pos": "adj.",
+     "kk": "[rɪˈspɑnsəb!]",
+     "meaning_zh": "負有責任的；主管的",
+     "definition_en": "having the duty of taking care of something or someone",
+     "sentence_en": "Lisa is responsible for planning the team's weekly schedule.",
+     "sentence_zh": "麗莎負責安排團隊的每週時程表。",
+     "synonyms": [
+      "accountable",
+      "in charge"
+     ],
+     "collocations": [
+      "responsible for",
+      "hold someone responsible"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "notice",
+     "pos": "n.",
+     "kk": "[ˈnotɪs]",
+     "meaning_zh": "公告；通知",
+     "definition_en": "a written sign or message that gives information to people",
+     "sentence_en": "Management posted a notice about the holiday hours on the front door.",
+     "sentence_zh": "管理層在大門口張貼了一張關於假日營業時間的公告。",
+     "synonyms": [
+      "announcement",
+      "bulletin"
+     ],
+     "collocations": [
+      "post a notice",
+      "give notice"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "inconvenience",
+     "pos": "n.",
+     "kk": "[ˌɪnkənˈvinjəns]",
+     "meaning_zh": "不便；困擾",
+     "definition_en": "trouble or problems caused to someone",
+     "sentence_en": "We are very sorry for the inconvenience caused by the late train.",
+     "sentence_zh": "對於火車誤點造成的不便，我們深表遺憾。",
+     "synonyms": [
+      "trouble",
+      "difficulty"
+     ],
+     "collocations": [
+      "cause inconvenience",
+      "apologize for the inconvenience"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "title_zh": "真主黨支持者湧入貝魯特參加反政府抗議活動",
+   "summary_en": "Thousands of people gathered in Beirut on Sunday for a large protest. They were showing opposition to the government during a growing political conflict. It was their largest demonstration in recent weeks.",
+   "summary_zh": "成千上萬的人週日聚集在貝魯特參加大型抗議活動。他們在一場日益嚴重的政治衝突中表達對政府的反對。這是他們最近幾週以來最大規模的示威活動。",
+   "why_important_en": "Large protests in the Middle East can change national politics and affect regional stability.",
+   "why_important_zh": "中東地區的大規模抗議可能改變國家政治走向，並影響區域穩定。",
+   "vocab": [
+    {
+     "word": "stream",
+     "pos": "v.",
+     "kk": "[strim]",
+     "meaning_zh": "湧入；源源不絕地流動",
+     "definition_en": "to move continuously in large numbers",
+     "sentence_en": "Fans began to stream into the stadium two hours before the concert.",
+     "sentence_zh": "演唱會開始前兩小時，歌迷們便開始湧入體育館。",
+     "synonyms": [
+      "pour",
+      "flood"
+     ],
+     "collocations": [
+      "stream into",
+      "stream out"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "protest",
+     "pos": "n.",
+     "kk": "[ˈprotɛst]",
+     "meaning_zh": "抗議；反對行動",
+     "definition_en": "an event where people show that they disagree with something publicly",
+     "sentence_en": "Workers held a peaceful protest outside the office to demand better pay.",
+     "sentence_zh": "工人們在辦公室外舉行和平抗議，要求調高薪資。",
+     "synonyms": [
+      "rally",
+      "demonstration"
+     ],
+     "collocations": [
+      "peaceful protest",
+      "stage a protest"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "struggle",
+     "pos": "n.",
+     "kk": "[ˈstrʌg!]",
+     "meaning_zh": "奮鬥；爭鬥",
+     "definition_en": "a hard fight to get or keep power or success",
+     "sentence_en": "Getting a taxi in the rain was a real struggle this morning.",
+     "sentence_zh": "今天早上下雨時要招到計程車真是一件苦差事。",
+     "synonyms": [
+      "fight",
+      "conflict"
+     ],
+     "collocations": [
+      "power struggle",
+      "daily struggle"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "intensify",
+     "pos": "v.",
+     "kk": "[ɪnˈtɛnsəˌfaɪ]",
+     "meaning_zh": "加劇；強化",
+     "definition_en": "to become stronger, more serious, or more extreme",
+     "sentence_en": "Competition between smartphone brands will intensify this year.",
+     "sentence_zh": "智慧型手機品牌之間的競爭今年將會加劇。",
+     "synonyms": [
+      "strengthen",
+      "escalate"
+     ],
+     "collocations": [
+      "efforts intensify",
+      "competition intensifies"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+   "title_zh": "抗議活動轉趨暴力後，以色列總理艾森科特表示政府「絕不屈服」",
+   "summary_en": "Thousands of citizens took to the streets in Tel Aviv after a former leader called for action. Some of these protests became violent. In response, the prime minister said the government will not give in to the protesters.",
+   "summary_zh": "在前領導人發出號召後，成千上萬的市民走上特拉維夫街頭。其中一些抗議演變成暴力衝突。對此，總理表示政府絕不會向抗議者屈服。",
+   "why_important_en": "Political tension in Israel can lead to civil unrest and impact the government's ability to rule peacefully.",
+   "why_important_zh": "以色列的政治緊張局勢可能引發社會動盪，並影響政府和平施政的能力。",
+   "vocab": [
+    {
+     "word": "surrender",
+     "pos": "v.",
+     "kk": "[səˈrɛndɚ]",
+     "meaning_zh": "投降；屈服",
+     "definition_en": "to stop fighting and admit that you have lost",
+     "sentence_en": "You must surrender your old passport when applying for a new one.",
+     "sentence_zh": "申請新護照時，你必須交出舊護照。",
+     "synonyms": [
+      "give up",
+      "yield"
+     ],
+     "collocations": [
+      "refuse to surrender",
+      "surrender a license"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "violent",
+     "pos": "adj.",
+     "kk": "[ˈvaɪələnt]",
+     "meaning_zh": "暴力的；猛烈的",
+     "definition_en": "using force to hurt people or damage things",
+     "sentence_en": "A violent storm caused several flight cancellations at the airport yesterday.",
+     "sentence_zh": "昨天一場猛烈的暴風雨導致機場數個航班被取消。",
+     "synonyms": [
+      "aggressive",
+      "fierce"
+     ],
+     "collocations": [
+      "violent crime",
+      "violent storm"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "former",
+     "pos": "adj.",
+     "kk": "[ˈfɔrmɚ]",
+     "meaning_zh": "先前的；前任的",
+     "definition_en": "happening or existing in an earlier time; having a past position",
+     "sentence_en": "My former boss wrote a great recommendation letter for my job application.",
+     "sentence_zh": "我的前主管為我的工作申請寫了一封很棒的推薦信。",
+     "synonyms": [
+      "previous",
+      "past"
+     ],
+     "collocations": [
+      "former employee",
+      "former president"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "turn",
+     "pos": "v.",
+     "kk": "[tɝn]",
+     "meaning_zh": "變成；轉變為",
+     "definition_en": "to change into a different state or condition",
+     "sentence_en": "The weather turned cold suddenly, so I put on a warm coat.",
+     "sentence_zh": "天氣突然變冷，所以我穿上了一件保暖的外套。",
+     "synonyms": [
+      "become",
+      "grow"
+     ],
+     "collocations": [
+      "turn into",
+      "turn red"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Jordan executes three men over deadly church shooting",
+   "title_zh": "約旦因致命教堂槍擊案處決三名男子",
+   "summary_en": "Jordan carried out the death penalty for three men who were linked to a deadly church shooting. Six other prisoners were also punished at the same time. This was the largest mass execution in the country in almost ten years.",
+   "summary_zh": "約旦處決了三名涉入致命教堂槍擊案的男子。另外六名囚犯也同時受刑。這是該國近十年來規模最大的集體處決。",
+   "why_important_en": "This event shows how Jordan handles serious violent crimes and marks its largest use of capital punishment in years.",
+   "why_important_zh": "這起事件展現了約旦如何處理重大暴力犯罪，也是該國多年來最大規模執行死刑的案例。",
+   "vocab": [
+    {
+     "word": "execute",
+     "pos": "v.",
+     "kk": "[ˈɛksɪˌkjut]",
+     "meaning_zh": "執行；實施",
+     "definition_en": "to do or perform a planned action or task",
+     "sentence_en": "The marketing team executed the advertising plan very well this quarter.",
+     "sentence_zh": "行銷團隊本季將廣告企劃執行得非常出色。",
+     "synonyms": [
+      "perform",
+      "implement"
+     ],
+     "collocations": [
+      "execute a plan",
+      "execute a strategy"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "deadly",
+     "pos": "adj.",
+     "kk": "[ˈdɛdlɪ]",
+     "meaning_zh": "致命的",
+     "definition_en": "likely to cause death; very dangerous",
+     "sentence_en": "The doctor warned that eating those wild berries could be deadly.",
+     "sentence_zh": "醫生警告說，吃那些野莓可能是致命的。",
+     "synonyms": [
+      "fatal",
+      "lethal"
+     ],
+     "collocations": [
+      "deadly weapon",
+      "deadly virus"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "alongside",
+     "pos": "prep.",
+     "kk": "[əˌlɔŋˈsaɪd]",
+     "meaning_zh": "與……一起；在……旁邊",
+     "definition_en": "next to, or together with someone or something",
+     "sentence_en": "I worked alongside experienced engineers during my summer internship at the firm.",
+     "sentence_zh": "在該公司暑期實習期間，我和經驗豐富的工程師一起工作。",
+     "synonyms": [
+      "beside",
+      "together with"
+     ],
+     "collocations": [
+      "work alongside",
+      "walk alongside"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "decade",
+     "pos": "n.",
+     "kk": "[ˈdɛked]",
+     "meaning_zh": "十年",
+     "definition_en": "a period of ten years",
+     "sentence_en": "Our company has grown significantly over the last decade in Asia.",
+     "sentence_zh": "過去十年來，我們公司在亞洲取得了顯著的成長。",
+     "synonyms": [
+      "ten-year period"
+     ],
+     "collocations": [
+      "past decade",
+      "last decade"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "title_zh": "美國國會通過大學體育重大改革法案，送交川普簽署",
+   "summary_en": "The U.S. Senate passed a major plan to change college sports. The new law creates national rules about athlete pay and player transfers. This is a very big step to help control an industry that had trouble managing itself.",
+   "summary_zh": "美國參議院通過了一項重大法案以改革大學體育。新法規建立了關於運動員薪酬與轉隊的全國性規則。這是協助管理該產業的重要一步，該產業過去難以自我規範。",
+   "why_important_en": "This bill sets national rules for how college athletes get paid and transfer between schools, changing college sports forever.",
+   "why_important_zh": "該法案為大學運動員獲取報酬及轉學制定了全國性規則，將徹底改變大學體育生態。",
+   "vocab": [
+    {
+     "word": "approve",
+     "pos": "v.",
+     "kk": "[əˈpruv]",
+     "meaning_zh": "批准；核准",
+     "definition_en": "to officially accept or allow a plan or request",
+     "sentence_en": "The manager quickly approved my request to take three days off.",
+     "sentence_zh": "經理很快就核准了我休假三天的申請。",
+     "synonyms": [
+      "accept",
+      "authorize"
+     ],
+     "collocations": [
+      "approve a budget",
+      "approve a request"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "overhaul",
+     "pos": "n.",
+     "kk": "[ˈovɚˌhɔl]",
+     "meaning_zh": "徹底改革；大修",
+     "definition_en": "a complete change or repair made to improve something",
+     "sentence_en": "Our website needs a complete overhaul to make online shopping easier.",
+     "sentence_zh": "我們的網站需要一次徹底的改造，讓線上購物更加便利。",
+     "synonyms": [
+      "renovation",
+      "reorganization"
+     ],
+     "collocations": [
+      "major overhaul",
+      "system overhaul"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "compensation",
+     "pos": "n.",
+     "kk": "[ˌkɑmpənˈseʃən]",
+     "meaning_zh": "薪酬；報酬",
+     "definition_en": "the money or benefits given to an employee for their work",
+     "sentence_en": "The new job offers a competitive compensation package with health insurance.",
+     "sentence_zh": "這份新工作提供具有競爭力的薪酬待遇與健保福利。",
+     "synonyms": [
+      "payment",
+      "salary"
+     ],
+     "collocations": [
+      "compensation package",
+      "financial compensation"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "regulate",
+     "pos": "v.",
+     "kk": "[ˈrɛgjəˌlet]",
+     "meaning_zh": "規範；管制",
+     "definition_en": "to control an activity or industry by using official rules",
+     "sentence_en": "The government introduced strict rules to regulate food safety in restaurants.",
+     "sentence_zh": "政府推出了嚴格的規定來管制餐廳的食品安全。",
+     "synonyms": [
+      "control",
+      "manage"
+     ],
+     "collocations": [
+      "regulate prices",
+      "strictly regulate"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-21/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-21/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-21/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-21/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-21/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-21/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-21/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-21/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-21/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-21/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-21/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-21/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-21/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-21/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-21/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-21/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-21/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-21/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-21/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-21/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-21/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-21/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-21/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-21/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-21/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-21/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-21/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-21/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-21/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-21/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-21/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-21/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-21/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-21/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-21/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-21/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-21/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-21/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-21/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-21/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-21/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-21/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-21/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-21/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-21/n5-w4-ex.mp3"
+ }
+}

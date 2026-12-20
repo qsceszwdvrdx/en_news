@@ -1,5 +1,353 @@
 [
 {
+"w": "former",
+"pos": "adj.",
+"kk": "[ˈfɔrmɚ]",
+"zh": "先前的；前任的",
+"def": "happening or existing in an earlier time; having a past position",
+"ex": "My former boss wrote a great recommendation letter for my job application.",
+"exzh": "我的前主管為我的工作申請寫了一封很棒的推薦信。",
+"a": "audio/2026-12-21/n3-w3.mp3",
+"d": [
+[
+"2026-12-21",
+3
+],
+[
+"2026-12-18",
+2
+],
+[
+"2026-12-14",
+2
+]
+]
+},
+{
+"w": "approve",
+"pos": "v.",
+"kk": "[əˈpruv]",
+"zh": "批准；核准",
+"def": "to officially accept or allow a plan or request",
+"ex": "The manager quickly approved my request to take three days off.",
+"exzh": "經理很快就核准了我休假三天的申請。",
+"a": "audio/2026-12-21/n5-w1.mp3",
+"d": [
+[
+"2026-12-21",
+5
+],
+[
+"2026-12-15",
+5
+],
+[
+"2026-12-10",
+1
+]
+]
+},
+{
+"w": "execute",
+"pos": "v.",
+"kk": "[ˈɛksɪˌkjut]",
+"zh": "執行；實施",
+"def": "to do or perform a planned action or task",
+"ex": "The marketing team executed the advertising plan very well this quarter.",
+"exzh": "行銷團隊本季將廣告企劃執行得非常出色。",
+"a": "audio/2026-12-21/n4-w1.mp3",
+"d": [
+[
+"2026-12-21",
+4
+],
+[
+"2026-12-06",
+1
+]
+]
+},
+{
+"w": "deadly",
+"pos": "adj.",
+"kk": "[ˈdɛdlɪ]",
+"zh": "致命的",
+"def": "likely to cause death; very dangerous",
+"ex": "The doctor warned that eating those wild berries could be deadly.",
+"exzh": "醫生警告說，吃那些野莓可能是致命的。",
+"a": "audio/2026-12-21/n4-w2.mp3",
+"d": [
+[
+"2026-12-21",
+4
+],
+[
+"2026-11-22",
+2
+]
+]
+},
+{
+"w": "protest",
+"pos": "n.",
+"kk": "[ˈprotɛst]",
+"zh": "抗議；反對行動",
+"def": "an event where people show that they disagree with something publicly",
+"ex": "Workers held a peaceful protest outside the office to demand better pay.",
+"exzh": "工人們在辦公室外舉行和平抗議，要求調高薪資。",
+"a": "audio/2026-12-21/n2-w2.mp3",
+"d": [
+[
+"2026-12-21",
+2
+],
+[
+"2026-11-12",
+2
+]
+]
+},
+{
+"w": "department",
+"pos": "n.",
+"kk": "[dɪˈpɑrtmənt]",
+"zh": "部門；部門機構",
+"def": "one part of a large business, university, or government",
+"ex": "Please contact our customer service department if you need any help.",
+"exzh": "如果您需要任何協助，請聯絡我們的客戶服務部門。",
+"a": "audio/2026-12-21/n1-w1.mp3",
+"d": [
+[
+"2026-12-21",
+1
+]
+]
+},
+{
+"w": "responsible",
+"pos": "adj.",
+"kk": "[rɪˈspɑnsəb!]",
+"zh": "負有責任的；主管的",
+"def": "having the duty of taking care of something or someone",
+"ex": "Lisa is responsible for planning the team's weekly schedule.",
+"exzh": "麗莎負責安排團隊的每週時程表。",
+"a": "audio/2026-12-21/n1-w2.mp3",
+"d": [
+[
+"2026-12-21",
+1
+]
+]
+},
+{
+"w": "notice",
+"pos": "n.",
+"kk": "[ˈnotɪs]",
+"zh": "公告；通知",
+"def": "a written sign or message that gives information to people",
+"ex": "Management posted a notice about the holiday hours on the front door.",
+"exzh": "管理層在大門口張貼了一張關於假日營業時間的公告。",
+"a": "audio/2026-12-21/n1-w3.mp3",
+"d": [
+[
+"2026-12-21",
+1
+]
+]
+},
+{
+"w": "inconvenience",
+"pos": "n.",
+"kk": "[ˌɪnkənˈvinjəns]",
+"zh": "不便；困擾",
+"def": "trouble or problems caused to someone",
+"ex": "We are very sorry for the inconvenience caused by the late train.",
+"exzh": "對於火車誤點造成的不便，我們深表遺憾。",
+"a": "audio/2026-12-21/n1-w4.mp3",
+"d": [
+[
+"2026-12-21",
+1
+]
+]
+},
+{
+"w": "stream",
+"pos": "v.",
+"kk": "[strim]",
+"zh": "湧入；源源不絕地流動",
+"def": "to move continuously in large numbers",
+"ex": "Fans began to stream into the stadium two hours before the concert.",
+"exzh": "演唱會開始前兩小時，歌迷們便開始湧入體育館。",
+"a": "audio/2026-12-21/n2-w1.mp3",
+"d": [
+[
+"2026-12-21",
+2
+]
+]
+},
+{
+"w": "struggle",
+"pos": "n.",
+"kk": "[ˈstrʌg!]",
+"zh": "奮鬥；爭鬥",
+"def": "a hard fight to get or keep power or success",
+"ex": "Getting a taxi in the rain was a real struggle this morning.",
+"exzh": "今天早上下雨時要招到計程車真是一件苦差事。",
+"a": "audio/2026-12-21/n2-w3.mp3",
+"d": [
+[
+"2026-12-21",
+2
+]
+]
+},
+{
+"w": "intensify",
+"pos": "v.",
+"kk": "[ɪnˈtɛnsəˌfaɪ]",
+"zh": "加劇；強化",
+"def": "to become stronger, more serious, or more extreme",
+"ex": "Competition between smartphone brands will intensify this year.",
+"exzh": "智慧型手機品牌之間的競爭今年將會加劇。",
+"a": "audio/2026-12-21/n2-w4.mp3",
+"d": [
+[
+"2026-12-21",
+2
+]
+]
+},
+{
+"w": "surrender",
+"pos": "v.",
+"kk": "[səˈrɛndɚ]",
+"zh": "投降；屈服",
+"def": "to stop fighting and admit that you have lost",
+"ex": "You must surrender your old passport when applying for a new one.",
+"exzh": "申請新護照時，你必須交出舊護照。",
+"a": "audio/2026-12-21/n3-w1.mp3",
+"d": [
+[
+"2026-12-21",
+3
+]
+]
+},
+{
+"w": "violent",
+"pos": "adj.",
+"kk": "[ˈvaɪələnt]",
+"zh": "暴力的；猛烈的",
+"def": "using force to hurt people or damage things",
+"ex": "A violent storm caused several flight cancellations at the airport yesterday.",
+"exzh": "昨天一場猛烈的暴風雨導致機場數個航班被取消。",
+"a": "audio/2026-12-21/n3-w2.mp3",
+"d": [
+[
+"2026-12-21",
+3
+]
+]
+},
+{
+"w": "turn",
+"pos": "v.",
+"kk": "[tɝn]",
+"zh": "變成；轉變為",
+"def": "to change into a different state or condition",
+"ex": "The weather turned cold suddenly, so I put on a warm coat.",
+"exzh": "天氣突然變冷，所以我穿上了一件保暖的外套。",
+"a": "audio/2026-12-21/n3-w4.mp3",
+"d": [
+[
+"2026-12-21",
+3
+]
+]
+},
+{
+"w": "alongside",
+"pos": "prep.",
+"kk": "[əˌlɔŋˈsaɪd]",
+"zh": "與……一起；在……旁邊",
+"def": "next to, or together with someone or something",
+"ex": "I worked alongside experienced engineers during my summer internship at the firm.",
+"exzh": "在該公司暑期實習期間，我和經驗豐富的工程師一起工作。",
+"a": "audio/2026-12-21/n4-w3.mp3",
+"d": [
+[
+"2026-12-21",
+4
+]
+]
+},
+{
+"w": "decade",
+"pos": "n.",
+"kk": "[ˈdɛked]",
+"zh": "十年",
+"def": "a period of ten years",
+"ex": "Our company has grown significantly over the last decade in Asia.",
+"exzh": "過去十年來，我們公司在亞洲取得了顯著的成長。",
+"a": "audio/2026-12-21/n4-w4.mp3",
+"d": [
+[
+"2026-12-21",
+4
+]
+]
+},
+{
+"w": "overhaul",
+"pos": "n.",
+"kk": "[ˈovɚˌhɔl]",
+"zh": "徹底改革；大修",
+"def": "a complete change or repair made to improve something",
+"ex": "Our website needs a complete overhaul to make online shopping easier.",
+"exzh": "我們的網站需要一次徹底的改造，讓線上購物更加便利。",
+"a": "audio/2026-12-21/n5-w2.mp3",
+"d": [
+[
+"2026-12-21",
+5
+]
+]
+},
+{
+"w": "compensation",
+"pos": "n.",
+"kk": "[ˌkɑmpənˈseʃən]",
+"zh": "薪酬；報酬",
+"def": "the money or benefits given to an employee for their work",
+"ex": "The new job offers a competitive compensation package with health insurance.",
+"exzh": "這份新工作提供具有競爭力的薪酬待遇與健保福利。",
+"a": "audio/2026-12-21/n5-w3.mp3",
+"d": [
+[
+"2026-12-21",
+5
+]
+]
+},
+{
+"w": "regulate",
+"pos": "v.",
+"kk": "[ˈrɛgjəˌlet]",
+"zh": "規範；管制",
+"def": "to control an activity or industry by using official rules",
+"ex": "The government introduced strict rules to regulate food safety in restaurants.",
+"exzh": "政府推出了嚴格的規定來管制餐廳的食品安全。",
+"a": "audio/2026-12-21/n5-w4.mp3",
+"d": [
+[
+"2026-12-21",
+5
+]
+]
+},
+{
 "w": "charge",
 "pos": "v.",
 "kk": "[tʃɑrdʒ]",
@@ -736,26 +1084,6 @@
 [
 "2026-12-17",
 5
-]
-]
-},
-{
-"w": "former",
-"pos": "adj.",
-"kk": "[ˈfɔrmɚ]",
-"zh": "前任的；以前的",
-"def": "happening or existing in an earlier time; having a position in the past",
-"ex": "She met her former coworker for coffee over the weekend.",
-"exzh": "她週末時和前同事一起喝咖啡碰面。",
-"a": "audio/2026-12-18/n2-w1.mp3",
-"d": [
-[
-"2026-12-18",
-2
-],
-[
-"2026-12-14",
-2
 ]
 ]
 },
@@ -1788,26 +2116,6 @@
 ]
 },
 {
-"w": "approve",
-"pos": "v.",
-"kk": "[əˈpruːv]",
-"zh": "核准",
-"def": "To give official permission for something.",
-"ex": "The bank did not approve my loan request.",
-"exzh": "銀行沒有核准我的貸款申請。",
-"a": "audio/2026-12-15/n5-w1.mp3",
-"d": [
-[
-"2026-12-15",
-5
-],
-[
-"2026-12-10",
-1
-]
-]
-},
-{
 "w": "secure",
 "pos": "v.",
 "kk": "[sɪˈkjʊr]",
@@ -2387,7 +2695,7 @@
 "def": "to aim an attack or an action at someone or something",
 "ex": "The new advertisement is targeted at young college students.",
 "exzh": "這則新廣告的目標受眾是年輕的大學生。",
-"a": "audio/2026-12-13/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2411,7 +2719,7 @@
 "def": "a person who guides or is in charge of a group or country",
 "ex": "She proved to be an inspiring leader during the difficult project.",
 "exzh": "在那個艱難的專案期間，她展現出鼓舞人心的領導能力。",
-"a": "audio/2026-12-13/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2435,7 +2743,7 @@
 "def": "believed to be true, but not yet proved",
 "ex": "The alleged thief was caught on the store security camera.",
 "exzh": "涉嫌行竊者被店內的監視錄影機拍了下來。",
-"a": "audio/2026-12-13/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2455,7 +2763,7 @@
 "def": "to officially announce that you have decided to leave your job",
 "ex": "Our marketing manager decided to resign and start her own company.",
 "exzh": "我們的行銷經理決定辭職並創立自己的公司。",
-"a": "audio/2026-12-13/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2479,7 +2787,7 @@
 "def": "a dangerous situation that happens suddenly and needs quick action",
 "ex": "In case of emergency, please call this number immediately.",
 "exzh": "如遇緊急狀況，請立即撥打這個號碼。",
-"a": "audio/2026-12-13/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2499,7 +2807,7 @@
 "def": "to come or go back to a place",
 "ex": "I need to return this book to the library tomorrow.",
 "exzh": "我明天需要把這本書還給圖書館。",
-"a": "audio/2026-12-13/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2515,7 +2823,7 @@
 "def": "the legal system or the fair treatment of people",
 "ex": "The police work hard to bring justice to the community.",
 "exzh": "警方努力為社區維護正義。",
-"a": "audio/2026-12-13/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2531,7 +2839,7 @@
 "def": "not long ago",
 "ex": "Have you seen any good movies recently?",
 "exzh": "你最近有看什麼好看的電影嗎？",
-"a": "audio/2026-12-13/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2547,7 +2855,7 @@
 "def": "to say something clearly and officially",
 "ex": "You must declare any food items at the airport.",
 "exzh": "你在機場必須申報攜帶的任何食品。",
-"a": "audio/2026-12-13/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2563,7 +2871,7 @@
 "def": "a plan showing how much money a person or group will earn and spend",
 "ex": "We must plan our travel budget carefully before booking hotels.",
 "exzh": "在預訂飯店之前，我們必須仔細規劃旅行預算。",
-"a": "audio/2026-12-13/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2579,7 +2887,7 @@
 "def": "to show a feeling or opinion in words or actions",
 "ex": "I want to express my thanks for your kind help today.",
 "exzh": "我想對你今天的熱心協助表達感謝。",
-"a": "audio/2026-12-13/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2595,7 +2903,7 @@
 "def": "a time or day by which something must be done",
 "ex": "The team worked late to finish the report before the deadline.",
 "exzh": "團隊加班以在截止期限前完成這份報告。",
-"a": "audio/2026-12-13/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2611,7 +2919,7 @@
 "def": "to help a baby be born, or to take things to a person or place",
 "ex": "The store will deliver your new sofa on Friday morning.",
 "exzh": "店家會在週五上午送達您的新沙發。",
-"a": "audio/2026-12-13/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2627,7 +2935,7 @@
 "def": "the group of people who work for an organization or business",
 "ex": "The hotel staff were very friendly and polite to all guests.",
 "exzh": "這家飯店的員工對所有客人都非常親切有禮貌。",
-"a": "audio/2026-12-13/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2643,7 +2951,7 @@
 "def": "to do an action or piece of work",
 "ex": "Our technicians perform regular checks on all office computers.",
 "exzh": "我們的技術人員定期對辦公室所有電腦進行檢查。",
-"a": "audio/2026-12-13/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2659,7 +2967,7 @@
 "def": "the place where an event or action happens",
 "ex": "The police arrived at the scene within five minutes.",
 "exzh": "警方在五分鐘內抵達了現場。",
-"a": "audio/2026-12-13/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2675,7 +2983,7 @@
 "def": "the official organization that protects people and makes sure laws are followed",
 "ex": "If you see anything suspicious, please notify the police right away.",
 "exzh": "如果你看到任何可疑事物，請立刻通知警方。",
-"a": "audio/2026-12-13/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2691,7 +2999,7 @@
 "def": "to get to a place at the end of a journey",
 "ex": "Please call me as soon as your flight arrives at the airport.",
 "exzh": "你的班機一抵達機場，請立刻打電話給我。",
-"a": "audio/2026-12-13/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2707,7 +3015,7 @@
 "def": "the activity of buying and selling goods and services",
 "ex": "International trade has grown quickly because of online shopping.",
 "exzh": "由於網路購物的普及，國際貿易快速成長。",
-"a": "audio/2026-12-13/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -2723,7 +3031,7 @@
 "def": "a place where many people go on vacation to relax",
 "ex": "They spent a relaxing weekend at a beach resort in Hawaii.",
 "exzh": "他們在夏威夷的海灘度假村度過了一個放鬆的週末。",
-"a": "audio/2026-12-13/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-13",
@@ -4324,22 +4632,6 @@
 [
 "2026-12-07",
 5
-]
-]
-},
-{
-"w": "execute",
-"pos": "v.",
-"kk": "[ˈɛksɪˌkjut]",
-"zh": "執行，實行",
-"def": "to do or complete a planned action",
-"ex": "Our team needs to execute this marketing plan carefully.",
-"exzh": "我們團隊需要小心執行這項行銷計畫。",
-"a": "",
-"d": [
-[
-"2026-12-06",
-1
 ]
 ]
 },
@@ -7116,22 +7408,6 @@
 ]
 },
 {
-"w": "deadly",
-"pos": "adj.",
-"kk": "[ˈdɛdli]",
-"zh": "致命的",
-"def": "Likely to cause death.",
-"ex": "The flu can be deadly for very young children.",
-"exzh": "流感對年幼的孩子來說可能是致命的。",
-"a": "",
-"d": [
-[
-"2026-11-22",
-2
-]
-]
-},
-{
 "w": "response",
 "pos": "n.",
 "kk": "[rɪˈspɑns]",
@@ -8288,22 +8564,6 @@
 [
 "2026-11-12",
 1
-]
-]
-},
-{
-"w": "protest",
-"pos": "v.",
-"kk": "[prəˈtɛst]",
-"zh": "抗議",
-"def": "to show that you strongly disagree with something",
-"ex": "The workers plan to protest against the new rules.",
-"exzh": "工人們計劃抗議這些新規定。",
-"a": "",
-"d": [
-[
-"2026-11-12",
-2
 ]
 ]
 },
