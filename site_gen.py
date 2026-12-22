@@ -207,6 +207,7 @@ def rebuild_all() -> None:
     (DOCS / "index.html").write_text(site_ui.render_index(index), encoding="utf-8")
     words = update_vocab_archive(days)
     (DOCS / "words.html").write_text(site_ui.render_words(words, [d["date"] for d in days]), encoding="utf-8")
+    (DOCS / "games.html").write_text(site_ui.render_games(words), encoding="utf-8")
     updated, learned = load_learned(prune=True)
     (DOCS / "data" / "learned.json").write_text(json.dumps({"updated": updated, "words": learned}, ensure_ascii=False),
                                                 encoding="utf-8")

@@ -343,6 +343,99 @@ function opt(){const d=$('#opt-def').checked,x=$('#opt-ex').checked;
 window.addEventListener('DOMContentLoaded',()=>{try{$('#opt-def').checked=localStorage.wdef==='1';$('#opt-ex').checked=localStorage.wex!=='0'}catch(e){}opt()});
 """
 
+GAMES_CSS = """
+.gtabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 10px;align-items:center}
+.gtabs button{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:8px 16px;font:inherit;font-size:.92rem;cursor:pointer}
+.gtabs button.on{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.gbox{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:22px;max-width:640px;margin:0 auto}
+.gstat{display:flex;justify-content:space-between;color:var(--muted);font-size:.88rem;margin-bottom:12px}
+.gq{text-align:center;margin:10px 0 18px}
+.gq .big{font-size:clamp(1.8rem,7vw,2.5rem);font-weight:800;letter-spacing:-.01em}
+.gq .sm{color:var(--muted);font-size:.9rem}
+.gopts{display:grid;gap:10px}
+.gopt{border:1px solid var(--line);background:var(--surface2);color:var(--fg);border-radius:12px;padding:12px 14px;font:inherit;cursor:pointer;text-align:left}
+.gopt:hover{border-color:var(--accent)}
+.gopt.ok,.mc.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.gopt.bad,.mc.bad{background:#fde8e8;border-color:#e11d48;color:#e11d48}
+@media (prefers-color-scheme:dark){.gopt.bad,.mc.bad{background:#3a1820}}
+.gfb{min-height:1.6em;text-align:center;margin-top:12px;font-weight:600}
+.gin{display:flex;gap:8px;justify-content:center;margin-top:6px}
+.gin input{font:inherit;font-size:1.2rem;letter-spacing:.08em;text-align:center;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface2);color:var(--fg);width:min(100%,280px)}
+.gbtns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.gend{text-align:center;padding:10px 0}
+.gend .big{font-size:2.4rem;font-weight:800}
+.mcols{display:grid;grid-template-columns:1fr 1.7fr;gap:10px}.mcols>div{display:grid;gap:10px;align-content:start}
+.gdef{font-size:1.15rem;font-weight:600;line-height:1.5}
+.mc.df{font-size:.85rem;text-align:left}
+.mc{border:1px solid var(--line);background:var(--surface2);color:var(--fg);border-radius:12px;padding:14px 8px;min-height:64px;font:inherit;cursor:pointer;word-break:break-word}
+.mc.sel{border-color:var(--accent);background:var(--accent-soft)}
+.mc.gone{visibility:hidden}
+"""
+
+GAMES_JS = r"""
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function shuf(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function pool(){return WORDS.filter(x=>x.def&&/^[A-Za-z][A-Za-z '-]*$/.test(x.w)&&vstate(x.w)==='new')}
+let game='quiz',G=null;
+function setGame(g){game=g;$$('.gtabs button[data-g]').forEach(b=>b.classList.toggle('on',b.dataset.g===g));startGame()}
+function startGame(){stopAll();const P=pool();$('#gpool').textContent=P.length+' words';
+  if(P.length<6){$('#gbox').innerHTML='<p class="empty">Not enough unfamiliar words left to play. Come back after the next news update!</p>';return}
+  if(game==='quiz')qzStart(P);else if(game==='spell')spStart(P);else mtStart(P)}
+function endBox(score,total,extra){return '<div class="gend"><div class="big">'+score+' / '+total+'</div><p>'+(extra||'')+'</p>'
+  +'<div class="gbtns"><button class="pill runbtn" onclick="startGame()">Play again</button></div></div>'}
+function say(w){const b=document.createElement('button');b.dataset.text=w;b.dataset.src='';start(b)}
+function blank(x){const r=new RegExp('\\b'+x.w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\w*','ig');return esc(x.ex||'').replace(r,'_____')}
+/* Game 1: meaning -> word */
+function qzStart(P){G={q:shuf(P).slice(0,10),i:0,s:0,P};qzNext()}
+function qzNext(){if(G.i>=G.q.length){$('#gbox').innerHTML=endBox(G.s,G.q.length,G.s>=8?'Excellent!':'Nice try, play again!');return}
+  const x=G.q[G.i],same=shuf(G.P.filter(y=>y.w!==x.w&&y.pos===x.pos)),rest=shuf(G.P.filter(y=>y.w!==x.w&&y.pos!==x.pos)),
+    opts=shuf([x].concat(same.concat(rest).slice(0,3)));G.cur=x;
+  $('#gbox').innerHTML='<div class="gstat"><span>Question '+(G.i+1)+' / '+G.q.length+'</span><span>Score '+G.s+'</span></div>'
+   +'<div class="gq"><div class="sm">Which word matches this meaning?'+(x.pos?' ('+esc(x.pos)+')':'')+'</div><div class="gdef">'+esc(x.def)+'</div></div>'
+   +'<div class="gopts">'+opts.map(o=>'<button class="gopt" data-w="'+esc(o.w)+'" onclick="qzPick(this)">'+esc(o.w)+'</button>').join('')+'</div><div class="gfb" id="gfb"></div>'}
+function qzPick(b){if(G.lock)return;G.lock=1;const ok=b.dataset.w===G.cur.w;if(ok)G.s++;
+  $$('.gopt').forEach(o=>{if(o.dataset.w===G.cur.w)o.classList.add('ok')});if(!ok)b.classList.add('bad');
+  $('#gfb').textContent=ok?'Correct!':'The answer is "'+G.cur.w+'"';say(G.cur.w);
+  setTimeout(()=>{if(game!=='quiz')return;G.lock=0;G.i++;qzNext()},ok?900:1800)}
+/* Game 2: spelling (hear the word, read the meaning) */
+function spStart(P){G={q:shuf(P).slice(0,10),i:0,s:0};spNext()}
+function spNext(){if(G.i>=G.q.length){$('#gbox').innerHTML=endBox(G.s,G.q.length,'Spelling pro!');return}
+  const x=G.q[G.i];G.cur=x;G.hint=1;G.tries=0;G.pen=0;
+  $('#gbox').innerHTML='<div class="gstat"><span>Question '+(G.i+1)+' / '+G.q.length+'</span><span>Score '+G.s+'</span></div>'
+   +'<div class="gq"><div class="sm">Listen and spell the word ('+esc(x.pos)+', '+x.w.length+' letters)</div><div class="gdef">'+esc(x.def)+'</div>'
+   +(x.ex?'<div class="sm" style="margin-top:8px;font-style:italic">'+blank(x)+'</div>':'')
+   +'<div class="big" id="sphint" style="letter-spacing:.2em;margin-top:10px">'+hintStr()+'</div>'
+   +'<button class="pill" onclick="say(G.cur.w)">🔊 Listen again</button></div>'
+   +'<div class="gin"><input id="spin" autocomplete="off" autocapitalize="off" spellcheck="false" onkeydown="if(event.key===\'Enter\')spCheck()"></div>'
+   +'<div class="gbtns"><button class="pill runbtn" onclick="spCheck()">Check</button><button class="pill" onclick="spHint()">💡 Hint</button><button class="pill" onclick="spSkip()">Skip</button></div><div class="gfb" id="gfb"></div>';
+  $('#spin').focus();say(x.w)}
+function hintStr(){const w=G.cur.w;return w.split('').map((c,i)=>i<G.hint||c===' '||c==='-'?c:'_').join('')}
+function spHint(){if(G.hint<G.cur.w.length-1){G.hint++;G.pen=1;$('#sphint').textContent=hintStr()}$('#spin').focus()}
+function spCheck(){const v=$('#spin').value.trim().toLowerCase();if(!v)return;
+  if(v===G.cur.w.toLowerCase()){if(!G.pen&&!G.tries)G.s++;$('#gfb').textContent='Correct! '+G.cur.w;setTimeout(()=>{if(game!=='spell')return;G.i++;spNext()},900)}
+  else{G.tries++;$('#gfb').textContent='Not quite, try again';$('#spin').select()}}
+function spSkip(){$('#gfb').textContent='Answer: '+G.cur.w;setTimeout(()=>{if(game!=='spell')return;G.i++;spNext()},1400)}
+/* Game 3: match word <-> meaning */
+function mtStart(P){G={P:shuf(P),round:0,time:Date.now(),miss:0};mtRound()}
+function mtRound(){const set=G.P.slice(G.round*5,G.round*5+5);
+  if(set.length<4){const t=Math.round((Date.now()-G.time)/1000);$('#gbox').innerHTML=endBox(G.round*5,G.round*5,'Time: '+t+'s · Mistakes: '+G.miss);return}
+  G.set=set;G.left=set.length;G.sel=null;
+  const card=(k,t,e)=>'<button class="mc'+(e?'':' df')+'" data-k="'+esc(k)+'" data-e="'+e+'" onclick="mtPick(this)">'+esc(t)+'</button>';
+  $('#gbox').innerHTML='<div class="gstat"><span>Set '+(G.round+1)+' · match each word with its meaning</span><span id="mmiss">Mistakes '+G.miss+'</span></div>'
+   +'<div class="mcols"><div>'+shuf(set).map(x=>card(x.w,x.w,1)).join('')+'</div><div>'+shuf(set).map(x=>card(x.w,x.def,0)).join('')+'</div></div><div class="gfb" id="gfb"></div>'}
+function mtPick(b){if(G.lock||b.classList.contains('gone'))return;
+  if(b.dataset.e==='1')say(b.dataset.k);
+  if(G.sel&&G.sel!==b&&G.sel.dataset.e===b.dataset.e){G.sel.classList.remove('sel');G.sel=null}
+  if(!G.sel){G.sel=b;b.classList.add('sel');return}
+  if(G.sel===b){b.classList.remove('sel');G.sel=null;return}
+  const a=G.sel;G.sel=null;a.classList.remove('sel');
+  if(a.dataset.k===b.dataset.k){a.classList.add('ok');b.classList.add('ok');G.lock=1;
+    setTimeout(()=>{if(game!=='match')return;a.classList.add('gone');b.classList.add('gone');G.lock=0;if(--G.left===0){G.round++;mtRound()}},400)}
+  else{G.miss++;a.classList.add('bad');b.classList.add('bad');G.lock=1;
+    setTimeout(()=>{a.classList.remove('bad');b.classList.remove('bad');G.lock=0;const s=$('#mmiss');if(s)s.textContent='Mistakes '+G.miss},500)}}
+window.addEventListener('DOMContentLoaded',startGame);
+"""
+
 # 陌生＝月亮（夜晚、看不清楚）；熟悉＝太陽（白天、看得清楚）
 ICON_NEW = '<svg class="i" viewBox="0 0 24 24"><path d="M20.5 14.8A8.8 8.8 0 0 1 9.2 3.5a8.8 8.8 0 1 0 11.3 11.3z"/></svg>'
 ICON_DONE = ('<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6"/>'
@@ -388,7 +481,7 @@ def render_day(data: dict, audio: dict, prev: str | None, nxt: str | None) -> st
            f'<a class="pill" href="{nxt or "#"}{".html" if nxt else ""}" aria-disabled="{"false" if nxt else "true"}">後一天 →</a>')
     p = [
         '<div class="top"><a class="brand" href="index.html">每日新聞 × 單字<small>Daily News &amp; Vocabulary</small></a>'
-        f'<div class="daynav"><a class="pill" href="words.html">📚 我的單字</a>{nav}</div></div>',
+        f'<div class="daynav"><a class="pill" href="games.html">🎮 小遊戲</a><a class="pill" href="words.html">📚 我的單字</a>{nav}</div></div>',
         f'<div class="hero"><h1>{e(big)}</h1><p class="sub">{e(small)} · {len(data["items"])} 則新聞 · '
         f'{sum(len(i["vocab"]) for i in data["items"])} 個單字</p></div>',
         '<div class="bar"><div class="bar-in">'
@@ -456,7 +549,7 @@ def render_index(days: list[tuple[str, list[str], int]]) -> str:
                      '<span class="rd unread">● 未讀</span>'
                      f'<span class="spacer"></span><span>{nvocab} 個單字</span></div><ol>{lis}</ol></a>')
     body = ('<div class="top"><span class="brand">每日新聞 × 單字<small>Daily News &amp; Vocabulary</small></span>'
-            '<a class="pill" href="words.html">📚 我的單字</a></div>'
+            '<div class="daynav"><a class="pill" href="games.html">🎮 小遊戲</a><a class="pill" href="words.html">📚 我的單字</a></div></div>'
             '<div class="hero"><h1>每天 5 則英文新聞<br>邊讀邊學多益單字</h1>'
             '<p class="sub">每天台灣時間 04:07 自動更新 · 英文語音 · 中英對照 · 單字自測</p></div>'
             '<div class="runbox" id="runbox"><div class="runinfo"><b>想現在就看今天的新聞？</b>'
@@ -477,7 +570,7 @@ def render_words(words: list[dict], days: list[str]) -> str:
     days_js = json.dumps(days)
     icon = json.dumps(ICON_SPK)
     body = ('<div class="top"><a class="brand" href="index.html">每日新聞 × 單字<small>Daily News &amp; Vocabulary</small></a>'
-            '<a class="pill" href="index.html">← 回首頁</a></div>'
+            '<div class="daynav"><a class="pill" href="games.html">🎮 小遊戲</a><a class="pill" href="index.html">← 回首頁</a></div></div>'
             '<div class="hero"><h1>我的單字</h1><p class="sub">標記為「熟悉」的單字，之後產生單字時會盡量避開，多選陌生的單字</p></div>'
             f'<div class="tabs"><button data-t="new" onclick="setTab(\'new\')" title="陌生">{ICON_NEW}陌生<b id="cnt-new">0</b></button>'
             f'<button data-t="learned" onclick="setTab(\'learned\')" title="熟悉">{ICON_DONE}熟悉<b id="cnt-learned">0</b></button><span class="spacer"></span>'
@@ -500,3 +593,20 @@ def render_words(words: list[dict], days: list[str]) -> str:
             '<button class="pill" onclick="copyLearned(this)">複製熟悉清單</button></p></details>'
             f'<script>const WORDS={data};const DAYS=new Set({days_js});const ICON={icon};const PLAYI={json.dumps(ICON_PLAY)};const ST={json.dumps(ST)};{WORDS_JS}</script>')
     return page("我的單字 · 每日新聞 × 單字", body, "陌生與熟悉的單字清單")
+
+
+def render_games(words: list[dict]) -> str:
+    """單字小遊戲：選擇題、拼字、配對。題庫＝永久單字庫（可只玩「陌生」單字）。"""
+    data = json.dumps(words, ensure_ascii=False).replace("</", "<\\/")
+    body = ('<div class="top"><a class="brand" href="index.html">每日新聞 × 單字<small>Daily News &amp; Vocabulary</small></a>'
+            '<div class="daynav"><a class="pill" href="words.html">📚 My words</a><a class="pill" href="index.html">← Home</a></div></div>'
+            '<div class="hero"><h1>Word Games</h1><p class="sub">Practice your words in English: quiz, spelling and matching</p></div>'
+            '<div class="gtabs"><button data-g="quiz" onclick="setGame(\'quiz\')">🎯 Meaning Quiz</button>'
+            '<button data-g="spell" onclick="setGame(\'spell\')">⌨️ Spelling</button>'
+            '<button data-g="match" onclick="setGame(\'match\')">🃏 Matching</button><span class="spacer"></span>'
+            ''
+            '<span class="sub" id="gpool" style="font-size:.85rem"></span></div>'
+            '<div class="gbox" id="gbox"></div>'
+            f'<script>const WORDS={data};const ST="";function renderWords(){{}}{GAMES_JS}'
+            "document.querySelector('.gtabs button[data-g=quiz]').classList.add('on');</script>")
+    return page("Word Games", body, "English word games").replace("</style>", GAMES_CSS + "</style>", 1)
