@@ -1,5 +1,357 @@
 [
 {
+"w": "statement",
+"pos": "n.",
+"kk": "[ˈstetmənt]",
+"zh": "聲明；陳述",
+"def": "something that is said or written officially",
+"ex": "The bank sends me a monthly statement by email.",
+"exzh": "銀行每個月會透過電子郵件寄送明細對帳單給我。",
+"a": "audio/2026-12-22/n1-w3.mp3",
+"d": [
+[
+"2026-12-22",
+1
+],
+[
+"2026-12-20",
+3
+]
+]
+},
+{
+"w": "traffic",
+"pos": "n.",
+"kk": "[ˈtræfɪk]",
+"zh": "交通；車流",
+"def": "vehicles or people moving along a road, railway, or route",
+"ex": "There is always heavy morning traffic on this highway.",
+"exzh": "這條公路上早晨的交通總是十分擁擠。",
+"a": "audio/2026-12-22/n4-w2.mp3",
+"d": [
+[
+"2026-12-22",
+4
+],
+[
+"2026-12-19",
+2
+]
+]
+},
+{
+"w": "authority",
+"pos": "n.",
+"kk": "[əˈθɔrəti]",
+"zh": "職權；授權；官方機構",
+"def": "the official power or right to give orders or make decisions",
+"ex": "Only the store manager has the authority to approve customer refunds.",
+"exzh": "只有店經理有權限核准顧客退款。",
+"a": "audio/2026-12-22/n5-w1.mp3",
+"d": [
+[
+"2026-12-22",
+5
+],
+[
+"2026-12-19",
+5
+]
+]
+},
+{
+"w": "target",
+"pos": "v.",
+"kk": "[ˈtɑrɡɪt]",
+"zh": "把……作為目標；鎖定",
+"def": "to aim an attack, action, or product at a specific thing",
+"ex": "The company targets college students with its new mobile phone plan.",
+"exzh": "這家公司的新手機資費方案以大學生為目標客群。",
+"a": "audio/2026-12-22/n4-w4.mp3",
+"d": [
+[
+"2026-12-22",
+4
+],
+[
+"2026-12-13",
+4
+],
+[
+"2026-12-12",
+3
+],
+[
+"2026-11-20",
+2
+]
+]
+},
+{
+"w": "suspend",
+"pos": "v.",
+"kk": "[səˈspɛnd]",
+"zh": "暫停；中止",
+"def": "to stop something temporarily",
+"ex": "The airline had to suspend all flights because of the heavy snowstorm.",
+"exzh": "由於暴風雪，航空公司不得不暫停所有航班。",
+"a": "audio/2026-12-22/n4-w1.mp3",
+"d": [
+[
+"2026-12-22",
+4
+],
+[
+"2026-12-12",
+2
+]
+]
+},
+{
+"w": "hit",
+"pos": "n.",
+"kk": "[hɪt]",
+"zh": "非常成功的人或事物；暢銷作品",
+"def": "a thing or person that is very popular and successful",
+"ex": "The new chocolate dessert was an instant hit at our café.",
+"exzh": "這款新的巧克力甜點在我們咖啡廳立刻大受歡迎。",
+"a": "audio/2026-12-22/n3-w2.mp3",
+"d": [
+[
+"2026-12-22",
+3
+],
+[
+"2026-12-11",
+4
+]
+]
+},
+{
+"w": "share",
+"pos": "n.",
+"kk": "[ʃɛr]",
+"zh": "股票；股份",
+"def": "one of the equal parts that the ownership of a company is divided into",
+"ex": "She bought fifty shares of the technology company yesterday.",
+"exzh": "她昨天買了五十股那家科技公司的股票。",
+"a": "audio/2026-12-22/n2-w4.mp3",
+"d": [
+[
+"2026-12-22",
+2
+],
+[
+"2026-12-10",
+2
+],
+[
+"2026-11-20",
+5
+]
+]
+},
+{
+"w": "influence",
+"pos": "v.",
+"kk": "[ˈɪnfluəns]",
+"zh": "影響",
+"def": "to have an effect on someone or something",
+"ex": "Social media can strongly influence what clothes young people buy.",
+"exzh": "社群媒體會強烈影響年輕人購買什麼樣的衣服。",
+"a": "audio/2026-12-22/n1-w1.mp3",
+"d": [
+[
+"2026-12-22",
+1
+],
+[
+"2026-12-03",
+3
+]
+]
+},
+{
+"w": "famous",
+"pos": "adj.",
+"kk": "[ˈfeməs]",
+"zh": "著名的",
+"def": "known about by many people in many places",
+"ex": "Our city is famous for its warm weather and sandy beaches.",
+"exzh": "我們的城市以溫暖的氣候和沙灘聞名。",
+"a": "audio/2026-12-22/n3-w4.mp3",
+"d": [
+[
+"2026-12-22",
+3
+],
+[
+"2026-12-03",
+4
+]
+]
+},
+{
+"w": "contemporary",
+"pos": "adj.",
+"kk": "[kənˈtɛmpəˌrɛri]",
+"zh": "當代的；現代的",
+"def": "existing or happening in the present time",
+"ex": "The hotel lobby has a very clean, contemporary style.",
+"exzh": "這間飯店的大廳風格非常乾淨且具現代感。",
+"a": "audio/2026-12-22/n1-w2.mp3",
+"d": [
+[
+"2026-12-22",
+1
+]
+]
+},
+{
+"w": "unique",
+"pos": "adj.",
+"kk": "[juˈnik]",
+"zh": "獨特的；獨一無二的",
+"def": "being the only one of its kind; special",
+"ex": "Each room in this guest house has a unique design.",
+"exzh": "這間民宿的每個房間都有獨特的設計。",
+"a": "audio/2026-12-22/n1-w4.mp3",
+"d": [
+[
+"2026-12-22",
+1
+]
+]
+},
+{
+"w": "donate",
+"pos": "v.",
+"kk": "[ˈdoneɪt]",
+"zh": "捐贈",
+"def": "to give money, goods, or help to an organization",
+"ex": "Many people donate winter coats to the local shelter.",
+"exzh": "許多人把冬天的外套捐贈給當地的收容所。",
+"a": "audio/2026-12-22/n2-w1.mp3",
+"d": [
+[
+"2026-12-22",
+2
+]
+]
+},
+{
+"w": "praise",
+"pos": "v.",
+"kk": "[prez]",
+"zh": "稱讚；表揚",
+"def": "to express approval or admiration for someone",
+"ex": "The manager praised our team for finishing the project on time.",
+"exzh": "經理稱讚我們團隊準時完成了專案。",
+"a": "audio/2026-12-22/n2-w2.mp3",
+"d": [
+[
+"2026-12-22",
+2
+]
+]
+},
+{
+"w": "pledge",
+"pos": "v.",
+"kk": "[plɛdʒ]",
+"zh": "保證；發誓要給予",
+"def": "to make a serious or formal promise to do something",
+"ex": "We pledged to clean the office every Friday afternoon.",
+"exzh": "我們承諾每週五下午打掃辦公室。",
+"a": "audio/2026-12-22/n2-w3.mp3",
+"d": [
+[
+"2026-12-22",
+2
+]
+]
+},
+{
+"w": "fame",
+"pos": "n.",
+"kk": "[fem]",
+"zh": "名聲；名氣",
+"def": "the state of being known or talked about by many people",
+"ex": "The small family restaurant gained fame for its delicious pizza.",
+"exzh": "這間小型家庭餐廳因其美味的披薩而打響名氣。",
+"a": "audio/2026-12-22/n3-w1.mp3",
+"d": [
+[
+"2026-12-22",
+3
+]
+]
+},
+{
+"w": "popular",
+"pos": "adj.",
+"kk": "[ˈpɑpjəlɚ]",
+"zh": "受歡迎的",
+"def": "liked or enjoyed by many people",
+"ex": "This Italian restaurant is very popular among office workers nearby.",
+"exzh": "這家義大利餐廳非常受到附近上班族的歡迎。",
+"a": "audio/2026-12-22/n3-w3.mp3",
+"d": [
+[
+"2026-12-22",
+3
+]
+]
+},
+{
+"w": "route",
+"pos": "n.",
+"kk": "[rut]",
+"zh": "路線；路徑",
+"def": "a particular way or path taken from one place to another",
+"ex": "I take a scenic bus route to work every day.",
+"exzh": "我每天搭乘一條風景優美的公車路線去上班。",
+"a": "audio/2026-12-22/n4-w3.mp3",
+"d": [
+[
+"2026-12-22",
+4
+]
+]
+},
+{
+"w": "tourism",
+"pos": "n.",
+"kk": "[ˈtʊrɪzəm]",
+"zh": "觀光業；旅遊業",
+"def": "the business of providing services for people on holiday",
+"ex": "Tourism brings thousands of new jobs to the island every summer.",
+"exzh": "每年夏天觀光業都為這座島嶼帶來數千個新工作機會。",
+"a": "audio/2026-12-22/n5-w2.mp3",
+"d": [
+[
+"2026-12-22",
+5
+]
+]
+},
+{
+"w": "county",
+"pos": "n.",
+"kk": "[ˈkaʊnti]",
+"zh": "郡；縣",
+"def": "an administrative region in a state or country",
+"ex": "We drove across the county line to visit a popular farm.",
+"exzh": "我們開車越過郡界去參觀一處熱門的農場。",
+"a": "audio/2026-12-22/n5-w3.mp3",
+"d": [
+[
+"2026-12-22",
+5
+]
+]
+},
+{
 "w": "former",
 "pos": "adj.",
 "kk": "[ˈfɔrmɚ]",
@@ -596,22 +948,6 @@
 ]
 },
 {
-"w": "statement",
-"pos": "n.",
-"kk": "[ˈstetmənt]",
-"zh": "聲明；陳述",
-"def": "something that someone says or writes officially",
-"ex": "The airline released a public statement about the cancelled flights.",
-"exzh": "航空公司針對取消航班發表了公開聲明。",
-"a": "audio/2026-12-20/n3-w3.mp3",
-"d": [
-[
-"2026-12-20",
-3
-]
-]
-},
-{
 "w": "suspension",
 "pos": "n.",
 "kk": "[səˈspɛnʃən]",
@@ -876,22 +1212,6 @@
 ]
 },
 {
-"w": "traffic",
-"pos": "n.",
-"kk": "[ˈtræfɪk]",
-"zh": "交通；車流",
-"def": "vehicles moving on a road or along a route",
-"ex": "There is always heavy traffic during the morning rush hour.",
-"exzh": "早晨尖峰時段總是交通非常繁忙。",
-"a": "audio/2026-12-19/n2-w2.mp3",
-"d": [
-[
-"2026-12-19",
-2
-]
-]
-},
-{
 "w": "severe",
 "pos": "adj.",
 "kk": "[səˈvɪr]",
@@ -1044,22 +1364,6 @@
 "ex": "The manager decided to grant her three days of leave.",
 "exzh": "經理決定准許她三天的休假。",
 "a": "audio/2026-12-19/n5-w2.mp3",
-"d": [
-[
-"2026-12-19",
-5
-]
-]
-},
-{
-"w": "authority",
-"pos": "n.",
-"kk": "[əˈθɔrəti]",
-"zh": "官方；當局",
-"def": "the official group of people who have power to make decisions",
-"ex": "You need permission from the local authority to open a shop.",
-"exzh": "你需要取得地方當局的許可才能開店。",
-"a": "audio/2026-12-19/n5-w3.mp3",
 "d": [
 [
 "2026-12-19",
@@ -2391,7 +2695,7 @@
 "def": "to have someone or something as part of a group",
 "ex": "The hotel room price does not include breakfast or free parking.",
 "exzh": "這間飯店的房價不包含早餐或免費停車位。",
-"a": "audio/2026-12-14/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2415,7 +2719,7 @@
 "def": "information, writing, or images shared on a website",
 "ex": "The company creates interesting content to attract more followers online.",
 "exzh": "這家公司製作有趣的內容以在網路上吸引更多粉絲。",
-"a": "audio/2026-12-14/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2435,7 +2739,7 @@
 "def": "to open or use something, especially on a computer",
 "ex": "You need an employee password to access the company database.",
 "exzh": "你需要員工密碼才能存取公司資料庫。",
-"a": "audio/2026-12-14/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2463,7 +2767,7 @@
 "def": "to move or do something very fast",
 "ex": "I have to race to the airport right now to catch my flight.",
 "exzh": "我現在得趕去機場搭飛機了。",
-"a": "audio/2026-12-14/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2483,7 +2787,7 @@
 "def": "to fall down suddenly",
 "ex": "The wooden chair collapsed after the heavy box was placed on it.",
 "exzh": "把沉重的箱子放上去後，木椅就塌掉了。",
-"a": "audio/2026-12-14/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2503,7 +2807,7 @@
 "def": "how hot or cold something is",
 "ex": "Please check the room temperature before turning on the air conditioner.",
 "exzh": "開啟冷氣前，請先確認室溫。",
-"a": "audio/2026-12-14/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2519,7 +2823,7 @@
 "def": "related to the countryside, not the city",
 "ex": "They prefer living in a quiet rural area rather than a big city.",
 "exzh": "比起大城市，他們更喜歡住在安靜的鄉村地區。",
-"a": "audio/2026-12-14/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2535,7 +2839,7 @@
 "def": "the act of making or starting something new",
 "ex": "The creation of a new website helped boost our sales this year.",
 "exzh": "新網站的建立協助提升了我們今年的銷售量。",
-"a": "audio/2026-12-14/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2551,7 +2855,7 @@
 "def": "to take part in a meeting, event, or group",
 "ex": "Would you like to join us for lunch at the new Italian restaurant?",
 "exzh": "你想和我們一起去新開的義大利餐廳吃午餐嗎？",
-"a": "audio/2026-12-14/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2567,7 +2871,7 @@
 "def": "a recording or moving pictures shown on a screen",
 "ex": "We can set up a video call if you cannot visit our office.",
 "exzh": "如果你無法親自來我們辦公室，我們可以安排視訊通話。",
-"a": "audio/2026-12-14/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2583,7 +2887,7 @@
 "def": "happening right now without waiting",
 "ex": "The manager asked for an immediate reply to the client's email.",
 "exzh": "經理要求立即回覆客戶的電子郵件。",
-"a": "audio/2026-12-14/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2599,7 +2903,7 @@
 "def": "an agreement between two sides to stop fighting",
 "ex": "Both groups signed a temporary ceasefire to talk about peace terms.",
 "exzh": "雙方簽署了臨時停火協議以商討和平條件。",
-"a": "audio/2026-12-14/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2615,7 +2919,7 @@
 "def": "problems, difficulties, or worries",
 "ex": "I am having trouble connecting my laptop to the office Wi-Fi.",
 "exzh": "我的筆記型電腦在連線辦公室 Wi-Fi 時遇到困難。",
-"a": "audio/2026-12-14/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2631,7 +2935,7 @@
 "def": "an online service or system used to run software",
 "ex": "Our marketing team plans to advertise on a new social media platform.",
 "exzh": "我們的行銷團隊計劃在一個新的社群媒體平台上刊登廣告。",
-"a": "audio/2026-12-14/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2647,7 +2951,7 @@
 "def": "to choose someone for an official job or role",
 "ex": "The board decided to name Sarah as the new project leader.",
 "exzh": "董事會決定任命莎拉為新專案的負責人。",
-"a": "audio/2026-12-14/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2663,7 +2967,7 @@
 "def": "coming before all others in time or order",
 "ex": "This is our first team meeting since opening the new branch office.",
 "exzh": "這是我們自開設新分公司以來的第一次團隊會議。",
-"a": "audio/2026-12-14/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
@@ -2679,35 +2983,11 @@
 "def": "in the middle of or included in a group",
 "ex": "Coffee and milk tea are among the most popular drinks in this cafe.",
 "exzh": "咖啡與奶茶是這間咖啡廳最受歡迎的飲品之一。",
-"a": "audio/2026-12-14/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-14",
 5
-]
-]
-},
-{
-"w": "target",
-"pos": "v.",
-"kk": "[ˈtɑrɡɪt]",
-"zh": "以…為目標，鎖定",
-"def": "to aim an attack or an action at someone or something",
-"ex": "The new advertisement is targeted at young college students.",
-"exzh": "這則新廣告的目標受眾是年輕的大學生。",
-"a": "",
-"d": [
-[
-"2026-12-13",
-4
-],
-[
-"2026-12-12",
-3
-],
-[
-"2026-11-20",
-2
 ]
 ]
 },
@@ -3244,22 +3524,6 @@
 ]
 },
 {
-"w": "suspend",
-"pos": "v.",
-"kk": "[səˈspɛnd]",
-"zh": "暫停，中止",
-"def": "to stop something for a short period of time",
-"ex": "The airline had to suspend flights because of the bad weather.",
-"exzh": "因為天氣惡劣，航空公司不得不暫停航班。",
-"a": "",
-"d": [
-[
-"2026-12-12",
-2
-]
-]
-},
-{
 "w": "community",
 "pos": "n.",
 "kk": "[kəˈmjunətɪ]",
@@ -3540,22 +3804,6 @@
 ]
 },
 {
-"w": "hit",
-"pos": "n.",
-"kk": "[hɪt]",
-"zh": "熱門作品、轟動一時的事物",
-"def": "a very successful song, movie, or product",
-"ex": "The band's new album became an instant hit worldwide.",
-"exzh": "這支樂團的新專輯迅速在全球掀起轟動。",
-"a": "",
-"d": [
-[
-"2026-12-11",
-4
-]
-]
-},
-{
 "w": "folk",
 "pos": "adj.",
 "kk": "[foʊk]",
@@ -3660,26 +3908,6 @@
 [
 "2026-11-27",
 3
-]
-]
-},
-{
-"w": "share",
-"pos": "n.",
-"kk": "[ʃer]",
-"zh": "股票，股份",
-"def": "A part of the ownership of a company.",
-"ex": "He bought some shares in a technology company.",
-"exzh": "他買了一些科技公司的股票。",
-"a": "",
-"d": [
-[
-"2026-12-10",
-2
-],
-[
-"2026-11-20",
-5
 ]
 ]
 },
@@ -5580,22 +5808,6 @@
 ]
 },
 {
-"w": "influence",
-"pos": "n.",
-"kk": "[ˈɪnfluəns]",
-"zh": "影響力",
-"def": "The power to change how someone thinks or acts.",
-"ex": "She has a lot of influence on her younger brother.",
-"exzh": "她對她弟弟有很大的影響力。",
-"a": "",
-"d": [
-[
-"2026-12-03",
-3
-]
-]
-},
-{
 "w": "populous",
 "pos": "adj.",
 "kk": "[ˈpɑpjələs]",
@@ -5667,22 +5879,6 @@
 "def": "Something said or done to show respect for someone.",
 "ex": "The concert was a tribute to the famous singer.",
 "exzh": "這場音樂會是向那位知名歌手致敬。",
-"a": "",
-"d": [
-[
-"2026-12-03",
-4
-]
-]
-},
-{
-"w": "famous",
-"pos": "adj.",
-"kk": "[ˈfeməs]",
-"zh": "著名的",
-"def": "Known by many people.",
-"ex": "This restaurant is famous for its delicious pizza.",
-"exzh": "這家餐廳以美味的披薩聞名。",
 "a": "",
 "d": [
 [

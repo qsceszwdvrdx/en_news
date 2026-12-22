@@ -1,0 +1,488 @@
+{
+ "date": "2026-12-22",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "title_zh": "埃及流行樂之王穆罕默德·穆尼爾逝世，享壽 72 歲",
+   "summary_en": "Famous Egyptian singer Mohamed Mounir has died at age 72. He was loved for his special voice and mix of traditional and modern music. Officials called him a unique artist whose songs touched many generations.",
+   "summary_zh": "埃及知名歌手穆罕默德·穆尼爾逝世，享壽 72 歲。他以獨特的嗓音以及融合傳統與現代音樂而備受喜愛。官方稱讚他是一位感動好幾代人的獨特藝術家。",
+   "why_important_en": "He was one of the most influential music figures in the Arab world, connecting traditional Nubian culture with modern pop music.",
+   "why_important_zh": "他是阿拉伯世界最具影響力的音樂人物之一，成功將傳統努比亞文化與現代流行音樂融合。",
+   "vocab": [
+    {
+     "word": "influence",
+     "pos": "v.",
+     "kk": "[ˈɪnfluəns]",
+     "meaning_zh": "影響",
+     "definition_en": "to have an effect on someone or something",
+     "sentence_en": "Social media can strongly influence what clothes young people buy.",
+     "sentence_zh": "社群媒體會強烈影響年輕人購買什麼樣的衣服。",
+     "synonyms": [
+      "affect",
+      "impact"
+     ],
+     "collocations": [
+      "influence decisions",
+      "strongly influence"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "contemporary",
+     "pos": "adj.",
+     "kk": "[kənˈtɛmpəˌrɛri]",
+     "meaning_zh": "當代的；現代的",
+     "definition_en": "existing or happening in the present time",
+     "sentence_en": "The hotel lobby has a very clean, contemporary style.",
+     "sentence_zh": "這間飯店的大廳風格非常乾淨且具現代感。",
+     "synonyms": [
+      "modern",
+      "current"
+     ],
+     "collocations": [
+      "contemporary art",
+      "contemporary design"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "statement",
+     "pos": "n.",
+     "kk": "[ˈstetmənt]",
+     "meaning_zh": "聲明；陳述",
+     "definition_en": "something that is said or written officially",
+     "sentence_en": "The bank sends me a monthly statement by email.",
+     "sentence_zh": "銀行每個月會透過電子郵件寄送明細對帳單給我。",
+     "synonyms": [
+      "declaration",
+      "announcement"
+     ],
+     "collocations": [
+      "issue a statement",
+      "bank statement"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "unique",
+     "pos": "adj.",
+     "kk": "[juˈnik]",
+     "meaning_zh": "獨特的；獨一無二的",
+     "definition_en": "being the only one of its kind; special",
+     "sentence_en": "Each room in this guest house has a unique design.",
+     "sentence_zh": "這間民宿的每個房間都有獨特的設計。",
+     "synonyms": [
+      "distinct",
+      "special"
+     ],
+     "collocations": [
+      "unique feature",
+      "unique opportunity"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+   "title_zh": "馬斯克與 SpaceX 捐贈價值數十億美元股票給兒童「川普帳戶」",
+   "summary_en": "Elon Musk and SpaceX donated billions of dollars in company shares to accounts for American children. Each account holder got two shares after Musk promised to match his company's donation. Donald Trump praised the action as very spectacular.",
+   "summary_zh": "伊隆·馬斯克與 SpaceX 捐出價值數十億美元的公司股票給美國兒童帳戶。在馬斯克承諾跟進公司捐贈後，每位帳戶持有者獲得了兩股。唐納·川普稱讚此舉非常壯觀。",
+   "why_important_en": "This huge financial donation links major tech wealth with child investment policies in the US.",
+   "why_important_zh": "這筆巨額財務捐贈將科技巨頭的財富與美國兒童投資政策連結在一起。",
+   "vocab": [
+    {
+     "word": "donate",
+     "pos": "v.",
+     "kk": "[ˈdoneɪt]",
+     "meaning_zh": "捐贈",
+     "definition_en": "to give money, goods, or help to an organization",
+     "sentence_en": "Many people donate winter coats to the local shelter.",
+     "sentence_zh": "許多人把冬天的外套捐贈給當地的收容所。",
+     "synonyms": [
+      "give",
+      "contribute"
+     ],
+     "collocations": [
+      "donate money",
+      "donate blood"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "praise",
+     "pos": "v.",
+     "kk": "[prez]",
+     "meaning_zh": "稱讚；表揚",
+     "definition_en": "to express approval or admiration for someone",
+     "sentence_en": "The manager praised our team for finishing the project on time.",
+     "sentence_zh": "經理稱讚我們團隊準時完成了專案。",
+     "synonyms": [
+      "compliment",
+      "applaud"
+     ],
+     "collocations": [
+      "praise someone for",
+      "highly praise"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "pledge",
+     "pos": "v.",
+     "kk": "[plɛdʒ]",
+     "meaning_zh": "保證；發誓要給予",
+     "definition_en": "to make a serious or formal promise to do something",
+     "sentence_en": "We pledged to clean the office every Friday afternoon.",
+     "sentence_zh": "我們承諾每週五下午打掃辦公室。",
+     "synonyms": [
+      "commit",
+      "swear"
+     ],
+     "collocations": [
+      "pledge to",
+      "pledge support"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "share",
+     "pos": "n.",
+     "kk": "[ʃɛr]",
+     "meaning_zh": "股票；股份",
+     "definition_en": "one of the equal parts that the ownership of a company is divided into",
+     "sentence_en": "She bought fifty shares of the technology company yesterday.",
+     "sentence_zh": "她昨天買了五十股那家科技公司的股票。",
+     "synonyms": [
+      "stock",
+      "equity"
+     ],
+     "collocations": [
+      "share price",
+      "buy shares"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Four Seasons singer Frankie Valli dies aged 92",
+   "title_zh": "「四季合唱團」主唱法蘭基·維里逝世，享壽 92 歲",
+   "summary_en": "American pop singer Frankie Valli has passed away at the age of 92. He became famous during the 1960s and 1970s. People remember him for huge hit songs like 'Can't Take My Eyes Off You'.",
+   "summary_zh": "美國流行歌手法蘭基·維里逝世，享壽 92 歲。他在 1960 與 1970 年代成名。人們藉由像《Can't Take My Eyes Off You》等經典名曲來懷念他。",
+   "why_important_en": "He was a legendary voice in American music history whose songs shaped pop culture for decades.",
+   "why_important_zh": "他是美國音樂史上的傳奇嗓音，其作品影響了數十年的流行文化。",
+   "vocab": [
+    {
+     "word": "fame",
+     "pos": "n.",
+     "kk": "[fem]",
+     "meaning_zh": "名聲；名氣",
+     "definition_en": "the state of being known or talked about by many people",
+     "sentence_en": "The small family restaurant gained fame for its delicious pizza.",
+     "sentence_zh": "這間小型家庭餐廳因其美味的披薩而打響名氣。",
+     "synonyms": [
+      "reputation",
+      "renown"
+     ],
+     "collocations": [
+      "rise to fame",
+      "international fame"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "hit",
+     "pos": "n.",
+     "kk": "[hɪt]",
+     "meaning_zh": "非常成功的人或事物；暢銷作品",
+     "definition_en": "a thing or person that is very popular and successful",
+     "sentence_en": "The new chocolate dessert was an instant hit at our café.",
+     "sentence_zh": "這款新的巧克力甜點在我們咖啡廳立刻大受歡迎。",
+     "synonyms": [
+      "success",
+      "triumph"
+     ],
+     "collocations": [
+      "big hit",
+      "instant hit"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "popular",
+     "pos": "adj.",
+     "kk": "[ˈpɑpjəlɚ]",
+     "meaning_zh": "受歡迎的",
+     "definition_en": "liked or enjoyed by many people",
+     "sentence_en": "This Italian restaurant is very popular among office workers nearby.",
+     "sentence_zh": "這家義大利餐廳非常受到附近上班族的歡迎。",
+     "synonyms": [
+      "well-liked",
+      "favorite"
+     ],
+     "collocations": [
+      "popular with",
+      "popular choice"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "famous",
+     "pos": "adj.",
+     "kk": "[ˈfeməs]",
+     "meaning_zh": "著名的",
+     "definition_en": "known about by many people in many places",
+     "sentence_en": "Our city is famous for its warm weather and sandy beaches.",
+     "sentence_zh": "我們的城市以溫暖的氣候和沙灘聞名。",
+     "synonyms": [
+      "well-known",
+      "celebrated"
+     ],
+     "collocations": [
+      "famous for",
+      "world famous"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+   "title_zh": "在烏克蘭發動最新襲擊後，俄羅斯暫停克赤大橋鐵路交通",
+   "summary_en": "Russia stopped train service on the Kerch bridge after Ukrainian forces struck it over the weekend. Ukraine used drones and missiles to hit the bridge support pillars. This makes travel between Russia and Crimea much more difficult.",
+   "summary_zh": "在烏克蘭軍隊於週末進行打擊後，俄羅斯暫停了克赤大橋上的列車服務。烏克蘭使用無人機與飛彈擊中橋墩。這使得俄羅斯與克里米亞之間的往來變得更加困難。",
+   "why_important_en": "The Kerch bridge is a vital supply line for Russian troops and supplies moving into occupied territory.",
+   "why_important_zh": "克赤大橋是俄羅斯向佔領區運送部隊和物資的重要補給線。",
+   "vocab": [
+    {
+     "word": "suspend",
+     "pos": "v.",
+     "kk": "[səˈspɛnd]",
+     "meaning_zh": "暫停；中止",
+     "definition_en": "to stop something temporarily",
+     "sentence_en": "The airline had to suspend all flights because of the heavy snowstorm.",
+     "sentence_zh": "由於暴風雪，航空公司不得不暫停所有航班。",
+     "synonyms": [
+      "pause",
+      "halt"
+     ],
+     "collocations": [
+      "suspend service",
+      "suspend operations"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "traffic",
+     "pos": "n.",
+     "kk": "[ˈtræfɪk]",
+     "meaning_zh": "交通；車流",
+     "definition_en": "vehicles or people moving along a road, railway, or route",
+     "sentence_en": "There is always heavy morning traffic on this highway.",
+     "sentence_zh": "這條公路上早晨的交通總是十分擁擠。",
+     "synonyms": [
+      "vehicles",
+      "movement"
+     ],
+     "collocations": [
+      "heavy traffic",
+      "traffic jam"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "route",
+     "pos": "n.",
+     "kk": "[rut]",
+     "meaning_zh": "路線；路徑",
+     "definition_en": "a particular way or path taken from one place to another",
+     "sentence_en": "I take a scenic bus route to work every day.",
+     "sentence_zh": "我每天搭乘一條風景優美的公車路線去上班。",
+     "synonyms": [
+      "path",
+      "way"
+     ],
+     "collocations": [
+      "bus route",
+      "direct route"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "target",
+     "pos": "v.",
+     "kk": "[ˈtɑrɡɪt]",
+     "meaning_zh": "把……作為目標；鎖定",
+     "definition_en": "to aim an attack, action, or product at a specific thing",
+     "sentence_en": "The company targets college students with its new mobile phone plan.",
+     "sentence_zh": "這家公司的新手機資費方案以大學生為目標客群。",
+     "synonyms": [
+      "aim at",
+      "focus on"
+     ],
+     "collocations": [
+      "target consumers",
+      "target audience"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "'No authority'",
+   "title_zh": "「未經授權」",
+   "summary_en": "Officials in Rochester and Monroe County say an action was done without proper permission. They reported that this situation has harmed their Canadian tourism business.",
+   "summary_zh": "羅徹斯特市與門羅郡的官員表示，某項行動是在未經正當許可的情況下進行的。他們指出，這種情況已經損害了當地的加拿大觀光業務。",
+   "why_important_en": "Cross-border cooperation is critical for the local economy and tourism industry in northern US border regions.",
+   "why_important_zh": "跨境合作對於美國北部邊境地區的在地經濟與觀光產業至關重要。",
+   "vocab": [
+    {
+     "word": "authority",
+     "pos": "n.",
+     "kk": "[əˈθɔrəti]",
+     "meaning_zh": "職權；授權；官方機構",
+     "definition_en": "the official power or right to give orders or make decisions",
+     "sentence_en": "Only the store manager has the authority to approve customer refunds.",
+     "sentence_zh": "只有店經理有權限核准顧客退款。",
+     "synonyms": [
+      "power",
+      "permission"
+     ],
+     "collocations": [
+      "have the authority",
+      "without authority"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "tourism",
+     "pos": "n.",
+     "kk": "[ˈtʊrɪzəm]",
+     "meaning_zh": "觀光業；旅遊業",
+     "definition_en": "the business of providing services for people on holiday",
+     "sentence_en": "Tourism brings thousands of new jobs to the island every summer.",
+     "sentence_zh": "每年夏天觀光業都為這座島嶼帶來數千個新工作機會。",
+     "synonyms": [
+      "travel industry"
+     ],
+     "collocations": [
+      "tourism industry",
+      "boost tourism"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "county",
+     "pos": "n.",
+     "kk": "[ˈkaʊnti]",
+     "meaning_zh": "郡；縣",
+     "definition_en": "an administrative region in a state or country",
+     "sentence_en": "We drove across the county line to visit a popular farm.",
+     "sentence_zh": "我們開車越過郡界去參觀一處熱門的農場。",
+     "synonyms": [
+      "district",
+      "province"
+     ],
+     "collocations": [
+      "county government",
+      "county board"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "hit",
+     "pos": "v.",
+     "kk": "[hɪt]",
+     "meaning_zh": "打擊；對……造成負面影響",
+     "definition_en": "to have a bad or harmful effect on someone or something",
+     "sentence_en": "The unexpected price increase hit sales very badly last month.",
+     "sentence_zh": "出乎意料的漲價在上個月重創了銷售業績。",
+     "synonyms": [
+      "affect",
+      "harm"
+     ],
+     "collocations": [
+      "hard hit",
+      "hit sales"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-22/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-22/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-22/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-22/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-22/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-22/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-22/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-22/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-22/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-22/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-22/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-22/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-22/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-22/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-22/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-22/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-22/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-22/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-22/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-22/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-22/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-22/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-22/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-22/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-22/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-22/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-22/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-22/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-22/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-22/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-22/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-22/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-22/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-22/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-22/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-22/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-22/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-22/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-22/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-22/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-22/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-22/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-22/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-22/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-22/n5-w4-ex.mp3"
+ }
+}
