@@ -266,6 +266,8 @@ function readMark(){const m=readMap(),cur=$('#dayid');
 """
 
 WORDS_JS = """
+/* 每次進網站隨機打亂單字順序（只打亂一次，所以「再顯示」和切換分頁時順序不變） */
+for(let i=WORDS.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[WORDS[i],WORDS[j]]=[WORDS[j],WORDS[i]]}
 const PAGE=24;let tab='new',shown=PAGE,q='';
 function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function setTab(t){tab=t;shown=PAGE;renderWords()}
