@@ -1,5 +1,409 @@
 [
 {
+"w": "target",
+"pos": "n.",
+"kk": "[ˈtɑːrɡɪt]",
+"zh": "目標",
+"def": "An object or place that you try to hit or reach.",
+"ex": "We need to reach our sales target by Friday.",
+"exzh": "我們需要在週五前達成銷售目標。",
+"a": "audio/2026-12-23/n1-w2.mp3",
+"d": [
+[
+"2026-12-23",
+1
+],
+[
+"2026-12-22",
+4
+],
+[
+"2026-12-13",
+4
+],
+[
+"2026-12-12",
+3
+],
+[
+"2026-11-20",
+2
+]
+]
+},
+{
+"w": "court",
+"pos": "n.",
+"kk": "[kɔːrt]",
+"zh": "法院",
+"def": "A place where judges decide legal cases.",
+"ex": "The lawyer went to court for the hearing.",
+"exzh": "律師去法院參加聽證會。",
+"a": "audio/2026-12-23/n3-w2.mp3",
+"d": [
+[
+"2026-12-23",
+3
+],
+[
+"2026-12-18",
+5
+],
+[
+"2026-11-19",
+2
+]
+]
+},
+{
+"w": "active",
+"pos": "adj.",
+"kk": "[ˈæktɪv]",
+"zh": "活躍的；積極的",
+"def": "Doing a lot of things or moving a lot.",
+"ex": "She stays active by going to the gym every morning.",
+"exzh": "她每天早上去健身房以保持活躍。",
+"a": "audio/2026-12-23/n5-w2.mp3",
+"d": [
+[
+"2026-12-23",
+5
+],
+[
+"2026-12-08",
+4
+]
+]
+},
+{
+"w": "design",
+"pos": "v.",
+"kk": "[dɪˈzaɪn]",
+"zh": "設計",
+"def": "To plan how something will look or work.",
+"ex": "They design comfortable furniture for modern offices.",
+"exzh": "他們為現代辦公室設計舒適的家具。",
+"a": "audio/2026-12-23/n5-w3.mp3",
+"d": [
+[
+"2026-12-23",
+5
+],
+[
+"2026-12-08",
+5
+]
+]
+},
+{
+"w": "develop",
+"pos": "v.",
+"kk": "[dɪˈvɛləp]",
+"zh": "開發；研發",
+"def": "To create or make something new.",
+"ex": "Our team will develop a new app for the company.",
+"exzh": "我們的團隊將為公司開發一款新應用程式。",
+"a": "audio/2026-12-23/n1-w1.mp3",
+"d": [
+[
+"2026-12-23",
+1
+],
+[
+"2026-12-03",
+5
+],
+[
+"2026-12-02",
+4
+]
+]
+},
+{
+"w": "official",
+"pos": "n.",
+"kk": "[əˈfɪʃəl]",
+"zh": "官員",
+"def": "A person who has a position of authority in a government.",
+"ex": "A government official will speak at the conference.",
+"exzh": "一位政府官員將在會議上發言。",
+"a": "audio/2026-12-23/n4-w2.mp3",
+"d": [
+[
+"2026-12-23",
+4
+],
+[
+"2026-12-02",
+1
+],
+[
+"2026-11-29",
+3
+],
+[
+"2026-11-24",
+2
+],
+[
+"2026-11-22",
+3
+]
+]
+},
+{
+"w": "block",
+"pos": "v.",
+"kk": "[blɑːk]",
+"zh": "阻止；阻擋",
+"def": "To stop something from moving or happening.",
+"ex": "The heavy traffic blocked the road to the airport.",
+"exzh": "繁忙的交通阻擋了通往機場的道路。",
+"a": "audio/2026-12-23/n2-w4.mp3",
+"d": [
+[
+"2026-12-23",
+2
+],
+[
+"2026-12-01",
+4
+]
+]
+},
+{
+"w": "claim",
+"pos": "v.",
+"kk": "[kleɪm]",
+"zh": "聲稱；主張",
+"def": "To say that something is true without proof yet.",
+"ex": "The manager claims the new office will be ready soon.",
+"exzh": "經理聲稱新辦公室很快就會準備好。",
+"a": "audio/2026-12-23/n1-w4.mp3",
+"d": [
+[
+"2026-12-23",
+1
+],
+[
+"2026-11-29",
+1
+]
+]
+},
+{
+"w": "further",
+"pos": "adj.",
+"kk": "[ˈfɜːrðər]",
+"zh": "更進一步的",
+"def": "More or additional.",
+"ex": "We need further information before we make a decision.",
+"exzh": "在做決定前，我們需要更進一步的資訊。",
+"a": "audio/2026-12-23/n5-w1.mp3",
+"d": [
+[
+"2026-12-23",
+5
+],
+[
+"2026-11-28",
+3
+]
+]
+},
+{
+"w": "deny",
+"pos": "v.",
+"kk": "[dɪˈnaɪ]",
+"zh": "否認",
+"def": "To say that something is not true.",
+"ex": "He denied taking the documents from the office.",
+"exzh": "他否認從辦公室拿走文件。",
+"a": "audio/2026-12-23/n4-w4.mp3",
+"d": [
+[
+"2026-12-23",
+4
+],
+[
+"2026-11-27",
+5
+],
+[
+"2026-11-21",
+4
+]
+]
+},
+{
+"w": "successfully",
+"pos": "adv.",
+"kk": "[səkˈsɛsfəli]",
+"zh": "成功地",
+"def": "In a way that achieves what you wanted.",
+"ex": "She successfully finished the project before the deadline.",
+"exzh": "她在截止日期前成功完成了專案。",
+"a": "audio/2026-12-23/n1-w3.mp3",
+"d": [
+[
+"2026-12-23",
+1
+],
+[
+"2026-11-15",
+3
+]
+]
+},
+{
+"w": "plan",
+"pos": "n.",
+"kk": "[plæn]",
+"zh": "計畫",
+"def": "A set of actions you decide to do.",
+"ex": "Do you have a plan for your summer vacation?",
+"exzh": "你有暑假計畫了嗎？",
+"a": "audio/2026-12-23/n2-w1.mp3",
+"d": [
+[
+"2026-12-23",
+2
+],
+[
+"2026-11-13",
+2
+]
+]
+},
+{
+"w": "sell",
+"pos": "v.",
+"kk": "[sɛl]",
+"zh": "賣；銷售",
+"def": "To give something to someone in exchange for money.",
+"ex": "They sell fresh coffee at the shop downstairs.",
+"exzh": "樓下的商店有賣新鮮咖啡。",
+"a": "audio/2026-12-23/n2-w2.mp3",
+"d": [
+[
+"2026-12-23",
+2
+]
+]
+},
+{
+"w": "control",
+"pos": "n.",
+"kk": "[kənˈtroʊl]",
+"zh": "控制；管理",
+"def": "The power to make decisions or manage something.",
+"ex": "She has full control over the department budget.",
+"exzh": "她對部門預算有完全的控制權。",
+"a": "audio/2026-12-23/n2-w3.mp3",
+"d": [
+[
+"2026-12-23",
+2
+]
+]
+},
+{
+"w": "member",
+"pos": "n.",
+"kk": "[ˈmɛmbər]",
+"zh": "成員",
+"def": "A person who belongs to a group or team.",
+"ex": "Every team member must attend the meeting today.",
+"exzh": "每位團隊成員都必須參加今天的會議。",
+"a": "audio/2026-12-23/n3-w1.mp3",
+"d": [
+[
+"2026-12-23",
+3
+]
+]
+},
+{
+"w": "care",
+"pos": "n.",
+"kk": "[kɛr]",
+"zh": "照護；照顧",
+"def": "The process of looking after someone or something.",
+"ex": "The nurse provides excellent care for all patients.",
+"exzh": "護理師為所有病患提供優質的照護。",
+"a": "audio/2026-12-23/n3-w3.mp3",
+"d": [
+[
+"2026-12-23",
+3
+]
+]
+},
+{
+"w": "lead",
+"pos": "v.",
+"kk": "[liːd]",
+"zh": "導致；引導",
+"def": "To cause something to happen.",
+"ex": "Poor communication can lead to many problems at work.",
+"exzh": "溝通不良會導致工作上許多問題。",
+"a": "audio/2026-12-23/n3-w4.mp3",
+"d": [
+[
+"2026-12-23",
+3
+]
+]
+},
+{
+"w": "rise",
+"pos": "v.",
+"kk": "[raɪz]",
+"zh": "上升；增加",
+"def": "To become higher or greater in number.",
+"ex": "The price of gas will rise again next month.",
+"exzh": "下個月油價將會再次上漲。",
+"a": "audio/2026-12-23/n4-w1.mp3",
+"d": [
+[
+"2026-12-23",
+4
+]
+]
+},
+{
+"w": "cause",
+"pos": "n.",
+"kk": "[kɔːz]",
+"zh": "原因",
+"def": "The reason why something happens.",
+"ex": "The police are still looking for the cause of the fire.",
+"exzh": "警方仍在調查火災的原因。",
+"a": "audio/2026-12-23/n4-w3.mp3",
+"d": [
+[
+"2026-12-23",
+4
+]
+]
+},
+{
+"w": "ready",
+"pos": "adj.",
+"kk": "[ˈrɛdi]",
+"zh": "準備好的",
+"def": "Prepared to do something.",
+"ex": "Are you ready to start the presentation?",
+"exzh": "你準備好開始簡報了嗎？",
+"a": "audio/2026-12-23/n5-w4.mp3",
+"d": [
+[
+"2026-12-23",
+5
+]
+]
+},
+{
 "w": "statement",
 "pos": "n.",
 "kk": "[ˈstetmənt]",
@@ -56,34 +460,6 @@
 [
 "2026-12-19",
 5
-]
-]
-},
-{
-"w": "target",
-"pos": "v.",
-"kk": "[ˈtɑrɡɪt]",
-"zh": "把……作為目標；鎖定",
-"def": "to aim an attack, action, or product at a specific thing",
-"ex": "The company targets college students with its new mobile phone plan.",
-"exzh": "這家公司的新手機資費方案以大學生為目標客群。",
-"a": "audio/2026-12-22/n4-w4.mp3",
-"d": [
-[
-"2026-12-22",
-4
-],
-[
-"2026-12-13",
-4
-],
-[
-"2026-12-12",
-3
-],
-[
-"2026-11-20",
-2
 ]
 ]
 },
@@ -1584,26 +1960,6 @@
 ]
 },
 {
-"w": "court",
-"pos": "n.",
-"kk": "[kort]",
-"zh": "法院；法庭",
-"def": "the place where legal trials happen and judges make decisions",
-"ex": "She had to go to court yesterday as a witness.",
-"exzh": "她昨天必須以證人身分出庭。",
-"a": "audio/2026-12-18/n5-w1.mp3",
-"d": [
-[
-"2026-12-18",
-5
-],
-[
-"2026-11-19",
-2
-]
-]
-},
-{
 "w": "approval",
 "pos": "n.",
 "kk": "[əˈpruvəl]",
@@ -2407,7 +2763,7 @@
 "def": "New machines or methods based on science.",
 "ex": "Modern technology makes our lives much easier.",
 "exzh": "現代科技讓我們的生活方便許多。",
-"a": "audio/2026-12-15/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2427,7 +2783,7 @@
 "def": "To get or achieve something with difficulty.",
 "ex": "She worked hard to secure a seat on the train.",
 "exzh": "她努力爭取到了一個火車座位。",
-"a": "audio/2026-12-15/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2451,7 +2807,7 @@
 "def": "The state or situation of something.",
 "ex": "The car is in very good condition for its age.",
 "exzh": "這輛車以它的車齡來說狀況非常好。",
-"a": "audio/2026-12-15/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2471,7 +2827,7 @@
 "def": "Clear and based on facts, not just ideas.",
 "ex": "We need a concrete plan before we start the project.",
 "exzh": "在開始這個專案之前，我們需要一個具體的計畫。",
-"a": "audio/2026-12-15/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2487,7 +2843,7 @@
 "def": "The final result of a meeting or process.",
 "ex": "I am happy with the outcome of the job interview.",
 "exzh": "我對這次面試的結果感到滿意。",
-"a": "audio/2026-12-15/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2503,7 +2859,7 @@
 "def": "An accident where two things hit each other.",
 "ex": "The collision caused a lot of traffic on the road.",
 "exzh": "那場碰撞導致道路上交通嚴重堵塞。",
-"a": "audio/2026-12-15/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2519,7 +2875,7 @@
 "def": "The full amount of something.",
 "ex": "The total cost of the dinner was fifty dollars.",
 "exzh": "晚餐的總費用是五十美元。",
-"a": "audio/2026-12-15/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2535,7 +2891,7 @@
 "def": "A number of similar things happening one after another.",
 "ex": "I watched a series of videos to learn cooking.",
 "exzh": "我看了系列影片來學習烹飪。",
-"a": "audio/2026-12-15/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2551,7 +2907,7 @@
 "def": "Thinking that bad things will happen.",
 "ex": "Don't be so pessimistic about the exam results.",
 "exzh": "別對考試結果這麼悲觀。",
-"a": "audio/2026-12-15/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2567,7 +2923,7 @@
 "def": "Feeling unhappy because you think something bad might happen.",
 "ex": "I am worried about missing my flight tomorrow.",
 "exzh": "我很擔心明天會錯過班機。",
-"a": "audio/2026-12-15/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2583,7 +2939,7 @@
 "def": "Simple and necessary for everyone.",
 "ex": "He has a basic understanding of how computers work.",
 "exzh": "他對電腦如何運作有基本的了解。",
-"a": "audio/2026-12-15/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2599,7 +2955,7 @@
 "def": "To expect something to happen.",
 "ex": "We anticipate a lot of customers this weekend.",
 "exzh": "我們預期這個週末會有許多顧客。",
-"a": "audio/2026-12-15/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2615,7 +2971,7 @@
 "def": "To speak to someone severely because they did something wrong.",
 "ex": "The manager had to rebuke the employee for being late.",
 "exzh": "經理必須指責那位遲到的員工。",
-"a": "audio/2026-12-15/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2631,7 +2987,7 @@
 "def": "Careful and close examination of something.",
 "ex": "The new policy is under close scrutiny by the public.",
 "exzh": "這項新政策正受到公眾的密切審查。",
-"a": "audio/2026-12-15/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2647,7 +3003,7 @@
 "def": "To come together in one place.",
 "ex": "The family will gather for dinner on Sunday.",
 "exzh": "家人將在週日聚在一起吃晚餐。",
-"a": "audio/2026-12-15/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2663,7 +3019,7 @@
 "def": "A person who works hard to change something.",
 "ex": "The campaigner spoke about protecting the environment.",
 "exzh": "那位活動家談到了保護環境的問題。",
-"a": "audio/2026-12-15/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -2679,7 +3035,7 @@
 "def": "Good, helpful, or hopeful.",
 "ex": "I received positive feedback on my presentation.",
 "exzh": "我對我的簡報收到了正面的回饋。",
-"a": "audio/2026-12-15/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-15",
@@ -4544,22 +4900,6 @@
 ]
 },
 {
-"w": "active",
-"pos": "adj.",
-"kk": "[ˈæktɪv]",
-"zh": "活躍的",
-"def": "Doing things or being busy.",
-"ex": "She stays active by walking every morning.",
-"exzh": "她每天早上走路來保持活躍。",
-"a": "",
-"d": [
-[
-"2026-12-08",
-4
-]
-]
-},
-{
 "w": "modern",
 "pos": "adj.",
 "kk": "[ˈmɑːdərn]",
@@ -4567,22 +4907,6 @@
 "def": "Relating to the present time or recent times.",
 "ex": "We live in a modern house with big windows.",
 "exzh": "我們住在一棟有大窗戶的現代化房子裡。",
-"a": "",
-"d": [
-[
-"2026-12-08",
-5
-]
-]
-},
-{
-"w": "design",
-"pos": "v.",
-"kk": "[dɪˈzaɪn]",
-"zh": "設計",
-"def": "To draw or plan how something will look.",
-"ex": "She wants to design her own clothes.",
-"exzh": "她想要設計自己的衣服。",
 "a": "",
 "d": [
 [
@@ -5688,26 +6012,6 @@
 ]
 },
 {
-"w": "develop",
-"pos": "v.",
-"kk": "[dɪˈvɛləp]",
-"zh": "開發",
-"def": "To create or make something new.",
-"ex": "The team is working to develop a new mobile app.",
-"exzh": "團隊正在努力開發一款新的手機應用程式。",
-"a": "",
-"d": [
-[
-"2026-12-03",
-5
-],
-[
-"2026-12-02",
-4
-]
-]
-},
-{
 "w": "spread",
 "pos": "v.",
 "kk": "[sprɛd]",
@@ -5884,34 +6188,6 @@
 [
 "2026-12-03",
 4
-]
-]
-},
-{
-"w": "official",
-"pos": "adj.",
-"kk": "[əˈfɪʃəl]",
-"zh": "官方的，正式的",
-"def": "approved by someone in authority",
-"ex": "We are waiting for the official reply from the company.",
-"exzh": "我們正在等待公司的正式回覆。",
-"a": "",
-"d": [
-[
-"2026-12-02",
-1
-],
-[
-"2026-11-29",
-3
-],
-[
-"2026-11-24",
-2
-],
-[
-"2026-11-22",
-3
 ]
 ]
 },
@@ -6248,22 +6524,6 @@
 ]
 },
 {
-"w": "block",
-"pos": "v.",
-"kk": "[blɑk]",
-"zh": "封鎖",
-"def": "To stop something from moving or being seen.",
-"ex": "The construction work will block the road for two days.",
-"exzh": "施工工程將封鎖道路兩天。",
-"a": "",
-"d": [
-[
-"2026-12-01",
-4
-]
-]
-},
-{
 "w": "controversy",
 "pos": "n.",
 "kk": "[ˈkɑntrəˌvɝsi]",
@@ -6487,22 +6747,6 @@
 "def": "a specific place or position",
 "ex": "The restaurant is in a very convenient location near the subway.",
 "exzh": "這間餐廳位於地鐵站附近的便利位置。",
-"a": "",
-"d": [
-[
-"2026-11-29",
-1
-]
-]
-},
-{
-"w": "claim",
-"pos": "v.",
-"kk": "[klem]",
-"zh": "聲稱；主張",
-"def": "to state that something is true without having proof",
-"ex": "He claims that he lost the hotel room key yesterday.",
-"exzh": "他聲稱他昨天把飯店房間的鑰匙弄丟了。",
 "a": "",
 "d": [
 [
@@ -6764,22 +7008,6 @@
 [
 "2026-11-28",
 2
-]
-]
-},
-{
-"w": "further",
-"pos": "adj.",
-"kk": "[ˈfɝðɚ]",
-"zh": "進一步的，額外的",
-"def": "more, or extra beyond what is already there",
-"ex": "Please contact our office if you need any further information.",
-"exzh": "如果您需要進一步的資訊，請聯絡我們的辦公室。",
-"a": "",
-"d": [
-[
-"2026-11-28",
-3
 ]
 ]
 },
@@ -7096,26 +7324,6 @@
 [
 "2026-11-27",
 5
-]
-]
-},
-{
-"w": "deny",
-"pos": "v.",
-"kk": "[dɪˈnaɪ]",
-"zh": "否認",
-"def": "to say that something is not true",
-"ex": "He denied taking the missing laptop from the conference room.",
-"exzh": "他否認從會議室拿走了那台失蹤的筆記型電腦。",
-"a": "",
-"d": [
-[
-"2026-11-27",
-5
-],
-[
-"2026-11-21",
-4
 ]
 ]
 },
@@ -8536,22 +8744,6 @@
 ]
 },
 {
-"w": "successfully",
-"pos": "adv.",
-"kk": "[səkˈsɛsfəli]",
-"zh": "成功地",
-"def": "In a way that achieves a desired result.",
-"ex": "She successfully finished the presentation on time.",
-"exzh": "她成功地準時完成了簡報。",
-"a": "",
-"d": [
-[
-"2026-11-15",
-3
-]
-]
-},
-{
 "w": "victory",
 "pos": "n.",
 "kk": "[ˈvɪktəri]",
@@ -8675,22 +8867,6 @@
 "def": "To see and speak to someone for the first time or by arrangement.",
 "ex": "Let's meet at the coffee shop at ten.",
 "exzh": "我們十點在咖啡店見面吧。",
-"a": "",
-"d": [
-[
-"2026-11-13",
-2
-]
-]
-},
-{
-"w": "plan",
-"pos": "v.",
-"kk": "[plæn]",
-"zh": "計畫",
-"def": "To think about and decide what you will do in the future.",
-"ex": "We plan to visit Japan during the summer.",
-"exzh": "我們計畫夏天去日本旅遊。",
 "a": "",
 "d": [
 [

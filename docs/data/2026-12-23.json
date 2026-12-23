@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-23",
+ "news": [
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "What we know about Ukraine's new ballistic missile",
+   "title_zh": "關於烏克蘭新型彈道飛彈我們所知道的事",
+   "summary_en": "President Zelensky says Ukraine made a new missile. It hit a target in Russia for the first time. This is a new development in the war.",
+   "summary_zh": "澤倫斯基總統表示烏克蘭製造了一款新飛彈。該飛彈首次成功擊中俄羅斯境內的目標。這是戰爭中的一項新進展。",
+   "why_important_en": "This shows that Ukraine is developing its own weapons to use in the conflict.",
+   "why_important_zh": "這顯示烏克蘭正在開發自己的武器以用於衝突之中。",
+   "vocab": [
+    {
+     "word": "develop",
+     "pos": "v.",
+     "kk": "[dɪˈvɛləp]",
+     "meaning_zh": "開發；研發",
+     "definition_en": "To create or make something new.",
+     "sentence_en": "Our team will develop a new app for the company.",
+     "sentence_zh": "我們的團隊將為公司開發一款新應用程式。",
+     "synonyms": [
+      "create",
+      "design"
+     ],
+     "collocations": [
+      "develop a product",
+      "develop a plan"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "target",
+     "pos": "n.",
+     "kk": "[ˈtɑːrɡɪt]",
+     "meaning_zh": "目標",
+     "definition_en": "An object or place that you try to hit or reach.",
+     "sentence_en": "We need to reach our sales target by Friday.",
+     "sentence_zh": "我們需要在週五前達成銷售目標。",
+     "synonyms": [
+      "goal",
+      "objective"
+     ],
+     "collocations": [
+      "reach a target",
+      "hit a target"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "successfully",
+     "pos": "adv.",
+     "kk": "[səkˈsɛsfəli]",
+     "meaning_zh": "成功地",
+     "definition_en": "In a way that achieves what you wanted.",
+     "sentence_en": "She successfully finished the project before the deadline.",
+     "sentence_zh": "她在截止日期前成功完成了專案。",
+     "synonyms": [
+      "well",
+      "effectively"
+     ],
+     "collocations": [
+      "successfully complete",
+      "successfully launch"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "claim",
+     "pos": "v.",
+     "kk": "[kleɪm]",
+     "meaning_zh": "聲稱；主張",
+     "definition_en": "To say that something is true without proof yet.",
+     "sentence_en": "The manager claims the new office will be ready soon.",
+     "sentence_zh": "經理聲稱新辦公室很快就會準備好。",
+     "synonyms": [
+      "state",
+      "assert"
+     ],
+     "collocations": [
+      "claim that",
+      "make a claim"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+   "title_zh": "監督機構與民主黨人抨擊川普將紅十字會華府總部賣給其基金會的計畫",
+   "summary_en": "Trump wants to sell a Red Cross building to his own foundation. Democrats say this plan is against the law. They want to stop the sale.",
+   "summary_zh": "川普計畫將紅十字會的一棟建築賣給他自己的基金會。民主黨人表示此計畫違法，並試圖阻止這項交易。",
+   "why_important_en": "It involves questions about ethics and legal rules for political leaders.",
+   "why_important_zh": "這涉及政治領袖的道德與法律規範問題。",
+   "vocab": [
+    {
+     "word": "plan",
+     "pos": "n.",
+     "kk": "[plæn]",
+     "meaning_zh": "計畫",
+     "definition_en": "A set of actions you decide to do.",
+     "sentence_en": "Do you have a plan for your summer vacation?",
+     "sentence_zh": "你有暑假計畫了嗎？",
+     "synonyms": [
+      "idea",
+      "strategy"
+     ],
+     "collocations": [
+      "make a plan",
+      "follow a plan"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "sell",
+     "pos": "v.",
+     "kk": "[sɛl]",
+     "meaning_zh": "賣；銷售",
+     "definition_en": "To give something to someone in exchange for money.",
+     "sentence_en": "They sell fresh coffee at the shop downstairs.",
+     "sentence_zh": "樓下的商店有賣新鮮咖啡。",
+     "synonyms": [
+      "trade",
+      "market"
+     ],
+     "collocations": [
+      "sell products",
+      "sell out"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "control",
+     "pos": "n.",
+     "kk": "[kənˈtroʊl]",
+     "meaning_zh": "控制；管理",
+     "definition_en": "The power to make decisions or manage something.",
+     "sentence_en": "She has full control over the department budget.",
+     "sentence_zh": "她對部門預算有完全的控制權。",
+     "synonyms": [
+      "authority",
+      "management"
+     ],
+     "collocations": [
+      "take control",
+      "lose control"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "block",
+     "pos": "v.",
+     "kk": "[blɑːk]",
+     "meaning_zh": "阻止；阻擋",
+     "definition_en": "To stop something from moving or happening.",
+     "sentence_en": "The heavy traffic blocked the road to the airport.",
+     "sentence_zh": "繁忙的交通阻擋了通往機場的道路。",
+     "synonyms": [
+      "stop",
+      "prevent"
+     ],
+     "collocations": [
+      "block the way",
+      "block access"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+   "title_zh": "馬拉度納醫療團隊六名成員因球星之死被判有罪",
+   "summary_en": "An Argentine court found six doctors guilty for the death of Diego Maradona. They did not provide good care for him. This led to his death in 2020.",
+   "summary_zh": "阿根廷法院判定六名醫師對馬拉度納的死亡負有罪責。他們未提供妥善照護，導致他在2020年過世。",
+   "why_important_en": "It highlights the legal responsibility of medical professionals for their patients.",
+   "why_important_zh": "這凸顯了醫療專業人員對病患應負的法律責任。",
+   "vocab": [
+    {
+     "word": "member",
+     "pos": "n.",
+     "kk": "[ˈmɛmbər]",
+     "meaning_zh": "成員",
+     "definition_en": "A person who belongs to a group or team.",
+     "sentence_en": "Every team member must attend the meeting today.",
+     "sentence_zh": "每位團隊成員都必須參加今天的會議。",
+     "synonyms": [
+      "part",
+      "participant"
+     ],
+     "collocations": [
+      "team member",
+      "staff member"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "court",
+     "pos": "n.",
+     "kk": "[kɔːrt]",
+     "meaning_zh": "法院",
+     "definition_en": "A place where judges decide legal cases.",
+     "sentence_en": "The lawyer went to court for the hearing.",
+     "sentence_zh": "律師去法院參加聽證會。",
+     "synonyms": [
+      "tribunal",
+      "judge"
+     ],
+     "collocations": [
+      "go to court",
+      "court case"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "care",
+     "pos": "n.",
+     "kk": "[kɛr]",
+     "meaning_zh": "照護；照顧",
+     "definition_en": "The process of looking after someone or something.",
+     "sentence_en": "The nurse provides excellent care for all patients.",
+     "sentence_zh": "護理師為所有病患提供優質的照護。",
+     "synonyms": [
+      "attention",
+      "treatment"
+     ],
+     "collocations": [
+      "medical care",
+      "take care"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "lead",
+     "pos": "v.",
+     "kk": "[liːd]",
+     "meaning_zh": "導致；引導",
+     "definition_en": "To cause something to happen.",
+     "sentence_en": "Poor communication can lead to many problems at work.",
+     "sentence_zh": "溝通不良會導致工作上許多問題。",
+     "synonyms": [
+      "cause",
+      "result in"
+     ],
+     "collocations": [
+      "lead to",
+      "lead the way"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+   "title_zh": "塞爾維亞爆炸死亡人數升至20人，俄羅斯持續否認涉入",
+   "summary_en": "A blast in Serbia killed 20 people. Officials are looking for the cause. Russia says it had nothing to do with it.",
+   "summary_zh": "塞爾維亞發生爆炸，造成20人死亡。官員正在調查原因。俄羅斯表示與此事無關。",
+   "why_important_en": "It is a serious incident that could affect international relations.",
+   "why_important_zh": "這是一起可能影響國際關係的嚴重事件。",
+   "vocab": [
+    {
+     "word": "rise",
+     "pos": "v.",
+     "kk": "[raɪz]",
+     "meaning_zh": "上升；增加",
+     "definition_en": "To become higher or greater in number.",
+     "sentence_en": "The price of gas will rise again next month.",
+     "sentence_zh": "下個月油價將會再次上漲。",
+     "synonyms": [
+      "increase",
+      "grow"
+     ],
+     "collocations": [
+      "prices rise",
+      "numbers rise"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "official",
+     "pos": "n.",
+     "kk": "[əˈfɪʃəl]",
+     "meaning_zh": "官員",
+     "definition_en": "A person who has a position of authority in a government.",
+     "sentence_en": "A government official will speak at the conference.",
+     "sentence_zh": "一位政府官員將在會議上發言。",
+     "synonyms": [
+      "representative",
+      "administrator"
+     ],
+     "collocations": [
+      "government official",
+      "senior official"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "cause",
+     "pos": "n.",
+     "kk": "[kɔːz]",
+     "meaning_zh": "原因",
+     "definition_en": "The reason why something happens.",
+     "sentence_en": "The police are still looking for the cause of the fire.",
+     "sentence_zh": "警方仍在調查火災的原因。",
+     "synonyms": [
+      "reason",
+      "source"
+     ],
+     "collocations": [
+      "root cause",
+      "find the cause"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "deny",
+     "pos": "v.",
+     "kk": "[dɪˈnaɪ]",
+     "meaning_zh": "否認",
+     "definition_en": "To say that something is not true.",
+     "sentence_en": "He denied taking the documents from the office.",
+     "sentence_zh": "他否認從辦公室拿走文件。",
+     "synonyms": [
+      "refuse",
+      "reject"
+     ],
+     "collocations": [
+      "deny involvement",
+      "deny the claim"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+   "title_zh": "北韓領導人金正恩呼籲在2027年進一步擴張核武力量",
+   "summary_en": "Kim Jong Un wants to make North Korea's nuclear weapons stronger by 2027. The country tested many missiles this year. They want to be ready against other countries.",
+   "summary_zh": "金正恩希望在2027年前增強北韓的核武力量。該國今年測試了許多飛彈，目的是為了防範其他國家。",
+   "why_important_en": "This increases tension in the region and worries neighboring countries.",
+   "why_important_zh": "這加劇了該地區的緊張局勢，並引起鄰國擔憂。",
+   "vocab": [
+    {
+     "word": "further",
+     "pos": "adj.",
+     "kk": "[ˈfɜːrðər]",
+     "meaning_zh": "更進一步的",
+     "definition_en": "More or additional.",
+     "sentence_en": "We need further information before we make a decision.",
+     "sentence_zh": "在做決定前，我們需要更進一步的資訊。",
+     "synonyms": [
+      "additional",
+      "more"
+     ],
+     "collocations": [
+      "further information",
+      "further action"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "active",
+     "pos": "adj.",
+     "kk": "[ˈæktɪv]",
+     "meaning_zh": "活躍的；積極的",
+     "definition_en": "Doing a lot of things or moving a lot.",
+     "sentence_en": "She stays active by going to the gym every morning.",
+     "sentence_zh": "她每天早上去健身房以保持活躍。",
+     "synonyms": [
+      "energetic",
+      "busy"
+     ],
+     "collocations": [
+      "active member",
+      "stay active"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "design",
+     "pos": "v.",
+     "kk": "[dɪˈzaɪn]",
+     "meaning_zh": "設計",
+     "definition_en": "To plan how something will look or work.",
+     "sentence_en": "They design comfortable furniture for modern offices.",
+     "sentence_zh": "他們為現代辦公室設計舒適的家具。",
+     "synonyms": [
+      "plan",
+      "create"
+     ],
+     "collocations": [
+      "design a product",
+      "well-designed"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "ready",
+     "pos": "adj.",
+     "kk": "[ˈrɛdi]",
+     "meaning_zh": "準備好的",
+     "definition_en": "Prepared to do something.",
+     "sentence_en": "Are you ready to start the presentation?",
+     "sentence_zh": "你準備好開始簡報了嗎？",
+     "synonyms": [
+      "prepared",
+      "set"
+     ],
+     "collocations": [
+      "get ready",
+      "ready to go"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-23/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-23/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-23/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-23/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-23/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-23/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-23/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-23/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-23/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-23/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-23/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-23/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-23/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-23/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-23/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-23/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-23/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-23/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-23/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-23/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-23/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-23/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-23/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-23/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-23/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-23/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-23/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-23/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-23/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-23/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-23/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-23/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-23/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-23/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-23/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-23/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-23/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-23/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-23/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-23/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-23/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-23/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-23/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-23/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-23/n5-w4-ex.mp3"
+ }
+}
