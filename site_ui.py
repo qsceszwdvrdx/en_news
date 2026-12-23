@@ -171,7 +171,7 @@ body.quiz .hint{display:flex}
 .wrow .ex .en{-webkit-line-clamp:3;line-clamp:3}.wrow .ex .tr{-webkit-line-clamp:2;line-clamp:2}
 .wrow .w-sum .meaning{-webkit-line-clamp:2;line-clamp:2}
 .wrow .meta{-webkit-line-clamp:1;line-clamp:1;margin-top:auto}
-body.no-def .wrow .v-def,body.no-ex .wrow .ex,body.no-ex .wrow .meta{display:none}
+body.en-only .wrow .zh,body.no-detail .wrow .ex,body.no-detail .wrow .meta,body.no-detail .wrow .kk,body.no-detail .wrow .tag,body.en-only.no-detail .wrow .w-sum{display:none}
 .wtools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
 .wtools input{flex:1;min-width:180px;font:inherit;font-size:.92rem;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
 .wmore{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:14px;color:var(--muted);font-size:.85rem}
@@ -202,10 +202,10 @@ function revealAll(){$$('.hide-q').forEach(x=>x.classList.add('reveal'))}
 function mode(){const zh=$('#zh').checked,qe=$('#quiz'),q=!!(qe&&qe.checked);
   document.body.classList.toggle('en-only',!zh);document.body.classList.toggle('quiz',q);
   if(!q)$$('.reveal').forEach(x=>x.classList.remove('reveal'));
-  try{localStorage.zh=zh?1:0;if(qe)localStorage.quiz=q?1:0}catch(e){}}
+  try{localStorage[typeof WORDS!=='undefined'?'wzh':'zh']=zh?1:0;if(qe)localStorage.quiz=q?1:0}catch(e){}}
 document.addEventListener('click',e=>{const h=e.target.closest('.hide-q');if(h&&document.body.classList.contains('quiz'))h.classList.toggle('reveal')});
 window.addEventListener('DOMContentLoaded',()=>{
-  if($('#zh')){try{if(localStorage.zh==='0')$('#zh').checked=false;if(localStorage.quiz==='1'&&$('#quiz'))$('#quiz').checked=true;
+  if($('#zh')){try{$('#zh').checked=typeof WORDS!=='undefined'?localStorage.wzh==='1':localStorage.zh!=='0';if(localStorage.quiz==='1'&&$('#quiz'))$('#quiz').checked=true;
     const sp=parseFloat(localStorage.sp||1);const b=$$('.seg:not(.st) button').find(x=>parseFloat(x.dataset.v)===sp);if(b)setSpeed(sp,b)}catch(e){}
     mode()}});
 
@@ -302,10 +302,9 @@ function renderWords(){const L={new:[],learned:[]};WORDS.forEach(x=>L[vstate(x.w
   $('#wmore').innerHTML=list.length>shown?'<span>顯示 '+vis.length+' / '+list.length+'</span><button class="pill" onclick="more()">再顯示 '+Math.min(PAGE,list.length-shown)+' 個</button>'
     :list.length>PAGE?'<span>已顯示全部 '+list.length+' 個</span>':'';
   vmark()}
-function opt(){const d=$('#opt-def').checked,x=$('#opt-ex').checked;
-  document.body.classList.toggle('no-def',!d);document.body.classList.toggle('no-ex',!x);
-  try{localStorage.wdef=d?1:0;localStorage.wex=x?1:0}catch(e){}}
-window.addEventListener('DOMContentLoaded',()=>{try{$('#opt-def').checked=localStorage.wdef==='1';$('#opt-ex').checked=localStorage.wex!=='0'}catch(e){}opt()});
+function opt(){const d=$('#opt-detail').checked;document.body.classList.toggle('no-detail',!d);
+  try{localStorage.wdetail=d?1:0}catch(e){}}
+window.addEventListener('DOMContentLoaded',()=>{try{$('#opt-detail').checked=localStorage.wdetail==='1'}catch(e){}opt()});
 """
 
 GAMES_CSS = """
@@ -538,9 +537,8 @@ def render_words(words: list[dict], days: list[str]) -> str:
             '<button id="bk-btn" class="pill" onclick="ghSync()" title="開啟 GitHub，按 Commit changes 完成備份；之後其他裝置和每天的新單字都會套用">⇪ 備份到 GitHub</button></div>'
             f'<div class="tabs"><button data-t="new" onclick="setTab(\'new\')" title="陌生">{ICON_NEW}陌生<b id="cnt-new">0</b></button>'
             f'<button data-t="learned" onclick="setTab(\'learned\')" title="熟悉">{ICON_DONE}熟悉<b id="cnt-learned">0</b></button><span class="spacer"></span>'
-            '<label class="toggle"><input type="checkbox" id="opt-def" onchange="opt()">英文解釋</label>'
-            '<label class="toggle"><input type="checkbox" id="opt-ex" checked onchange="opt()">例句</label>'
-            '<label class="toggle"><input type="checkbox" id="zh" checked onchange="mode()">顯示中文</label></div>'
+            '<label class="toggle"><input type="checkbox" id="opt-detail" onchange="opt()">Detail</label>'
+            '<label class="toggle"><input type="checkbox" id="zh" onchange="mode()">中文</label></div>'
             '<div class="wtools"><input type="search" id="wq" placeholder="搜尋單字或中文…" oninput="setQ(this.value)" autocomplete="off"></div>'
             '<div class="wlist" id="wlist"></div><div class="wmore" id="wmore"></div>'
             f'<script>const WORDS={data};const DAYS=new Set({days_js});const ICON={icon};const PLAYI={json.dumps(ICON_PLAY)};const ST={json.dumps(ST)};{WORDS_JS}</script>')

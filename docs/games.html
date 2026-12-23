@@ -166,7 +166,7 @@ body.quiz .hint{display:flex}
 .wrow .ex .en{-webkit-line-clamp:3;line-clamp:3}.wrow .ex .tr{-webkit-line-clamp:2;line-clamp:2}
 .wrow .w-sum .meaning{-webkit-line-clamp:2;line-clamp:2}
 .wrow .meta{-webkit-line-clamp:1;line-clamp:1;margin-top:auto}
-body.no-def .wrow .v-def,body.no-ex .wrow .ex,body.no-ex .wrow .meta{display:none}
+body.en-only .wrow .zh,body.no-detail .wrow .ex,body.no-detail .wrow .meta,body.no-detail .wrow .kk,body.no-detail .wrow .tag,body.en-only.no-detail .wrow .w-sum{display:none}
 .wtools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
 .wtools input{flex:1;min-width:180px;font:inherit;font-size:.92rem;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
 .wmore{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:14px;color:var(--muted);font-size:.85rem}
@@ -284,10 +284,10 @@ function revealAll(){$$('.hide-q').forEach(x=>x.classList.add('reveal'))}
 function mode(){const zh=$('#zh').checked,qe=$('#quiz'),q=!!(qe&&qe.checked);
   document.body.classList.toggle('en-only',!zh);document.body.classList.toggle('quiz',q);
   if(!q)$$('.reveal').forEach(x=>x.classList.remove('reveal'));
-  try{localStorage.zh=zh?1:0;if(qe)localStorage.quiz=q?1:0}catch(e){}}
+  try{localStorage[typeof WORDS!=='undefined'?'wzh':'zh']=zh?1:0;if(qe)localStorage.quiz=q?1:0}catch(e){}}
 document.addEventListener('click',e=>{const h=e.target.closest('.hide-q');if(h&&document.body.classList.contains('quiz'))h.classList.toggle('reveal')});
 window.addEventListener('DOMContentLoaded',()=>{
-  if($('#zh')){try{if(localStorage.zh==='0')$('#zh').checked=false;if(localStorage.quiz==='1'&&$('#quiz'))$('#quiz').checked=true;
+  if($('#zh')){try{$('#zh').checked=typeof WORDS!=='undefined'?localStorage.wzh==='1':localStorage.zh!=='0';if(localStorage.quiz==='1'&&$('#quiz'))$('#quiz').checked=true;
     const sp=parseFloat(localStorage.sp||1);const b=$$('.seg:not(.st) button').find(x=>parseFloat(x.dataset.v)===sp);if(b)setSpeed(sp,b)}catch(e){}
     mode()}});
 
