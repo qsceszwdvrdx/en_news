@@ -345,18 +345,22 @@ GAMES_CSS = """
 GAMES_JS = r"""
 function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function shuf(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function pool(){return WORDS.filter(x=>x.def&&/^[A-Za-z][A-Za-z '-]*$/.test(x.w)&&vstate(x.w)==='new')}
+function pool(){return WORDS.filter(x=>x.def&&/^[A-Za-z][A-Za-z '-]*$/.test(x.w))}
+/* 抽題：陌生 : 熟悉 = 9 : 1（任一邊不夠時由另一邊補） */
+function draw(P,n){const nw=shuf(P.filter(x=>vstate(x.w)==='new')),kn=shuf(P.filter(x=>vstate(x.w)!=='new'));
+  let k=Math.min(kn.length,Math.round(n*0.1)),m=Math.min(nw.length,n-k);k=Math.min(kn.length,n-m);
+  return shuf(nw.slice(0,m).concat(kn.slice(0,k)))}
 let game='quiz',G=null;
 function setGame(g){game=g;$$('.gtabs button[data-g]').forEach(b=>b.classList.toggle('on',b.dataset.g===g));startGame()}
-function startGame(){stopAll();const P=pool();$('#gpool').textContent=P.length+' words';
-  if(P.length<6){$('#gbox').innerHTML='<p class="empty">Not enough unfamiliar words left to play. Come back after the next news update!</p>';return}
+function startGame(){stopAll();const P=pool();$('#gpool').textContent=P.filter(x=>vstate(x.w)==='new').length+' new · '+P.filter(x=>vstate(x.w)!=='new').length+' known';
+  if(P.length<6){$('#gbox').innerHTML='<p class="empty">Not enough words yet. Come back after the next news update!</p>';return}
   if(game==='quiz')qzStart(P);else if(game==='spell')spStart(P);else mtStart(P)}
 function endBox(score,total,extra){return '<div class="gend"><div class="big">'+score+' / '+total+'</div><p>'+(extra||'')+'</p>'
   +'<div class="gbtns"><button class="pill runbtn" onclick="startGame()">Play again</button></div></div>'}
 function say(w){const b=document.createElement('button');b.dataset.text=w;b.dataset.src='';start(b)}
 function blank(x){const r=new RegExp('\\b'+x.w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\w*','ig');return esc(x.ex||'').replace(r,'_____')}
 /* Game 1: meaning -> word */
-function qzStart(P){G={q:shuf(P).slice(0,10),i:0,s:0,P};qzNext()}
+function qzStart(P){G={q:draw(P,10),i:0,s:0,P};qzNext()}
 function qzNext(){if(G.i>=G.q.length){$('#gbox').innerHTML=endBox(G.s,G.q.length,G.s>=8?'Excellent!':'Nice try, play again!');return}
   const x=G.q[G.i],same=shuf(G.P.filter(y=>y.w!==x.w&&y.pos===x.pos)),rest=shuf(G.P.filter(y=>y.w!==x.w&&y.pos!==x.pos)),
     opts=shuf([x].concat(same.concat(rest).slice(0,3)));G.cur=x;
@@ -368,7 +372,7 @@ function qzPick(b){if(G.lock)return;G.lock=1;const ok=b.dataset.w===G.cur.w;if(o
   $('#gfb').textContent=ok?'Correct!':'The answer is "'+G.cur.w+'"';say(G.cur.w);
   setTimeout(()=>{if(game!=='quiz')return;G.lock=0;G.i++;qzNext()},ok?900:1800)}
 /* Game 2: spelling (hear the word, read the meaning) */
-function spStart(P){G={q:shuf(P).slice(0,10),i:0,s:0};spNext()}
+function spStart(P){G={q:draw(P,10),i:0,s:0};spNext()}
 function spNext(){if(G.i>=G.q.length){$('#gbox').innerHTML=endBox(G.s,G.q.length,'Spelling pro!');return}
   const x=G.q[G.i];G.cur=x;G.hint=1;G.tries=0;G.pen=0;
   $('#gbox').innerHTML='<div class="gstat"><span>Question '+(G.i+1)+' / '+G.q.length+'</span><span>Score '+G.s+'</span></div>'
@@ -386,7 +390,7 @@ function spCheck(){const v=$('#spin').value.trim().toLowerCase();if(!v)return;
   else{G.tries++;$('#gfb').textContent='Not quite, try again';$('#spin').select()}}
 function spSkip(){$('#gfb').textContent='Answer: '+G.cur.w;setTimeout(()=>{if(game!=='spell')return;G.i++;spNext()},1400)}
 /* Game 3: match word <-> meaning */
-function mtStart(P){G={P:shuf(P),round:0,time:Date.now(),miss:0};mtRound()}
+function mtStart(P){G={P:draw(P,20),round:0,time:Date.now(),miss:0};mtRound()}
 function mtRound(){const set=G.P.slice(G.round*5,G.round*5+5);
   if(set.length<4){const t=Math.round((Date.now()-G.time)/1000);$('#gbox').innerHTML=endBox(G.round*5,G.round*5,'Time: '+t+'s · Mistakes: '+G.miss);return}
   G.set=set;G.left=set.length;G.sel=null;
