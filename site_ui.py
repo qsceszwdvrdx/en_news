@@ -160,6 +160,7 @@ body.quiz .hint{display:flex}
 .wrow{background:var(--surface);border:1px solid var(--line);padding:10px 12px;gap:8px;border-radius:12px}
 .wrow .meta{font-size:.78rem;color:var(--muted);margin-top:-2px}
 .wrow.learned{opacity:1}
+.wrow{transition:opacity .4s ease,transform .4s ease}.wrow.leaving{opacity:0;transform:scale(.94) translateY(-6px);pointer-events:none}
 .wrow .word{font-size:1.1rem}
 .wrow .w-sum{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:-4px;font-size:.92rem}
 .wrow .w-sum .meaning{font-weight:700}
@@ -214,7 +215,10 @@ if(!VS.words)VS={words:{},synced:0};
 function vsave(){try{localStorage[VK]=JSON.stringify(VS)}catch(e){}}
 function vkey(w){return String(w).trim().toLowerCase()}
 function vstate(w){const x=VS.words[vkey(w)];return x&&x.s==='learned'?'learned':'new'}
-function vset(w,s){VS.words[vkey(w)]={s,t:Date.now()};vsave();vrender();gsQueue()}
+function vset(w,s){VS.words[vkey(w)]={s,t:Date.now()};vsave();gsQueue();
+  const row=window.renderWords&&typeof tab!=='undefined'&&s!==tab?$$('.wrow').find(r=>vkey(r.dataset.w)===vkey(w)):null;
+  if(!row){vrender();return}
+  vmark();setTimeout(()=>row.classList.add('leaving'),450);setTimeout(vrender,900)}
 function vmark(){$$('[data-w]').forEach(el=>{const s=vstate(el.dataset.w);el.classList.toggle('learned',s==='learned');
   el.querySelectorAll('.st button').forEach(b=>b.classList.toggle('on',b.dataset.s===s))})}
 function vrender(){if(window.renderWords)renderWords();else vmark()}
