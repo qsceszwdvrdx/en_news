@@ -40,6 +40,7 @@ class Vocab(BaseModel):
     sentence_en: str         # 日常生活例句（與新聞無關）
     sentence_zh: str
     synonyms: List[str]       # 1–2 個
+    antonyms: List[str]       # 0–2 個反義詞（沒有明確反義詞就給空陣列）
     collocations: List[str]   # 1–2 個
     toeic_common: bool
 
@@ -240,7 +241,7 @@ def build_prompt(news: list, cfg: dict, learned: list[str] | None = None) -> str
   - word（原形）、pos（詞性，如 n. / v. / adj.）、kk（KK 音標，如 [ˈkraɪsɪs]）、meaning_zh（繁體中文意思，貼合句中用法）、definition_en（A2–B1 程度的簡單英文解釋，貼合句中用法）
   - sentence_en：一個包含該單字的「生活例句」，**不要**使用或改寫新聞內容，也不要與該則新聞主題相關。用美國或英國人日常真的會說的口語、自然的說法（像在工作、購物、旅行、聊天、餐廳、通勤等場合）；若該單字日常很少用到，就直接放一個它最常出現的常見場合句子（例如會議、電子郵件、訂房、面試）。句子簡短（約 8–15 字），符合 A2–B1 程度；sentence_zh：該句中文翻譯
   - 單字的選擇仍然來自該則新聞，但例句與新聞無關
-  - synonyms：最常用的 1–2 個同義詞；collocations：最常見的 1–2 個搭配詞（短語）
+  - synonyms：最常用的 1–2 個同義詞；antonyms：最常用的 1–2 個反義詞（沒有明確反義詞就給空陣列 []）；collocations：最常見的 1–2 個搭配詞（短語）
   - toeic_common：是否為多益常見字（true/false）
 {avoid}
 新聞：

@@ -171,7 +171,11 @@ body.quiz .hint{display:flex}
 .wrow .ex .en{-webkit-line-clamp:3;line-clamp:3}.wrow .ex .tr{-webkit-line-clamp:2;line-clamp:2}
 .wrow .w-sum .meaning{-webkit-line-clamp:2;line-clamp:2}
 .wrow .meta{-webkit-line-clamp:1;line-clamp:1;margin-top:auto}
-body.en-only .wrow .zh,body.no-detail .wrow .ex,body.no-detail .wrow .meta,body.no-detail .wrow .kk,body.no-detail .wrow .tag,body.en-only.no-detail .wrow .w-sum{display:none}
+body.en-only .wrow .zh,body.no-detail .wrow .rel2,body.no-detail .wrow .ex,body.no-detail .wrow .meta,body.no-detail .wrow .kk,body.no-detail .wrow .tag,body.en-only.no-detail .wrow .w-sum{display:none}
+.wrow .rel2{display:flex;gap:4px 14px;font-size:.84rem;color:var(--fg);min-width:0}
+.wrow .rel2 span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrow .rel2 i{font-style:normal;font-size:.72rem;background:var(--accent-soft);color:var(--accent);padding:1px 8px;border-radius:99px;margin-right:6px}
+.wrow .rel2 .ant i{background:var(--warn-soft);color:#d97706}
 .wtools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
 .wtools input{flex:1;min-width:180px;font:inherit;font-size:.92rem;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
 .wmore{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:14px;color:var(--muted);font-size:.85rem}
@@ -288,6 +292,8 @@ function row(x){
    +(x.def?'<p class="v-def">'+esc(x.def)+'</p>':'')
    +(x.ex?'<div class="ex"><button class="play sm" onclick="play(this)" data-text="'+esc(x.ex)+'" data-src="" aria-label="play example">'+PLAYI+'</button>'
       +'<div><p class="en">'+esc(x.ex)+'</p>'+(x.exzh?'<p class="tr zh">'+esc(x.exzh)+'</p>':'')+'</div></div>':'')
+   +(((x.syn||[]).length||(x.ant||[]).length)?'<div class="rel2">'+((x.syn||[]).length?'<span class="syn"><i>相似</i>'+esc(x.syn.join(', '))+'</span>':'')
+      +((x.ant||[]).length?'<span class="ant"><i>相反</i>'+esc(x.ant.join(', '))+'</span>':'')+'</div>':'')
    +'<div class="meta">'+(x.d.length?x.d.map(d=>DAYS.has(d[0])?'<a href="'+d[0]+'.html#n'+d[1]+'">'+d[0]+'</a>':'<span title="原新聞已刪除">'+d[0]+'</span>').join('、')
       +(x.d.some(d=>DAYS.has(d[0]))?'':' · 原新聞已刪除'):'舊紀錄（原新聞已刪除）')+'</div></div>'}
 function match(x){return !q||x.w.toLowerCase().includes(q)||String(x.zh||'').includes(q)}

@@ -97,6 +97,10 @@ def collect_words(days: list) -> list[dict]:
                     words[k] = {"w": v["word"].strip(), "pos": v["pos"], "kk": v["kk"], "zh": v["meaning_zh"],
                                 "def": v["definition_en"], "ex": v.get("sentence_en", ""), "exzh": v.get("sentence_zh", ""),
                                 "a": d.get("audio", {}).get(f"n{i}-w{j}", ""), "d": []}
+                    if v.get("synonyms"):
+                        words[k]["syn"] = [x for x in v["synonyms"][:2] if x]
+                    if "antonyms" in v:  # 舊資料沒有這個欄位；有的話（即使是空的）才記錄
+                        words[k]["ant"] = [x for x in v["antonyms"][:2] if x]
                 words[k]["d"].append([d["date"], i])
     return list(words.values())
 

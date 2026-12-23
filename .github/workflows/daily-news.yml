@@ -33,6 +33,13 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python main.py
 
+      - name: Backfill synonyms/antonyms for older words
+        continue-on-error: true   # 補資料失敗不影響每日新聞
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PYTHONUNBUFFERED: "1"
+        run: python backfill_vocab.py --max 150
+
       - name: Check stale files (older than 7 days)
         if: always()
         run: python check_stale.py
