@@ -329,7 +329,7 @@ function gsStatus(msg,s){const el=$('#gsst');if(el){el.textContent=msg;el.datase
 async function gistSync(){const id=gistId();if(!id){gsStatus('尚未設定','warn');return}if(gsBusy){gsDirty=true;return}
   gsBusy=true;gsDirty=false;
   try{gsStatus('同步中…');
-    const r=await fetch('https://api.github.com/gists/'+encodeURIComponent(id),{headers:ghHeaders(),cache:'no-store'});
+    const r=await fetch('https://api.github.com/gists/'+encodeURIComponent(id),{headers:{Accept:'application/vnd.github+json'},cache:'no-store'});
     if(!r.ok)throw new Error(r.status===404?'找不到這個 Gist':r.status===403?'GitHub 讀取次數暫時用完，稍後再試':'讀取失敗（'+r.status+'）');
     const f=((await r.json()).files||{})[GFILE];let remote={};
     if(f&&f.content){try{remote=JSON.parse(f.content).words||{}}catch(e){}}
