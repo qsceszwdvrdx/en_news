@@ -208,15 +208,12 @@ def words_per_news(cfg: dict) -> int:
 
 
 def load_learned_words() -> list[str]:
-    """熟悉的單字：以跨裝置同步的 Gist 為主；Gist 沒有紀錄的字，再參考 repo 裡手動備份的清單。"""
+    """熟悉的單字：讀 repo 裡 docs/learned/ 最新一份備份（網站「備份到 GitHub」建立）。"""
     try:
         import site_gen
-        repo = set(site_gen.load_learned()[1])
-        gid = site_gen.gist_id()
-        states = site_gen.load_gist_states(gid) if gid else {}
-        LOG["learned_source"] = {"gist": bool(states), "gist_words": len(states), "repo_words": len(repo)}
-        learned = {w for w, s in states.items() if s == "learned"} | {w for w in repo if w not in states}
-        return sorted(learned)
+        words = site_gen.load_learned()[1]
+        LOG["learned_source"] = {"repo_words": len(words)}
+        return list(words)
     except Exception as e:  # noqa: BLE001
         print(f"[WARN] 讀取學過的單字失敗: {e}", file=sys.stderr)
         return []

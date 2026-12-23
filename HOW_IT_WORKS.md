@@ -173,13 +173,10 @@ flowchart LR
 - 首頁會透過 GitHub 公開 API 讀取最近一次執行狀態：等待開始 → ⏳ 執行中（每 20 秒更新）→ ✓ 完成（提示重新整理）或 ✗ 失敗（附紀錄連結）。
 - 同一天重跑會覆蓋當天的新聞與單字；完成後 GitHub Pages 約需 1 分鐘部署。
 
-## 11. 跨裝置同步（GitHub Gist）
+## 11. 跨裝置同步（備份到 GitHub）
 
-- 所有「陌生／熟悉」標記（含修改時間）存在一個**私人 Gist** 的 `learned.json`。網站每次標記後約 2.5 秒自動上傳；打開網站或切回分頁時自動下載並合併（同一個單字以最後修改的為準）。
-- **讀取**不需要 Token；**上傳**需要 Token。Token 只存在該裝置的瀏覽器，請使用只有 Gist 權限的 fine-grained token，外洩也碰不到 repo。
-- 每天產生單字時，`main.py` 從 `config.yaml` 的 `vocab_sync.gist_id` 讀取 Gist，避開「熟悉」的字；Gist 沒有紀錄的字再參考 `docs/learned/` 的手動備份。
-- 設定：
-  1. GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token；Expiration 自訂；Repository access 選 **Public repositories (read-only)** 即可；Account permissions → **Gists：Read and write**。
-  2. 網站「我的單字」頁 → ☁️ 跨裝置同步 → 貼上 Token → 「還沒有 Gist？建立一個」，記下顯示的 Gist ID。
-  3. 把 Gist ID 填入 `config.yaml` 的 `vocab_sync.gist_id` 並 push；之後所有裝置自動使用這個 Gist。
-  4. 其他裝置：打開「我的單字」頁貼上 Token（只看不改的裝置可以不貼）。
+- 「陌生／熟悉」標記先存在該裝置的瀏覽器。
+- 在「我的單字」頁底部按「⇪ 備份到 GitHub」→ 開啟 GitHub 編輯頁（已填好所有熟悉單字）→ 按 **Commit changes**。清單存在 `docs/learned/*.txt`（只保留最新 5 份）。
+- Commit 之後，`.github/workflows/publish-learned.yml` 會自動重新產生網站（`docs/data/learned.json`），約一兩分鐘後其他裝置打開網站就會套用（以備份時間為準，之後在該裝置新標的字不受影響）。
+- 每天產生單字時，`main.py` 讀取最新一份 `docs/learned/*.txt`，請 Gemini 盡量避開這些字。
+- 不需要任何 Token 或金鑰。
