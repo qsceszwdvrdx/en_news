@@ -171,10 +171,10 @@ body.no-def .wrow .v-def,body.no-ex .wrow .ex,body.no-ex .wrow .meta{display:non
 .wtools input{flex:1;min-width:180px;font:inherit;font-size:.92rem;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
 .wmore{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:14px;color:var(--muted);font-size:.85rem}
 .empty{color:var(--muted);text-align:center;padding:30px 0}
-.gsbox{margin-top:22px;padding:12px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:.88rem}
-.gsbox summary{cursor:pointer;font-weight:700}
-.gsbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.gshelp{color:var(--muted);font-size:.8rem;margin:10px 0 0}
+.bk{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 0;padding:10px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.bk-txt{flex:1;min-width:200px;line-height:1.4}.bk-txt b{color:#d97706}.bk-txt small{display:block;color:var(--muted);font-size:.78rem}
+.bk-ok{color:var(--ok)}
+.bk .pill{white-space:nowrap}
 @media (max-width:640px){.bar-in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bar-in::-webkit-scrollbar{display:none}
   .bar-in>*{flex:none}.bar-in .spacer{display:none}.bar{padding:8px 16px}html{scroll-padding-top:64px}}
 @media (max-width:520px){.card-h{padding:16px 16px 2px}.sec{padding:12px 16px}.chip{max-width:170px}}
@@ -213,7 +213,7 @@ function vset(w,s){VS.words[vkey(w)]={s,t:Date.now()};vsave();
   if(!row){vrender();return}
   vmark();setTimeout(()=>row.classList.add('leaving'),450);setTimeout(vrender,900)}
 function vmark(){$$('[data-w]').forEach(el=>{const s=vstate(el.dataset.w);el.classList.toggle('learned',s==='learned');
-  el.querySelectorAll('.st button').forEach(b=>b.classList.toggle('on',b.dataset.s===s))})}
+  el.querySelectorAll('.st button').forEach(b=>b.classList.toggle('on',b.dataset.s===s))});bkUpdate()}
 function vrender(){if(window.renderWords)renderWords();else vmark()}
 function learnedList(){return Object.keys(VS.words).filter(w=>VS.words[w].s==='learned').sort()}
 async function vsync(){try{const r=await fetch('data/learned.json',{cache:'no-cache'});if(!r.ok)return;const d=await r.json();
@@ -224,9 +224,14 @@ async function vsync(){try{const r=await fetch('data/learned.json',{cache:'no-ca
 function ghSync(){const now=Date.now(),ws=learnedList();
   const name='docs/learned/'+new Date(now).toISOString().replace(/[-:]/g,'').slice(0,15)+'Z.txt';
   const body='# updated '+now+'\n'+ws.join('\n')+'\n';
+  try{localStorage.lastBackup=now}catch(e){}bkUpdate();
   window.open('https://github.com/qsceszwdvrdx/en_news/new/main?filename='+encodeURIComponent(name)+'&value='+encodeURIComponent(body),'_blank','noopener')}
-function copyLearned(btn){const t=learnedList().join('\n');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(
-  ()=>{btn.textContent='已複製 ✓';setTimeout(()=>btn.textContent='複製清單',1500)},()=>prompt('複製以下清單',t))}
+function bkUpdate(){const t=$('#bk-txt');if(!t)return;let lb=0;try{lb=+localStorage.lastBackup||0}catch(e){}
+  const base=Math.max(VS.synced||0,lb),pend=Object.values(VS.words).filter(x=>x.t>base).length,n=learnedList().length,
+    f=ms=>{const d=new Date(ms);return (d.getMonth()+1)+'/'+d.getDate()+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
+  t.innerHTML='熟悉 '+n+' 個 · '+(pend?'<b>'+pend+' 個變更還沒備份</b>':'<span class="bk-ok">已全部備份 ✓</span>')
+    +'<small>'+(base?'上次備份 '+f(base):'還沒備份過')+'</small>';
+  $('#bk-btn').className=pend?'pill runbtn':'pill'}
 document.addEventListener('click',e=>{const b=e.target.closest('.st button');if(!b)return;
   const h=b.closest('[data-w]');if(h)vset(h.dataset.w,b.dataset.s)});
 window.addEventListener('DOMContentLoaded',()=>{vrender();vsync();readMark();runStatus()});

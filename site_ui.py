@@ -176,10 +176,10 @@ body.no-def .wrow .v-def,body.no-ex .wrow .ex,body.no-ex .wrow .meta{display:non
 .wtools input{flex:1;min-width:180px;font:inherit;font-size:.92rem;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
 .wmore{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:14px;color:var(--muted);font-size:.85rem}
 .empty{color:var(--muted);text-align:center;padding:30px 0}
-.gsbox{margin-top:22px;padding:12px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:.88rem}
-.gsbox summary{cursor:pointer;font-weight:700}
-.gsbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.gshelp{color:var(--muted);font-size:.8rem;margin:10px 0 0}
+.bk{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 0;padding:10px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.bk-txt{flex:1;min-width:200px;line-height:1.4}.bk-txt b{color:#d97706}.bk-txt small{display:block;color:var(--muted);font-size:.78rem}
+.bk-ok{color:var(--ok)}
+.bk .pill{white-space:nowrap}
 @media (max-width:640px){.bar-in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bar-in::-webkit-scrollbar{display:none}
   .bar-in>*{flex:none}.bar-in .spacer{display:none}.bar{padding:8px 16px}html{scroll-padding-top:64px}}
 @media (max-width:520px){.card-h{padding:16px 16px 2px}.sec{padding:12px 16px}.chip{max-width:170px}}
@@ -220,7 +220,7 @@ function vset(w,s){VS.words[vkey(w)]={s,t:Date.now()};vsave();
   if(!row){vrender();return}
   vmark();setTimeout(()=>row.classList.add('leaving'),450);setTimeout(vrender,900)}
 function vmark(){$$('[data-w]').forEach(el=>{const s=vstate(el.dataset.w);el.classList.toggle('learned',s==='learned');
-  el.querySelectorAll('.st button').forEach(b=>b.classList.toggle('on',b.dataset.s===s))})}
+  el.querySelectorAll('.st button').forEach(b=>b.classList.toggle('on',b.dataset.s===s))});bkUpdate()}
 function vrender(){if(window.renderWords)renderWords();else vmark()}
 function learnedList(){return Object.keys(VS.words).filter(w=>VS.words[w].s==='learned').sort()}
 async function vsync(){try{const r=await fetch('data/learned.json',{cache:'no-cache'});if(!r.ok)return;const d=await r.json();
@@ -231,9 +231,14 @@ async function vsync(){try{const r=await fetch('data/learned.json',{cache:'no-ca
 function ghSync(){const now=Date.now(),ws=learnedList();
   const name='docs/learned/'+new Date(now).toISOString().replace(/[-:]/g,'').slice(0,15)+'Z.txt';
   const body='# updated '+now+'\\n'+ws.join('\\n')+'\\n';
+  try{localStorage.lastBackup=now}catch(e){}bkUpdate();
   window.open('https://github.com/qsceszwdvrdx/en_news/new/main?filename='+encodeURIComponent(name)+'&value='+encodeURIComponent(body),'_blank','noopener')}
-function copyLearned(btn){const t=learnedList().join('\\n');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(
-  ()=>{btn.textContent='已複製 ✓';setTimeout(()=>btn.textContent='複製清單',1500)},()=>prompt('複製以下清單',t))}
+function bkUpdate(){const t=$('#bk-txt');if(!t)return;let lb=0;try{lb=+localStorage.lastBackup||0}catch(e){}
+  const base=Math.max(VS.synced||0,lb),pend=Object.values(VS.words).filter(x=>x.t>base).length,n=learnedList().length,
+    f=ms=>{const d=new Date(ms);return (d.getMonth()+1)+'/'+d.getDate()+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
+  t.innerHTML='熟悉 '+n+' 個 · '+(pend?'<b>'+pend+' 個變更還沒備份</b>':'<span class="bk-ok">已全部備份 ✓</span>')
+    +'<small>'+(base?'上次備份 '+f(base):'還沒備份過')+'</small>';
+  $('#bk-btn').className=pend?'pill runbtn':'pill'}
 document.addEventListener('click',e=>{const b=e.target.closest('.st button');if(!b)return;
   const h=b.closest('[data-w]');if(h)vset(h.dataset.w,b.dataset.s)});
 window.addEventListener('DOMContentLoaded',()=>{vrender();vsync();readMark();runStatus()});
@@ -529,6 +534,8 @@ def render_words(words: list[dict], days: list[str]) -> str:
     body = ('<div class="top"><a class="brand" href="index.html">每日新聞 × 單字<small>Daily News &amp; Vocabulary</small></a>'
             '<div class="daynav"><a class="pill" href="games.html">🎮 小遊戲</a><a class="pill" href="index.html">← 回首頁</a></div></div>'
             '<div class="hero"><h1>我的單字</h1><p class="sub">標記為「熟悉」的單字，之後產生單字時會盡量避開，多選陌生的單字</p></div>'
+            '<div class="bk"><div class="bk-txt" id="bk-txt"></div>'
+            '<button id="bk-btn" class="pill" onclick="ghSync()" title="開啟 GitHub，按 Commit changes 完成備份；之後其他裝置和每天的新單字都會套用">⇪ 備份到 GitHub</button></div>'
             f'<div class="tabs"><button data-t="new" onclick="setTab(\'new\')" title="陌生">{ICON_NEW}陌生<b id="cnt-new">0</b></button>'
             f'<button data-t="learned" onclick="setTab(\'learned\')" title="熟悉">{ICON_DONE}熟悉<b id="cnt-learned">0</b></button><span class="spacer"></span>'
             '<label class="toggle"><input type="checkbox" id="opt-def" onchange="opt()">英文解釋</label>'
@@ -536,11 +543,6 @@ def render_words(words: list[dict], days: list[str]) -> str:
             '<label class="toggle"><input type="checkbox" id="zh" checked onchange="mode()">顯示中文</label></div>'
             '<div class="wtools"><input type="search" id="wq" placeholder="搜尋單字或中文…" oninput="setQ(this.value)" autocomplete="off"></div>'
             '<div class="wlist" id="wlist"></div><div class="wmore" id="wmore"></div>'
-            '<details class="gsbox"><summary>☁️ 備份與跨裝置同步</summary>'
-            '<p class="gshelp">標記會先存在這台裝置。按下面的按鈕會開啟 GitHub，確認「Commit changes」後，'
-            '網站會自動更新、其他裝置打開就會套用，每天產生單字時也會避開「熟悉」的字。</p>'
-            '<div class="gsbtns"><button class="pill runbtn" onclick="ghSync()">⇪ 備份到 GitHub</button>'
-            '<button class="pill" onclick="copyLearned(this)">複製熟悉清單</button></div></details>'
             f'<script>const WORDS={data};const DAYS=new Set({days_js});const ICON={icon};const PLAYI={json.dumps(ICON_PLAY)};const ST={json.dumps(ST)};{WORDS_JS}</script>')
     return page("我的單字 · 每日新聞 × 單字", body, "陌生與熟悉的單字清單")
 
