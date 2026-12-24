@@ -1,0 +1,523 @@
+{
+ "date": "2026-12-24",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+   "title_zh": "俄羅斯在耶誕停火前襲擊烏克蘭，造成至少 19 人喪生",
+   "summary_en": "Russia attacked Ukraine with missiles and drones before a scheduled holiday ceasefire. The strikes caused power outages in Kyiv and killed at least 19 people across the country. It was one of the heaviest assaults on the capital in recent weeks.",
+   "summary_zh": "俄羅斯在預定的節日停火生效前，以飛彈與無人機襲擊烏克蘭。這次空襲導致基輔停電，並在全國造成至少 19 人喪生。這是最近幾週對該國首都最嚴重的襲擊之一。",
+   "why_important_en": "The deadly attacks occurred right before a planned truce, showing that the conflict remains violent and unpredictable. It also caused severe disruptions to power and daily life in Ukraine.",
+   "why_important_zh": "這場致命襲擊發生在預定停火生效前夕，顯示衝突依然激烈且難以預測。這也對烏克蘭的電力供應與日常生活造成了嚴重破壞。",
+   "vocab": [
+    {
+     "word": "strike",
+     "pos": "n.",
+     "kk": "[straɪk]",
+     "meaning_zh": "罷工；襲擊",
+     "definition_en": "a sudden attack, or a period when workers stop working",
+     "sentence_en": "The train drivers decided to go on strike next Monday morning.",
+     "sentence_zh": "火車司機決定下週一上午發動罷工。",
+     "synonyms": [
+      "attack",
+      "walkout"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "go on strike",
+      "air strike"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "holiday",
+     "pos": "n.",
+     "kk": "[ˈhɑləˌde]",
+     "meaning_zh": "假期；節日",
+     "definition_en": "a day of rest when people do not go to work or school",
+     "sentence_en": "Our office will be closed next Monday for a national holiday.",
+     "sentence_zh": "我們辦公室下週一因國定假日將暫停開放。",
+     "synonyms": [
+      "vacation",
+      "break"
+     ],
+     "antonyms": [
+      "workday"
+     ],
+     "collocations": [
+      "public holiday",
+      "take a holiday"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "wave",
+     "pos": "n.",
+     "kk": "[wev]",
+     "meaning_zh": "一波；一批",
+     "definition_en": "a sudden increase or group of things happening together",
+     "sentence_en": "The store welcomed a new wave of customers during lunch hour.",
+     "sentence_zh": "這家店在午餐時間迎來了一批新顧客。",
+     "synonyms": [
+      "surge",
+      "flow"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "heat wave",
+      "wave of"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "overnight",
+     "pos": "adv.",
+     "kk": "[ˌoʊvɚˈnaɪt]",
+     "meaning_zh": "徹夜；一夜之間",
+     "definition_en": "happening during the night or very quickly",
+     "sentence_en": "Could you please send this package by overnight delivery to our client?",
+     "sentence_zh": "你能用隔夜快遞把這個包裹寄給我們的客戶嗎？",
+     "synonyms": [
+      "suddenly"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "stay overnight",
+      "overnight delivery"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+   "title_zh": "SpaceX 表示因未經授權使用無人機而限制烏克蘭的星鏈網速",
+   "summary_en": "SpaceX placed speed limits on Starlink satellite internet in Ukraine in October. The company took this action because it suspected unauthorised drone use. This restriction led to arguments involving Ukrainian leaders, the White House, and Elon Musk.",
+   "summary_zh": "SpaceX 於十月份對烏克蘭的星鏈衛星網路實施了網速限制。該公司採取這項措施是因為懷疑有無人機在未經授權下使用該網路。這項限制引發了烏克蘭領導人、白宮與馬斯克之間的爭論。",
+   "why_important_en": "Starlink is essential for communication in Ukraine, so slowing it down creates serious operational problems. It also shows the influence private tech companies have during a major war.",
+   "why_important_zh": "星鏈對烏克蘭的通訊至關重要，因此降低網速會造成嚴重的運作問題。這也展現了民間科技公司在重大戰爭中所擁有的影響力。",
+   "vocab": [
+    {
+     "word": "access",
+     "pos": "n.",
+     "kk": "[ˈæksɛs]",
+     "meaning_zh": "使用權；進入途徑",
+     "definition_en": "the right or ability to enter or use something",
+     "sentence_en": "Employees need an ID card to gain access to the conference room.",
+     "sentence_zh": "員工需要識別證才能進入會議室。",
+     "synonyms": [
+      "entry",
+      "admission"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "gain access",
+      "have access to"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "limit",
+     "pos": "n.",
+     "kk": "[ˈlɪmɪt]",
+     "meaning_zh": "限制；上限",
+     "definition_en": "the greatest amount or speed that is allowed",
+     "sentence_en": "There is a weight limit of twenty kilograms for checked baggage.",
+     "sentence_zh": "托運行李有二十公斤的重量限制。",
+     "synonyms": [
+      "restriction",
+      "maximum"
+     ],
+     "antonyms": [
+      "minimum"
+     ],
+     "collocations": [
+      "speed limit",
+      "time limit"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "dispute",
+     "pos": "n.",
+     "kk": "[dɪˈspjut]",
+     "meaning_zh": "爭端；爭執",
+     "definition_en": "an argument or disagreement between people or groups",
+     "sentence_en": "The customer service manager helped solve the billing dispute very quickly.",
+     "sentence_zh": "客服經理迅速協助解決了這筆帳單爭端。",
+     "synonyms": [
+      "disagreement",
+      "conflict"
+     ],
+     "antonyms": [
+      "agreement"
+     ],
+     "collocations": [
+      "settle a dispute",
+      "trade dispute"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "speed",
+     "pos": "n.",
+     "kk": "[spid]",
+     "meaning_zh": "速度",
+     "definition_en": "the rate at which someone or something moves or operates",
+     "sentence_en": "You should reduce your driving speed when the road is wet.",
+     "sentence_zh": "當路面潮濕時，你應該降低行車速度。",
+     "synonyms": [
+      "pace",
+      "rate"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "high speed",
+      "top speed"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+   "title_zh": "川普在與艾森科特首次會面後表示「尚無針對伊朗的立即計畫」",
+   "summary_en": "Donald Trump met with Israel's new prime minister, Gadi Eisenkot, at Mar-a-Lago. They held private talks about US aid and foreign policy. Trump told reporters that there is no immediate plan for military action against Iran.",
+   "summary_zh": "唐納·川普在海湖莊園會見了以色列新任總理加迪·艾森科特。他們就美國援助與外交政策進行了私人會談。川普隨後向記者表示，目前沒有對伊朗採取軍事行動的立即計畫。",
+   "why_important_en": "Israel recently changed its leadership, which could affect policies in the Middle East. The meeting gives early clues about how the US and Israel will handle relations with Iran.",
+   "why_important_zh": "以色列最近更換了領導層，這可能會影響其在中東的各項政策。這次會面為美以兩國未來如何處理對伊朗的關係提供了初步線索。",
+   "vocab": [
+    {
+     "word": "private",
+     "pos": "adj.",
+     "kk": "[ˈpraɪvɪt]",
+     "meaning_zh": "私人的；不公開的",
+     "definition_en": "for the use of only one person or group, not public",
+     "sentence_en": "The manager asked to have a private conversation in her office.",
+     "sentence_zh": "經理要求在她的辦公室進行一場私人談話。",
+     "synonyms": [
+      "personal",
+      "confidential"
+     ],
+     "antonyms": [
+      "public"
+     ],
+     "collocations": [
+      "private room",
+      "private sector"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "aid",
+     "pos": "n.",
+     "kk": "[ed]",
+     "meaning_zh": "援助；幫助",
+     "definition_en": "money, food, or other help given to people in need",
+     "sentence_en": "The organization collected clothes and food to provide aid to homeless people.",
+     "sentence_zh": "該機構募集了衣物與食物，以向無家可歸者提供援助。",
+     "synonyms": [
+      "help",
+      "assistance"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "financial aid",
+      "first aid"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "election",
+     "pos": "n.",
+     "kk": "[ɪˈlɛkʃən]",
+     "meaning_zh": "選舉",
+     "definition_en": "a time when people vote to choose an official leader",
+     "sentence_en": "All staff members will vote in the committee election tomorrow.",
+     "sentence_zh": "所有員工明天都將在委員會選舉中進行投票。",
+     "synonyms": [
+      "vote",
+      "poll"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "win an election",
+      "general election"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "shift",
+     "pos": "n.",
+     "kk": "[ʃɪft]",
+     "meaning_zh": "改變；輪班",
+     "definition_en": "a change in idea or position, or a period of work",
+     "sentence_en": "My brother works the night shift at a downtown hotel.",
+     "sentence_zh": "我哥哥在市中心的一家飯店值夜班。",
+     "synonyms": [
+      "change",
+      "turn"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "night shift",
+      "shift in"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "title_zh": "好萊塢在「非凡」影星克林·伊斯威特享耆壽 96 歲逝世後深情緬懷",
+   "summary_en": "Hollywood is remembering Clint Eastwood following his death at the age of 96. Famous stars like Arnold Schwarzenegger paid tribute to the acclaimed actor and director. He is remembered as an extraordinary figure in cinema.",
+   "summary_zh": "在克林·伊斯威特享耆壽 96 歲辭世後，好萊塢正深情緬懷他。阿諾·史瓦辛格等知名影星紛紛向這位備受讚譽的演員兼導演致敬。他被大家銘記為影壇的一位非凡人物。",
+   "why_important_en": "Clint Eastwood was one of the most famous actors and directors in cinema history. His death marks the passing of a legendary Hollywood icon.",
+   "why_important_zh": "克林·伊斯威特是電影史上最著名的演員兼導演之一。他的離世象徵著好萊塢一位傳奇代表人物的謝幕。",
+   "vocab": [
+    {
+     "word": "remember",
+     "pos": "v.",
+     "kk": "[rɪˈmɛmbɚ]",
+     "meaning_zh": "記得；紀念",
+     "definition_en": "to keep someone or something in your mind",
+     "sentence_en": "Please remember to turn off the lights before leaving the room.",
+     "sentence_zh": "離開房間前請記得隨手關燈。",
+     "synonyms": [
+      "recall"
+     ],
+     "antonyms": [
+      "forget"
+     ],
+     "collocations": [
+      "remember to",
+      "remember that"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "star",
+     "pos": "n.",
+     "kk": "[stɑr]",
+     "meaning_zh": "明星；名流",
+     "definition_en": "a famous and successful actor, musician, or sports player",
+     "sentence_en": "She became a pop star after winning the singing contest last year.",
+     "sentence_zh": "她在去年贏得歌唱比賽後成了一位流行明星。",
+     "synonyms": [
+      "celebrity"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "movie star",
+      "pop star"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "director",
+     "pos": "n.",
+     "kk": "[dəˈrɛktɚ]",
+     "meaning_zh": "導演；主管",
+     "definition_en": "a person in charge of a film or an organization",
+     "sentence_en": "The sales director scheduled a team meeting for tomorrow afternoon.",
+     "sentence_zh": "業務總監安排了明天下午召開團隊會議。",
+     "synonyms": [
+      "manager",
+      "supervisor"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "board of directors",
+      "managing director"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "extraordinary",
+     "pos": "adj.",
+     "kk": "[ɪkˈstrɔrdnˌɛri]",
+     "meaning_zh": "非凡的；卓越的",
+     "definition_en": "very unusual, special, or much better than normal",
+     "sentence_en": "The young chef showed extraordinary cooking talent at the dinner party.",
+     "sentence_zh": "這位年輕廚師在晚宴上展現了非凡的烹飪天賦。",
+     "synonyms": [
+      "remarkable",
+      "exceptional"
+     ],
+     "antonyms": [
+      "ordinary",
+      "common"
+     ],
+     "collocations": [
+      "extraordinary talent",
+      "extraordinary result"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "title_zh": "洪水受困玻利維亞礦工，聖嬰現象肆虐致巴拉圭宣布進入災難狀態",
+   "summary_en": "Heavy flash floods trapped dozens of workers in a Bolivian mine, leaving at least two dead. At the same time, Paraguay declared a disaster after storms displaced tens of thousands of families. These severe weather events were caused by an unusually powerful El Niño.",
+   "summary_zh": "強烈的暴洪將數十名工人困在玻利維亞的一處礦坑中，造成至少兩人死亡。與此同時，因暴風雨迫使數萬個家庭流離失所，巴拉圭宣布進入災難狀態。這些惡劣天氣是由一場異常強烈的聖嬰現象所引起的。",
+   "why_important_en": "Extreme weather is causing loss of life and displacing thousands of people across South America. It highlights how natural disasters can quickly threaten vulnerable workers and communities.",
+   "why_important_zh": "極端天氣正在南美洲造成人員傷亡，並迫使數萬人離開家園。這突顯了自然災害如何迅速威脅到弱勢勞工與社區的安全。",
+   "vocab": [
+    {
+     "word": "flood",
+     "pos": "n.",
+     "kk": "[flʌd]",
+     "meaning_zh": "洪水；水災",
+     "definition_en": "a large amount of water covering an area that is usually dry",
+     "sentence_en": "Heavy rain caused a flood in the basement of our apartment building.",
+     "sentence_zh": "大雨導致我們公寓大樓的地下室淹水。",
+     "synonyms": [
+      "deluge",
+      "inundation"
+     ],
+     "antonyms": [
+      "drought"
+     ],
+     "collocations": [
+      "flash flood",
+      "flood damage"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "trap",
+     "pos": "v.",
+     "kk": "[træp]",
+     "meaning_zh": "使困住；使受困",
+     "definition_en": "to keep someone in a place they cannot escape from",
+     "sentence_en": "Several passengers were trapped in the elevator when the power went out.",
+     "sentence_zh": "停電時，有幾位乘客被困在電梯裡。",
+     "synonyms": [
+      "catch",
+      "confine"
+     ],
+     "antonyms": [
+      "free",
+      "release"
+     ],
+     "collocations": [
+      "be trapped in",
+      "trap inside"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "disaster",
+     "pos": "n.",
+     "kk": "[dɪˈzæstɚ]",
+     "meaning_zh": "災難；災害",
+     "definition_en": "a sudden bad event that causes great damage or suffering",
+     "sentence_en": "The insurance company covers losses caused by natural disasters like earthquakes.",
+     "sentence_zh": "這家保險公司承保地震等自然災害所造成的損失。",
+     "synonyms": [
+      "catastrophe",
+      "tragedy"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "natural disaster",
+      "declare a disaster"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "climate",
+     "pos": "n.",
+     "kk": "[ˈklaɪmɪt]",
+     "meaning_zh": "氣候",
+     "definition_en": "the general weather conditions of an area over a long period",
+     "sentence_en": "Hawaii has a warm climate that attracts millions of visitors each year.",
+     "sentence_zh": "夏威夷氣候溫暖，每年吸引數百萬名遊客。",
+     "synonyms": [
+      "weather"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "climate change",
+      "mild climate"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-24/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-24/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-24/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-24/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-24/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-24/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-24/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-24/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-24/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-24/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-24/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-24/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-24/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-24/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-24/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-24/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-24/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-24/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-24/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-24/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-24/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-24/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-24/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-24/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-24/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-24/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-24/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-24/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-24/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-24/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-24/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-24/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-24/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-24/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-24/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-24/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-24/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-24/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-24/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-24/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-24/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-24/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-24/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-24/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-24/n5-w4-ex.mp3"
+ }
+}

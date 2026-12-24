@@ -1,5 +1,483 @@
 [
 {
+"w": "strike",
+"pos": "n.",
+"kk": "[straɪk]",
+"zh": "罷工；襲擊",
+"def": "a sudden attack, or a period when workers stop working",
+"ex": "The train drivers decided to go on strike next Monday morning.",
+"exzh": "火車司機決定下週一上午發動罷工。",
+"a": "audio/2026-12-24/n1-w1.mp3",
+"d": [
+[
+"2026-12-24",
+1
+],
+[
+"2026-12-17",
+1
+],
+[
+"2026-12-04",
+5
+],
+[
+"2026-11-29",
+1
+]
+],
+"syn": [
+"attack",
+"walkout"
+],
+"ant": []
+},
+{
+"w": "access",
+"pos": "n.",
+"kk": "[ˈæksɛs]",
+"zh": "使用權；進入途徑",
+"def": "the right or ability to enter or use something",
+"ex": "Employees need an ID card to gain access to the conference room.",
+"exzh": "員工需要識別證才能進入會議室。",
+"a": "audio/2026-12-24/n2-w1.mp3",
+"d": [
+[
+"2026-12-24",
+2
+],
+[
+"2026-12-14",
+4
+],
+[
+"2026-11-28",
+2
+],
+[
+"2026-11-15",
+2
+],
+[
+"2026-11-13",
+5
+]
+],
+"syn": [
+"entry",
+"admission"
+],
+"ant": []
+},
+{
+"w": "shift",
+"pos": "n.",
+"kk": "[ʃɪft]",
+"zh": "改變；輪班",
+"def": "a change in idea or position, or a period of work",
+"ex": "My brother works the night shift at a downtown hotel.",
+"exzh": "我哥哥在市中心的一家飯店值夜班。",
+"a": "audio/2026-12-24/n3-w4.mp3",
+"d": [
+[
+"2026-12-24",
+3
+],
+[
+"2026-12-11",
+1
+]
+],
+"syn": [
+"change",
+"turn"
+],
+"ant": []
+},
+{
+"w": "election",
+"pos": "n.",
+"kk": "[ɪˈlɛkʃən]",
+"zh": "選舉",
+"def": "a time when people vote to choose an official leader",
+"ex": "All staff members will vote in the committee election tomorrow.",
+"exzh": "所有員工明天都將在委員會選舉中進行投票。",
+"a": "audio/2026-12-24/n3-w3.mp3",
+"d": [
+[
+"2026-12-24",
+3
+],
+[
+"2026-12-04",
+3
+],
+[
+"2026-11-30",
+4
+]
+],
+"syn": [
+"vote",
+"poll"
+],
+"ant": []
+},
+{
+"w": "extraordinary",
+"pos": "adj.",
+"kk": "[ɪkˈstrɔrdnˌɛri]",
+"zh": "非凡的；卓越的",
+"def": "very unusual, special, or much better than normal",
+"ex": "The young chef showed extraordinary cooking talent at the dinner party.",
+"exzh": "這位年輕廚師在晚宴上展現了非凡的烹飪天賦。",
+"a": "audio/2026-12-24/n4-w4.mp3",
+"d": [
+[
+"2026-12-24",
+4
+],
+[
+"2026-11-29",
+5
+]
+],
+"syn": [
+"remarkable",
+"exceptional"
+],
+"ant": [
+"ordinary",
+"common"
+]
+},
+{
+"w": "holiday",
+"pos": "n.",
+"kk": "[ˈhɑləˌde]",
+"zh": "假期；節日",
+"def": "a day of rest when people do not go to work or school",
+"ex": "Our office will be closed next Monday for a national holiday.",
+"exzh": "我們辦公室下週一因國定假日將暫停開放。",
+"a": "audio/2026-12-24/n1-w2.mp3",
+"d": [
+[
+"2026-12-24",
+1
+]
+],
+"syn": [
+"vacation",
+"break"
+],
+"ant": [
+"workday"
+]
+},
+{
+"w": "wave",
+"pos": "n.",
+"kk": "[wev]",
+"zh": "一波；一批",
+"def": "a sudden increase or group of things happening together",
+"ex": "The store welcomed a new wave of customers during lunch hour.",
+"exzh": "這家店在午餐時間迎來了一批新顧客。",
+"a": "audio/2026-12-24/n1-w3.mp3",
+"d": [
+[
+"2026-12-24",
+1
+]
+],
+"syn": [
+"surge",
+"flow"
+],
+"ant": []
+},
+{
+"w": "overnight",
+"pos": "adv.",
+"kk": "[ˌoʊvɚˈnaɪt]",
+"zh": "徹夜；一夜之間",
+"def": "happening during the night or very quickly",
+"ex": "Could you please send this package by overnight delivery to our client?",
+"exzh": "你能用隔夜快遞把這個包裹寄給我們的客戶嗎？",
+"a": "audio/2026-12-24/n1-w4.mp3",
+"d": [
+[
+"2026-12-24",
+1
+]
+],
+"syn": [
+"suddenly"
+],
+"ant": []
+},
+{
+"w": "limit",
+"pos": "n.",
+"kk": "[ˈlɪmɪt]",
+"zh": "限制；上限",
+"def": "the greatest amount or speed that is allowed",
+"ex": "There is a weight limit of twenty kilograms for checked baggage.",
+"exzh": "托運行李有二十公斤的重量限制。",
+"a": "audio/2026-12-24/n2-w2.mp3",
+"d": [
+[
+"2026-12-24",
+2
+]
+],
+"syn": [
+"restriction",
+"maximum"
+],
+"ant": [
+"minimum"
+]
+},
+{
+"w": "dispute",
+"pos": "n.",
+"kk": "[dɪˈspjut]",
+"zh": "爭端；爭執",
+"def": "an argument or disagreement between people or groups",
+"ex": "The customer service manager helped solve the billing dispute very quickly.",
+"exzh": "客服經理迅速協助解決了這筆帳單爭端。",
+"a": "audio/2026-12-24/n2-w3.mp3",
+"d": [
+[
+"2026-12-24",
+2
+]
+],
+"syn": [
+"disagreement",
+"conflict"
+],
+"ant": [
+"agreement"
+]
+},
+{
+"w": "speed",
+"pos": "n.",
+"kk": "[spid]",
+"zh": "速度",
+"def": "the rate at which someone or something moves or operates",
+"ex": "You should reduce your driving speed when the road is wet.",
+"exzh": "當路面潮濕時，你應該降低行車速度。",
+"a": "audio/2026-12-24/n2-w4.mp3",
+"d": [
+[
+"2026-12-24",
+2
+]
+],
+"syn": [
+"pace",
+"rate"
+],
+"ant": []
+},
+{
+"w": "private",
+"pos": "adj.",
+"kk": "[ˈpraɪvɪt]",
+"zh": "私人的；不公開的",
+"def": "for the use of only one person or group, not public",
+"ex": "The manager asked to have a private conversation in her office.",
+"exzh": "經理要求在她的辦公室進行一場私人談話。",
+"a": "audio/2026-12-24/n3-w1.mp3",
+"d": [
+[
+"2026-12-24",
+3
+]
+],
+"syn": [
+"personal",
+"confidential"
+],
+"ant": [
+"public"
+]
+},
+{
+"w": "aid",
+"pos": "n.",
+"kk": "[ed]",
+"zh": "援助；幫助",
+"def": "money, food, or other help given to people in need",
+"ex": "The organization collected clothes and food to provide aid to homeless people.",
+"exzh": "該機構募集了衣物與食物，以向無家可歸者提供援助。",
+"a": "audio/2026-12-24/n3-w2.mp3",
+"d": [
+[
+"2026-12-24",
+3
+]
+],
+"syn": [
+"help",
+"assistance"
+],
+"ant": []
+},
+{
+"w": "remember",
+"pos": "v.",
+"kk": "[rɪˈmɛmbɚ]",
+"zh": "記得；紀念",
+"def": "to keep someone or something in your mind",
+"ex": "Please remember to turn off the lights before leaving the room.",
+"exzh": "離開房間前請記得隨手關燈。",
+"a": "audio/2026-12-24/n4-w1.mp3",
+"d": [
+[
+"2026-12-24",
+4
+]
+],
+"syn": [
+"recall"
+],
+"ant": [
+"forget"
+]
+},
+{
+"w": "star",
+"pos": "n.",
+"kk": "[stɑr]",
+"zh": "明星；名流",
+"def": "a famous and successful actor, musician, or sports player",
+"ex": "She became a pop star after winning the singing contest last year.",
+"exzh": "她在去年贏得歌唱比賽後成了一位流行明星。",
+"a": "audio/2026-12-24/n4-w2.mp3",
+"d": [
+[
+"2026-12-24",
+4
+]
+],
+"syn": [
+"celebrity"
+],
+"ant": []
+},
+{
+"w": "director",
+"pos": "n.",
+"kk": "[dəˈrɛktɚ]",
+"zh": "導演；主管",
+"def": "a person in charge of a film or an organization",
+"ex": "The sales director scheduled a team meeting for tomorrow afternoon.",
+"exzh": "業務總監安排了明天下午召開團隊會議。",
+"a": "audio/2026-12-24/n4-w3.mp3",
+"d": [
+[
+"2026-12-24",
+4
+]
+],
+"syn": [
+"manager",
+"supervisor"
+],
+"ant": []
+},
+{
+"w": "flood",
+"pos": "n.",
+"kk": "[flʌd]",
+"zh": "洪水；水災",
+"def": "a large amount of water covering an area that is usually dry",
+"ex": "Heavy rain caused a flood in the basement of our apartment building.",
+"exzh": "大雨導致我們公寓大樓的地下室淹水。",
+"a": "audio/2026-12-24/n5-w1.mp3",
+"d": [
+[
+"2026-12-24",
+5
+]
+],
+"syn": [
+"deluge",
+"inundation"
+],
+"ant": [
+"drought"
+]
+},
+{
+"w": "trap",
+"pos": "v.",
+"kk": "[træp]",
+"zh": "使困住；使受困",
+"def": "to keep someone in a place they cannot escape from",
+"ex": "Several passengers were trapped in the elevator when the power went out.",
+"exzh": "停電時，有幾位乘客被困在電梯裡。",
+"a": "audio/2026-12-24/n5-w2.mp3",
+"d": [
+[
+"2026-12-24",
+5
+]
+],
+"syn": [
+"catch",
+"confine"
+],
+"ant": [
+"free",
+"release"
+]
+},
+{
+"w": "disaster",
+"pos": "n.",
+"kk": "[dɪˈzæstɚ]",
+"zh": "災難；災害",
+"def": "a sudden bad event that causes great damage or suffering",
+"ex": "The insurance company covers losses caused by natural disasters like earthquakes.",
+"exzh": "這家保險公司承保地震等自然災害所造成的損失。",
+"a": "audio/2026-12-24/n5-w3.mp3",
+"d": [
+[
+"2026-12-24",
+5
+]
+],
+"syn": [
+"catastrophe",
+"tragedy"
+],
+"ant": []
+},
+{
+"w": "climate",
+"pos": "n.",
+"kk": "[ˈklaɪmɪt]",
+"zh": "氣候",
+"def": "the general weather conditions of an area over a long period",
+"ex": "Hawaii has a warm climate that attracts millions of visitors each year.",
+"exzh": "夏威夷氣候溫暖，每年吸引數百萬名遊客。",
+"a": "audio/2026-12-24/n5-w4.mp3",
+"d": [
+[
+"2026-12-24",
+5
+]
+],
+"syn": [
+"weather"
+],
+"ant": []
+},
+{
 "w": "target",
 "pos": "n.",
 "kk": "[ˈtɑːrɡɪt]",
@@ -2336,6 +2814,9 @@
 "syn": [
 "arrange",
 "plan"
+],
+"ant": [
+"cancel"
 ]
 },
 {
@@ -2359,6 +2840,9 @@
 ],
 "syn": [
 "penalty"
+],
+"ant": [
+"reward"
 ]
 },
 {
@@ -2379,6 +2863,10 @@
 "syn": [
 "permission",
 "agreement"
+],
+"ant": [
+"disapproval",
+"rejection"
 ]
 },
 {
@@ -2399,6 +2887,9 @@
 "syn": [
 "discussion",
 "argument"
+],
+"ant": [
+"agreement"
 ]
 },
 {
@@ -2419,6 +2910,9 @@
 "syn": [
 "contract",
 "deal"
+],
+"ant": [
+"disagreement"
 ]
 },
 {
@@ -2439,6 +2933,10 @@
 "syn": [
 "found",
 "set up"
+],
+"ant": [
+"destroy",
+"close"
 ]
 },
 {
@@ -2459,6 +2957,9 @@
 "syn": [
 "substitute",
 "swap"
+],
+"ant": [
+"keep"
 ]
 },
 {
@@ -2479,6 +2980,10 @@
 "syn": [
 "hiring",
 "employment"
+],
+"ant": [
+"firing",
+"dismissal"
 ]
 },
 {
@@ -2499,7 +3004,8 @@
 "syn": [
 "inspector",
 "controller"
-]
+],
+"ant": []
 },
 {
 "w": "feature",
@@ -2519,7 +3025,8 @@
 "syn": [
 "characteristic",
 "function"
-]
+],
+"ant": []
 },
 {
 "w": "wealth",
@@ -2539,6 +3046,9 @@
 "syn": [
 "riches",
 "fortune"
+],
+"ant": [
+"poverty"
 ]
 },
 {
@@ -2563,6 +3073,10 @@
 "syn": [
 "specialist",
 "professional"
+],
+"ant": [
+"beginner",
+"amateur"
 ]
 },
 {
@@ -2587,6 +3101,10 @@
 "syn": [
 "keep",
 "preserve"
+],
+"ant": [
+"change",
+"destroy"
 ]
 },
 {
@@ -2611,7 +3129,8 @@
 "syn": [
 "exchange",
 "trade"
-]
+],
+"ant": []
 },
 {
 "w": "role",
@@ -2635,35 +3154,8 @@
 "syn": [
 "function",
 "part"
-]
-},
-{
-"w": "strike",
-"pos": "n.",
-"kk": "[straɪk]",
-"zh": "攻擊、空襲",
-"def": "A sudden attack, often from the air.",
-"ex": "The workers went on strike for better pay.",
-"exzh": "工人們為了爭取更好的薪資而罷工。",
-"a": "audio/2026-12-17/n1-w1.mp3",
-"d": [
-[
-"2026-12-17",
-1
 ],
-[
-"2026-12-04",
-5
-],
-[
-"2026-11-29",
-1
-]
-],
-"syn": [
-"attack",
-"assault"
-]
+"ant": []
 },
 {
 "w": "lawsuit",
@@ -2691,7 +3183,8 @@
 "syn": [
 "case",
 "legal action"
-]
+],
+"ant": []
 },
 {
 "w": "attend",
@@ -2715,6 +3208,10 @@
 "syn": [
 "participate",
 "be present at"
+],
+"ant": [
+"miss",
+"skip"
 ]
 },
 {
@@ -2739,7 +3236,8 @@
 "syn": [
 "petition",
 "plea"
-]
+],
+"ant": []
 },
 {
 "w": "wounded",
@@ -2763,6 +3261,10 @@
 "syn": [
 "injured",
 "hurt"
+],
+"ant": [
+"unhurt",
+"healthy"
 ]
 },
 {
@@ -2783,7 +3285,8 @@
 "syn": [
 "judgment",
 "decision"
-]
+],
+"ant": []
 },
 {
 "w": "jury",
@@ -2803,7 +3306,8 @@
 "syn": [
 "panel",
 "judges"
-]
+],
+"ant": []
 },
 {
 "w": "award",
@@ -2823,6 +3327,10 @@
 "syn": [
 "prize",
 "compensation"
+],
+"ant": [
+"penalty",
+"fine"
 ]
 },
 {
@@ -2843,7 +3351,8 @@
 "syn": [
 "representative",
 "delegate"
-]
+],
+"ant": []
 },
 {
 "w": "start",
@@ -2863,6 +3372,10 @@
 "syn": [
 "beginning",
 "commencement"
+],
+"ant": [
+"end",
+"finish"
 ]
 },
 {
@@ -2883,6 +3396,9 @@
 "syn": [
 "pressing",
 "immediate"
+],
+"ant": [
+"unimportant"
 ]
 },
 {
@@ -2903,6 +3419,10 @@
 "syn": [
 "unjust",
 "biased"
+],
+"ant": [
+"fair",
+"equal"
 ]
 },
 {
@@ -2913,7 +3433,7 @@
 "def": "an important official meeting between leaders of governments",
 "ex": "The company will hold a global sales summit in Tokyo next month.",
 "exzh": "該公司下個月將在東京舉行全球業務高峰會。",
-"a": "audio/2026-12-16/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -2935,7 +3455,8 @@
 "syn": [
 "conference",
 "meeting"
-]
+],
+"ant": []
 },
 {
 "w": "serve",
@@ -2945,7 +3466,7 @@
 "def": "to spend time working for an organization or doing official duties",
 "ex": "David served as the branch manager for more than five years.",
 "exzh": "大衛擔任分行經理超過五年。",
-"a": "audio/2026-12-16/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -2963,7 +3484,8 @@
 "syn": [
 "work",
 "function"
-]
+],
+"ant": []
 },
 {
 "w": "announce",
@@ -2973,7 +3495,7 @@
 "def": "to tell people something officially or publicly",
 "ex": "The flight attendant announced that our plane would land soon.",
 "exzh": "空服員宣布我們的飛機即將降落。",
-"a": "audio/2026-12-16/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -2991,6 +3513,10 @@
 "syn": [
 "declare",
 "state"
+],
+"ant": [
+"hide",
+"conceal"
 ]
 },
 {
@@ -3001,7 +3527,7 @@
 "def": "to say definitely that you will do something",
 "ex": "I promise to return your laptop first thing tomorrow morning.",
 "exzh": "我保證明天一早第一件事就是歸還你的筆電。",
-"a": "audio/2026-12-16/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3015,7 +3541,8 @@
 "syn": [
 "pledge",
 "guarantee"
-]
+],
+"ant": []
 },
 {
 "w": "host",
@@ -3025,7 +3552,7 @@
 "def": "to organize an event and invite people to it",
 "ex": "Our department will host the welcome party for new employees tomorrow.",
 "exzh": "我們部門明天將主辦新進員工的迎新派對。",
-"a": "audio/2026-12-16/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3035,7 +3562,8 @@
 "syn": [
 "organize",
 "hold"
-]
+],
+"ant": []
 },
 {
 "w": "dominate",
@@ -3045,7 +3573,7 @@
 "def": "to be the most important or noticeable feature of something",
 "ex": "Discussion about budget cuts dominated the morning staff meeting.",
 "exzh": "預算刪減的討論主導了早上的全體員工會議。",
-"a": "audio/2026-12-16/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3055,6 +3583,10 @@
 "syn": [
 "control",
 "rule"
+],
+"ant": [
+"follow",
+"submit"
 ]
 },
 {
@@ -3065,7 +3597,7 @@
 "def": "the process of improving or getting closer to a goal",
 "ex": "We made great progress on the marketing plan this afternoon.",
 "exzh": "今天下午我們在行銷企劃上有很大的進展。",
-"a": "audio/2026-12-16/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3075,6 +3607,9 @@
 "syn": [
 "advance",
 "improvement"
+],
+"ant": [
+"decline"
 ]
 },
 {
@@ -3085,7 +3620,7 @@
 "def": "a person whose job is to give advice about the law and represent people in court",
 "ex": "You should ask a lawyer to review the contract before signing it.",
 "exzh": "簽署合約之前，你應該請律師審核一下。",
-"a": "audio/2026-12-16/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3095,7 +3630,8 @@
 "syn": [
 "attorney",
 "counsel"
-]
+],
+"ant": []
 },
 {
 "w": "case",
@@ -3105,7 +3641,7 @@
 "def": "a matter that is decided by a court of law",
 "ex": "The police closed the case after finding the missing wallet.",
 "exzh": "警方在找到失竊的皮夾後結案了。",
-"a": "audio/2026-12-16/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3115,7 +3651,8 @@
 "syn": [
 "lawsuit",
 "instance"
-]
+],
+"ant": []
 },
 {
 "w": "numerous",
@@ -3125,7 +3662,7 @@
 "def": "existing in large numbers",
 "ex": "She received numerous calls from customers asking about the special discount.",
 "exzh": "她接到了許多顧客詢問特價折扣的電話。",
-"a": "audio/2026-12-16/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3135,6 +3672,9 @@
 "syn": [
 "many",
 "countless"
+],
+"ant": [
+"few"
 ]
 },
 {
@@ -3145,7 +3685,7 @@
 "def": "a person who is kept in prison as a punishment",
 "ex": "The guard checked each prisoner before unlocking the main door.",
 "exzh": "警衛在打開大門前逐一清點每名犯人。",
-"a": "audio/2026-12-16/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3155,7 +3695,8 @@
 "syn": [
 "inmate",
 "captive"
-]
+],
+"ant": []
 },
 {
 "w": "due",
@@ -3165,7 +3706,7 @@
 "def": "expected to happen or arrive at a particular time",
 "ex": "The train to London is due to leave in ten minutes.",
 "exzh": "開往倫敦的火車預定在十分鐘後出發。",
-"a": "audio/2026-12-16/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3175,6 +3716,9 @@
 "syn": [
 "expected",
 "scheduled"
+],
+"ant": [
+"unexpected"
 ]
 },
 {
@@ -3185,7 +3729,7 @@
 "def": "the early part of the day from sunrise until noon",
 "ex": "I always drink a hot cup of coffee every morning.",
 "exzh": "我每天早晨總是會喝一杯熱咖啡。",
-"a": "audio/2026-12-16/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3195,6 +3739,10 @@
 "syn": [
 "dawn",
 "daybreak"
+],
+"ant": [
+"evening",
+"night"
 ]
 },
 {
@@ -3205,7 +3753,7 @@
 "def": "a short summary or statement of basic facts",
 "ex": "The manager gave us a quick project brief before the meeting.",
 "exzh": "經理在開會前給了我們一份簡短的專案摘要說明。",
-"a": "audio/2026-12-16/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3215,7 +3763,8 @@
 "syn": [
 "summary",
 "overview"
-]
+],
+"ant": []
 },
 {
 "w": "news",
@@ -3225,7 +3774,7 @@
 "def": "information about recent events reported in newspapers, TV, or radio",
 "ex": "She shared the good news about her new job with her family.",
 "exzh": "她向家人分享了獲得新工作的好消息。",
-"a": "audio/2026-12-16/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3235,7 +3784,8 @@
 "syn": [
 "report",
 "information"
-]
+],
+"ant": []
 },
 {
 "w": "summary",
@@ -3245,7 +3795,7 @@
 "def": "a short statement giving the main points of something",
 "ex": "Please write a one-page summary of the sales report by Friday.",
 "exzh": "請在星期五之前寫一份該業務報告的一頁摘要。",
-"a": "audio/2026-12-16/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3255,7 +3805,8 @@
 "syn": [
 "abstract",
 "outline"
-]
+],
+"ant": []
 },
 {
 "w": "expose",
@@ -3265,7 +3816,7 @@
 "def": "to show something that is usually hidden",
 "ex": "The audit exposed several serious errors in our company account books.",
 "exzh": "該次審計揭露了我們公司帳本中的幾處嚴重錯誤。",
-"a": "audio/2026-12-16/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3275,6 +3826,10 @@
 "syn": [
 "reveal",
 "uncover"
+],
+"ant": [
+"hide",
+"cover"
 ]
 },
 {
@@ -3285,7 +3840,7 @@
 "def": "a serious disagreement that stops people or groups from having a good relationship",
 "ex": "Money problems caused a deep rift between the two business partners.",
 "exzh": "金錢問題導致這兩位事業夥伴之間產生嚴重的裂痕。",
-"a": "audio/2026-12-16/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3295,6 +3850,10 @@
 "syn": [
 "split",
 "division"
+],
+"ant": [
+"unity",
+"agreement"
 ]
 },
 {
@@ -3305,7 +3864,7 @@
 "def": "a country or person that helps and supports another in a difficult situation",
 "ex": "She found a strong ally in her coworker during the office dispute.",
 "exzh": "在辦公室爭議中，她在同事中找到了一位有力的支持者。",
-"a": "audio/2026-12-16/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3315,6 +3874,10 @@
 "syn": [
 "partner",
 "supporter"
+],
+"ant": [
+"enemy",
+"opponent"
 ]
 },
 {
@@ -3325,7 +3888,7 @@
 "def": "to attract attention to an important point or fact",
 "ex": "The teacher used red ink to highlight the key rules on the test.",
 "exzh": "老師用紅筆在測驗卷上強調重點規則。",
-"a": "audio/2026-12-16/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-16",
@@ -3335,6 +3898,9 @@
 "syn": [
 "emphasize",
 "stress"
+],
+"ant": [
+"ignore"
 ]
 },
 {
@@ -3359,7 +3925,8 @@
 "syn": [
 "innovation",
 "engineering"
-]
+],
+"ant": []
 },
 {
 "w": "secure",
@@ -3387,6 +3954,9 @@
 "syn": [
 "obtain",
 "gain"
+],
+"ant": [
+"lose"
 ]
 },
 {
@@ -3411,7 +3981,8 @@
 "syn": [
 "state",
 "situation"
-]
+],
+"ant": []
 },
 {
 "w": "concrete",
@@ -3431,6 +4002,10 @@
 "syn": [
 "definite",
 "real"
+],
+"ant": [
+"abstract",
+"vague"
 ]
 },
 {
@@ -3743,38 +4318,6 @@
 "syn": [
 "material",
 "media"
-]
-},
-{
-"w": "access",
-"pos": "v.",
-"kk": "[ˈæksɛs]",
-"zh": "存取；登入；進入",
-"def": "to open or use something, especially on a computer",
-"ex": "You need an employee password to access the company database.",
-"exzh": "你需要員工密碼才能存取公司資料庫。",
-"a": "",
-"d": [
-[
-"2026-12-14",
-4
-],
-[
-"2026-11-28",
-2
-],
-[
-"2026-11-15",
-2
-],
-[
-"2026-11-13",
-5
-]
-],
-"syn": [
-"enter",
-"reach"
 ]
 },
 {
@@ -4852,26 +5395,6 @@
 "syn": [
 "choose",
 "select"
-]
-},
-{
-"w": "shift",
-"pos": "n.",
-"kk": "[ʃɪft]",
-"zh": "轉變、改變",
-"def": "a change in position, direction, or condition",
-"ex": "After a long discussion, there was a clear shift in her attitude.",
-"exzh": "經過長時間的討論，她的態度有了明顯的轉變。",
-"a": "",
-"d": [
-[
-"2026-12-11",
-1
-]
-],
-"syn": [
-"change",
-"transition"
 ]
 },
 {
@@ -6742,26 +7265,6 @@
 ]
 },
 {
-"w": "election",
-"pos": "n.",
-"kk": "[ɪˈlɛkʃən]",
-"zh": "選舉",
-"def": "The process of choosing a person for a position by voting.",
-"ex": "The company held an election to choose the new team leader.",
-"exzh": "公司舉辦了一場選舉來選出新的團隊負責人。",
-"a": "",
-"d": [
-[
-"2026-12-04",
-3
-],
-[
-"2026-11-30",
-4
-]
-]
-},
-{
 "w": "comply",
 "pos": "v.",
 "kk": "[kəmˈplaɪ]",
@@ -8005,22 +8508,6 @@
 ],
 [
 "2026-11-16",
-5
-]
-]
-},
-{
-"w": "extraordinary",
-"pos": "adj.",
-"kk": "[ɪkˈstrɔrdnˌɛri]",
-"zh": "非凡的、出色的",
-"def": "very unusual, special, or surprising",
-"ex": "The young musician gave an extraordinary piano performance last weekend.",
-"exzh": "那位年輕音樂家上週末帶來了一場非凡的鋼琴演奏。",
-"a": "",
-"d": [
-[
-"2026-11-29",
 5
 ]
 ]
