@@ -1,0 +1,494 @@
+{
+ "date": "2026-12-25",
+ "news": [
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+   "title_zh": "巴基斯坦西北部一場葬禮發生自殺炸彈攻擊，造成27死約20傷",
+   "summary_en": "A suicide bomber attacked a funeral in Pakistan. Many people were killed and injured. It is one of the worst attacks in the country recently.",
+   "summary_zh": "一名自殺炸彈客在巴基斯坦的一場葬禮上發動攻擊。許多人因此死亡或受傷。這是該國近年來最嚴重的攻擊事件之一。",
+   "why_important_en": "This event highlights the ongoing security challenges in the region. It shows the high human cost of such violence.",
+   "why_important_zh": "此事件凸顯了該地區持續存在的安全挑戰。它顯示了此類暴力事件造成的高昂人命代價。",
+   "vocab": [
+    {
+     "word": "detonate",
+     "pos": "v.",
+     "kk": "[ˈdɛtəˌnet]",
+     "meaning_zh": "引爆",
+     "definition_en": "To make something explode.",
+     "sentence_en": "The workers will detonate the old bridge tomorrow morning.",
+     "sentence_zh": "工人們明天早上將會引爆那座舊橋。",
+     "synonyms": [
+      "explode",
+      "trigger"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "detonate a bomb"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "explosive",
+     "pos": "adj.",
+     "kk": "[ɪkˈsplosɪv]",
+     "meaning_zh": "爆炸性的",
+     "definition_en": "Able to cause an explosion.",
+     "sentence_en": "The situation in the office became very explosive yesterday.",
+     "sentence_zh": "辦公室的情況昨天變得非常火爆。",
+     "synonyms": [
+      "volatile"
+     ],
+     "antonyms": [
+      "stable"
+     ],
+     "collocations": [
+      "explosive growth"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "mourner",
+     "pos": "n.",
+     "kk": "[ˈmornɚ]",
+     "meaning_zh": "哀悼者",
+     "definition_en": "A person who attends a funeral to show sadness for someone who died.",
+     "sentence_en": "Many mourners gathered at the church to say goodbye.",
+     "sentence_zh": "許多哀悼者聚集在教堂道別。",
+     "synonyms": [
+      "griever"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "attend a funeral"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "resident",
+     "pos": "n.",
+     "kk": "[ˈrɛzɪdənt]",
+     "meaning_zh": "居民",
+     "definition_en": "A person who lives in a particular place.",
+     "sentence_en": "Every local resident received a letter from the mayor.",
+     "sentence_zh": "每位當地居民都收到了市長的信。",
+     "synonyms": [
+      "inhabitant",
+      "citizen"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "local resident"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+   "title_zh": "荷蘭法院因個人隱私疑慮禁止銷售 Meta 智慧眼鏡",
+   "summary_en": "A Dutch court banned Meta smart glasses. The court says the cameras on the glasses break privacy rules. Meta plans to appeal this decision.",
+   "summary_zh": "荷蘭法院禁止了 Meta 智慧眼鏡的銷售。法院表示眼鏡上的攝影機違反了隱私規定。Meta 計畫對此裁決提出上訴。",
+   "why_important_en": "This ruling shows how courts are managing new technology and privacy. It affects how companies sell AI devices.",
+   "why_important_zh": "這項裁決顯示了法院如何管理新科技與隱私。它影響了公司銷售人工智慧裝置的方式。",
+   "vocab": [
+    {
+     "word": "ruling",
+     "pos": "n.",
+     "kk": "[ˈrulɪŋ]",
+     "meaning_zh": "裁決",
+     "definition_en": "An official decision made by a judge or court.",
+     "sentence_en": "The judge announced his final ruling after the trial.",
+     "sentence_zh": "法官在審判後宣布了他的最終裁決。",
+     "synonyms": [
+      "decision",
+      "judgment"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "court ruling"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "privacy",
+     "pos": "n.",
+     "kk": "[ˈpraɪvəsi]",
+     "meaning_zh": "隱私",
+     "definition_en": "The state of being free from public attention or observation.",
+     "sentence_en": "I value my privacy when I am at home.",
+     "sentence_zh": "我在家時很重視我的隱私。",
+     "synonyms": [
+      "secrecy"
+     ],
+     "antonyms": [
+      "publicity"
+     ],
+     "collocations": [
+      "privacy concerns",
+      "protect privacy"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "breach",
+     "pos": "n.",
+     "kk": "[britʃ]",
+     "meaning_zh": "違反",
+     "definition_en": "An act of breaking a law, rule, or agreement.",
+     "sentence_en": "The company faced a lawsuit for a contract breach.",
+     "sentence_zh": "該公司因違反合約面臨訴訟。",
+     "synonyms": [
+      "violation",
+      "infringement"
+     ],
+     "antonyms": [
+      "observance"
+     ],
+     "collocations": [
+      "security breach",
+      "breach of contract"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "appeal",
+     "pos": "v.",
+     "kk": "[əˈpil]",
+     "meaning_zh": "上訴",
+     "definition_en": "To ask a higher court to change a legal decision.",
+     "sentence_en": "The lawyer will appeal the decision to a higher court.",
+     "sentence_zh": "律師將會向高等法院提出上訴。",
+     "synonyms": [
+      "challenge"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "file an appeal"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+   "title_zh": "新加坡警方擊斃一名巴士司機，該司機在高速公路上橫衝直撞造成 21 人受傷",
+   "summary_en": "A bus driver drove into many cars on a highway in Singapore. 21 people were hurt. Police shot the driver, and he later died.",
+   "summary_zh": "一名巴士司機在新加坡的高速公路上撞向多輛汽車。21 人受傷。警方開槍擊中司機，他隨後死亡。",
+   "why_important_en": "This is a rare and dangerous event in a city known for safety. It raises questions about mental health and public safety.",
+   "why_important_zh": "這在以安全著稱的城市中是一起罕見且危險的事件。它引發了關於心理健康與公共安全的疑問。",
+   "vocab": [
+    {
+     "word": "fatally",
+     "pos": "adv.",
+     "kk": "[ˈfetlɪ]",
+     "meaning_zh": "致命地",
+     "definition_en": "In a way that causes death.",
+     "sentence_en": "The driver was fatally injured in the car accident.",
+     "sentence_zh": "那名司機在車禍中受到致命傷。",
+     "synonyms": [
+      "mortally"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "fatally injured",
+      "fatally wounded"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "rampage",
+     "pos": "n.",
+     "kk": "[ˈræmˌpedʒ]",
+     "meaning_zh": "橫衝直撞",
+     "definition_en": "A period of violent and uncontrolled behavior.",
+     "sentence_en": "The angry customer went on a rampage in the store.",
+     "sentence_zh": "那名憤怒的顧客在店裡橫衝直撞。",
+     "synonyms": [
+      "outburst",
+      "frenzy"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "go on a rampage"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "exhibit",
+     "pos": "v.",
+     "kk": "[ɪɡˈzɪbɪt]",
+     "meaning_zh": "表現出",
+     "definition_en": "To show a quality or feeling.",
+     "sentence_en": "The students exhibit great interest in learning English.",
+     "sentence_zh": "學生們表現出對學習英文的濃厚興趣。",
+     "synonyms": [
+      "show",
+      "display"
+     ],
+     "antonyms": [
+      "hide"
+     ],
+     "collocations": [
+      "exhibit signs of"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "mental",
+     "pos": "adj.",
+     "kk": "[ˈmɛntl]",
+     "meaning_zh": "心理的",
+     "definition_en": "Relating to the mind.",
+     "sentence_en": "Taking a break is good for your mental health.",
+     "sentence_zh": "休息一下對你的心理健康有幫助。",
+     "synonyms": [
+      "psychological"
+     ],
+     "antonyms": [
+      "physical"
+     ],
+     "collocations": [
+      "mental health"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "US and China agree to extend trade truce by six months",
+   "title_zh": "美中同意將貿易休戰期延長六個月",
+   "summary_en": "The US and China will keep their trade agreement for six more months. This happens while the US considers new rules on computer chips.",
+   "summary_zh": "美中兩國將維持貿易協議六個月。這發生在美國考慮對電腦晶片實施新規定之際。",
+   "why_important_en": "This agreement helps keep global trade stable for now. It shows how the two countries manage their economic relationship.",
+   "why_important_zh": "這項協議有助於暫時維持全球貿易穩定。它顯示了兩國如何管理其經濟關係。",
+   "vocab": [
+    {
+     "word": "extend",
+     "pos": "v.",
+     "kk": "[ɪkˈstɛnd]",
+     "meaning_zh": "延長",
+     "definition_en": "To make something last for a longer time.",
+     "sentence_en": "Can we extend our hotel stay by one night?",
+     "sentence_zh": "我們可以將飯店住宿延長一晚嗎？",
+     "synonyms": [
+      "prolong"
+     ],
+     "antonyms": [
+      "shorten"
+     ],
+     "collocations": [
+      "extend the deadline"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "truce",
+     "pos": "n.",
+     "kk": "[trus]",
+     "meaning_zh": "休戰",
+     "definition_en": "An agreement to stop fighting or arguing for a time.",
+     "sentence_en": "The two friends finally called a truce after the fight.",
+     "sentence_zh": "那兩個朋友在吵架後終於休戰了。",
+     "synonyms": [
+      "ceasefire"
+     ],
+     "antonyms": [
+      "war"
+     ],
+     "collocations": [
+      "call a truce"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "consider",
+     "pos": "v.",
+     "kk": "[kənˈsɪdɚ]",
+     "meaning_zh": "考慮",
+     "definition_en": "To think about something carefully.",
+     "sentence_en": "I am considering buying a new laptop for work.",
+     "sentence_zh": "我正在考慮買一台新的筆電來工作。",
+     "synonyms": [
+      "think about"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "consider doing something"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "restriction",
+     "pos": "n.",
+     "kk": "[rɪˈstrɪkʃən]",
+     "meaning_zh": "限制",
+     "definition_en": "A rule that limits what you can do.",
+     "sentence_en": "There is a weight restriction for carry-on bags.",
+     "sentence_zh": "隨身行李有重量限制。",
+     "synonyms": [
+      "limitation"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "impose restrictions"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Peru landslide death toll jumps as rescue efforts continue",
+   "title_zh": "秘魯土石流死亡人數攀升，救援行動持續進行",
+   "summary_en": "Heavy rain caused a big landslide in Peru. Many homes and roads were destroyed. Rescue teams are working to find people.",
+   "summary_zh": "大雨在秘魯引發了大規模土石流。許多房屋和道路被毀。救援隊正在努力尋找失蹤者。",
+   "why_important_en": "This disaster shows the danger of extreme weather. It highlights the need for quick emergency responses.",
+   "why_important_zh": "這場災難顯示了極端天氣的危險性。它凸顯了快速緊急應變的必要性。",
+   "vocab": [
+    {
+     "word": "landslide",
+     "pos": "n.",
+     "kk": "[ˈlændˌslaɪd]",
+     "meaning_zh": "土石流",
+     "definition_en": "A slide of a large mass of dirt and rock down a mountain.",
+     "sentence_en": "The landslide blocked the road to the mountain village.",
+     "sentence_zh": "土石流阻斷了通往山村的道路。",
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [
+      "cause a landslide"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "toll",
+     "pos": "n.",
+     "kk": "[tol]",
+     "meaning_zh": "傷亡人數",
+     "definition_en": "The total number of people who have died or been hurt.",
+     "sentence_en": "The death toll from the storm is very high.",
+     "sentence_zh": "那場風暴的死亡人數非常高。",
+     "synonyms": [
+      "number"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "death toll"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "destroy",
+     "pos": "v.",
+     "kk": "[dɪˈstrɔɪ]",
+     "meaning_zh": "毀壞",
+     "definition_en": "To damage something so badly that it cannot be used.",
+     "sentence_en": "The fire destroyed the old wooden house completely.",
+     "sentence_zh": "那場火災完全摧毀了那棟木造老屋。",
+     "synonyms": [
+      "ruin"
+     ],
+     "antonyms": [
+      "build"
+     ],
+     "collocations": [
+      "completely destroyed"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "bury",
+     "pos": "v.",
+     "kk": "[ˈbɛri]",
+     "meaning_zh": "掩埋",
+     "definition_en": "To cover something with soil or other material.",
+     "sentence_en": "The dog likes to bury his bone in the garden.",
+     "sentence_zh": "那隻狗喜歡把骨頭埋在花園裡。",
+     "synonyms": [
+      "cover"
+     ],
+     "antonyms": [
+      "uncover"
+     ],
+     "collocations": [
+      "buried under"
+     ],
+     "toeic_common": false
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-25/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-25/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-25/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-25/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-25/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-25/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-25/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-25/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-25/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-25/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-25/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-25/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-25/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-25/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-25/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-25/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-25/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-25/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-25/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-25/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-25/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-25/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-25/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-25/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-25/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-25/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-25/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-25/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-25/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-25/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-25/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-25/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-25/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-25/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-25/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-25/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-25/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-25/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-25/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-25/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-25/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-25/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-25/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-25/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-25/n5-w4-ex.mp3"
+ }
+}

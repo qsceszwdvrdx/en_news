@@ -1,5 +1,438 @@
 [
 {
+"w": "appeal",
+"pos": "v.",
+"kk": "[əˈpil]",
+"zh": "上訴",
+"def": "To ask a higher court to change a legal decision.",
+"ex": "The lawyer will appeal the decision to a higher court.",
+"exzh": "律師將會向高等法院提出上訴。",
+"a": "audio/2026-12-25/n2-w4.mp3",
+"d": [
+[
+"2026-12-25",
+2
+],
+[
+"2026-12-17",
+2
+],
+[
+"2026-11-17",
+2
+]
+],
+"syn": [
+"challenge"
+],
+"ant": []
+},
+{
+"w": "ruling",
+"pos": "n.",
+"kk": "[ˈrulɪŋ]",
+"zh": "裁決",
+"def": "An official decision made by a judge or court.",
+"ex": "The judge announced his final ruling after the trial.",
+"exzh": "法官在審判後宣布了他的最終裁決。",
+"a": "audio/2026-12-25/n2-w1.mp3",
+"d": [
+[
+"2026-12-25",
+2
+],
+[
+"2026-12-04",
+1
+]
+],
+"syn": [
+"decision",
+"judgment"
+],
+"ant": []
+},
+{
+"w": "detonate",
+"pos": "v.",
+"kk": "[ˈdɛtəˌnet]",
+"zh": "引爆",
+"def": "To make something explode.",
+"ex": "The workers will detonate the old bridge tomorrow morning.",
+"exzh": "工人們明天早上將會引爆那座舊橋。",
+"a": "audio/2026-12-25/n1-w1.mp3",
+"d": [
+[
+"2026-12-25",
+1
+]
+],
+"syn": [
+"explode",
+"trigger"
+],
+"ant": []
+},
+{
+"w": "explosive",
+"pos": "adj.",
+"kk": "[ɪkˈsplosɪv]",
+"zh": "爆炸性的",
+"def": "Able to cause an explosion.",
+"ex": "The situation in the office became very explosive yesterday.",
+"exzh": "辦公室的情況昨天變得非常火爆。",
+"a": "audio/2026-12-25/n1-w2.mp3",
+"d": [
+[
+"2026-12-25",
+1
+]
+],
+"syn": [
+"volatile"
+],
+"ant": [
+"stable"
+]
+},
+{
+"w": "mourner",
+"pos": "n.",
+"kk": "[ˈmornɚ]",
+"zh": "哀悼者",
+"def": "A person who attends a funeral to show sadness for someone who died.",
+"ex": "Many mourners gathered at the church to say goodbye.",
+"exzh": "許多哀悼者聚集在教堂道別。",
+"a": "audio/2026-12-25/n1-w3.mp3",
+"d": [
+[
+"2026-12-25",
+1
+]
+],
+"syn": [
+"griever"
+],
+"ant": []
+},
+{
+"w": "resident",
+"pos": "n.",
+"kk": "[ˈrɛzɪdənt]",
+"zh": "居民",
+"def": "A person who lives in a particular place.",
+"ex": "Every local resident received a letter from the mayor.",
+"exzh": "每位當地居民都收到了市長的信。",
+"a": "audio/2026-12-25/n1-w4.mp3",
+"d": [
+[
+"2026-12-25",
+1
+]
+],
+"syn": [
+"inhabitant",
+"citizen"
+],
+"ant": []
+},
+{
+"w": "privacy",
+"pos": "n.",
+"kk": "[ˈpraɪvəsi]",
+"zh": "隱私",
+"def": "The state of being free from public attention or observation.",
+"ex": "I value my privacy when I am at home.",
+"exzh": "我在家時很重視我的隱私。",
+"a": "audio/2026-12-25/n2-w2.mp3",
+"d": [
+[
+"2026-12-25",
+2
+]
+],
+"syn": [
+"secrecy"
+],
+"ant": [
+"publicity"
+]
+},
+{
+"w": "breach",
+"pos": "n.",
+"kk": "[britʃ]",
+"zh": "違反",
+"def": "An act of breaking a law, rule, or agreement.",
+"ex": "The company faced a lawsuit for a contract breach.",
+"exzh": "該公司因違反合約面臨訴訟。",
+"a": "audio/2026-12-25/n2-w3.mp3",
+"d": [
+[
+"2026-12-25",
+2
+]
+],
+"syn": [
+"violation",
+"infringement"
+],
+"ant": [
+"observance"
+]
+},
+{
+"w": "fatally",
+"pos": "adv.",
+"kk": "[ˈfetlɪ]",
+"zh": "致命地",
+"def": "In a way that causes death.",
+"ex": "The driver was fatally injured in the car accident.",
+"exzh": "那名司機在車禍中受到致命傷。",
+"a": "audio/2026-12-25/n3-w1.mp3",
+"d": [
+[
+"2026-12-25",
+3
+]
+],
+"syn": [
+"mortally"
+],
+"ant": []
+},
+{
+"w": "rampage",
+"pos": "n.",
+"kk": "[ˈræmˌpedʒ]",
+"zh": "橫衝直撞",
+"def": "A period of violent and uncontrolled behavior.",
+"ex": "The angry customer went on a rampage in the store.",
+"exzh": "那名憤怒的顧客在店裡橫衝直撞。",
+"a": "audio/2026-12-25/n3-w2.mp3",
+"d": [
+[
+"2026-12-25",
+3
+]
+],
+"syn": [
+"outburst",
+"frenzy"
+],
+"ant": []
+},
+{
+"w": "exhibit",
+"pos": "v.",
+"kk": "[ɪɡˈzɪbɪt]",
+"zh": "表現出",
+"def": "To show a quality or feeling.",
+"ex": "The students exhibit great interest in learning English.",
+"exzh": "學生們表現出對學習英文的濃厚興趣。",
+"a": "audio/2026-12-25/n3-w3.mp3",
+"d": [
+[
+"2026-12-25",
+3
+]
+],
+"syn": [
+"show",
+"display"
+],
+"ant": [
+"hide"
+]
+},
+{
+"w": "mental",
+"pos": "adj.",
+"kk": "[ˈmɛntl]",
+"zh": "心理的",
+"def": "Relating to the mind.",
+"ex": "Taking a break is good for your mental health.",
+"exzh": "休息一下對你的心理健康有幫助。",
+"a": "audio/2026-12-25/n3-w4.mp3",
+"d": [
+[
+"2026-12-25",
+3
+]
+],
+"syn": [
+"psychological"
+],
+"ant": [
+"physical"
+]
+},
+{
+"w": "extend",
+"pos": "v.",
+"kk": "[ɪkˈstɛnd]",
+"zh": "延長",
+"def": "To make something last for a longer time.",
+"ex": "Can we extend our hotel stay by one night?",
+"exzh": "我們可以將飯店住宿延長一晚嗎？",
+"a": "audio/2026-12-25/n4-w1.mp3",
+"d": [
+[
+"2026-12-25",
+4
+]
+],
+"syn": [
+"prolong"
+],
+"ant": [
+"shorten"
+]
+},
+{
+"w": "truce",
+"pos": "n.",
+"kk": "[trus]",
+"zh": "休戰",
+"def": "An agreement to stop fighting or arguing for a time.",
+"ex": "The two friends finally called a truce after the fight.",
+"exzh": "那兩個朋友在吵架後終於休戰了。",
+"a": "audio/2026-12-25/n4-w2.mp3",
+"d": [
+[
+"2026-12-25",
+4
+]
+],
+"syn": [
+"ceasefire"
+],
+"ant": [
+"war"
+]
+},
+{
+"w": "consider",
+"pos": "v.",
+"kk": "[kənˈsɪdɚ]",
+"zh": "考慮",
+"def": "To think about something carefully.",
+"ex": "I am considering buying a new laptop for work.",
+"exzh": "我正在考慮買一台新的筆電來工作。",
+"a": "audio/2026-12-25/n4-w3.mp3",
+"d": [
+[
+"2026-12-25",
+4
+]
+],
+"syn": [
+"think about"
+],
+"ant": []
+},
+{
+"w": "restriction",
+"pos": "n.",
+"kk": "[rɪˈstrɪkʃən]",
+"zh": "限制",
+"def": "A rule that limits what you can do.",
+"ex": "There is a weight restriction for carry-on bags.",
+"exzh": "隨身行李有重量限制。",
+"a": "audio/2026-12-25/n4-w4.mp3",
+"d": [
+[
+"2026-12-25",
+4
+]
+],
+"syn": [
+"limitation"
+],
+"ant": []
+},
+{
+"w": "landslide",
+"pos": "n.",
+"kk": "[ˈlændˌslaɪd]",
+"zh": "土石流",
+"def": "A slide of a large mass of dirt and rock down a mountain.",
+"ex": "The landslide blocked the road to the mountain village.",
+"exzh": "土石流阻斷了通往山村的道路。",
+"a": "audio/2026-12-25/n5-w1.mp3",
+"d": [
+[
+"2026-12-25",
+5
+]
+],
+"ant": []
+},
+{
+"w": "toll",
+"pos": "n.",
+"kk": "[tol]",
+"zh": "傷亡人數",
+"def": "The total number of people who have died or been hurt.",
+"ex": "The death toll from the storm is very high.",
+"exzh": "那場風暴的死亡人數非常高。",
+"a": "audio/2026-12-25/n5-w2.mp3",
+"d": [
+[
+"2026-12-25",
+5
+]
+],
+"syn": [
+"number"
+],
+"ant": []
+},
+{
+"w": "destroy",
+"pos": "v.",
+"kk": "[dɪˈstrɔɪ]",
+"zh": "毀壞",
+"def": "To damage something so badly that it cannot be used.",
+"ex": "The fire destroyed the old wooden house completely.",
+"exzh": "那場火災完全摧毀了那棟木造老屋。",
+"a": "audio/2026-12-25/n5-w3.mp3",
+"d": [
+[
+"2026-12-25",
+5
+]
+],
+"syn": [
+"ruin"
+],
+"ant": [
+"build"
+]
+},
+{
+"w": "bury",
+"pos": "v.",
+"kk": "[ˈbɛri]",
+"zh": "掩埋",
+"def": "To cover something with soil or other material.",
+"ex": "The dog likes to bury his bone in the garden.",
+"exzh": "那隻狗喜歡把骨頭埋在花園裡。",
+"a": "audio/2026-12-25/n5-w4.mp3",
+"d": [
+[
+"2026-12-25",
+5
+]
+],
+"syn": [
+"cover"
+],
+"ant": [
+"uncover"
+]
+},
+{
 "w": "strike",
 "pos": "n.",
 "kk": "[straɪk]",
@@ -3059,7 +3492,7 @@
 "def": "A person with a lot of knowledge about a subject.",
 "ex": "Ask the computer expert to fix your laptop.",
 "exzh": "請電腦專家來修理你的筆電。",
-"a": "audio/2026-12-17/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3087,7 +3520,7 @@
 "def": "To keep something in its current state.",
 "ex": "It is hard to maintain a healthy diet.",
 "exzh": "要維持健康的飲食習慣很困難。",
-"a": "audio/2026-12-17/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3115,7 +3548,7 @@
 "def": "The act of giving one thing and getting another.",
 "ex": "Let's swap seats so you can see better.",
 "exzh": "我們交換座位吧，這樣你看得比較清楚。",
-"a": "audio/2026-12-17/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3140,7 +3573,7 @@
 "def": "The job or function someone or something has.",
 "ex": "She plays an important role in our team.",
 "exzh": "她在我們團隊中扮演重要角色。",
-"a": "audio/2026-12-17/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3165,7 +3598,7 @@
 "def": "A case brought to a court of law.",
 "ex": "The company faces a lawsuit from its customers.",
 "exzh": "該公司面臨來自客戶的訴訟。",
-"a": "audio/2026-12-17/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3194,7 +3627,7 @@
 "def": "To go to an event or meeting.",
 "ex": "Please attend the meeting at ten o'clock.",
 "exzh": "請在十點鐘出席會議。",
-"a": "audio/2026-12-17/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3215,31 +3648,6 @@
 ]
 },
 {
-"w": "appeal",
-"pos": "n.",
-"kk": "[əˈpil]",
-"zh": "上訴",
-"def": "A formal request to a higher court to change a decision.",
-"ex": "The lawyer filed an appeal against the court's decision.",
-"exzh": "律師針對法院的判決提出了上訴。",
-"a": "audio/2026-12-17/n2-w1.mp3",
-"d": [
-[
-"2026-12-17",
-2
-],
-[
-"2026-11-17",
-2
-]
-],
-"syn": [
-"petition",
-"plea"
-],
-"ant": []
-},
-{
 "w": "wounded",
 "pos": "adj.",
 "kk": "[ˈwundɪd]",
@@ -3247,7 +3655,7 @@
 "def": "Hurt by a weapon or in an accident.",
 "ex": "The wounded player had to leave the field.",
 "exzh": "受傷的球員必須離開球場。",
-"a": "audio/2026-12-17/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3275,7 +3683,7 @@
 "def": "A decision made by a jury or judge in a court.",
 "ex": "The jury reached a verdict after three days.",
 "exzh": "陪審團在三天後做出了裁決。",
-"a": "audio/2026-12-17/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3296,7 +3704,7 @@
 "def": "A group of people who decide if someone is guilty in court.",
 "ex": "The jury listened to all the evidence carefully.",
 "exzh": "陪審團仔細聽取了所有證據。",
-"a": "audio/2026-12-17/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3317,7 +3725,7 @@
 "def": "Money or a prize given to someone by a court or organization.",
 "ex": "She won an award for her excellent work.",
 "exzh": "她因出色的工作表現獲得了獎項。",
-"a": "audio/2026-12-17/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3341,7 +3749,7 @@
 "def": "A person sent to represent their country in another place.",
 "ex": "The special envoy arrived to talk about peace.",
 "exzh": "特使抵達以商討和平事宜。",
-"a": "audio/2026-12-17/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3362,7 +3770,7 @@
 "def": "The beginning of something.",
 "ex": "The start of the project is next Monday.",
 "exzh": "專案的開始日期是下週一。",
-"a": "audio/2026-12-17/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3386,7 +3794,7 @@
 "def": "Needing attention right away.",
 "ex": "I have an urgent message for the manager.",
 "exzh": "我有一則緊急訊息要給經理。",
-"a": "audio/2026-12-17/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -3409,7 +3817,7 @@
 "def": "Not treating people in an equal way.",
 "ex": "It is unfair to work on the weekend.",
 "exzh": "週末還要工作是不公平的。",
-"a": "audio/2026-12-17/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-17",
@@ -7280,22 +7688,6 @@
 ],
 [
 "2026-11-22",
-1
-]
-]
-},
-{
-"w": "ruling",
-"pos": "adj.",
-"kk": "[ˈruːlɪŋ]",
-"zh": "執政的",
-"def": "Having the power to govern a country.",
-"ex": "The ruling party promised to lower taxes next year.",
-"exzh": "執政黨承諾明年會減稅。",
-"a": "",
-"d": [
-[
-"2026-12-04",
 1
 ]
 ]
