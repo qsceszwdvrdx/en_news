@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-26",
+  "runs": [
+    {
+      "started_at": "2026-12-26T07:54:29+08:00",
+      "seconds": 47.3,
+      "status": "success",
+      "error": null,
+      "run_trigger": "schedule",
+      "run_url": "https://github.com/qsceszwdvrdx/en_news/actions/runs/51867097466",
+      "feeds": [
+        {
+          "name": "BBC World",
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "status": "ok",
+          "entries_total": 23,
+          "entries_recent": 9,
+          "error": null,
+          "http_status": 200,
+          "seconds": 0.13
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/rss",
+          "status": "ok",
+          "entries_total": 45,
+          "entries_recent": 23,
+          "error": null,
+          "http_status": 200,
+          "seconds": 0.08
+        },
+        {
+          "name": "NPR News",
+          "url": "https://feeds.npr.org/1001/rss.xml",
+          "status": "ok",
+          "entries_total": 10,
+          "entries_recent": 10,
+          "error": null,
+          "http_status": 200,
+          "seconds": 0.09
+        },
+        {
+          "name": "Reuters (Google News)",
+          "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com&ceid=US:en&hl=en-US&gl=US",
+          "status": "ok",
+          "entries_total": 100,
+          "entries_recent": 99,
+          "error": null,
+          "http_status": 200,
+          "seconds": 0.49
+        }
+      ],
+      "fallback_used": false,
+      "picked": [
+        {
+          "source": "NPR News",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "cluster_sources": [
+            "BBC World",
+            "NPR News"
+          ]
+        },
+        {
+          "source": "NPR News",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "cluster_sources": [
+            "NPR News",
+            "Reuters (Google News)"
+          ]
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+          "cluster_sources": [
+            "Reuters (Google News)",
+            "The Guardian World"
+          ]
+        },
+        {
+          "source": "The Guardian World",
+          "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+          "cluster_sources": [
+            "Reuters (Google News)",
+            "The Guardian World"
+          ]
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "cluster_sources": [
+            "Reuters (Google News)",
+            "The Guardian World"
+          ]
+        }
+      ],
+      "gemini": {
+        "attempts": [
+          {
+            "model": "gemini-3.8-flash",
+            "attempt": 1,
+            "result": "ok",
+            "seconds": 34.3
+          }
+        ],
+        "used_model": "gemini-3.8-flash",
+        "candidate_models": [
+          "gemini-3.8-flash",
+          "gemini-2.5-flash",
+          "gemini-2.5-flash-lite",
+          "gemini-3.1-flash-lite",
+          "gemini-3.5-flash",
+          "gemini-3.5-flash-lite",
+          "gemini-omni-flash-preview",
+          "gemini-omni-1.2-flash",
+          "gemini-3.6-flash",
+          "gemini-3.7-flash"
+        ]
+      },
+      "articles_after_dedupe": 141,
+      "learned_source": {
+        "repo_words": 333
+      },
+      "learned_words": 333,
+      "tts": {
+        "enabled": true,
+        "ok": 45,
+        "failed": 0,
+        "skipped": 0,
+        "errors": [],
+        "voice": "en-US-AriaNeural"
+      }
+    }
+  ]
+}

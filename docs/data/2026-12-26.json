@@ -1,0 +1,551 @@
+{
+ "date": "2026-12-26",
+ "news": [
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "title_zh": "教宗良十四世在聖誕文告中哀悼烏克蘭、加薩與蘇丹兒童的苦難",
+   "summary_en": "Pope Leo XIV gave his Christmas Day message to the world. He talked about the cold and dark times that children face in places like Ukraine, Gaza, and Sudan. He also asked people around the world to wake up their conscience.",
+   "summary_zh": "教宗良十四世向全世界發表聖誕文告。他提到烏克蘭、加薩和蘇丹等地兒童所面臨的寒冷與黑暗，並呼籲世人喚醒良知。",
+   "why_important_en": "This message reminds people around the world to care about innocent children who suffer during conflicts.",
+   "why_important_zh": "這份文告提醒全球民眾關注在衝突中受苦的無辜兒童。",
+   "vocab": [
+    {
+     "word": "lament",
+     "pos": "v.",
+     "kk": "[ləˈmɛnt]",
+     "meaning_zh": "哀悼；感到悲傷",
+     "definition_en": "to feel or express great sadness about something",
+     "sentence_en": "She lamented the loss of her favorite watch.",
+     "sentence_zh": "她為失去心愛的手錶而感到難過。",
+     "synonyms": [
+      "mourn",
+      "grieve"
+     ],
+     "antonyms": [
+      "celebrate",
+      "rejoice"
+     ],
+     "collocations": [
+      "lament the loss",
+      "openly lament"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "suffering",
+     "pos": "n.",
+     "kk": "[ˈsʌfərɪŋ]",
+     "meaning_zh": "痛苦；苦難",
+     "definition_en": "physical or mental pain",
+     "sentence_en": "The medicine helped reduce his physical suffering.",
+     "sentence_zh": "這藥物減輕了他身體上的痛苦。",
+     "synonyms": [
+      "pain",
+      "distress"
+     ],
+     "antonyms": [
+      "comfort",
+      "pleasure"
+     ],
+     "collocations": [
+      "cause suffering",
+      "relieve suffering"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "message",
+     "pos": "n.",
+     "kk": "[ˈmɛsɪdʒ]",
+     "meaning_zh": "訊息；發言",
+     "definition_en": "a piece of written or spoken information sent to someone",
+     "sentence_en": "I left a short message on your desk this morning.",
+     "sentence_zh": "我今天早上在你桌上留了一張簡短的留言。",
+     "synonyms": [
+      "note",
+      "memo"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "leave a message",
+      "take a message"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "traditional",
+     "pos": "adj.",
+     "kk": "[trəˈdɪʃənəl]",
+     "meaning_zh": "傳統的",
+     "definition_en": "following ways of behaving or thinking that have existed for a long time",
+     "sentence_en": "They served traditional Italian food at the party.",
+     "sentence_zh": "他們在派對上提供道地的傳統義大利食物。",
+     "synonyms": [
+      "customary",
+      "conventional"
+     ],
+     "antonyms": [
+      "modern",
+      "unusual"
+     ],
+     "collocations": [
+      "traditional food",
+      "traditional method"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "title_zh": "川普表示將簽署法案限制中國取得美國先進電腦晶片",
+   "summary_en": "President Trump said he will sign a new law to limit China's access to advanced computing chips. The bill also allows him to use his own judgment to decide which chips can be sold.",
+   "summary_zh": "川普總統表示他將簽署一項新法案，限制中國取得先進運算晶片。該法案也賦予他自主裁量權，決定哪些晶片可以出售。",
+   "why_important_en": "This decision can affect global trade and technology business between the US and China.",
+   "why_important_zh": "這項決定可能會影響美中之間的全球貿易與科技產業。",
+   "vocab": [
+    {
+     "word": "sign",
+     "pos": "v.",
+     "kk": "[saɪn]",
+     "meaning_zh": "簽署；簽字",
+     "definition_en": "to write your name on a document to make it official",
+     "sentence_en": "Please sign your name at the bottom of the page.",
+     "sentence_zh": "請在頁面下方簽上您的姓名。",
+     "synonyms": [
+      "endorse",
+      "autograph"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "sign a contract",
+      "sign a form"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "bill",
+     "pos": "n.",
+     "kk": "[bɪl]",
+     "meaning_zh": "法案；帳單",
+     "definition_en": "a formal plan for a new law",
+     "sentence_en": "Excuse me, could we please have the bill now?",
+     "sentence_zh": "不好意思，可以幫我們結帳送帳單來嗎？",
+     "synonyms": [
+      "check",
+      "invoice"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "pay the bill",
+      "pass a bill"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "curb",
+     "pos": "v.",
+     "kk": "[kɝb]",
+     "meaning_zh": "限制；控制",
+     "definition_en": "to control or limit something, especially something bad",
+     "sentence_en": "You need to curb your spending on online shopping.",
+     "sentence_zh": "你需要節制自己在網路購物上的花費。",
+     "synonyms": [
+      "limit",
+      "restrain"
+     ],
+     "antonyms": [
+      "encourage",
+      "promote"
+     ],
+     "collocations": [
+      "curb spending",
+      "curb growth"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "access",
+     "pos": "n.",
+     "kk": "[ˈæksɛs]",
+     "meaning_zh": "使用權；通道",
+     "definition_en": "the right or opportunity to use or enter something",
+     "sentence_en": "All employees have free access to the company gym.",
+     "sentence_zh": "所有員工都可以免費使用公司的健身房。",
+     "synonyms": [
+      "entry",
+      "admission"
+     ],
+     "antonyms": [
+      "denial",
+      "exclusion"
+     ],
+     "collocations": [
+      "gain access",
+      "have access to"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "title_zh": "芬蘭上空擊落疑似俄羅斯飛彈後，北約加強防禦能力",
+   "summary_en": "A possible Russian missile entered Finland's airspace and was shot down safely. Nato leader Mark Rutte said this was a dangerous event. Because of this, Nato will keep strengthening its defenses in the east.",
+   "summary_zh": "一枚疑似俄羅斯的飛彈進入芬蘭領空並被安全擊落。北約秘書長馬克·呂特表示這是一起危險事件。因此，北約將持續加強其東部的防禦措施。",
+   "why_important_en": "It shows rising security tensions in Europe and may lead to stronger military actions near the border.",
+   "why_important_zh": "這顯示歐洲安全局勢更形緊張，可能導致邊境附近出現更強硬的軍事部署。",
+   "vocab": [
+    {
+     "word": "bolster",
+     "pos": "v.",
+     "kk": "[ˈbolstɚ]",
+     "meaning_zh": "強化；加強",
+     "definition_en": "to support or make something stronger",
+     "sentence_en": "Good customer feedback helped bolster our team's confidence.",
+     "sentence_zh": "良好的顧客回饋加強了我們團隊的信心。",
+     "synonyms": [
+      "strengthen",
+      "boost"
+     ],
+     "antonyms": [
+      "weaken",
+      "undermine"
+     ],
+     "collocations": [
+      "bolster confidence",
+      "bolster morale"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "suspected",
+     "pos": "adj.",
+     "kk": "[səˈspɛktɪd]",
+     "meaning_zh": "被懷疑的；涉嫌的",
+     "definition_en": "believed to be likely or true, but not yet proved",
+     "sentence_en": "The kitchen closed today because of a suspected gas leak.",
+     "sentence_zh": "由於疑似瓦斯外洩，廚房今天暫停使用。",
+     "synonyms": [
+      "alleged",
+      "presumed"
+     ],
+     "antonyms": [
+      "confirmed",
+      "proven"
+     ],
+     "collocations": [
+      "suspected case",
+      "suspected leak"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "strengthen",
+     "pos": "v.",
+     "kk": "[ˈstrɛŋθən]",
+     "meaning_zh": "加強；增強",
+     "definition_en": "to make something stronger or more secure",
+     "sentence_en": "Daily exercise will help strengthen your leg muscles.",
+     "sentence_zh": "每天運動有助於鍛鍊你的腿部肌肉。",
+     "synonyms": [
+      "reinforce",
+      "boost"
+     ],
+     "antonyms": [
+      "weaken",
+      "diminish"
+     ],
+     "collocations": [
+      "strengthen ties",
+      "strengthen security"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "incident",
+     "pos": "n.",
+     "kk": "[ˈɪnsədənt]",
+     "meaning_zh": "事件（尤指不尋常或不愉快的事）",
+     "definition_en": "an event, especially one that is unusual, unpleasant, or dangerous",
+     "sentence_en": "The hotel manager quickly solved the noise incident last night.",
+     "sentence_zh": "飯店經理昨晚迅速處理了噪音事件。",
+     "synonyms": [
+      "occurrence",
+      "happening"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "minor incident",
+      "report an incident"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+   "title_zh": "英王聖誕致詞警告：勿讓人工智慧的「白熱化」遮蔽「人性之光」",
+   "summary_en": "King Charles gave his Christmas speech and talked about artificial intelligence. He said AI can do both great good and great harm. He warned people not to let fast technology take over human kindness.",
+   "summary_zh": "查爾斯國王發表聖誕演說並談及人工智慧。他指出人工智慧既能帶來巨大的益處，也能造成巨大的危害。他警告大家不要讓快速發展的科技掩蓋了人性的善良。",
+   "why_important_en": "It emphasizes the balance between new technology and human values in our daily lives.",
+   "why_important_zh": "這強調了在我們的日常生活中，新興科技與人性價值之間取得平衡的重要性。",
+   "vocab": [
+    {
+     "word": "address",
+     "pos": "n.",
+     "kk": "[əˈdrɛs]",
+     "meaning_zh": "演說；致詞",
+     "definition_en": "a formal speech given to a group of people",
+     "sentence_en": "The manager gave a welcome address to the new interns.",
+     "sentence_zh": "經理向新進實習生發表了歡迎致詞。",
+     "synonyms": [
+      "speech",
+      "talk"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "give an address",
+      "keynote address"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "harm",
+     "pos": "n.",
+     "kk": "[hɑrm]",
+     "meaning_zh": "傷害；損害",
+     "definition_en": "physical or mental damage or injury",
+     "sentence_en": "Looking at bright screens for hours can cause harm to your eyes.",
+     "sentence_zh": "長時間看亮螢幕會對你的眼睛造成傷害。",
+     "synonyms": [
+      "damage",
+      "injury"
+     ],
+     "antonyms": [
+      "benefit",
+      "good"
+     ],
+     "collocations": [
+      "cause harm",
+      "do harm"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "broadcast",
+     "pos": "n.",
+     "kk": "[ˈbrɔdˌkæst]",
+     "meaning_zh": "廣播；電視節目",
+     "definition_en": "a radio or television show sent out to the public",
+     "sentence_en": "We watched the live sports broadcast on television yesterday.",
+     "sentence_zh": "我們昨天在電視上看了體育賽事的實況轉播。",
+     "synonyms": [
+      "program",
+      "transmission"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "live broadcast",
+      "radio broadcast"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "encounter",
+     "pos": "v.",
+     "kk": "[ɪnˈkaʊntɚ]",
+     "meaning_zh": "遇到；巧遇",
+     "definition_en": "to meet someone or experience something, especially by chance",
+     "sentence_en": "We encountered a bad traffic jam on our way home.",
+     "sentence_zh": "我們在回家路上遇到了嚴重的塞車。",
+     "synonyms": [
+      "meet",
+      "run into"
+     ],
+     "antonyms": [
+      "avoid",
+      "miss"
+     ],
+     "collocations": [
+      "encounter difficulties",
+      "encounter problems"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+   "title_zh": "教宗良在聖誕文告中哀嘆「戰爭的黑暗」並警告人工智慧的風險",
+   "summary_en": "Pope Leo spoke to about 25,000 people in St. Peter's Square for Christmas. He felt deep sadness about wars and the suffering of civilians. He also spoke about the risks of artificial intelligence.",
+   "summary_zh": "教宗良在聖彼得廣場向約兩萬五千人發表聖誕文告。他對戰爭及平民遭受的苦難深感哀痛，同時也談及了人工智慧帶來的風險。",
+   "why_important_en": "It shows that world religious leaders care about both international peace and modern technology risks.",
+   "why_important_zh": "這顯示出世界宗教領袖同時密切關注國際和平問題與現代科技帶來的風險。",
+   "vocab": [
+    {
+     "word": "civilian",
+     "pos": "adj.",
+     "kk": "[səˈvɪljən]",
+     "meaning_zh": "平民的；非軍警的",
+     "definition_en": "relating to ordinary people who are not in the military or police",
+     "sentence_en": "After five years in the army, he returned to civilian life.",
+     "sentence_zh": "在軍隊服役五年後，他回歸了平民生活。",
+     "synonyms": [
+      "nonmilitary",
+      "private"
+     ],
+     "antonyms": [
+      "military",
+      "official"
+     ],
+     "collocations": [
+      "civilian clothes",
+      "civilian life"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "grave",
+     "pos": "adj.",
+     "kk": "[grev]",
+     "meaning_zh": "嚴重的；嚴峻的",
+     "definition_en": "very serious and important, giving you a reason to feel worried",
+     "sentence_en": "Making this careless mistake will have grave consequences for the project.",
+     "sentence_zh": "犯下這種粗心的錯誤將會為這個專案帶來嚴重的後果。",
+     "synonyms": [
+      "serious",
+      "severe"
+     ],
+     "antonyms": [
+      "trivial",
+      "minor"
+     ],
+     "collocations": [
+      "grave concern",
+      "grave mistake"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "risk",
+     "pos": "n.",
+     "kk": "[rɪsk]",
+     "meaning_zh": "風險；危險",
+     "definition_en": "the possibility of something bad or dangerous happening",
+     "sentence_en": "Starting a new small business always involves some financial risk.",
+     "sentence_zh": "創立一間小型新公司總是伴隨著一些財務風險。",
+     "synonyms": [
+      "danger",
+      "hazard"
+     ],
+     "antonyms": [
+      "safety",
+      "security"
+     ],
+     "collocations": [
+      "take a risk",
+      "reduce the risk"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "victim",
+     "pos": "n.",
+     "kk": "[ˈvɪktɪm]",
+     "meaning_zh": "受害者；受難者",
+     "definition_en": "someone who has suffered because of bad luck, illness, or crime",
+     "sentence_en": "He became a victim of an online credit card scam.",
+     "sentence_zh": "他成了一起線上信用卡詐騙案的受害者。",
+     "synonyms": [
+      "sufferer",
+      "casualty"
+     ],
+     "antonyms": [
+      "culprit",
+      "offender"
+     ],
+     "collocations": [
+      "fall victim to",
+      "innocent victim"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-26/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-26/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-26/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-26/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-26/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-26/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-26/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-26/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-26/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-26/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-26/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-26/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-26/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-26/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-26/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-26/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-26/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-26/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-26/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-26/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-26/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-26/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-26/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-26/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-26/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-26/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-26/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-26/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-26/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-26/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-26/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-26/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-26/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-26/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-26/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-26/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-26/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-26/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-26/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-26/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-26/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-26/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-26/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-26/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-26/n5-w4-ex.mp3"
+ }
+}

@@ -6,6 +6,7 @@
 
 | 日期 | 結果 | RSS 成功 | 使用模型 | Gemini 失敗次數 | 耗時(秒) | 當天執行次數 | 錯誤 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-26](2026-12-26.json) | ✅ 成功 | 4/4 | gemini-3.8-flash | 0 | 47.3 | 1 |  |
 | [2026-12-25](2026-12-25.json) | ✅ 成功 | 4/4 | gemini-3.1-flash-lite | 6 | 350.7 | 1 |  |
 | [2026-12-24](2026-12-24.json) | ✅ 成功 | 4/4 | gemini-3.8-flash | 1 | 245.7 | 1 |  |
 | [2026-12-23](2026-12-23.json) | ✅ 成功 | 4/4 | gemini-3.1-flash-lite | 3 | 139.3 | 1 |  |
@@ -57,7 +58,7 @@
 
 | 來源 | 成功次數 | 異常次數 |
 | --- | --- | --- |
-| BBC World | 51 | 0 |
-| NPR News | 51 | 0 |
-| Reuters (Google News) | 48 | 3 |
-| The Guardian World | 51 | 0 |
+| BBC World | 52 | 0 |
+| NPR News | 52 | 0 |
+| Reuters (Google News) | 49 | 3 |
+| The Guardian World | 52 | 0 |

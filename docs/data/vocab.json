@@ -1,5 +1,511 @@
 [
 {
+"w": "access",
+"pos": "n.",
+"kk": "[ˈæksɛs]",
+"zh": "使用權；通道",
+"def": "the right or opportunity to use or enter something",
+"ex": "All employees have free access to the company gym.",
+"exzh": "所有員工都可以免費使用公司的健身房。",
+"a": "audio/2026-12-26/n2-w4.mp3",
+"d": [
+[
+"2026-12-26",
+2
+],
+[
+"2026-12-24",
+2
+],
+[
+"2026-12-14",
+4
+],
+[
+"2026-11-28",
+2
+],
+[
+"2026-11-15",
+2
+],
+[
+"2026-11-13",
+5
+]
+],
+"syn": [
+"entry",
+"admission"
+],
+"ant": [
+"denial",
+"exclusion"
+]
+},
+{
+"w": "bill",
+"pos": "n.",
+"kk": "[bɪl]",
+"zh": "法案；帳單",
+"def": "a formal plan for a new law",
+"ex": "Excuse me, could we please have the bill now?",
+"exzh": "不好意思，可以幫我們結帳送帳單來嗎？",
+"a": "audio/2026-12-26/n2-w2.mp3",
+"d": [
+[
+"2026-12-26",
+2
+],
+[
+"2026-12-19",
+3
+]
+],
+"syn": [
+"check",
+"invoice"
+],
+"ant": []
+},
+{
+"w": "bolster",
+"pos": "v.",
+"kk": "[ˈbolstɚ]",
+"zh": "強化；加強",
+"def": "to support or make something stronger",
+"ex": "Good customer feedback helped bolster our team's confidence.",
+"exzh": "良好的顧客回饋加強了我們團隊的信心。",
+"a": "audio/2026-12-26/n3-w1.mp3",
+"d": [
+[
+"2026-12-26",
+3
+],
+[
+"2026-12-19",
+4
+]
+],
+"syn": [
+"strengthen",
+"boost"
+],
+"ant": [
+"weaken",
+"undermine"
+]
+},
+{
+"w": "victim",
+"pos": "n.",
+"kk": "[ˈvɪktɪm]",
+"zh": "受害者；受難者",
+"def": "someone who has suffered because of bad luck, illness, or crime",
+"ex": "He became a victim of an online credit card scam.",
+"exzh": "他成了一起線上信用卡詐騙案的受害者。",
+"a": "audio/2026-12-26/n5-w4.mp3",
+"d": [
+[
+"2026-12-26",
+5
+],
+[
+"2026-12-12",
+4
+],
+[
+"2026-11-29",
+4
+]
+],
+"syn": [
+"sufferer",
+"casualty"
+],
+"ant": [
+"culprit",
+"offender"
+]
+},
+{
+"w": "incident",
+"pos": "n.",
+"kk": "[ˈɪnsədənt]",
+"zh": "事件（尤指不尋常或不愉快的事）",
+"def": "an event, especially one that is unusual, unpleasant, or dangerous",
+"ex": "The hotel manager quickly solved the noise incident last night.",
+"exzh": "飯店經理昨晚迅速處理了噪音事件。",
+"a": "audio/2026-12-26/n3-w4.mp3",
+"d": [
+[
+"2026-12-26",
+3
+],
+[
+"2026-12-05",
+1
+]
+],
+"syn": [
+"occurrence",
+"happening"
+],
+"ant": []
+},
+{
+"w": "suspected",
+"pos": "adj.",
+"kk": "[səˈspɛktɪd]",
+"zh": "被懷疑的；涉嫌的",
+"def": "believed to be likely or true, but not yet proved",
+"ex": "The kitchen closed today because of a suspected gas leak.",
+"exzh": "由於疑似瓦斯外洩，廚房今天暫停使用。",
+"a": "audio/2026-12-26/n3-w2.mp3",
+"d": [
+[
+"2026-12-26",
+3
+],
+[
+"2026-11-10",
+5
+]
+],
+"syn": [
+"alleged",
+"presumed"
+],
+"ant": [
+"confirmed",
+"proven"
+]
+},
+{
+"w": "lament",
+"pos": "v.",
+"kk": "[ləˈmɛnt]",
+"zh": "哀悼；感到悲傷",
+"def": "to feel or express great sadness about something",
+"ex": "She lamented the loss of her favorite watch.",
+"exzh": "她為失去心愛的手錶而感到難過。",
+"a": "audio/2026-12-26/n1-w1.mp3",
+"d": [
+[
+"2026-12-26",
+1
+]
+],
+"syn": [
+"mourn",
+"grieve"
+],
+"ant": [
+"celebrate",
+"rejoice"
+]
+},
+{
+"w": "suffering",
+"pos": "n.",
+"kk": "[ˈsʌfərɪŋ]",
+"zh": "痛苦；苦難",
+"def": "physical or mental pain",
+"ex": "The medicine helped reduce his physical suffering.",
+"exzh": "這藥物減輕了他身體上的痛苦。",
+"a": "audio/2026-12-26/n1-w2.mp3",
+"d": [
+[
+"2026-12-26",
+1
+]
+],
+"syn": [
+"pain",
+"distress"
+],
+"ant": [
+"comfort",
+"pleasure"
+]
+},
+{
+"w": "message",
+"pos": "n.",
+"kk": "[ˈmɛsɪdʒ]",
+"zh": "訊息；發言",
+"def": "a piece of written or spoken information sent to someone",
+"ex": "I left a short message on your desk this morning.",
+"exzh": "我今天早上在你桌上留了一張簡短的留言。",
+"a": "audio/2026-12-26/n1-w3.mp3",
+"d": [
+[
+"2026-12-26",
+1
+]
+],
+"syn": [
+"note",
+"memo"
+],
+"ant": []
+},
+{
+"w": "traditional",
+"pos": "adj.",
+"kk": "[trəˈdɪʃənəl]",
+"zh": "傳統的",
+"def": "following ways of behaving or thinking that have existed for a long time",
+"ex": "They served traditional Italian food at the party.",
+"exzh": "他們在派對上提供道地的傳統義大利食物。",
+"a": "audio/2026-12-26/n1-w4.mp3",
+"d": [
+[
+"2026-12-26",
+1
+]
+],
+"syn": [
+"customary",
+"conventional"
+],
+"ant": [
+"modern",
+"unusual"
+]
+},
+{
+"w": "sign",
+"pos": "v.",
+"kk": "[saɪn]",
+"zh": "簽署；簽字",
+"def": "to write your name on a document to make it official",
+"ex": "Please sign your name at the bottom of the page.",
+"exzh": "請在頁面下方簽上您的姓名。",
+"a": "audio/2026-12-26/n2-w1.mp3",
+"d": [
+[
+"2026-12-26",
+2
+]
+],
+"syn": [
+"endorse",
+"autograph"
+],
+"ant": []
+},
+{
+"w": "curb",
+"pos": "v.",
+"kk": "[kɝb]",
+"zh": "限制；控制",
+"def": "to control or limit something, especially something bad",
+"ex": "You need to curb your spending on online shopping.",
+"exzh": "你需要節制自己在網路購物上的花費。",
+"a": "audio/2026-12-26/n2-w3.mp3",
+"d": [
+[
+"2026-12-26",
+2
+]
+],
+"syn": [
+"limit",
+"restrain"
+],
+"ant": [
+"encourage",
+"promote"
+]
+},
+{
+"w": "strengthen",
+"pos": "v.",
+"kk": "[ˈstrɛŋθən]",
+"zh": "加強；增強",
+"def": "to make something stronger or more secure",
+"ex": "Daily exercise will help strengthen your leg muscles.",
+"exzh": "每天運動有助於鍛鍊你的腿部肌肉。",
+"a": "audio/2026-12-26/n3-w3.mp3",
+"d": [
+[
+"2026-12-26",
+3
+]
+],
+"syn": [
+"reinforce",
+"boost"
+],
+"ant": [
+"weaken",
+"diminish"
+]
+},
+{
+"w": "address",
+"pos": "n.",
+"kk": "[əˈdrɛs]",
+"zh": "演說；致詞",
+"def": "a formal speech given to a group of people",
+"ex": "The manager gave a welcome address to the new interns.",
+"exzh": "經理向新進實習生發表了歡迎致詞。",
+"a": "audio/2026-12-26/n4-w1.mp3",
+"d": [
+[
+"2026-12-26",
+4
+]
+],
+"syn": [
+"speech",
+"talk"
+],
+"ant": []
+},
+{
+"w": "harm",
+"pos": "n.",
+"kk": "[hɑrm]",
+"zh": "傷害；損害",
+"def": "physical or mental damage or injury",
+"ex": "Looking at bright screens for hours can cause harm to your eyes.",
+"exzh": "長時間看亮螢幕會對你的眼睛造成傷害。",
+"a": "audio/2026-12-26/n4-w2.mp3",
+"d": [
+[
+"2026-12-26",
+4
+]
+],
+"syn": [
+"damage",
+"injury"
+],
+"ant": [
+"benefit",
+"good"
+]
+},
+{
+"w": "broadcast",
+"pos": "n.",
+"kk": "[ˈbrɔdˌkæst]",
+"zh": "廣播；電視節目",
+"def": "a radio or television show sent out to the public",
+"ex": "We watched the live sports broadcast on television yesterday.",
+"exzh": "我們昨天在電視上看了體育賽事的實況轉播。",
+"a": "audio/2026-12-26/n4-w3.mp3",
+"d": [
+[
+"2026-12-26",
+4
+]
+],
+"syn": [
+"program",
+"transmission"
+],
+"ant": []
+},
+{
+"w": "encounter",
+"pos": "v.",
+"kk": "[ɪnˈkaʊntɚ]",
+"zh": "遇到；巧遇",
+"def": "to meet someone or experience something, especially by chance",
+"ex": "We encountered a bad traffic jam on our way home.",
+"exzh": "我們在回家路上遇到了嚴重的塞車。",
+"a": "audio/2026-12-26/n4-w4.mp3",
+"d": [
+[
+"2026-12-26",
+4
+]
+],
+"syn": [
+"meet",
+"run into"
+],
+"ant": [
+"avoid",
+"miss"
+]
+},
+{
+"w": "civilian",
+"pos": "adj.",
+"kk": "[səˈvɪljən]",
+"zh": "平民的；非軍警的",
+"def": "relating to ordinary people who are not in the military or police",
+"ex": "After five years in the army, he returned to civilian life.",
+"exzh": "在軍隊服役五年後，他回歸了平民生活。",
+"a": "audio/2026-12-26/n5-w1.mp3",
+"d": [
+[
+"2026-12-26",
+5
+]
+],
+"syn": [
+"nonmilitary",
+"private"
+],
+"ant": [
+"military",
+"official"
+]
+},
+{
+"w": "grave",
+"pos": "adj.",
+"kk": "[grev]",
+"zh": "嚴重的；嚴峻的",
+"def": "very serious and important, giving you a reason to feel worried",
+"ex": "Making this careless mistake will have grave consequences for the project.",
+"exzh": "犯下這種粗心的錯誤將會為這個專案帶來嚴重的後果。",
+"a": "audio/2026-12-26/n5-w2.mp3",
+"d": [
+[
+"2026-12-26",
+5
+]
+],
+"syn": [
+"serious",
+"severe"
+],
+"ant": [
+"trivial",
+"minor"
+]
+},
+{
+"w": "risk",
+"pos": "n.",
+"kk": "[rɪsk]",
+"zh": "風險；危險",
+"def": "the possibility of something bad or dangerous happening",
+"ex": "Starting a new small business always involves some financial risk.",
+"exzh": "創立一間小型新公司總是伴隨著一些財務風險。",
+"a": "audio/2026-12-26/n5-w3.mp3",
+"d": [
+[
+"2026-12-26",
+5
+]
+],
+"syn": [
+"danger",
+"hazard"
+],
+"ant": [
+"safety",
+"security"
+]
+},
+{
 "w": "appeal",
 "pos": "v.",
 "kk": "[əˈpil]",
@@ -462,43 +968,6 @@
 "syn": [
 "attack",
 "walkout"
-],
-"ant": []
-},
-{
-"w": "access",
-"pos": "n.",
-"kk": "[ˈæksɛs]",
-"zh": "使用權；進入途徑",
-"def": "the right or ability to enter or use something",
-"ex": "Employees need an ID card to gain access to the conference room.",
-"exzh": "員工需要識別證才能進入會議室。",
-"a": "audio/2026-12-24/n2-w1.mp3",
-"d": [
-[
-"2026-12-24",
-2
-],
-[
-"2026-12-14",
-4
-],
-[
-"2026-11-28",
-2
-],
-[
-"2026-11-15",
-2
-],
-[
-"2026-11-13",
-5
-]
-],
-"syn": [
-"entry",
-"admission"
 ],
 "ant": []
 },
@@ -2075,6 +2544,10 @@
 "syn": [
 "give up",
 "yield"
+],
+"ant": [
+"resist",
+"fight"
 ]
 },
 {
@@ -2095,6 +2568,10 @@
 "syn": [
 "aggressive",
 "fierce"
+],
+"ant": [
+"peaceful",
+"gentle"
 ]
 },
 {
@@ -2115,6 +2592,10 @@
 "syn": [
 "become",
 "grow"
+],
+"ant": [
+"stay",
+"remain"
 ]
 },
 {
@@ -2135,6 +2616,9 @@
 "syn": [
 "beside",
 "together with"
+],
+"ant": [
+"apart from"
 ]
 },
 {
@@ -2154,7 +2638,8 @@
 ],
 "syn": [
 "ten-year period"
-]
+],
+"ant": []
 },
 {
 "w": "overhaul",
@@ -2174,7 +2659,8 @@
 "syn": [
 "renovation",
 "reorganization"
-]
+],
+"ant": []
 },
 {
 "w": "compensation",
@@ -2194,7 +2680,8 @@
 "syn": [
 "payment",
 "salary"
-]
+],
+"ant": []
 },
 {
 "w": "regulate",
@@ -2214,6 +2701,9 @@
 "syn": [
 "control",
 "manage"
+],
+"ant": [
+"deregulate"
 ]
 },
 {
@@ -2246,6 +2736,10 @@
 "syn": [
 "accuse",
 "blame"
+],
+"ant": [
+"clear",
+"acquit"
 ]
 },
 {
@@ -2274,6 +2768,9 @@
 "syn": [
 "armed",
 "defense"
+],
+"ant": [
+"civilian"
 ]
 },
 {
@@ -2298,6 +2795,9 @@
 "syn": [
 "instruction",
 "command"
+],
+"ant": [
+"request"
 ]
 },
 {
@@ -2330,6 +2830,10 @@
 "syn": [
 "possible",
 "likely"
+],
+"ant": [
+"impossible",
+"unlikely"
 ]
 },
 {
@@ -2354,7 +2858,8 @@
 "syn": [
 "party",
 "festival"
-]
+],
+"ant": []
 },
 {
 "w": "contain",
@@ -2382,6 +2887,9 @@
 "syn": [
 "include",
 "hold"
+],
+"ant": [
+"exclude"
 ]
 },
 {
@@ -2410,6 +2918,10 @@
 "syn": [
 "blame",
 "charge"
+],
+"ant": [
+"defend",
+"clear"
 ]
 },
 {
@@ -2430,6 +2942,9 @@
 "syn": [
 "lasting",
 "stable"
+],
+"ant": [
+"temporary"
 ]
 },
 {
@@ -2450,7 +2965,8 @@
 "syn": [
 "condition",
 "position"
-]
+],
+"ant": []
 },
 {
 "w": "allow",
@@ -2470,6 +2986,10 @@
 "syn": [
 "permit",
 "let"
+],
+"ant": [
+"forbid",
+"ban"
 ]
 },
 {
@@ -2490,7 +3010,8 @@
 "syn": [
 "claim",
 "accusation"
-]
+],
+"ant": []
 },
 {
 "w": "embarrassing",
@@ -2510,6 +3031,10 @@
 "syn": [
 "awkward",
 "uncomfortable"
+],
+"ant": [
+"proud",
+"comfortable"
 ]
 },
 {
@@ -2530,6 +3055,10 @@
 "syn": [
 "pause",
 "stop"
+],
+"ant": [
+"resumption",
+"continuation"
 ]
 },
 {
@@ -2550,7 +3079,8 @@
 "syn": [
 "ecological",
 "green"
-]
+],
+"ant": []
 },
 {
 "w": "mine",
@@ -2570,7 +3100,8 @@
 "syn": [
 "pit",
 "quarry"
-]
+],
+"ant": []
 },
 {
 "w": "memo",
@@ -2590,7 +3121,8 @@
 "syn": [
 "note",
 "notice"
-]
+],
+"ant": []
 },
 {
 "w": "uniform",
@@ -2610,7 +3142,8 @@
 "syn": [
 "costume",
 "outfit"
-]
+],
+"ant": []
 },
 {
 "w": "special",
@@ -2630,6 +3163,10 @@
 "syn": [
 "particular",
 "unique"
+],
+"ant": [
+"ordinary",
+"usual"
 ]
 },
 {
@@ -2662,6 +3199,9 @@
 "syn": [
 "publication",
 "launch"
+],
+"ant": [
+"withholding"
 ]
 },
 {
@@ -2685,7 +3225,8 @@
 ],
 "syn": [
 "jail"
-]
+],
+"ant": []
 },
 {
 "w": "warn",
@@ -2709,7 +3250,8 @@
 "syn": [
 "alert",
 "caution"
-]
+],
+"ant": []
 },
 {
 "w": "temporarily",
@@ -2736,6 +3278,10 @@
 ],
 "syn": [
 "briefly"
+],
+"ant": [
+"permanently",
+"forever"
 ]
 },
 {
@@ -2768,6 +3314,10 @@
 "syn": [
 "punish",
 "judge"
+],
+"ant": [
+"acquit",
+"pardon"
 ]
 },
 {
@@ -2788,6 +3338,9 @@
 "syn": [
 "anticipate",
 "await"
+],
+"ant": [
+"doubt"
 ]
 },
 {
@@ -2808,7 +3361,8 @@
 "syn": [
 "clothing",
 "outfit"
-]
+],
+"ant": []
 },
 {
 "w": "link",
@@ -2828,6 +3382,10 @@
 "syn": [
 "connect",
 "join"
+],
+"ant": [
+"separate",
+"disconnect"
 ]
 },
 {
@@ -2848,6 +3406,10 @@
 "syn": [
 "serious",
 "harsh"
+],
+"ant": [
+"mild",
+"gentle"
 ]
 },
 {
@@ -2867,26 +3429,10 @@
 ],
 "syn": [
 "overrule"
-]
-},
-{
-"w": "bill",
-"pos": "n.",
-"kk": "[bɪl]",
-"zh": "議案；法案",
-"def": "a formal statement of a planned new law that is discussed before voting",
-"ex": "Lawmakers will vote on the new tax bill next week.",
-"exzh": "立法者下週將就新的稅務法案進行表決。",
-"a": "audio/2026-12-19/n3-w2.mp3",
-"d": [
-[
-"2026-12-19",
-3
-]
 ],
-"syn": [
-"measure",
-"draft law"
+"ant": [
+"uphold",
+"accept"
 ]
 },
 {
@@ -2907,6 +3453,9 @@
 "syn": [
 "oblige",
 "require"
+],
+"ant": [
+"discourage"
 ]
 },
 {
@@ -2927,6 +3476,10 @@
 "syn": [
 "name",
 "assign"
+],
+"ant": [
+"dismiss",
+"fire"
 ]
 },
 {
@@ -2947,6 +3500,10 @@
 "syn": [
 "inspect",
 "check"
+],
+"ant": [
+"ignore",
+"neglect"
 ]
 },
 {
@@ -2967,26 +3524,10 @@
 "syn": [
 "ban",
 "restriction"
-]
-},
-{
-"w": "bolster",
-"pos": "v.",
-"kk": "[ˈboʊlstɚ]",
-"zh": "增強；提升",
-"def": "to support or improve something or make it stronger",
-"ex": "The company hired extra staff to bolster its customer service.",
-"exzh": "該公司增聘人手以增強其客戶服務。",
-"a": "audio/2026-12-19/n4-w4.mp3",
-"d": [
-[
-"2026-12-19",
-4
-]
 ],
-"syn": [
-"strengthen",
-"boost"
+"ant": [
+"permission",
+"allowance"
 ]
 },
 {
@@ -3007,6 +3548,9 @@
 "syn": [
 "shelter",
 "protection"
+],
+"ant": [
+"danger"
 ]
 },
 {
@@ -3027,6 +3571,10 @@
 "syn": [
 "allow",
 "give"
+],
+"ant": [
+"refuse",
+"deny"
 ]
 },
 {
@@ -3037,7 +3585,7 @@
 "def": "a person who is legally recognized as a member of a country",
 "ex": "Every citizen over eighteen has the right to vote in this country.",
 "exzh": "在這個國家，每位年滿十八歲的公民都有投票權。",
-"a": "audio/2026-12-18/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3051,6 +3599,10 @@
 "syn": [
 "national",
 "resident"
+],
+"ant": [
+"foreigner",
+"alien"
 ]
 },
 {
@@ -3061,7 +3613,7 @@
 "def": "to say that something must not be done, seen, or used",
 "ex": "The hotel decided to ban smoking in all guest rooms.",
 "exzh": "這間飯店決定在所有客房內全面禁菸。",
-"a": "audio/2026-12-18/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3083,6 +3635,10 @@
 "syn": [
 "prohibit",
 "forbid"
+],
+"ant": [
+"allow",
+"permit"
 ]
 },
 {
@@ -3093,7 +3649,7 @@
 "def": "an official action or law intended to deal with a problem",
 "ex": "The company introduced a new safety measure to protect office workers.",
 "exzh": "公司推出了一項新的安全措施來保護辦公室員工。",
-"a": "audio/2026-12-18/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3111,7 +3667,8 @@
 "syn": [
 "step",
 "action"
-]
+],
+"ant": []
 },
 {
 "w": "confirm",
@@ -3121,7 +3678,7 @@
 "def": "to say or prove that something is definitely true or correct",
 "ex": "Please reply to this email to confirm your hotel reservation.",
 "exzh": "請回覆此電子郵件以確認您的飯店預訂。",
-"a": "audio/2026-12-18/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3151,6 +3708,10 @@
 "syn": [
 "verify",
 "check"
+],
+"ant": [
+"deny",
+"disprove"
 ]
 },
 {
@@ -3161,7 +3722,7 @@
 "def": "higher, lower, or bigger than anything achieved before",
 "ex": "The store reached record sales during the holiday weekend.",
 "exzh": "這家商店在連假週末創下了創紀錄的銷售額。",
-"a": "audio/2026-12-18/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3183,7 +3744,8 @@
 "syn": [
 "unprecedented",
 "peak"
-]
+],
+"ant": []
 },
 {
 "w": "convict",
@@ -3193,7 +3755,7 @@
 "def": "to officially state in court that someone is guilty of a crime",
 "ex": "The judge decided to convict the shoplifter after seeing the video.",
 "exzh": "看過監視器影片後，法官判定該扒手有罪。",
-"a": "audio/2026-12-18/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3219,6 +3781,10 @@
 "syn": [
 "sentence",
 "find guilty"
+],
+"ant": [
+"acquit",
+"clear"
 ]
 },
 {
@@ -3229,7 +3795,7 @@
 "def": "to arrange that something will happen at a particular time",
 "ex": "We scheduled the team lunch for next Friday afternoon.",
 "exzh": "我們把團隊午餐時間排在下週五下午。",
-"a": "audio/2026-12-18/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3260,7 +3826,7 @@
 "def": "an amount of money that you must pay as a punishment for breaking a rule or law",
 "ex": "He had to pay a small parking fine because he stayed too long.",
 "exzh": "因為停車時間太久，他不得不繳納一小筆違規停車罰金。",
-"a": "audio/2026-12-18/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3286,7 +3852,7 @@
 "def": "permission or agreement for something",
 "ex": "I need my manager's approval before I can book the flight.",
 "exzh": "在訂機票之前，我需要得到主管的批准。",
-"a": "audio/2026-12-18/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3310,7 +3876,7 @@
 "def": "a serious discussion on a topic where people express different opinions",
 "ex": "There was a long debate in the meeting about reducing costs.",
 "exzh": "會議中針對降低成本進行了冗長的討論與辯論。",
-"a": "audio/2026-12-18/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3333,7 +3899,7 @@
 "def": "a formal decision between two or more people or groups",
 "ex": "Both sides signed a lease agreement before moving into the apartment.",
 "exzh": "雙方在搬進公寓前簽署了租賃協議。",
-"a": "audio/2026-12-18/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3356,7 +3922,7 @@
 "def": "to start or create an organization, system, or relationship",
 "ex": "The school hopes to establish a new science club this semester.",
 "exzh": "學校希望在這個學期成立一個新的科學社團。",
-"a": "audio/2026-12-18/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3380,7 +3946,7 @@
 "def": "to take the place of someone or something else",
 "ex": "We need to replace the old printer with a faster model.",
 "exzh": "我們需要換掉這台舊印表機，改用速度更快的新機種。",
-"a": "audio/2026-12-18/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3403,7 +3969,7 @@
 "def": "the process of finding people to join a company or an organization",
 "ex": "The HR department started recruitment for new sales staff this week.",
 "exzh": "人力資源部門本週展開了新業務人員的招聘工作。",
-"a": "audio/2026-12-18/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3427,7 +3993,7 @@
 "def": "an official person or organization that makes sure rules are followed",
 "ex": "The safety regulator visited our factory to check the working conditions.",
 "exzh": "安全監管人員參訪了我們的工廠，以檢查工作環境。",
-"a": "audio/2026-12-18/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3448,7 +4014,7 @@
 "def": "an interesting or typical quality, part, or function of something",
 "ex": "The most useful feature on this smartphone is its long battery life.",
 "exzh": "這款智慧型手機最實用的功能是其長效的電池壽命。",
-"a": "audio/2026-12-18/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -3469,7 +4035,7 @@
 "def": "a large amount of money, property, or valuable things",
 "ex": "The successful writer used his wealth to help poor students.",
 "exzh": "這位成功的作家利用他的財富來幫助貧困學生。",
-"a": "audio/2026-12-18/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-18",
@@ -4434,6 +5000,10 @@
 "syn": [
 "result",
 "consequence"
+],
+"ant": [
+"cause",
+"origin"
 ]
 },
 {
@@ -4454,7 +5024,8 @@
 "syn": [
 "crash",
 "accident"
-]
+],
+"ant": []
 },
 {
 "w": "total",
@@ -5551,30 +6122,6 @@
 "syn": [
 "manufacturing",
 "output"
-]
-},
-{
-"w": "victim",
-"pos": "n.",
-"kk": "[ˈvɪktɪm]",
-"zh": "受害者，受難者",
-"def": "someone who has been hurt or suffered because of an accident or crime",
-"ex": "The charity collected food and clothes to help flood victims.",
-"exzh": "該慈善機構收集了食物與衣物來幫助水災受害者。",
-"a": "",
-"d": [
-[
-"2026-12-12",
-4
-],
-[
-"2026-11-29",
-4
-]
-],
-"syn": [
-"sufferer",
-"casualty"
 ]
 },
 {
@@ -7509,22 +8056,6 @@
 [
 "2026-11-21",
 3
-]
-]
-},
-{
-"w": "incident",
-"pos": "n.",
-"kk": "[ˈɪnsədənt]",
-"zh": "事件（通常指不尋常或不愉快的事）",
-"def": "an event, especially one that is unusual or unpleasant",
-"ex": "The manager apologized for the minor incident at the hotel reception.",
-"exzh": "經理為飯店櫃檯發生的這起小插曲表示歉意。",
-"a": "",
-"d": [
-[
-"2026-12-05",
-1
 ]
 ]
 },
@@ -11101,22 +11632,6 @@
 [
 "2026-11-10",
 4
-]
-]
-},
-{
-"w": "suspected",
-"pos": "adj.",
-"kk": "[səˈspektɪd]",
-"zh": "涉嫌的、被懷疑的",
-"def": "thought to be guilty of something without proof",
-"ex": "Police questioned a suspected shoplifter outside the store.",
-"exzh": "警方在店外詢問了一名涉嫌偷竊的人。",
-"a": "",
-"d": [
-[
-"2026-11-10",
-5
 ]
 ]
 },
