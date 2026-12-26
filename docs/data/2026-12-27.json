@@ -1,0 +1,532 @@
+{
+ "date": "2026-12-27",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "title_zh": "博科聖地殺害56名查德士兵，聖戰暴力事件激增",
+   "summary_en": "Boko Haram militants attacked a military patrol in the Lake Chad region. The attack killed 56 soldiers and wounded 145 others. This event shows a rise in violence in the area.",
+   "summary_zh": "博科聖地武裝分子在查德湖地區襲擊了一支軍事巡邏隊。這次襲擊造成56名士兵死亡，145人受傷。此事件顯示該地區暴力活動有所增加。",
+   "why_important_en": "This highlights the ongoing security crisis in the Lake Chad basin. It shows the danger soldiers face in this region.",
+   "why_important_zh": "這凸顯了查德湖盆地持續存在的安全危機。它顯示了士兵在該地區面臨的危險。",
+   "vocab": [
+    {
+     "word": "clash",
+     "pos": "n.",
+     "kk": "[klæʃ]",
+     "meaning_zh": "衝突",
+     "definition_en": "A short fight or argument between two groups.",
+     "sentence_en": "There was a clash between the two teams during the game.",
+     "sentence_zh": "比賽期間兩隊發生了衝突。",
+     "synonyms": [
+      "conflict",
+      "fight"
+     ],
+     "antonyms": [
+      "agreement",
+      "peace"
+     ],
+     "collocations": [
+      "violent clash",
+      "border clash"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "wound",
+     "pos": "v.",
+     "kk": "[wund]",
+     "meaning_zh": "使受傷",
+     "definition_en": "To hurt someone physically, usually with a weapon.",
+     "sentence_en": "The player was wounded during the football match yesterday.",
+     "sentence_zh": "那位球員在昨天的足球賽中受傷了。",
+     "synonyms": [
+      "injure",
+      "hurt"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "badly wounded",
+      "seriously wounded"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "vast",
+     "pos": "adj.",
+     "kk": "[væst]",
+     "meaning_zh": "巨大的",
+     "definition_en": "Extremely large in area or size.",
+     "sentence_en": "The company has a vast network of stores across the country.",
+     "sentence_zh": "這家公司在全國擁有龐大的門市網絡。",
+     "synonyms": [
+      "huge",
+      "enormous"
+     ],
+     "antonyms": [
+      "tiny",
+      "small"
+     ],
+     "collocations": [
+      "vast area",
+      "vast amount"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "expanse",
+     "pos": "n.",
+     "kk": "[ɪkˈspæns]",
+     "meaning_zh": "廣闊區域",
+     "definition_en": "A wide, open area of land, water, or sky.",
+     "sentence_en": "We looked out over the vast expanse of the blue ocean.",
+     "sentence_zh": "我們眺望著那片廣闊的藍色海洋。",
+     "synonyms": [
+      "stretch",
+      "area"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "wide expanse",
+      "green expanse"
+     ],
+     "toeic_common": false
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "title_zh": "基輔市長表示，聖誕停火結束後不久即遭飛彈襲擊",
+   "summary_en": "Russian missiles hit Kyiv after a 48-hour Christmas ceasefire ended. One person died and at least 12 people were hurt. Fighting has started again between Russia and Ukraine.",
+   "summary_zh": "在48小時的聖誕停火結束後，俄羅斯的飛彈襲擊了基輔。造成一人死亡，至少12人受傷。俄烏之間的戰鬥已重新開始。",
+   "why_important_en": "The end of the ceasefire shows that peace efforts are failing. It puts more civilians at risk.",
+   "why_important_zh": "停火協議的結束顯示和平努力正在失敗。這使更多平民處於危險之中。",
+   "vocab": [
+    {
+     "word": "missile",
+     "pos": "n.",
+     "kk": "[ˈmɪsəl]",
+     "meaning_zh": "飛彈",
+     "definition_en": "A weapon that is sent through the air to hit a target.",
+     "sentence_en": "The military tested a new missile in the desert today.",
+     "sentence_zh": "軍方今天在沙漠中測試了一枚新飛彈。",
+     "synonyms": [
+      "rocket",
+      "projectile"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "launch a missile",
+      "missile attack"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "ceasefire",
+     "pos": "n.",
+     "kk": "[ˈsisˌfaɪr]",
+     "meaning_zh": "停火",
+     "definition_en": "An agreement to stop fighting for a period of time.",
+     "sentence_en": "Both sides finally agreed to a ceasefire this morning.",
+     "sentence_zh": "雙方終於在今天早上同意停火。",
+     "synonyms": [
+      "truce",
+      "armistice"
+     ],
+     "antonyms": [
+      "war",
+      "conflict"
+     ],
+     "collocations": [
+      "call a ceasefire",
+      "sign a ceasefire"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "hostility",
+     "pos": "n.",
+     "kk": "[hɑˈstɪləti]",
+     "meaning_zh": "敵對行動",
+     "definition_en": "Unfriendly or aggressive behavior, or acts of war.",
+     "sentence_en": "The two managers showed great hostility toward each other.",
+     "sentence_zh": "兩位經理對彼此表現出強烈的敵意。",
+     "synonyms": [
+      "animosity",
+      "aggression"
+     ],
+     "antonyms": [
+      "friendliness",
+      "kindness"
+     ],
+     "collocations": [
+      "open hostility",
+      "end hostilities"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "lull",
+     "pos": "n.",
+     "kk": "[lʌl]",
+     "meaning_zh": "暫時平靜",
+     "definition_en": "A short period of calm or quiet in a busy activity.",
+     "sentence_en": "There was a brief lull in the rain this afternoon.",
+     "sentence_zh": "今天下午雨勢有短暫的停歇。",
+     "synonyms": [
+      "pause",
+      "calm"
+     ],
+     "antonyms": [
+      "activity",
+      "storm"
+     ],
+     "collocations": [
+      "brief lull",
+      "lull in activity"
+     ],
+     "toeic_common": false
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "At least 14 die in retirement home fire in Brazil",
+   "title_zh": "巴西一養老院發生火災，至少14人死亡",
+   "summary_en": "A fire happened at a retirement home in Brazil on Christmas Day. 14 people died and eight were injured. Local authorities are now investigating the cause.",
+   "summary_zh": "聖誕節當天，巴西一家養老院發生火災。造成14人死亡，8人受傷。當地政府目前正在調查起火原因。",
+   "why_important_en": "This is a tragic accident that raises questions about safety in care facilities. It is a major concern for local families.",
+   "why_important_zh": "這是一起悲慘的事故，引發了對護理機構安全性的質疑。這對當地家庭來說是一個重大關切。",
+   "vocab": [
+    {
+     "word": "blaze",
+     "pos": "n.",
+     "kk": "[blez]",
+     "meaning_zh": "大火",
+     "definition_en": "A large and dangerous fire.",
+     "sentence_en": "The firefighters worked hard to put out the blaze.",
+     "sentence_zh": "消防員努力撲滅那場大火。",
+     "synonyms": [
+      "fire",
+      "inferno"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "huge blaze",
+      "deadly blaze"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "municipality",
+     "pos": "n.",
+     "kk": "[mjuˌnɪsəˈpæləti]",
+     "meaning_zh": "市政當局",
+     "definition_en": "A city or town with its own local government.",
+     "sentence_en": "The municipality provides free parking for all residents.",
+     "sentence_zh": "市政府為所有居民提供免費停車位。",
+     "synonyms": [
+      "city",
+      "town"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "local municipality",
+      "city municipality"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "respond",
+     "pos": "v.",
+     "kk": "[rɪˈspɑnd]",
+     "meaning_zh": "回應",
+     "definition_en": "To do something as a reaction to something that has happened.",
+     "sentence_en": "Please respond to my email by the end of today.",
+     "sentence_zh": "請在今天結束前回覆我的電子郵件。",
+     "synonyms": [
+      "reply",
+      "answer"
+     ],
+     "antonyms": [
+      "ignore"
+     ],
+     "collocations": [
+      "respond to",
+      "quickly respond"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "authority",
+     "pos": "n.",
+     "kk": "[əˈθɔrəti]",
+     "meaning_zh": "官方",
+     "definition_en": "The people or organizations that have the power to make decisions.",
+     "sentence_en": "The local authorities will fix the road next week.",
+     "sentence_zh": "當地政府下週將會修復這條道路。",
+     "synonyms": [
+      "government",
+      "officials"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "local authority",
+      "health authority"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "title_zh": "芬蘭指控俄羅斯再次侵犯領空，幾天前才剛擊落疑似飛彈",
+   "summary_en": "Finland says Russia violated its airspace again. This happened shortly after Finland shot down a suspected missile. The government is taking the situation very seriously.",
+   "summary_zh": "芬蘭表示俄羅斯再次侵犯其領空。這發生在芬蘭擊落一枚疑似飛彈後不久。政府正非常嚴肅地看待此情況。",
+   "why_important_en": "This increases tension between Finland and Russia. It shows the security challenges for neighboring countries.",
+   "why_important_zh": "這加劇了芬蘭與俄羅斯之間的緊張關係。這顯示了鄰國面臨的安全挑戰。",
+   "vocab": [
+    {
+     "word": "accuse",
+     "pos": "v.",
+     "kk": "[əˈkjuz]",
+     "meaning_zh": "指控",
+     "definition_en": "To say that someone has done something wrong or illegal.",
+     "sentence_en": "The manager accused him of being late for work.",
+     "sentence_zh": "經理指責他上班遲到。",
+     "synonyms": [
+      "blame",
+      "charge"
+     ],
+     "antonyms": [
+      "praise",
+      "forgive"
+     ],
+     "collocations": [
+      "accuse someone of",
+      "falsely accuse"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "violation",
+     "pos": "n.",
+     "kk": "[ˌvaɪəˈleɪʃən]",
+     "meaning_zh": "違反",
+     "definition_en": "An action that breaks a law, rule, or agreement.",
+     "sentence_en": "Parking here is a violation of the building rules.",
+     "sentence_zh": "在這裡停車違反了大樓規定。",
+     "synonyms": [
+      "breach",
+      "infringement"
+     ],
+     "antonyms": [
+      "compliance",
+      "observance"
+     ],
+     "collocations": [
+      "serious violation",
+      "safety violation"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "territorial",
+     "pos": "adj.",
+     "kk": "[ˌtɛrəˈtɔriəl]",
+     "meaning_zh": "領土的",
+     "definition_en": "Relating to the land or water that belongs to a country.",
+     "sentence_en": "The two countries have a long territorial dispute.",
+     "sentence_zh": "這兩個國家有長期的領土爭議。",
+     "synonyms": [
+      "regional",
+      "national"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "territorial waters",
+      "territorial dispute"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "shoot",
+     "pos": "v.",
+     "kk": "[ʃut]",
+     "meaning_zh": "射擊",
+     "definition_en": "To fire a gun or weapon.",
+     "sentence_en": "The photographer likes to shoot pictures in the park.",
+     "sentence_zh": "那位攝影師喜歡在公園裡拍照。",
+     "synonyms": [
+      "fire",
+      "hit"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "shoot down",
+      "shoot a photo"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+   "title_zh": "支持納坦雅胡的抗議者與以色列警方發生衝突，造成13名警員受傷",
+   "summary_en": "Protesters supporting Netanyahu fought with police in Tel Aviv. They broke through barriers on a main highway. 13 police officers were hurt during the event.",
+   "summary_zh": "支持納坦雅胡的抗議者在特拉維夫與警方發生衝突。他們衝破了主要公路上的路障。事件中有13名警員受傷。",
+   "why_important_en": "This shows deep political division in Israel. It also highlights the risk of public protests turning violent.",
+   "why_important_zh": "這顯示了以色列內部的深刻政治分歧。它也凸顯了公眾抗議活動可能演變成暴力的風險。",
+   "vocab": [
+    {
+     "word": "protester",
+     "pos": "n.",
+     "kk": "[prəˈtɛstər]",
+     "meaning_zh": "抗議者",
+     "definition_en": "A person who shows they disagree with something by marching or shouting.",
+     "sentence_en": "The protesters gathered outside the office building today.",
+     "sentence_zh": "抗議者今天聚集在辦公大樓外。",
+     "synonyms": [
+      "demonstrator",
+      "activist"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "peaceful protester",
+      "angry protester"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "barricade",
+     "pos": "n.",
+     "kk": "[ˈbærəˌked]",
+     "meaning_zh": "路障",
+     "definition_en": "A temporary wall or object used to block a road or path.",
+     "sentence_en": "The police put up a barricade to stop the traffic.",
+     "sentence_zh": "警方設置了路障以阻擋交通。",
+     "synonyms": [
+      "barrier",
+      "blockade"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "set up a barricade",
+      "break through a barricade"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "demonstrator",
+     "pos": "n.",
+     "kk": "[ˈdɛmənˌstreɪtər]",
+     "meaning_zh": "示威者",
+     "definition_en": "Someone who takes part in a public protest.",
+     "sentence_en": "The demonstrators walked through the city center peacefully.",
+     "sentence_zh": "示威者和平地走過市中心。",
+     "synonyms": [
+      "protester",
+      "marcher"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "group of demonstrators",
+      "thousands of demonstrators"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "stun",
+     "pos": "v.",
+     "kk": "[stʌn]",
+     "meaning_zh": "使震驚",
+     "definition_en": "To shock or surprise someone very much.",
+     "sentence_en": "The news of his sudden resignation stunned the whole team.",
+     "sentence_zh": "他突然辭職的消息讓整個團隊感到震驚。",
+     "synonyms": [
+      "shock",
+      "amaze"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "stunned by",
+      "stun grenade"
+     ],
+     "toeic_common": false
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-27/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-27/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-27/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-27/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-27/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-27/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-27/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-27/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-27/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-27/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-27/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-27/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-27/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-27/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-27/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-27/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-27/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-27/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-27/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-27/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-27/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-27/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-27/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-27/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-27/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-27/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-27/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-27/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-27/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-27/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-27/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-27/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-27/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-27/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-27/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-27/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-27/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-27/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-27/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-27/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-27/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-27/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-27/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-27/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-27/n5-w4-ex.mp3"
+ }
+}

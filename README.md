@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-26（[中文版](news/2026-12-26.md)｜[English only](news_en/2026-12-26.md)）
+## 最新一期：2026-12-27（[中文版](news/2026-12-27.md)｜[English only](news_en/2026-12-27.md)）
 
-1. Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message
-2. Trump says he will sign a bill curbing China's access to advanced U.S. computing chips
-3. Nato to bolster defences after suspected Russian missile shot down over Finland
-4. King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’
-5. Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message
+1. Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence
+2. Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says
+3. At least 14 die in retirement home fire in Brazil
+4. Finland accuses Russia of new airspace violation, days after shooting down suspected missile
+5. Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured
 
 ## 歷史清單
 
+- 2026-12-27：[中文版](news/2026-12-27.md)｜[English only](news_en/2026-12-27.md)｜[Anki](anki/2026-12-27.csv)
 - 2026-12-26：[中文版](news/2026-12-26.md)｜[English only](news_en/2026-12-26.md)｜[Anki](anki/2026-12-26.csv)
 - 2026-12-25：[中文版](news/2026-12-25.md)｜[English only](news_en/2026-12-25.md)｜[Anki](anki/2026-12-25.csv)
 - 2026-12-24：[中文版](news/2026-12-24.md)｜[English only](news_en/2026-12-24.md)｜[Anki](anki/2026-12-24.csv)
@@ -29,7 +30,6 @@
 - 2026-12-14：[中文版](news/2026-12-14.md)｜[English only](news_en/2026-12-14.md)｜[Anki](anki/2026-12-14.csv)
 - 2026-12-13：[中文版](news/2026-12-13.md)｜[English only](news_en/2026-12-13.md)｜[Anki](anki/2026-12-13.csv)
 - 2026-12-12：[中文版](news/2026-12-12.md)｜[English only](news_en/2026-12-12.md)｜[Anki](anki/2026-12-12.csv)
-- 2026-12-11：[中文版](news/2026-12-11.md)｜[English only](news_en/2026-12-11.md)｜[Anki](anki/2026-12-11.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句

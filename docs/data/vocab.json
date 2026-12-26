@@ -1,5 +1,480 @@
 [
 {
+"w": "authority",
+"pos": "n.",
+"kk": "[əˈθɔrəti]",
+"zh": "官方",
+"def": "The people or organizations that have the power to make decisions.",
+"ex": "The local authorities will fix the road next week.",
+"exzh": "當地政府下週將會修復這條道路。",
+"a": "audio/2026-12-27/n3-w4.mp3",
+"d": [
+[
+"2026-12-27",
+3
+],
+[
+"2026-12-22",
+5
+],
+[
+"2026-12-19",
+5
+]
+],
+"syn": [
+"government",
+"officials"
+],
+"ant": []
+},
+{
+"w": "accuse",
+"pos": "v.",
+"kk": "[əˈkjuz]",
+"zh": "指控",
+"def": "To say that someone has done something wrong or illegal.",
+"ex": "The manager accused him of being late for work.",
+"exzh": "經理指責他上班遲到。",
+"a": "audio/2026-12-27/n4-w1.mp3",
+"d": [
+[
+"2026-12-27",
+4
+],
+[
+"2026-12-20",
+2
+],
+[
+"2026-11-21",
+4
+],
+[
+"2026-11-10",
+1
+]
+],
+"syn": [
+"blame",
+"charge"
+],
+"ant": [
+"praise",
+"forgive"
+]
+},
+{
+"w": "ceasefire",
+"pos": "n.",
+"kk": "[ˈsisˌfaɪr]",
+"zh": "停火",
+"def": "An agreement to stop fighting for a period of time.",
+"ex": "Both sides finally agreed to a ceasefire this morning.",
+"exzh": "雙方終於在今天早上同意停火。",
+"a": "audio/2026-12-27/n2-w2.mp3",
+"d": [
+[
+"2026-12-27",
+2
+],
+[
+"2026-12-14",
+3
+]
+],
+"syn": [
+"truce",
+"armistice"
+],
+"ant": [
+"war",
+"conflict"
+]
+},
+{
+"w": "wound",
+"pos": "v.",
+"kk": "[wund]",
+"zh": "使受傷",
+"def": "To hurt someone physically, usually with a weapon.",
+"ex": "The player was wounded during the football match yesterday.",
+"exzh": "那位球員在昨天的足球賽中受傷了。",
+"a": "audio/2026-12-27/n1-w2.mp3",
+"d": [
+[
+"2026-12-27",
+1
+],
+[
+"2026-11-29",
+4
+]
+],
+"syn": [
+"injure",
+"hurt"
+],
+"ant": []
+},
+{
+"w": "violation",
+"pos": "n.",
+"kk": "[ˌvaɪəˈleɪʃən]",
+"zh": "違反",
+"def": "An action that breaks a law, rule, or agreement.",
+"ex": "Parking here is a violation of the building rules.",
+"exzh": "在這裡停車違反了大樓規定。",
+"a": "audio/2026-12-27/n4-w2.mp3",
+"d": [
+[
+"2026-12-27",
+4
+],
+[
+"2026-11-19",
+3
+]
+],
+"syn": [
+"breach",
+"infringement"
+],
+"ant": [
+"compliance",
+"observance"
+]
+},
+{
+"w": "clash",
+"pos": "n.",
+"kk": "[klæʃ]",
+"zh": "衝突",
+"def": "A short fight or argument between two groups.",
+"ex": "There was a clash between the two teams during the game.",
+"exzh": "比賽期間兩隊發生了衝突。",
+"a": "audio/2026-12-27/n1-w1.mp3",
+"d": [
+[
+"2026-12-27",
+1
+]
+],
+"syn": [
+"conflict",
+"fight"
+],
+"ant": [
+"agreement",
+"peace"
+]
+},
+{
+"w": "vast",
+"pos": "adj.",
+"kk": "[væst]",
+"zh": "巨大的",
+"def": "Extremely large in area or size.",
+"ex": "The company has a vast network of stores across the country.",
+"exzh": "這家公司在全國擁有龐大的門市網絡。",
+"a": "audio/2026-12-27/n1-w3.mp3",
+"d": [
+[
+"2026-12-27",
+1
+]
+],
+"syn": [
+"huge",
+"enormous"
+],
+"ant": [
+"tiny",
+"small"
+]
+},
+{
+"w": "expanse",
+"pos": "n.",
+"kk": "[ɪkˈspæns]",
+"zh": "廣闊區域",
+"def": "A wide, open area of land, water, or sky.",
+"ex": "We looked out over the vast expanse of the blue ocean.",
+"exzh": "我們眺望著那片廣闊的藍色海洋。",
+"a": "audio/2026-12-27/n1-w4.mp3",
+"d": [
+[
+"2026-12-27",
+1
+]
+],
+"syn": [
+"stretch",
+"area"
+],
+"ant": []
+},
+{
+"w": "missile",
+"pos": "n.",
+"kk": "[ˈmɪsəl]",
+"zh": "飛彈",
+"def": "A weapon that is sent through the air to hit a target.",
+"ex": "The military tested a new missile in the desert today.",
+"exzh": "軍方今天在沙漠中測試了一枚新飛彈。",
+"a": "audio/2026-12-27/n2-w1.mp3",
+"d": [
+[
+"2026-12-27",
+2
+]
+],
+"syn": [
+"rocket",
+"projectile"
+],
+"ant": []
+},
+{
+"w": "hostility",
+"pos": "n.",
+"kk": "[hɑˈstɪləti]",
+"zh": "敵對行動",
+"def": "Unfriendly or aggressive behavior, or acts of war.",
+"ex": "The two managers showed great hostility toward each other.",
+"exzh": "兩位經理對彼此表現出強烈的敵意。",
+"a": "audio/2026-12-27/n2-w3.mp3",
+"d": [
+[
+"2026-12-27",
+2
+]
+],
+"syn": [
+"animosity",
+"aggression"
+],
+"ant": [
+"friendliness",
+"kindness"
+]
+},
+{
+"w": "lull",
+"pos": "n.",
+"kk": "[lʌl]",
+"zh": "暫時平靜",
+"def": "A short period of calm or quiet in a busy activity.",
+"ex": "There was a brief lull in the rain this afternoon.",
+"exzh": "今天下午雨勢有短暫的停歇。",
+"a": "audio/2026-12-27/n2-w4.mp3",
+"d": [
+[
+"2026-12-27",
+2
+]
+],
+"syn": [
+"pause",
+"calm"
+],
+"ant": [
+"activity",
+"storm"
+]
+},
+{
+"w": "blaze",
+"pos": "n.",
+"kk": "[blez]",
+"zh": "大火",
+"def": "A large and dangerous fire.",
+"ex": "The firefighters worked hard to put out the blaze.",
+"exzh": "消防員努力撲滅那場大火。",
+"a": "audio/2026-12-27/n3-w1.mp3",
+"d": [
+[
+"2026-12-27",
+3
+]
+],
+"syn": [
+"fire",
+"inferno"
+],
+"ant": []
+},
+{
+"w": "municipality",
+"pos": "n.",
+"kk": "[mjuˌnɪsəˈpæləti]",
+"zh": "市政當局",
+"def": "A city or town with its own local government.",
+"ex": "The municipality provides free parking for all residents.",
+"exzh": "市政府為所有居民提供免費停車位。",
+"a": "audio/2026-12-27/n3-w2.mp3",
+"d": [
+[
+"2026-12-27",
+3
+]
+],
+"syn": [
+"city",
+"town"
+],
+"ant": []
+},
+{
+"w": "respond",
+"pos": "v.",
+"kk": "[rɪˈspɑnd]",
+"zh": "回應",
+"def": "To do something as a reaction to something that has happened.",
+"ex": "Please respond to my email by the end of today.",
+"exzh": "請在今天結束前回覆我的電子郵件。",
+"a": "audio/2026-12-27/n3-w3.mp3",
+"d": [
+[
+"2026-12-27",
+3
+]
+],
+"syn": [
+"reply",
+"answer"
+],
+"ant": [
+"ignore"
+]
+},
+{
+"w": "territorial",
+"pos": "adj.",
+"kk": "[ˌtɛrəˈtɔriəl]",
+"zh": "領土的",
+"def": "Relating to the land or water that belongs to a country.",
+"ex": "The two countries have a long territorial dispute.",
+"exzh": "這兩個國家有長期的領土爭議。",
+"a": "audio/2026-12-27/n4-w3.mp3",
+"d": [
+[
+"2026-12-27",
+4
+]
+],
+"syn": [
+"regional",
+"national"
+],
+"ant": []
+},
+{
+"w": "shoot",
+"pos": "v.",
+"kk": "[ʃut]",
+"zh": "射擊",
+"def": "To fire a gun or weapon.",
+"ex": "The photographer likes to shoot pictures in the park.",
+"exzh": "那位攝影師喜歡在公園裡拍照。",
+"a": "audio/2026-12-27/n4-w4.mp3",
+"d": [
+[
+"2026-12-27",
+4
+]
+],
+"syn": [
+"fire",
+"hit"
+],
+"ant": []
+},
+{
+"w": "protester",
+"pos": "n.",
+"kk": "[prəˈtɛstər]",
+"zh": "抗議者",
+"def": "A person who shows they disagree with something by marching or shouting.",
+"ex": "The protesters gathered outside the office building today.",
+"exzh": "抗議者今天聚集在辦公大樓外。",
+"a": "audio/2026-12-27/n5-w1.mp3",
+"d": [
+[
+"2026-12-27",
+5
+]
+],
+"syn": [
+"demonstrator",
+"activist"
+],
+"ant": []
+},
+{
+"w": "barricade",
+"pos": "n.",
+"kk": "[ˈbærəˌked]",
+"zh": "路障",
+"def": "A temporary wall or object used to block a road or path.",
+"ex": "The police put up a barricade to stop the traffic.",
+"exzh": "警方設置了路障以阻擋交通。",
+"a": "audio/2026-12-27/n5-w2.mp3",
+"d": [
+[
+"2026-12-27",
+5
+]
+],
+"syn": [
+"barrier",
+"blockade"
+],
+"ant": []
+},
+{
+"w": "demonstrator",
+"pos": "n.",
+"kk": "[ˈdɛmənˌstreɪtər]",
+"zh": "示威者",
+"def": "Someone who takes part in a public protest.",
+"ex": "The demonstrators walked through the city center peacefully.",
+"exzh": "示威者和平地走過市中心。",
+"a": "audio/2026-12-27/n5-w3.mp3",
+"d": [
+[
+"2026-12-27",
+5
+]
+],
+"syn": [
+"protester",
+"marcher"
+],
+"ant": []
+},
+{
+"w": "stun",
+"pos": "v.",
+"kk": "[stʌn]",
+"zh": "使震驚",
+"def": "To shock or surprise someone very much.",
+"ex": "The news of his sudden resignation stunned the whole team.",
+"exzh": "他突然辭職的消息讓整個團隊感到震驚。",
+"a": "audio/2026-12-27/n5-w4.mp3",
+"d": [
+[
+"2026-12-27",
+5
+]
+],
+"syn": [
+"shock",
+"amaze"
+],
+"ant": []
+},
+{
 "w": "access",
 "pos": "n.",
 "kk": "[ˈæksɛs]",
@@ -1912,30 +2387,6 @@
 ]
 },
 {
-"w": "authority",
-"pos": "n.",
-"kk": "[əˈθɔrəti]",
-"zh": "職權；授權；官方機構",
-"def": "the official power or right to give orders or make decisions",
-"ex": "Only the store manager has the authority to approve customer refunds.",
-"exzh": "只有店經理有權限核准顧客退款。",
-"a": "audio/2026-12-22/n5-w1.mp3",
-"d": [
-[
-"2026-12-22",
-5
-],
-[
-"2026-12-19",
-5
-]
-],
-"syn": [
-"power",
-"permission"
-]
-},
-{
 "w": "suspend",
 "pos": "v.",
 "kk": "[səˈspɛnd]",
@@ -2893,38 +3344,6 @@
 ]
 },
 {
-"w": "accuse",
-"pos": "v.",
-"kk": "[əˈkjuz]",
-"zh": "指責；控告",
-"def": "to say that someone has done something wrong",
-"ex": "My coworker accused me of taking his favorite coffee mug.",
-"exzh": "我的同事指責我拿了他最喜歡的馬克杯。",
-"a": "audio/2026-12-20/n2-w2.mp3",
-"d": [
-[
-"2026-12-20",
-2
-],
-[
-"2026-11-21",
-4
-],
-[
-"2026-11-10",
-1
-]
-],
-"syn": [
-"blame",
-"charge"
-],
-"ant": [
-"defend",
-"clear"
-]
-},
-{
 "w": "permanent",
 "pos": "adj.",
 "kk": "[ˈpɝmənənt]",
@@ -3177,7 +3596,7 @@
 "def": "the act of making something available to the public",
 "ex": "The release of the new software was pushed back.",
 "exzh": "新軟體的公開發布被延後了。",
-"a": "audio/2026-12-19/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3212,7 +3631,7 @@
 "def": "a building where criminals are kept as a punishment",
 "ex": "He had to spend five years in prison for stealing.",
 "exzh": "他因行竊必須在監獄服刑五年。",
-"a": "audio/2026-12-19/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3236,7 +3655,7 @@
 "def": "to tell someone about possible danger or a problem",
 "ex": "The weather report warned people about the icy road conditions.",
 "exzh": "天氣預報提醒民眾路面可能結冰的危險。",
-"a": "audio/2026-12-19/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3261,7 +3680,7 @@
 "def": "for a limited time only; not permanently",
 "ex": "The office elevator is temporarily closed for repairs today.",
 "exzh": "辦公室電梯今天因維修暫時關閉。",
-"a": "audio/2026-12-19/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3292,7 +3711,7 @@
 "def": "to officially state the punishment for someone in a court",
 "ex": "The judge will sentence the criminal tomorrow morning.",
 "exzh": "法官將在明天上午對該罪犯宣判處罰。",
-"a": "audio/2026-12-19/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3328,7 +3747,7 @@
 "def": "to think that something will happen",
 "ex": "We expect the client to arrive at three o'clock.",
 "exzh": "我們預期客戶會在三點抵達。",
-"a": "audio/2026-12-19/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3351,7 +3770,7 @@
 "def": "clothes, especially of a particular or formal type",
 "ex": "Business attire is required for the dinner meeting.",
 "exzh": "出席這場商務晚宴需要穿著正式服裝。",
-"a": "audio/2026-12-19/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3372,7 +3791,7 @@
 "def": "to connect two or more people or things",
 "ex": "A new bus line links the airport to the city center.",
 "exzh": "一條新的公車路線連接了機場與市中心。",
-"a": "audio/2026-12-19/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3396,7 +3815,7 @@
 "def": "very bad, serious, or extreme",
 "ex": "She had a severe headache and went home early.",
 "exzh": "她頭痛得很厲害，所以提早回家了。",
-"a": "audio/2026-12-19/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3420,7 +3839,7 @@
 "def": "to use official power to reject or change an earlier decision",
 "ex": "The manager can override the system to approve this order.",
 "exzh": "經理可以藉由系統權限手動批准這筆訂單。",
-"a": "audio/2026-12-19/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3443,7 +3862,7 @@
 "def": "to make someone do something, usually by law or pressure",
 "ex": "The contract will compel the company to finish on time.",
 "exzh": "這份合約將迫使該公司按時完工。",
-"a": "audio/2026-12-19/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3466,7 +3885,7 @@
 "def": "to choose someone officially for a job or responsibility",
 "ex": "The board plans to appoint a new director next month.",
 "exzh": "董事會計劃下個月任命一位新主管。",
-"a": "audio/2026-12-19/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3490,7 +3909,7 @@
 "def": "to look at or consider a person or thing carefully",
 "ex": "Please examine the contract carefully before you sign it.",
 "exzh": "請在簽名之前仔細審查這份合約。",
-"a": "audio/2026-12-19/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3514,7 +3933,7 @@
 "def": "the act of officially stopping something from being done",
 "ex": "There is a strict prohibition against smoking in this hotel.",
 "exzh": "這家飯店嚴格禁止吸菸。",
-"a": "audio/2026-12-19/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3538,7 +3957,7 @@
 "def": "protection or shelter from danger, trouble, or bad weather",
 "ex": "Many travelers sought refuge in the café during the heavy storm.",
 "exzh": "暴風雨期間，許多旅客在咖啡館裡避雨尋求庇護。",
-"a": "audio/2026-12-19/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -3561,7 +3980,7 @@
 "def": "to give or allow someone what they asked for",
 "ex": "The manager decided to grant her three days of leave.",
 "exzh": "經理決定准許她三天的休假。",
-"a": "audio/2026-12-19/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-19",
@@ -5465,26 +5884,6 @@
 "syn": [
 "instant",
 "prompt"
-]
-},
-{
-"w": "ceasefire",
-"pos": "n.",
-"kk": "[ˈsisˌfaɪr]",
-"zh": "停火；停戰",
-"def": "an agreement between two sides to stop fighting",
-"ex": "Both groups signed a temporary ceasefire to talk about peace terms.",
-"exzh": "雙方簽署了臨時停火協議以商討和平條件。",
-"a": "",
-"d": [
-[
-"2026-12-14",
-3
-]
-],
-"syn": [
-"truce",
-"armistice"
 ]
 },
 {
@@ -9344,22 +9743,6 @@
 ]
 },
 {
-"w": "wound",
-"pos": "v.",
-"kk": "[wund]",
-"zh": "使受傷",
-"def": "to damage a part of the body, usually cutting the skin",
-"ex": "She wounded her arm on a sharp corner of the desk.",
-"exzh": "她的手臂在桌子的尖角上被弄傷了。",
-"a": "",
-"d": [
-[
-"2026-11-29",
-4
-]
-]
-},
-{
 "w": "negligence",
 "pos": "n.",
 "kk": "[ˈnɛɡlədʒəns]",
@@ -10731,22 +11114,6 @@
 "def": "To start an activity or an operation.",
 "ex": "The company will launch a new product next month.",
 "exzh": "公司下個月將推出一項新產品。",
-"a": "",
-"d": [
-[
-"2026-11-19",
-3
-]
-]
-},
-{
-"w": "violation",
-"pos": "n.",
-"kk": "[ˌvaɪəˈleɪʃn]",
-"zh": "違反",
-"def": "An action that breaks a rule or agreement.",
-"ex": "Parking here is a violation of the building rules.",
-"exzh": "停在這裡違反了大樓規定。",
 "a": "",
 "d": [
 [
