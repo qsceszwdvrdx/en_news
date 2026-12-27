@@ -1,5 +1,483 @@
 [
 {
+"w": "resident",
+"pos": "n.",
+"kk": "[ˈrɛzɪdənt]",
+"zh": "居民",
+"def": "A person who lives in a particular place.",
+"ex": "Most residents in this neighborhood are very friendly.",
+"exzh": "這個社區的大多數居民都很友善。",
+"a": "audio/2026-12-28/n3-w3.mp3",
+"d": [
+[
+"2026-12-28",
+3
+],
+[
+"2026-12-25",
+1
+]
+],
+"syn": [
+"inhabitant",
+"citizen"
+],
+"ant": []
+},
+{
+"w": "strike",
+"pos": "n.",
+"kk": "[straɪk]",
+"zh": "攻擊；空襲",
+"def": "A sudden attack by military forces.",
+"ex": "The company launched a new marketing strike to win customers.",
+"exzh": "公司發動了一波新的行銷攻勢以爭取客戶。",
+"a": "audio/2026-12-28/n1-w2.mp3",
+"d": [
+[
+"2026-12-28",
+1
+],
+[
+"2026-12-24",
+1
+],
+[
+"2026-12-17",
+1
+],
+[
+"2026-12-04",
+5
+],
+[
+"2026-11-29",
+1
+]
+],
+"syn": [
+"attack",
+"assault"
+],
+"ant": []
+},
+{
+"w": "limit",
+"pos": "v.",
+"kk": "[ˈlɪmɪt]",
+"zh": "限制",
+"def": "To keep something at a low level or amount.",
+"ex": "Please limit your phone calls during office hours.",
+"exzh": "請在辦公時間限制你的電話通話。",
+"a": "audio/2026-12-28/n4-w4.mp3",
+"d": [
+[
+"2026-12-28",
+4
+],
+[
+"2026-12-24",
+2
+]
+],
+"syn": [
+"restrict",
+"control"
+],
+"ant": [
+"increase"
+]
+},
+{
+"w": "declare",
+"pos": "v.",
+"kk": "[dɪˈklɛr]",
+"zh": "宣布；聲明",
+"def": "To announce something clearly and officially.",
+"ex": "The manager declared that the meeting is now over.",
+"exzh": "經理宣布會議現在結束。",
+"a": "audio/2026-12-28/n5-w1.mp3",
+"d": [
+[
+"2026-12-28",
+5
+],
+[
+"2026-12-13",
+1
+]
+],
+"syn": [
+"announce",
+"state"
+],
+"ant": []
+},
+{
+"w": "senior",
+"pos": "adj.",
+"kk": "[ˈsinjɚ]",
+"zh": "資深的；高級的",
+"def": "Having a higher rank or longer service than others.",
+"ex": "She is a senior manager at the marketing firm.",
+"exzh": "她是那家行銷公司的資深經理。",
+"a": "audio/2026-12-28/n1-w1.mp3",
+"d": [
+[
+"2026-12-28",
+1
+],
+[
+"2026-12-09",
+4
+]
+],
+"syn": [
+"high-ranking",
+"superior"
+],
+"ant": [
+"junior"
+]
+},
+{
+"w": "injured",
+"pos": "adj.",
+"kk": "[ˈɪndʒɚd]",
+"zh": "受傷的",
+"def": "Hurt or physically damaged.",
+"ex": "He was injured while playing soccer with his friends.",
+"exzh": "他和朋友踢足球時受傷了。",
+"a": "audio/2026-12-28/n2-w4.mp3",
+"d": [
+[
+"2026-12-28",
+2
+],
+[
+"2026-11-26",
+1
+],
+[
+"2026-11-11",
+5
+]
+],
+"syn": [
+"hurt",
+"wounded"
+],
+"ant": [
+"healthy"
+]
+},
+{
+"w": "victory",
+"pos": "n.",
+"kk": "[ˈvɪktəri]",
+"zh": "勝利",
+"def": "The act of winning a game, fight, or election.",
+"ex": "The team celebrated their big victory after the game.",
+"exzh": "比賽結束後，球隊慶祝了他們的重大勝利。",
+"a": "audio/2026-12-28/n5-w2.mp3",
+"d": [
+[
+"2026-12-28",
+5
+],
+[
+"2026-11-15",
+5
+]
+],
+"syn": [
+"win",
+"success"
+],
+"ant": [
+"defeat"
+]
+},
+{
+"w": "leadership",
+"pos": "n.",
+"kk": "[ˈlidɚʃɪp]",
+"zh": "領導層；領導地位",
+"def": "The group of people who lead or control a country or organization.",
+"ex": "The new leadership team plans to improve our office culture.",
+"exzh": "新的領導團隊計畫改善我們的辦公室文化。",
+"a": "audio/2026-12-28/n1-w3.mp3",
+"d": [
+[
+"2026-12-28",
+1
+]
+],
+"syn": [
+"management",
+"administration"
+],
+"ant": []
+},
+{
+"w": "figure",
+"pos": "n.",
+"kk": "[ˈfɪɡjɚ]",
+"zh": "人物",
+"def": "A person of a particular kind or importance.",
+"ex": "He is a famous figure in the fashion industry.",
+"exzh": "他是時尚界的一位知名人物。",
+"a": "audio/2026-12-28/n1-w4.mp3",
+"d": [
+[
+"2026-12-28",
+1
+]
+],
+"syn": [
+"person",
+"personality"
+],
+"ant": []
+},
+{
+"w": "venue",
+"pos": "n.",
+"kk": "[ˈvɛnju]",
+"zh": "場地；地點",
+"def": "A place where an organized event happens.",
+"ex": "This hotel is a perfect venue for our company party.",
+"exzh": "這家飯店是我們公司派對的完美場地。",
+"a": "audio/2026-12-28/n2-w1.mp3",
+"d": [
+[
+"2026-12-28",
+2
+]
+],
+"syn": [
+"location",
+"site"
+],
+"ant": []
+},
+{
+"w": "entrance",
+"pos": "n.",
+"kk": "[ˈɛntrəns]",
+"zh": "入口",
+"def": "A door or gate that you use to go into a place.",
+"ex": "Please wait for me at the main entrance of the building.",
+"exzh": "請在大樓的正門入口等我。",
+"a": "audio/2026-12-28/n2-w2.mp3",
+"d": [
+[
+"2026-12-28",
+2
+]
+],
+"syn": [
+"entry",
+"doorway"
+],
+"ant": [
+"exit"
+]
+},
+{
+"w": "concert",
+"pos": "n.",
+"kk": "[ˈkɑnsɚt]",
+"zh": "音樂會；演唱會",
+"def": "A public performance of music.",
+"ex": "I bought two tickets for the concert this weekend.",
+"exzh": "我買了兩張這週末演唱會的票。",
+"a": "audio/2026-12-28/n2-w3.mp3",
+"d": [
+[
+"2026-12-28",
+2
+]
+],
+"syn": [
+"show",
+"performance"
+],
+"ant": []
+},
+{
+"w": "escalate",
+"pos": "v.",
+"kk": "[ˈɛskəˌlet]",
+"zh": "升級；擴大",
+"def": "To become more intense or serious.",
+"ex": "The argument started to escalate, so I decided to leave.",
+"exzh": "爭論開始升級，所以我決定離開。",
+"a": "audio/2026-12-28/n3-w1.mp3",
+"d": [
+[
+"2026-12-28",
+3
+]
+],
+"syn": [
+"increase",
+"intensify"
+],
+"ant": [
+"decrease"
+]
+},
+{
+"w": "region",
+"pos": "n.",
+"kk": "[ˈridʒən]",
+"zh": "地區",
+"def": "A large area of land or a country.",
+"ex": "This region is famous for its beautiful mountains.",
+"exzh": "這個地區以其美麗的山脈而聞名。",
+"a": "audio/2026-12-28/n3-w2.mp3",
+"d": [
+[
+"2026-12-28",
+3
+]
+],
+"syn": [
+"area",
+"zone"
+],
+"ant": []
+},
+{
+"w": "move",
+"pos": "v.",
+"kk": "[muv]",
+"zh": "移動；搬遷",
+"def": "To change your position or go to a different place.",
+"ex": "We are planning to move to a new apartment next month.",
+"exzh": "我們計畫下個月搬到新的公寓。",
+"a": "audio/2026-12-28/n3-w4.mp3",
+"d": [
+[
+"2026-12-28",
+3
+]
+],
+"syn": [
+"relocate",
+"shift"
+],
+"ant": [
+"stay"
+]
+},
+{
+"w": "exercise",
+"pos": "n.",
+"kk": "[ˈɛksɚˌsaɪz]",
+"zh": "演習；練習",
+"def": "A military training activity.",
+"ex": "The team did a fire safety exercise this morning.",
+"exzh": "團隊今天早上進行了消防安全演習。",
+"a": "audio/2026-12-28/n4-w1.mp3",
+"d": [
+[
+"2026-12-28",
+4
+]
+],
+"syn": [
+"drill",
+"training"
+],
+"ant": []
+},
+{
+"w": "relation",
+"pos": "n.",
+"kk": "[rɪˈleʃən]",
+"zh": "關係",
+"def": "The way in which two or more people or countries behave towards each other.",
+"ex": "They have a good working relation with their partners.",
+"exzh": "他們與合作夥伴有良好的工作關係。",
+"a": "audio/2026-12-28/n4-w2.mp3",
+"d": [
+[
+"2026-12-28",
+4
+]
+],
+"syn": [
+"connection",
+"association"
+],
+"ant": []
+},
+{
+"w": "sanction",
+"pos": "n.",
+"kk": "[ˈsæŋkʃən]",
+"zh": "制裁",
+"def": "An official order to stop trade or communication with a country.",
+"ex": "The government imposed a new trade sanction on the company.",
+"exzh": "政府對該公司實施了新的貿易制裁。",
+"a": "audio/2026-12-28/n4-w3.mp3",
+"d": [
+[
+"2026-12-28",
+4
+]
+],
+"syn": [
+"penalty",
+"restriction"
+],
+"ant": []
+},
+{
+"w": "movement",
+"pos": "n.",
+"kk": "[ˈmuvmənt]",
+"zh": "運動（社會或政治）",
+"def": "A group of people working together to achieve a goal.",
+"ex": "The environmental movement is growing very fast.",
+"exzh": "環保運動正在快速成長。",
+"a": "audio/2026-12-28/n5-w3.mp3",
+"d": [
+[
+"2026-12-28",
+5
+]
+],
+"syn": [
+"campaign",
+"group"
+],
+"ant": []
+},
+{
+"w": "result",
+"pos": "n.",
+"kk": "[rɪˈzʌlt]",
+"zh": "結果",
+"def": "Something that happens because of something else.",
+"ex": "The final result of the project was very good.",
+"exzh": "這個專案的最終結果非常好。",
+"a": "audio/2026-12-28/n5-w4.mp3",
+"d": [
+[
+"2026-12-28",
+5
+]
+],
+"syn": [
+"outcome",
+"consequence"
+],
+"ant": []
+},
+{
 "w": "authority",
 "pos": "n.",
 "kk": "[əˈθɔrəti]",
@@ -1097,27 +1575,6 @@
 "ant": []
 },
 {
-"w": "resident",
-"pos": "n.",
-"kk": "[ˈrɛzɪdənt]",
-"zh": "居民",
-"def": "A person who lives in a particular place.",
-"ex": "Every local resident received a letter from the mayor.",
-"exzh": "每位當地居民都收到了市長的信。",
-"a": "audio/2026-12-25/n1-w4.mp3",
-"d": [
-[
-"2026-12-25",
-1
-]
-],
-"syn": [
-"inhabitant",
-"citizen"
-],
-"ant": []
-},
-{
 "w": "privacy",
 "pos": "n.",
 "kk": "[ˈpraɪvəsi]",
@@ -1414,39 +1871,6 @@
 ]
 },
 {
-"w": "strike",
-"pos": "n.",
-"kk": "[straɪk]",
-"zh": "罷工；襲擊",
-"def": "a sudden attack, or a period when workers stop working",
-"ex": "The train drivers decided to go on strike next Monday morning.",
-"exzh": "火車司機決定下週一上午發動罷工。",
-"a": "audio/2026-12-24/n1-w1.mp3",
-"d": [
-[
-"2026-12-24",
-1
-],
-[
-"2026-12-17",
-1
-],
-[
-"2026-12-04",
-5
-],
-[
-"2026-11-29",
-1
-]
-],
-"syn": [
-"attack",
-"walkout"
-],
-"ant": []
-},
-{
 "w": "shift",
 "pos": "n.",
 "kk": "[ʃɪft]",
@@ -1591,29 +2015,6 @@
 "suddenly"
 ],
 "ant": []
-},
-{
-"w": "limit",
-"pos": "n.",
-"kk": "[ˈlɪmɪt]",
-"zh": "限制；上限",
-"def": "the greatest amount or speed that is allowed",
-"ex": "There is a weight limit of twenty kilograms for checked baggage.",
-"exzh": "托運行李有二十公斤的重量限制。",
-"a": "audio/2026-12-24/n2-w2.mp3",
-"d": [
-[
-"2026-12-24",
-2
-]
-],
-"syn": [
-"restriction",
-"maximum"
-],
-"ant": [
-"minimum"
-]
 },
 {
 "w": "dispute",
@@ -3165,7 +3566,7 @@
 "def": "to officially say that someone is guilty of a crime",
 "ex": "The police decided to charge him with stealing money from the shop.",
 "exzh": "警方決定指控他從店家偷竊金錢。",
-"a": "audio/2026-12-20/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3201,7 +3602,7 @@
 "def": "relating to soldiers, weapons, or the armed forces",
 "ex": "He left university and decided to enter a military academy.",
 "exzh": "他離開大學，決定進入軍事學院就讀。",
-"a": "audio/2026-12-20/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3232,7 +3633,7 @@
 "def": "an instruction given by someone in authority that you must obey",
 "ex": "The staff members followed the direct orders of their team leader.",
 "exzh": "組員們遵循了他們組長的直接指示。",
-"a": "audio/2026-12-20/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3259,7 +3660,7 @@
 "def": "possible or likely to develop in the future",
 "ex": "The manager wants to meet several potential clients this afternoon.",
 "exzh": "經理今天下午想和幾位潛在客戶見面。",
-"a": "audio/2026-12-20/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3295,7 +3696,7 @@
 "def": "a special social event, such as a party, when you celebrate something",
 "ex": "We organized a small celebration for our boss's birthday yesterday.",
 "exzh": "我們昨天為老闆的生日舉辦了一個小型的慶祝活動。",
-"a": "audio/2026-12-20/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3320,7 +3721,7 @@
 "def": "to have something inside",
 "ex": "This box contains fragile glasses, so please carry it carefully.",
 "exzh": "這個盒子裝有易碎的玻璃杯，請小心搬運。",
-"a": "audio/2026-12-20/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3351,7 +3752,7 @@
 "def": "lasting for a very long time or forever",
 "ex": "After three months, she got a permanent job at the company.",
 "exzh": "三個月後，她獲得了這家公司的正職工作。",
-"a": "audio/2026-12-20/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3374,7 +3775,7 @@
 "def": "an official position or the state of something",
 "ex": "You can check the delivery status of your order online.",
 "exzh": "你可以在網路上查詢你訂單的運送狀態。",
-"a": "audio/2026-12-20/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3395,7 +3796,7 @@
 "def": "to give permission for someone to do something",
 "ex": "The hotel does not allow guests to smoke inside the rooms.",
 "exzh": "這家飯店不允許房客在房間內吸菸。",
-"a": "audio/2026-12-20/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3419,7 +3820,7 @@
 "def": "a statement saying someone did something wrong without proof",
 "ex": "The company denied the serious allegation made by its former worker.",
 "exzh": "該公司否認了前員工提出的嚴重指控。",
-"a": "audio/2026-12-20/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3440,7 +3841,7 @@
 "def": "making you feel shy, uncomfortable, or ashamed",
 "ex": "It was very embarrassing when my phone rang during the meeting.",
 "exzh": "開會時我的手機響起，真的非常尷尬。",
-"a": "audio/2026-12-20/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3464,7 +3865,7 @@
 "def": "the temporary stopping of an activity or service",
 "ex": "Heavy snow caused the suspension of all train services this morning.",
 "exzh": "大雪導致今天早上所有火車服務暫停。",
-"a": "audio/2026-12-20/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3488,7 +3889,7 @@
 "def": "relating to the natural world of land, air, and water",
 "ex": "Electric cars help reduce environmental pollution in large cities.",
 "exzh": "電動車有助於減少大城市的環境污染。",
-"a": "audio/2026-12-20/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3509,7 +3910,7 @@
 "def": "a deep hole or system of holes in the ground where minerals are taken out",
 "ex": "Many people in this small town work at the local coal mine.",
 "exzh": "這個小鎮上的許多人在當地的煤礦場工作。",
-"a": "audio/2026-12-20/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3530,7 +3931,7 @@
 "def": "a short written message sent to people in an office or organization",
 "ex": "The manager sent a memo reminding everyone about the staff meeting.",
 "exzh": "經理發送了一份備忘錄，提醒大家參加員工會議。",
-"a": "audio/2026-12-20/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3551,7 +3952,7 @@
 "def": "a special set of clothes worn by people belonging to the same organization",
 "ex": "All hotel front desk workers must wear a neat uniform.",
 "exzh": "所有飯店櫃檯人員都必須穿著整齊的制服。",
-"a": "audio/2026-12-20/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -3572,7 +3973,7 @@
 "def": "not ordinary or usual; different from others",
 "ex": "Today is a special day because our grandparents are visiting us.",
 "exzh": "今天是個特別的日子，因為我們的祖父母要來拜訪我們。",
-"a": "audio/2026-12-20/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-20",
@@ -6148,26 +6549,6 @@
 ]
 },
 {
-"w": "declare",
-"pos": "v.",
-"kk": "[dɪˈklɛr]",
-"zh": "宣布，聲明",
-"def": "to say something clearly and officially",
-"ex": "You must declare any food items at the airport.",
-"exzh": "你在機場必須申報攜帶的任何食品。",
-"a": "",
-"d": [
-[
-"2026-12-13",
-1
-]
-],
-"syn": [
-"state",
-"proclaim"
-]
-},
-{
 "w": "budget",
 "pos": "n.",
 "kk": "[ˈbʌdʒɪt]",
@@ -7541,26 +7922,6 @@
 "syn": [
 "main city",
 "center"
-]
-},
-{
-"w": "senior",
-"pos": "adj.",
-"kk": "[ˈsinjɚ]",
-"zh": "資深的；高階的",
-"def": "having a higher rank or more important position in a company",
-"ex": "She works as a senior manager in our marketing department.",
-"exzh": "她在我們的行銷部門擔任資深經理。",
-"a": "",
-"d": [
-[
-"2026-12-09",
-4
-]
-],
-"syn": [
-"higher-ranking",
-"advanced"
 ]
 },
 {
@@ -10215,26 +10576,6 @@
 ]
 },
 {
-"w": "injured",
-"pos": "adj.",
-"kk": "[ˈɪndʒərd]",
-"zh": "受傷的",
-"def": "Hurt or physically damaged.",
-"ex": "He got injured while playing soccer yesterday.",
-"exzh": "他昨天踢足球時受傷了。",
-"a": "",
-"d": [
-[
-"2026-11-26",
-1
-],
-[
-"2026-11-11",
-5
-]
-]
-},
-{
 "w": "due to",
 "pos": "prep.",
 "kk": "[dju tu]",
@@ -11595,22 +11936,6 @@
 [
 "2026-11-15",
 2
-]
-]
-},
-{
-"w": "victory",
-"pos": "n.",
-"kk": "[ˈvɪktəri]",
-"zh": "勝利",
-"def": "The act of winning a game or competition.",
-"ex": "The team celebrated their victory after the final game.",
-"exzh": "球隊在最後一場比賽後慶祝他們的勝利。",
-"a": "",
-"d": [
-[
-"2026-11-15",
-5
 ]
 ]
 },

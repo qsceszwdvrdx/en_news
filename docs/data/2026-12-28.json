@@ -1,0 +1,523 @@
+{
+ "date": "2026-12-28",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Hezbollah says top commander killed in Israeli strike near Beirut",
+   "title_zh": "真主黨稱高級指揮官在貝魯特附近的以色列空襲中喪生",
+   "summary_en": "An Israeli military strike killed a senior Hezbollah commander near Beirut. This is the first time a high-level leader has been targeted under Israel's new leadership. The attack happened in the Mount Lebanon area.",
+   "summary_zh": "以色列軍方在貝魯特附近的一次空襲中擊斃了一名真主黨高級指揮官。這是以色列新領導層上任後，首次針對該組織的高層領導人進行攻擊。此次襲擊發生在黎巴嫩山地區。",
+   "why_important_en": "This event marks a significant escalation in the conflict between Israel and Hezbollah. It shows that the new Israeli leadership is changing its military strategy.",
+   "why_important_zh": "此事件標誌著以色列與真主黨之間的衝突顯著升級。這顯示以色列的新領導層正在改變其軍事策略。",
+   "vocab": [
+    {
+     "word": "senior",
+     "pos": "adj.",
+     "kk": "[ˈsinjɚ]",
+     "meaning_zh": "資深的；高級的",
+     "definition_en": "Having a higher rank or longer service than others.",
+     "sentence_en": "She is a senior manager at the marketing firm.",
+     "sentence_zh": "她是那家行銷公司的資深經理。",
+     "synonyms": [
+      "high-ranking",
+      "superior"
+     ],
+     "antonyms": [
+      "junior"
+     ],
+     "collocations": [
+      "senior staff",
+      "senior management"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "strike",
+     "pos": "n.",
+     "kk": "[straɪk]",
+     "meaning_zh": "攻擊；空襲",
+     "definition_en": "A sudden attack by military forces.",
+     "sentence_en": "The company launched a new marketing strike to win customers.",
+     "sentence_zh": "公司發動了一波新的行銷攻勢以爭取客戶。",
+     "synonyms": [
+      "attack",
+      "assault"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "air strike",
+      "military strike"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "leadership",
+     "pos": "n.",
+     "kk": "[ˈlidɚʃɪp]",
+     "meaning_zh": "領導層；領導地位",
+     "definition_en": "The group of people who lead or control a country or organization.",
+     "sentence_en": "The new leadership team plans to improve our office culture.",
+     "sentence_zh": "新的領導團隊計畫改善我們的辦公室文化。",
+     "synonyms": [
+      "management",
+      "administration"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "strong leadership",
+      "under the leadership of"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "figure",
+     "pos": "n.",
+     "kk": "[ˈfɪɡjɚ]",
+     "meaning_zh": "人物",
+     "definition_en": "A person of a particular kind or importance.",
+     "sentence_en": "He is a famous figure in the fashion industry.",
+     "sentence_zh": "他是時尚界的一位知名人物。",
+     "synonyms": [
+      "person",
+      "personality"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "public figure",
+      "key figure"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "title_zh": "喀麥隆體育場在法國饒舌歌手 Tiakola 表演前發生踩踏事故，至少 21 人死亡",
+   "summary_en": "A deadly crush occurred at a stadium in Cameroon before a concert. Thousands of fans tried to enter through small gates at the same time. At least 21 people died and 31 were injured.",
+   "summary_zh": "喀麥隆一座體育場在演唱會前發生了致命的踩踏事故。數千名粉絲同時試圖通過狹小的入口進入場館。事故造成至少 21 人死亡，31 人受傷。",
+   "why_important_en": "This tragedy highlights the dangers of poor crowd control at large public events. It raises concerns about safety standards at concert venues.",
+   "why_important_zh": "這場悲劇凸顯了大型公共活動中群眾管理不善的危險。它引發了人們對演唱會場地安全標準的擔憂。",
+   "vocab": [
+    {
+     "word": "venue",
+     "pos": "n.",
+     "kk": "[ˈvɛnju]",
+     "meaning_zh": "場地；地點",
+     "definition_en": "A place where an organized event happens.",
+     "sentence_en": "This hotel is a perfect venue for our company party.",
+     "sentence_zh": "這家飯店是我們公司派對的完美場地。",
+     "synonyms": [
+      "location",
+      "site"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "event venue",
+      "concert venue"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "entrance",
+     "pos": "n.",
+     "kk": "[ˈɛntrəns]",
+     "meaning_zh": "入口",
+     "definition_en": "A door or gate that you use to go into a place.",
+     "sentence_en": "Please wait for me at the main entrance of the building.",
+     "sentence_zh": "請在大樓的正門入口等我。",
+     "synonyms": [
+      "entry",
+      "doorway"
+     ],
+     "antonyms": [
+      "exit"
+     ],
+     "collocations": [
+      "main entrance",
+      "front entrance"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "concert",
+     "pos": "n.",
+     "kk": "[ˈkɑnsɚt]",
+     "meaning_zh": "音樂會；演唱會",
+     "definition_en": "A public performance of music.",
+     "sentence_en": "I bought two tickets for the concert this weekend.",
+     "sentence_zh": "我買了兩張這週末演唱會的票。",
+     "synonyms": [
+      "show",
+      "performance"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "attend a concert",
+      "concert tickets"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "injured",
+     "pos": "adj.",
+     "kk": "[ˈɪndʒɚd]",
+     "meaning_zh": "受傷的",
+     "definition_en": "Hurt or physically damaged.",
+     "sentence_en": "He was injured while playing soccer with his friends.",
+     "sentence_zh": "他和朋友踢足球時受傷了。",
+     "synonyms": [
+      "hurt",
+      "wounded"
+     ],
+     "antonyms": [
+      "healthy"
+     ],
+     "collocations": [
+      "badly injured",
+      "seriously injured"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "title_zh": "以色列對黎巴嫩發動空襲，升級針對真主黨的軍事行動",
+   "summary_en": "Israel launched many airstrikes in Lebanon's Bekaa region. This is an escalation of military action. The military warned people to move away from Hezbollah buildings.",
+   "summary_zh": "以色列在黎巴嫩貝卡地區發動了多次空襲。這是軍事行動的升級。軍方警告當地居民遠離真主黨的建築物。",
+   "why_important_en": "The situation in the region is becoming more dangerous. The use of evacuation warnings suggests a potential for larger military operations.",
+   "why_important_zh": "該地區的局勢正變得更加危險。使用撤離警告顯示了未來可能會有更大規模的軍事行動。",
+   "vocab": [
+    {
+     "word": "escalate",
+     "pos": "v.",
+     "kk": "[ˈɛskəˌlet]",
+     "meaning_zh": "升級；擴大",
+     "definition_en": "To become more intense or serious.",
+     "sentence_en": "The argument started to escalate, so I decided to leave.",
+     "sentence_zh": "爭論開始升級，所以我決定離開。",
+     "synonyms": [
+      "increase",
+      "intensify"
+     ],
+     "antonyms": [
+      "decrease"
+     ],
+     "collocations": [
+      "escalate quickly",
+      "escalate the conflict"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "region",
+     "pos": "n.",
+     "kk": "[ˈridʒən]",
+     "meaning_zh": "地區",
+     "definition_en": "A large area of land or a country.",
+     "sentence_en": "This region is famous for its beautiful mountains.",
+     "sentence_zh": "這個地區以其美麗的山脈而聞名。",
+     "synonyms": [
+      "area",
+      "zone"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "in the region",
+      "mountain region"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "resident",
+     "pos": "n.",
+     "kk": "[ˈrɛzɪdənt]",
+     "meaning_zh": "居民",
+     "definition_en": "A person who lives in a particular place.",
+     "sentence_en": "Most residents in this neighborhood are very friendly.",
+     "sentence_zh": "這個社區的大多數居民都很友善。",
+     "synonyms": [
+      "inhabitant",
+      "citizen"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "local resident",
+      "area resident"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "move",
+     "pos": "v.",
+     "kk": "[muv]",
+     "meaning_zh": "移動；搬遷",
+     "definition_en": "To change your position or go to a different place.",
+     "sentence_en": "We are planning to move to a new apartment next month.",
+     "sentence_zh": "我們計畫下個月搬到新的公寓。",
+     "synonyms": [
+      "relocate",
+      "shift"
+     ],
+     "antonyms": [
+      "stay"
+     ],
+     "collocations": [
+      "move away",
+      "move to"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "title_zh": "美國議員警告川普不要攻擊古巴，美國展現軍事力量",
+   "summary_en": "The U.S. military is doing exercises near Cuba. Some lawmakers told Trump not to attack the country. Relations are bad because of sanctions and energy problems.",
+   "summary_zh": "美國軍方正在古巴附近進行演習。一些議員警告川普不要攻擊該國。由於制裁和能源問題，兩國關係惡化。",
+   "why_important_en": "This shows the tension between the US and Cuba. It highlights how political decisions affect international relations.",
+   "why_important_zh": "這顯示了美國與古巴之間的緊張關係。它凸顯了政治決策如何影響國際關係。",
+   "vocab": [
+    {
+     "word": "exercise",
+     "pos": "n.",
+     "kk": "[ˈɛksɚˌsaɪz]",
+     "meaning_zh": "演習；練習",
+     "definition_en": "A military training activity.",
+     "sentence_en": "The team did a fire safety exercise this morning.",
+     "sentence_zh": "團隊今天早上進行了消防安全演習。",
+     "synonyms": [
+      "drill",
+      "training"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "military exercise",
+      "safety exercise"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "relation",
+     "pos": "n.",
+     "kk": "[rɪˈleʃən]",
+     "meaning_zh": "關係",
+     "definition_en": "The way in which two or more people or countries behave towards each other.",
+     "sentence_en": "They have a good working relation with their partners.",
+     "sentence_zh": "他們與合作夥伴有良好的工作關係。",
+     "synonyms": [
+      "connection",
+      "association"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "foreign relations",
+      "improve relations"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "sanction",
+     "pos": "n.",
+     "kk": "[ˈsæŋkʃən]",
+     "meaning_zh": "制裁",
+     "definition_en": "An official order to stop trade or communication with a country.",
+     "sentence_en": "The government imposed a new trade sanction on the company.",
+     "sentence_zh": "政府對該公司實施了新的貿易制裁。",
+     "synonyms": [
+      "penalty",
+      "restriction"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "trade sanction",
+      "impose sanctions"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "limit",
+     "pos": "v.",
+     "kk": "[ˈlɪmɪt]",
+     "meaning_zh": "限制",
+     "definition_en": "To keep something at a low level or amount.",
+     "sentence_en": "Please limit your phone calls during office hours.",
+     "sentence_zh": "請在辦公時間限制你的電話通話。",
+     "synonyms": [
+      "restrict",
+      "control"
+     ],
+     "antonyms": [
+      "increase"
+     ],
+     "collocations": [
+      "limit the number",
+      "strictly limit"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+   "title_zh": "政治新人賽契奇宣布在塞爾維亞總統大選中獲勝",
+   "summary_en": "Radomir Saičić, a chemistry professor, won the presidential election in Serbia. He is a political newcomer. He won 86.6% of the votes.",
+   "summary_zh": "化學教授拉多米爾·賽契奇贏得了塞爾維亞的總統大選。他是一位政治新人，獲得了 86.6% 的選票。",
+   "why_important_en": "This is a big change for Serbia. A student-led movement helped a new person win against long-ruling politicians.",
+   "why_important_zh": "這對塞爾維亞來說是一個巨大的改變。學生領導的運動幫助了一位新人擊敗了長期執政的政治人物。",
+   "vocab": [
+    {
+     "word": "declare",
+     "pos": "v.",
+     "kk": "[dɪˈklɛr]",
+     "meaning_zh": "宣布；聲明",
+     "definition_en": "To announce something clearly and officially.",
+     "sentence_en": "The manager declared that the meeting is now over.",
+     "sentence_zh": "經理宣布會議現在結束。",
+     "synonyms": [
+      "announce",
+      "state"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "declare victory",
+      "declare independence"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "victory",
+     "pos": "n.",
+     "kk": "[ˈvɪktəri]",
+     "meaning_zh": "勝利",
+     "definition_en": "The act of winning a game, fight, or election.",
+     "sentence_en": "The team celebrated their big victory after the game.",
+     "sentence_zh": "比賽結束後，球隊慶祝了他們的重大勝利。",
+     "synonyms": [
+      "win",
+      "success"
+     ],
+     "antonyms": [
+      "defeat"
+     ],
+     "collocations": [
+      "win a victory",
+      "great victory"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "movement",
+     "pos": "n.",
+     "kk": "[ˈmuvmənt]",
+     "meaning_zh": "運動（社會或政治）",
+     "definition_en": "A group of people working together to achieve a goal.",
+     "sentence_en": "The environmental movement is growing very fast.",
+     "sentence_zh": "環保運動正在快速成長。",
+     "synonyms": [
+      "campaign",
+      "group"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "political movement",
+      "social movement"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "result",
+     "pos": "n.",
+     "kk": "[rɪˈzʌlt]",
+     "meaning_zh": "結果",
+     "definition_en": "Something that happens because of something else.",
+     "sentence_en": "The final result of the project was very good.",
+     "sentence_zh": "這個專案的最終結果非常好。",
+     "synonyms": [
+      "outcome",
+      "consequence"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "final result",
+      "get results"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-28/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-28/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-28/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-28/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-28/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-28/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-28/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-28/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-28/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-28/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-28/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-28/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-28/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-28/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-28/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-28/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-28/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-28/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-28/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-28/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-28/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-28/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-28/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-28/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-28/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-28/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-28/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-28/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-28/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-28/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-28/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-28/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-28/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-28/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-28/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-28/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-28/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-28/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-28/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-28/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-28/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-28/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-28/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-28/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-28/n5-w4-ex.mp3"
+ }
+}
