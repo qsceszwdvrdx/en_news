@@ -1,5 +1,496 @@
 [
 {
+"w": "movement",
+"pos": "n.",
+"kk": "[ˈmuvmənt]",
+"zh": "（社會或政治）運動",
+"def": "a group of people working together to advance an idea",
+"ex": "She joined a local movement that encourages recycling in her neighborhood.",
+"exzh": "她參加了一個鼓勵在所屬社區做資源回收的在地運動。",
+"a": "audio/2026-12-29/n5-w1.mp3",
+"d": [
+[
+"2026-12-29",
+5
+],
+[
+"2026-12-28",
+5
+]
+],
+"syn": [
+"campaign",
+"drive"
+],
+"ant": []
+},
+{
+"w": "destroy",
+"pos": "v.",
+"kk": "[dɪˈstrɔɪ]",
+"zh": "摧毀，破壞",
+"def": "to damage something so badly that it cannot be used",
+"ex": "Please do not destroy those old documents before checking with your manager.",
+"exzh": "在向經理確認之前，請不要銷毀那些舊文件。",
+"a": "audio/2026-12-29/n2-w2.mp3",
+"d": [
+[
+"2026-12-29",
+2
+],
+[
+"2026-12-25",
+5
+]
+],
+"syn": [
+"ruin",
+"wreck"
+],
+"ant": [
+"build",
+"repair"
+]
+},
+{
+"w": "charge",
+"pos": "v.",
+"kk": "[tʃɑrdʒ]",
+"zh": "控告，起訴",
+"def": "to formally accuse someone of doing something illegal",
+"ex": "The store owner decided to charge the thief after checking the security video.",
+"exzh": "店主在看過監視器錄影後決定起訴那名竊賊。",
+"a": "audio/2026-12-29/n3-w1.mp3",
+"d": [
+[
+"2026-12-29",
+3
+],
+[
+"2026-12-20",
+3
+],
+[
+"2026-12-18",
+2
+],
+[
+"2026-12-09",
+5
+],
+[
+"2026-12-05",
+3
+]
+],
+"syn": [
+"accuse",
+"indict"
+],
+"ant": []
+},
+{
+"w": "vow",
+"pos": "v.",
+"kk": "[vaʊ]",
+"zh": "發誓，鄭重承諾",
+"def": "to make a serious promise to do something",
+"ex": "I vow to exercise every morning to stay healthy this year.",
+"exzh": "我發誓今年每天早上都要運動以保持健康。",
+"a": "audio/2026-12-29/n2-w1.mp3",
+"d": [
+[
+"2026-12-29",
+2
+],
+[
+"2026-12-11",
+3
+]
+],
+"syn": [
+"promise",
+"pledge"
+],
+"ant": []
+},
+{
+"w": "candidate",
+"pos": "n.",
+"kk": "[ˈkændɪˌdet]",
+"zh": "候選人，應徵者",
+"def": "a person who applies for a job or competes in an election",
+"ex": "The hiring manager agreed that Tom was the best candidate for this position.",
+"exzh": "招聘經理一致認為湯姆是該職位的最佳人選。",
+"a": "audio/2026-12-29/n5-w2.mp3",
+"d": [
+[
+"2026-12-29",
+5
+],
+[
+"2026-12-09",
+1
+],
+[
+"2026-11-13",
+1
+]
+],
+"syn": [
+"applicant",
+"contestant"
+],
+"ant": []
+},
+{
+"w": "executive",
+"pos": "n.",
+"kk": "[ɪɡˈzɛkjətɪv]",
+"zh": "高階主管",
+"def": "a person who has an important management job in a company",
+"ex": "The senior executive will give a presentation at tomorrow's business conference.",
+"exzh": "這位高階主管將在明天的商務會議上發表演講。",
+"a": "audio/2026-12-29/n3-w3.mp3",
+"d": [
+[
+"2026-12-29",
+3
+],
+[
+"2026-12-09",
+5
+]
+],
+"syn": [
+"director",
+"manager"
+],
+"ant": []
+},
+{
+"w": "affair",
+"pos": "n.",
+"kk": "[əˈfɛr]",
+"zh": "事件，事務",
+"def": "an event, matter, or situation being dealt with",
+"ex": "The assistant was asked to manage all travel affairs for the overseas clients.",
+"exzh": "助理被要求負責處理國外客戶的所有差旅事務。",
+"a": "audio/2026-12-29/n3-w4.mp3",
+"d": [
+[
+"2026-12-29",
+3
+],
+[
+"2026-12-09",
+5
+]
+],
+"syn": [
+"matter",
+"business"
+],
+"ant": []
+},
+{
+"w": "rally",
+"pos": "n.",
+"kk": "[ˈræli]",
+"zh": "大型公眾集會",
+"def": "a large public meeting held to support an idea or cause",
+"ex": "Thousands of fans gathered for the victory rally in the central square.",
+"exzh": "成千上萬的粉絲聚集在中央廣場參加慶祝勝利的大型集會。",
+"a": "audio/2026-12-29/n4-w1.mp3",
+"d": [
+[
+"2026-12-29",
+4
+],
+[
+"2026-11-28",
+5
+],
+[
+"2026-11-16",
+3
+]
+],
+"syn": [
+"gathering",
+"assembly"
+],
+"ant": []
+},
+{
+"w": "firm",
+"pos": "n.",
+"kk": "[fɝm]",
+"zh": "公司，商行",
+"def": "a business company or organization",
+"ex": "She works for an international law firm located in downtown Chicago.",
+"exzh": "她在一家位於芝加哥市中心的跨國法律事務所工作。",
+"a": "audio/2026-12-29/n3-w2.mp3",
+"d": [
+[
+"2026-12-29",
+3
+],
+[
+"2026-11-21",
+5
+]
+],
+"syn": [
+"company",
+"enterprise"
+],
+"ant": []
+},
+{
+"w": "preliminary",
+"pos": "adj.",
+"kk": "[prɪˈlɪməˌnɛri]",
+"zh": "初步的，預備的",
+"def": "coming before the main or final action or result",
+"ex": "The team shared the preliminary test results with the manager this morning.",
+"exzh": "團隊今天早上與經理分享了初步的測試結果。",
+"a": "audio/2026-12-29/n5-w3.mp3",
+"d": [
+[
+"2026-12-29",
+5
+],
+[
+"2026-11-16",
+2
+]
+],
+"syn": [
+"initial",
+"introductory"
+],
+"ant": [
+"final",
+"concluding"
+]
+},
+{
+"w": "resolve",
+"pos": "v.",
+"kk": "[rɪˈzɑlv]",
+"zh": "解決（問題、紛爭）",
+"def": "to find an acceptable answer or way to deal with a problem",
+"ex": "We need to hold a meeting to resolve this customer complaint quickly.",
+"exzh": "我們需要開個會來盡快解決這位顧客的投訴。",
+"a": "audio/2026-12-29/n1-w1.mp3",
+"d": [
+[
+"2026-12-29",
+1
+]
+],
+"syn": [
+"settle",
+"solve"
+],
+"ant": []
+},
+{
+"w": "impact",
+"pos": "n.",
+"kk": "[ˈɪmpækt]",
+"zh": "影響，衝擊",
+"def": "a powerful effect that something has on a situation",
+"ex": "The bad weather had a big impact on our weekend sales.",
+"exzh": "壞天氣對我們週末的銷售額產生了很大的影響。",
+"a": "audio/2026-12-29/n1-w2.mp3",
+"d": [
+[
+"2026-12-29",
+1
+]
+],
+"syn": [
+"effect",
+"influence"
+],
+"ant": []
+},
+{
+"w": "additional",
+"pos": "adj.",
+"kk": "[əˈdɪʃənl]",
+"zh": "額外的，附加的",
+"def": "extra or more than what is already there",
+"ex": "You can request additional towels at the hotel reception desk anytime.",
+"exzh": "你可以隨時在飯店櫃檯索取額外的毛巾。",
+"a": "audio/2026-12-29/n1-w3.mp3",
+"d": [
+[
+"2026-12-29",
+1
+]
+],
+"syn": [
+"extra",
+"further"
+],
+"ant": []
+},
+{
+"w": "consequence",
+"pos": "n.",
+"kk": "[ˈkɑnsəkwens]",
+"zh": "後果，結果",
+"def": "a result of a particular action or situation",
+"ex": "Missing the train was a direct consequence of waking up too late.",
+"exzh": "錯過火車是太晚起床的直接後果。",
+"a": "audio/2026-12-29/n1-w4.mp3",
+"d": [
+[
+"2026-12-29",
+1
+]
+],
+"syn": [
+"result",
+"outcome"
+],
+"ant": []
+},
+{
+"w": "capability",
+"pos": "n.",
+"kk": "[ˌkeɪpəˈbɪləti]",
+"zh": "能力，才能",
+"def": "the power or skill to do something",
+"ex": "This new software will expand our team's data processing capability greatly.",
+"exzh": "這款新軟體將大幅拓展我們團隊的數據處理能力。",
+"a": "audio/2026-12-29/n2-w3.mp3",
+"d": [
+[
+"2026-12-29",
+2
+]
+],
+"syn": [
+"ability",
+"capacity"
+],
+"ant": [
+"inability"
+]
+},
+{
+"w": "desire",
+"pos": "n.",
+"kk": "[dɪˈzaɪr]",
+"zh": "渴望，欲望",
+"def": "a strong feeling of wanting to have or do something",
+"ex": "She expressed a strong desire to lead the new marketing project.",
+"exzh": "她表達了想帶領這個新行銷專案的強烈渴望。",
+"a": "audio/2026-12-29/n2-w4.mp3",
+"d": [
+[
+"2026-12-29",
+2
+]
+],
+"syn": [
+"wish",
+"craving"
+],
+"ant": []
+},
+{
+"w": "criminal",
+"pos": "adj.",
+"kk": "[ˈkrɪmənl]",
+"zh": "犯罪的，犯法的",
+"def": "relating to illegal acts or crime",
+"ex": "You must have a clean criminal record to apply for this bank job.",
+"exzh": "你必須有良民證（無犯罪紀錄）才能申請這份銀行工作。",
+"a": "audio/2026-12-29/n4-w2.mp3",
+"d": [
+[
+"2026-12-29",
+4
+]
+],
+"syn": [
+"illegal",
+"unlawful"
+],
+"ant": [
+"lawful",
+"legal"
+]
+},
+{
+"w": "alliance",
+"pos": "n.",
+"kk": "[əˈlaɪəns]",
+"zh": "同盟，聯盟",
+"def": "an agreement to work together between countries or organizations",
+"ex": "The two airlines formed an alliance to offer better ticket prices to passengers.",
+"exzh": "兩家航空公司結成聯盟，以便為旅客提供更優惠的票價。",
+"a": "audio/2026-12-29/n4-w3.mp3",
+"d": [
+[
+"2026-12-29",
+4
+]
+],
+"syn": [
+"partnership",
+"coalition"
+],
+"ant": []
+},
+{
+"w": "describe",
+"pos": "v.",
+"kk": "[dɪˈskraɪb]",
+"zh": "描述，說明",
+"def": "to say what someone or something is like",
+"ex": "Can you describe your past work experience during this job interview?",
+"exzh": "在這次求職面試中，你能描述一下你過去的工作經驗嗎？",
+"a": "audio/2026-12-29/n4-w4.mp3",
+"d": [
+[
+"2026-12-29",
+4
+]
+],
+"syn": [
+"explain",
+"depict"
+],
+"ant": []
+},
+{
+"w": "data",
+"pos": "n.",
+"kk": "[ˈdetə]",
+"zh": "資料，數據",
+"def": "facts or numbers collected to be examined and used to help make decisions",
+"ex": "We need to collect more sales data before creating the annual report.",
+"exzh": "在製作年度報告之前，我們需要收集更多銷售數據。",
+"a": "audio/2026-12-29/n5-w4.mp3",
+"d": [
+[
+"2026-12-29",
+5
+]
+],
+"syn": [
+"information",
+"figures"
+],
+"ant": []
+},
+{
 "w": "resident",
 "pos": "n.",
 "kk": "[ˈrɛzɪdənt]",
@@ -432,27 +923,6 @@
 "syn": [
 "penalty",
 "restriction"
-],
-"ant": []
-},
-{
-"w": "movement",
-"pos": "n.",
-"kk": "[ˈmuvmənt]",
-"zh": "運動（社會或政治）",
-"def": "A group of people working together to achieve a goal.",
-"ex": "The environmental movement is growing very fast.",
-"exzh": "環保運動正在快速成長。",
-"a": "audio/2026-12-28/n5-w3.mp3",
-"d": [
-[
-"2026-12-28",
-5
-]
-],
-"syn": [
-"campaign",
-"group"
 ],
 "ant": []
 },
@@ -1827,28 +2297,6 @@
 "ant": []
 },
 {
-"w": "destroy",
-"pos": "v.",
-"kk": "[dɪˈstrɔɪ]",
-"zh": "毀壞",
-"def": "To damage something so badly that it cannot be used.",
-"ex": "The fire destroyed the old wooden house completely.",
-"exzh": "那場火災完全摧毀了那棟木造老屋。",
-"a": "audio/2026-12-25/n5-w3.mp3",
-"d": [
-[
-"2026-12-25",
-5
-]
-],
-"syn": [
-"ruin"
-],
-"ant": [
-"build"
-]
-},
-{
 "w": "bury",
 "pos": "v.",
 "kk": "[ˈbɛri]",
@@ -3118,7 +3566,7 @@
 "def": "happening or existing in an earlier time; having a past position",
 "ex": "My former boss wrote a great recommendation letter for my job application.",
 "exzh": "我的前主管為我的工作申請寫了一封很棒的推薦信。",
-"a": "audio/2026-12-21/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3146,7 +3594,7 @@
 "def": "to officially accept or allow a plan or request",
 "ex": "The manager quickly approved my request to take three days off.",
 "exzh": "經理很快就核准了我休假三天的申請。",
-"a": "audio/2026-12-21/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3174,7 +3622,7 @@
 "def": "to do or perform a planned action or task",
 "ex": "The marketing team executed the advertising plan very well this quarter.",
 "exzh": "行銷團隊本季將廣告企劃執行得非常出色。",
-"a": "audio/2026-12-21/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3198,7 +3646,7 @@
 "def": "likely to cause death; very dangerous",
 "ex": "The doctor warned that eating those wild berries could be deadly.",
 "exzh": "醫生警告說，吃那些野莓可能是致命的。",
-"a": "audio/2026-12-21/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3222,7 +3670,7 @@
 "def": "an event where people show that they disagree with something publicly",
 "ex": "Workers held a peaceful protest outside the office to demand better pay.",
 "exzh": "工人們在辦公室外舉行和平抗議，要求調高薪資。",
-"a": "audio/2026-12-21/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3246,7 +3694,7 @@
 "def": "one part of a large business, university, or government",
 "ex": "Please contact our customer service department if you need any help.",
 "exzh": "如果您需要任何協助，請聯絡我們的客戶服務部門。",
-"a": "audio/2026-12-21/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3266,7 +3714,7 @@
 "def": "having the duty of taking care of something or someone",
 "ex": "Lisa is responsible for planning the team's weekly schedule.",
 "exzh": "麗莎負責安排團隊的每週時程表。",
-"a": "audio/2026-12-21/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3286,7 +3734,7 @@
 "def": "a written sign or message that gives information to people",
 "ex": "Management posted a notice about the holiday hours on the front door.",
 "exzh": "管理層在大門口張貼了一張關於假日營業時間的公告。",
-"a": "audio/2026-12-21/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3306,7 +3754,7 @@
 "def": "trouble or problems caused to someone",
 "ex": "We are very sorry for the inconvenience caused by the late train.",
 "exzh": "對於火車誤點造成的不便，我們深表遺憾。",
-"a": "audio/2026-12-21/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3326,7 +3774,7 @@
 "def": "to move continuously in large numbers",
 "ex": "Fans began to stream into the stadium two hours before the concert.",
 "exzh": "演唱會開始前兩小時，歌迷們便開始湧入體育館。",
-"a": "audio/2026-12-21/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3346,7 +3794,7 @@
 "def": "a hard fight to get or keep power or success",
 "ex": "Getting a taxi in the rain was a real struggle this morning.",
 "exzh": "今天早上下雨時要招到計程車真是一件苦差事。",
-"a": "audio/2026-12-21/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3366,7 +3814,7 @@
 "def": "to become stronger, more serious, or more extreme",
 "ex": "Competition between smartphone brands will intensify this year.",
 "exzh": "智慧型手機品牌之間的競爭今年將會加劇。",
-"a": "audio/2026-12-21/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3386,7 +3834,7 @@
 "def": "to stop fighting and admit that you have lost",
 "ex": "You must surrender your old passport when applying for a new one.",
 "exzh": "申請新護照時，你必須交出舊護照。",
-"a": "audio/2026-12-21/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3410,7 +3858,7 @@
 "def": "using force to hurt people or damage things",
 "ex": "A violent storm caused several flight cancellations at the airport yesterday.",
 "exzh": "昨天一場猛烈的暴風雨導致機場數個航班被取消。",
-"a": "audio/2026-12-21/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3434,7 +3882,7 @@
 "def": "to change into a different state or condition",
 "ex": "The weather turned cold suddenly, so I put on a warm coat.",
 "exzh": "天氣突然變冷，所以我穿上了一件保暖的外套。",
-"a": "audio/2026-12-21/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3458,7 +3906,7 @@
 "def": "next to, or together with someone or something",
 "ex": "I worked alongside experienced engineers during my summer internship at the firm.",
 "exzh": "在該公司暑期實習期間，我和經驗豐富的工程師一起工作。",
-"a": "audio/2026-12-21/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3481,7 +3929,7 @@
 "def": "a period of ten years",
 "ex": "Our company has grown significantly over the last decade in Asia.",
 "exzh": "過去十年來，我們公司在亞洲取得了顯著的成長。",
-"a": "audio/2026-12-21/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3501,7 +3949,7 @@
 "def": "a complete change or repair made to improve something",
 "ex": "Our website needs a complete overhaul to make online shopping easier.",
 "exzh": "我們的網站需要一次徹底的改造，讓線上購物更加便利。",
-"a": "audio/2026-12-21/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3522,7 +3970,7 @@
 "def": "the money or benefits given to an employee for their work",
 "ex": "The new job offers a competitive compensation package with health insurance.",
 "exzh": "這份新工作提供具有競爭力的薪酬待遇與健保福利。",
-"a": "audio/2026-12-21/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3543,7 +3991,7 @@
 "def": "to control an activity or industry by using official rules",
 "ex": "The government introduced strict rules to regulate food safety in restaurants.",
 "exzh": "政府推出了嚴格的規定來管制餐廳的食品安全。",
-"a": "audio/2026-12-21/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-21",
@@ -3556,42 +4004,6 @@
 ],
 "ant": [
 "deregulate"
-]
-},
-{
-"w": "charge",
-"pos": "v.",
-"kk": "[tʃɑrdʒ]",
-"zh": "指控；控告",
-"def": "to officially say that someone is guilty of a crime",
-"ex": "The police decided to charge him with stealing money from the shop.",
-"exzh": "警方決定指控他從店家偷竊金錢。",
-"a": "",
-"d": [
-[
-"2026-12-20",
-3
-],
-[
-"2026-12-18",
-2
-],
-[
-"2026-12-09",
-5
-],
-[
-"2026-12-05",
-3
-]
-],
-"syn": [
-"accuse",
-"blame"
-],
-"ant": [
-"clear",
-"acquit"
 ]
 },
 {
@@ -7253,26 +7665,6 @@
 ]
 },
 {
-"w": "vow",
-"pos": "v.",
-"kk": "[vaʊ]",
-"zh": "誓言、承諾",
-"def": "to make a serious promise to do something",
-"ex": "The CEO vowed to improve customer service quality this year.",
-"exzh": "執行長誓言今年要提升客戶服務品質。",
-"a": "",
-"d": [
-[
-"2026-12-11",
-3
-]
-],
-"syn": [
-"promise",
-"pledge"
-]
-},
-{
 "w": "continue",
 "pos": "v.",
 "kk": "[kənˈtɪnjuː]",
@@ -7741,30 +8133,6 @@
 ]
 },
 {
-"w": "candidate",
-"pos": "n.",
-"kk": "[ˈkændɪˌdet]",
-"zh": "候選人；求職者",
-"def": "a person who is trying to be elected or get a job",
-"ex": "She was the best candidate for the customer service position.",
-"exzh": "她是這個顧客服務職位中最優秀的求職者。",
-"a": "",
-"d": [
-[
-"2026-12-09",
-1
-],
-[
-"2026-11-13",
-1
-]
-],
-"syn": [
-"applicant",
-"contender"
-]
-},
-{
 "w": "reduce",
 "pos": "v.",
 "kk": "[rɪˈdjus]",
@@ -7942,46 +8310,6 @@
 "syn": [
 "unlawfully",
 "wrongfully"
-]
-},
-{
-"w": "executive",
-"pos": "n.",
-"kk": "[ɪɡˈzɛkjətɪv]",
-"zh": "高階主管；經理",
-"def": "someone in a high position who makes decisions in an organization",
-"ex": "The chief executive signed the contract after the final presentation.",
-"exzh": "執行長在最後的簡報結束後簽署了合約。",
-"a": "",
-"d": [
-[
-"2026-12-09",
-5
-]
-],
-"syn": [
-"director",
-"manager"
-]
-},
-{
-"w": "affair",
-"pos": "n.",
-"kk": "[əˈfɛr]",
-"zh": "事件；事務",
-"def": "an event, situation, or matter that is being discussed or handled",
-"ex": "Our department handles all customer service affairs with great care.",
-"exzh": "我們部門非常用心地處理所有顧客服務事務。",
-"a": "",
-"d": [
-[
-"2026-12-09",
-5
-]
-],
-"syn": [
-"matter",
-"event"
 ]
 },
 {
@@ -10328,26 +10656,6 @@
 ]
 },
 {
-"w": "rally",
-"pos": "v.",
-"kk": "[ˈræli]",
-"zh": "召集，集合",
-"def": "to bring people together to support an effort or cause",
-"ex": "The team manager tried to rally the workers to meet the deadline.",
-"exzh": "團隊經理試圖召集員工一同趕上截止日期。",
-"a": "",
-"d": [
-[
-"2026-11-28",
-5
-],
-[
-"2026-11-16",
-3
-]
-]
-},
-{
 "w": "rival",
 "pos": "n.",
 "kk": "[ˈraɪvəl]",
@@ -11212,22 +11520,6 @@
 ]
 },
 {
-"w": "firm",
-"pos": "n.",
-"kk": "[fɝm]",
-"zh": "公司；商號",
-"def": "a business company",
-"ex": "She works as an accountant at an international consulting firm.",
-"exzh": "她在一家國際顧問公司擔任會計師。",
-"a": "",
-"d": [
-[
-"2026-11-21",
-5
-]
-]
-},
-{
 "w": "overseas",
 "pos": "adv.",
 "kk": "[ˌovɚˈsiz]",
@@ -11804,22 +12096,6 @@
 [
 "2026-11-16",
 1
-]
-]
-},
-{
-"w": "preliminary",
-"pos": "adj.",
-"kk": "[prɪˈlɪmənɛri]",
-"zh": "初步的",
-"def": "coming before the main part or final result",
-"ex": "The team shared preliminary results before the final report was ready.",
-"exzh": "團隊在最終報告準備好之前分享了初步結果。",
-"a": "",
-"d": [
-[
-"2026-11-16",
-2
 ]
 ]
 },

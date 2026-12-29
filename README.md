@@ -4,16 +4,17 @@
 
 🎧 **網站版（可播放英文語音）：https://qsceszwdvrdx.github.io/en_news/**
 
-## 最新一期：2026-12-28（[中文版](news/2026-12-28.md)｜[English only](news_en/2026-12-28.md)）
+## 最新一期：2026-12-29（[中文版](news/2026-12-29.md)｜[English only](news_en/2026-12-29.md)）
 
-1. Hezbollah says top commander killed in Israeli strike near Beirut
-2. At least 21 die in Cameroon stadium crush before show by French rapper Tiakola
-3. Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah
-4. Lawmakers warn Trump not to attack Cuba as US flexes its muscle
-5. Political newcomer Saičić declares victory in Serbia’s presidential election
+1. Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’
+2. Cuba vows defiance after U.S. military strikes
+3. Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
+4. Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba
+5. Serbia's student-led movement declares victory in presidential election
 
 ## 歷史清單
 
+- 2026-12-29：[中文版](news/2026-12-29.md)｜[English only](news_en/2026-12-29.md)｜[Anki](anki/2026-12-29.csv)
 - 2026-12-28：[中文版](news/2026-12-28.md)｜[English only](news_en/2026-12-28.md)｜[Anki](anki/2026-12-28.csv)
 - 2026-12-27：[中文版](news/2026-12-27.md)｜[English only](news_en/2026-12-27.md)｜[Anki](anki/2026-12-27.csv)
 - 2026-12-26：[中文版](news/2026-12-26.md)｜[English only](news_en/2026-12-26.md)｜[Anki](anki/2026-12-26.csv)
@@ -29,7 +30,6 @@
 - 2026-12-16：[中文版](news/2026-12-16.md)｜[English only](news_en/2026-12-16.md)｜[Anki](anki/2026-12-16.csv)
 - 2026-12-15：[中文版](news/2026-12-15.md)｜[English only](news_en/2026-12-15.md)｜[Anki](anki/2026-12-15.csv)
 - 2026-12-14：[中文版](news/2026-12-14.md)｜[English only](news_en/2026-12-14.md)｜[Anki](anki/2026-12-14.csv)
-- 2026-12-13：[中文版](news/2026-12-13.md)｜[English only](news_en/2026-12-13.md)｜[Anki](anki/2026-12-13.csv)
 
 ---
 設定檔：`config.yaml`　｜　Anki 匯入：分隔符號選「分號」，欄位為 單字;中文意思;例句

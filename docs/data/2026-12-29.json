@@ -1,0 +1,520 @@
+{
+ "date": "2026-12-29",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+   "title_zh": "阿爾巴尼斯表示澳洲不支持川普對古巴的空襲：「我們不想看到另一場戰爭」",
+   "summary_en": "Australia does not support the US missile attacks on Cuba. Prime Minister Albanese stated that both nations should settle their dispute through talks to prevent a wider war. President Trump said the assault was a success, but more strikes could happen if Cuba retaliates.",
+   "summary_zh": "澳洲並不支持美國對古巴的飛彈攻擊。總理阿爾巴尼斯表示，美古兩國應透過對話解決爭端，以避免爆發更廣泛的戰爭。川普總統表示本次打擊很成功，但若古巴報復，可能會有更多空襲。",
+   "why_important_en": "It shows a rare disagreement between close allies, the US and Australia, over military action.",
+   "why_important_zh": "這展現了美國與澳洲這兩個親密盟友在軍事行動上出現罕見的分歧。",
+   "vocab": [
+    {
+     "word": "resolve",
+     "pos": "v.",
+     "kk": "[rɪˈzɑlv]",
+     "meaning_zh": "解決（問題、紛爭）",
+     "definition_en": "to find an acceptable answer or way to deal with a problem",
+     "sentence_en": "We need to hold a meeting to resolve this customer complaint quickly.",
+     "sentence_zh": "我們需要開個會來盡快解決這位顧客的投訴。",
+     "synonyms": [
+      "settle",
+      "solve"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "resolve a problem",
+      "resolve a dispute"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "impact",
+     "pos": "n.",
+     "kk": "[ˈɪmpækt]",
+     "meaning_zh": "影響，衝擊",
+     "definition_en": "a powerful effect that something has on a situation",
+     "sentence_en": "The bad weather had a big impact on our weekend sales.",
+     "sentence_zh": "壞天氣對我們週末的銷售額產生了很大的影響。",
+     "synonyms": [
+      "effect",
+      "influence"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "have an impact on",
+      "major impact"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "additional",
+     "pos": "adj.",
+     "kk": "[əˈdɪʃənl]",
+     "meaning_zh": "額外的，附加的",
+     "definition_en": "extra or more than what is already there",
+     "sentence_en": "You can request additional towels at the hotel reception desk anytime.",
+     "sentence_zh": "你可以隨時在飯店櫃檯索取額外的毛巾。",
+     "synonyms": [
+      "extra",
+      "further"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "additional fee",
+      "additional information"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "consequence",
+     "pos": "n.",
+     "kk": "[ˈkɑnsəkwens]",
+     "meaning_zh": "後果，結果",
+     "definition_en": "a result of a particular action or situation",
+     "sentence_en": "Missing the train was a direct consequence of waking up too late.",
+     "sentence_zh": "錯過火車是太晚起床的直接後果。",
+     "synonyms": [
+      "result",
+      "outcome"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "as a consequence",
+      "serious consequence"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Cuba vows defiance after U.S. military strikes",
+   "title_zh": "美軍發動襲擊後，古巴誓言堅決抵抗",
+   "summary_en": "The US military attacked a Cuban navy shipyard in Havana. President Trump claimed the goal was to destroy Cuba's offensive capabilities. However, Cuba denied having any offensive military power or desires.",
+   "summary_zh": "美軍襲擊了古巴哈瓦那的一處海軍造船廠。川普總統聲稱其目標是摧毀古巴的進攻能力。然而，古巴否認擁有任何進攻性的軍事能力或企圖。",
+   "why_important_en": "The conflict raises tensions between the US and Cuba and could lead to further military actions.",
+   "why_important_zh": "這場衝突加劇了美古之間的緊張局勢，並可能引發進一步的軍事行動。",
+   "vocab": [
+    {
+     "word": "vow",
+     "pos": "v.",
+     "kk": "[vaʊ]",
+     "meaning_zh": "發誓，鄭重承諾",
+     "definition_en": "to make a serious promise to do something",
+     "sentence_en": "I vow to exercise every morning to stay healthy this year.",
+     "sentence_zh": "我發誓今年每天早上都要運動以保持健康。",
+     "synonyms": [
+      "promise",
+      "pledge"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "vow to do",
+      "make a vow"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "destroy",
+     "pos": "v.",
+     "kk": "[dɪˈstrɔɪ]",
+     "meaning_zh": "摧毀，破壞",
+     "definition_en": "to damage something so badly that it cannot be used",
+     "sentence_en": "Please do not destroy those old documents before checking with your manager.",
+     "sentence_zh": "在向經理確認之前，請不要銷毀那些舊文件。",
+     "synonyms": [
+      "ruin",
+      "wreck"
+     ],
+     "antonyms": [
+      "build",
+      "repair"
+     ],
+     "collocations": [
+      "completely destroy",
+      "destroy files"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "capability",
+     "pos": "n.",
+     "kk": "[ˌkeɪpəˈbɪləti]",
+     "meaning_zh": "能力，才能",
+     "definition_en": "the power or skill to do something",
+     "sentence_en": "This new software will expand our team's data processing capability greatly.",
+     "sentence_zh": "這款新軟體將大幅拓展我們團隊的數據處理能力。",
+     "synonyms": [
+      "ability",
+      "capacity"
+     ],
+     "antonyms": [
+      "inability"
+     ],
+     "collocations": [
+      "technical capability",
+      "expand capability"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "desire",
+     "pos": "n.",
+     "kk": "[dɪˈzaɪr]",
+     "meaning_zh": "渴望，欲望",
+     "definition_en": "a strong feeling of wanting to have or do something",
+     "sentence_en": "She expressed a strong desire to lead the new marketing project.",
+     "sentence_zh": "她表達了想帶領這個新行銷專案的強烈渴望。",
+     "synonyms": [
+      "wish",
+      "craving"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "strong desire",
+      "desire to do"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "title_zh": "新加坡成為首個在輝達晶片醜聞中起訴 Megaspeed 的國家",
+   "summary_en": "Singapore has officially charged the firm Megaspeed in court. The company is facing scrutiny over alleged computer chip smuggling. An ex-executive is also being questioned over a relationship with Nvidia's CEO.",
+   "summary_zh": "新加坡已正式在法院起訴 Megaspeed 公司。該公司因涉嫌走私電腦晶片而面臨嚴格審查。此外，一名該公司前主管與輝達執行長的關係也受到調查。",
+   "why_important_en": "It marks the first formal legal action against a company involved in this international chip case.",
+   "why_important_zh": "這代表各國首次針對捲入這起跨國晶片案件的公司採取正式法律行動。",
+   "vocab": [
+    {
+     "word": "charge",
+     "pos": "v.",
+     "kk": "[tʃɑrdʒ]",
+     "meaning_zh": "控告，起訴",
+     "definition_en": "to formally accuse someone of doing something illegal",
+     "sentence_en": "The store owner decided to charge the thief after checking the security video.",
+     "sentence_zh": "店主在看過監視器錄影後決定起訴那名竊賊。",
+     "synonyms": [
+      "accuse",
+      "indict"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "charge with",
+      "formally charge"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "firm",
+     "pos": "n.",
+     "kk": "[fɝm]",
+     "meaning_zh": "公司，商行",
+     "definition_en": "a business company or organization",
+     "sentence_en": "She works for an international law firm located in downtown Chicago.",
+     "sentence_zh": "她在一家位於芝加哥市中心的跨國法律事務所工作。",
+     "synonyms": [
+      "company",
+      "enterprise"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "law firm",
+      "accounting firm"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "executive",
+     "pos": "n.",
+     "kk": "[ɪɡˈzɛkjətɪv]",
+     "meaning_zh": "高階主管",
+     "definition_en": "a person who has an important management job in a company",
+     "sentence_en": "The senior executive will give a presentation at tomorrow's business conference.",
+     "sentence_zh": "這位高階主管將在明天的商務會議上發表演講。",
+     "synonyms": [
+      "director",
+      "manager"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "senior executive",
+      "chief executive"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "affair",
+     "pos": "n.",
+     "kk": "[əˈfɛr]",
+     "meaning_zh": "事件，事務",
+     "definition_en": "an event, matter, or situation being dealt with",
+     "sentence_en": "The assistant was asked to manage all travel affairs for the overseas clients.",
+     "sentence_zh": "助理被要求負責處理國外客戶的所有差旅事務。",
+     "synonyms": [
+      "matter",
+      "business"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "current affairs",
+      "handle affairs"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
+   "title_zh": "美國襲擊古巴後，澳洲多地策劃抗議集會並呼籲終止 Aukus",
+   "summary_en": "People in major Australian cities are planning protest rallies against the US strikes on Cuba. Some politicians called the attacks a criminal act. They also warned that Australia's military alliance with the US is dangerous.",
+   "summary_zh": "澳洲各大城市的民眾正策劃抗議集會，反對美國對古巴的空襲。部分政治人物指責這次襲擊是犯罪行為。他們並警告，澳洲與美國的軍事同盟相當危險。",
+   "why_important_en": "These protests reflect rising public doubt about Australia's defense partnerships and foreign policy.",
+   "why_important_zh": "這些抗議活動反映出公眾對澳洲的國防夥伴關係與外交政策日益增加的疑慮。",
+   "vocab": [
+    {
+     "word": "rally",
+     "pos": "n.",
+     "kk": "[ˈræli]",
+     "meaning_zh": "大型公眾集會",
+     "definition_en": "a large public meeting held to support an idea or cause",
+     "sentence_en": "Thousands of fans gathered for the victory rally in the central square.",
+     "sentence_zh": "成千上萬的粉絲聚集在中央廣場參加慶祝勝利的大型集會。",
+     "synonyms": [
+      "gathering",
+      "assembly"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "hold a rally",
+      "attend a rally"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "criminal",
+     "pos": "adj.",
+     "kk": "[ˈkrɪmənl]",
+     "meaning_zh": "犯罪的，犯法的",
+     "definition_en": "relating to illegal acts or crime",
+     "sentence_en": "You must have a clean criminal record to apply for this bank job.",
+     "sentence_zh": "你必須有良民證（無犯罪紀錄）才能申請這份銀行工作。",
+     "synonyms": [
+      "illegal",
+      "unlawful"
+     ],
+     "antonyms": [
+      "lawful",
+      "legal"
+     ],
+     "collocations": [
+      "criminal record",
+      "criminal act"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "alliance",
+     "pos": "n.",
+     "kk": "[əˈlaɪəns]",
+     "meaning_zh": "同盟，聯盟",
+     "definition_en": "an agreement to work together between countries or organizations",
+     "sentence_en": "The two airlines formed an alliance to offer better ticket prices to passengers.",
+     "sentence_zh": "兩家航空公司結成聯盟，以便為旅客提供更優惠的票價。",
+     "synonyms": [
+      "partnership",
+      "coalition"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "form an alliance",
+      "strategic alliance"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "describe",
+     "pos": "v.",
+     "kk": "[dɪˈskraɪb]",
+     "meaning_zh": "描述，說明",
+     "definition_en": "to say what someone or something is like",
+     "sentence_en": "Can you describe your past work experience during this job interview?",
+     "sentence_zh": "在這次求職面試中，你能描述一下你過去的工作經驗嗎？",
+     "synonyms": [
+      "explain",
+      "depict"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "describe in detail",
+      "describe accurately"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Serbia's student-led movement declares victory in presidential election",
+   "title_zh": "塞爾維亞學生主導的運動宣布在總統大選中獲勝",
+   "summary_en": "A student-led group in Serbia has claimed victory in the presidential election. Candidate Radomir Saicic won over 80 percent of the votes. This report comes from early data released by an election monitoring group.",
+   "summary_zh": "塞爾維亞一個由學生主導的團體宣布在總統大選中勝選。候選人拉多米爾·賽契奇贏得超過八成的選票。這項報導來自選情監測機構公布的初步數據。",
+   "why_important_en": "A victory by a student group could bring major political changes to Serbia's government.",
+   "why_important_zh": "學生團體的勝利可能會給塞爾維亞政府帶來重大的政治變革。",
+   "vocab": [
+    {
+     "word": "movement",
+     "pos": "n.",
+     "kk": "[ˈmuvmənt]",
+     "meaning_zh": "（社會或政治）運動",
+     "definition_en": "a group of people working together to advance an idea",
+     "sentence_en": "She joined a local movement that encourages recycling in her neighborhood.",
+     "sentence_zh": "她參加了一個鼓勵在所屬社區做資源回收的在地運動。",
+     "synonyms": [
+      "campaign",
+      "drive"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "social movement",
+      "join a movement"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "candidate",
+     "pos": "n.",
+     "kk": "[ˈkændɪˌdet]",
+     "meaning_zh": "候選人，應徵者",
+     "definition_en": "a person who applies for a job or competes in an election",
+     "sentence_en": "The hiring manager agreed that Tom was the best candidate for this position.",
+     "sentence_zh": "招聘經理一致認為湯姆是該職位的最佳人選。",
+     "synonyms": [
+      "applicant",
+      "contestant"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "job candidate",
+      "successful candidate"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "preliminary",
+     "pos": "adj.",
+     "kk": "[prɪˈlɪməˌnɛri]",
+     "meaning_zh": "初步的，預備的",
+     "definition_en": "coming before the main or final action or result",
+     "sentence_en": "The team shared the preliminary test results with the manager this morning.",
+     "sentence_zh": "團隊今天早上與經理分享了初步的測試結果。",
+     "synonyms": [
+      "initial",
+      "introductory"
+     ],
+     "antonyms": [
+      "final",
+      "concluding"
+     ],
+     "collocations": [
+      "preliminary results",
+      "preliminary report"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "data",
+     "pos": "n.",
+     "kk": "[ˈdetə]",
+     "meaning_zh": "資料，數據",
+     "definition_en": "facts or numbers collected to be examined and used to help make decisions",
+     "sentence_en": "We need to collect more sales data before creating the annual report.",
+     "sentence_zh": "在製作年度報告之前，我們需要收集更多銷售數據。",
+     "synonyms": [
+      "information",
+      "figures"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "collect data",
+      "analyze data"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-29/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-29/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-29/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-29/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-29/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-29/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-29/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-29/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-29/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-29/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-29/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-29/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-29/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-29/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-29/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-29/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-29/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-29/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-29/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-29/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-29/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-29/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-29/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-29/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-29/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-29/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-29/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-29/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-29/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-29/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-29/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-29/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-29/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-29/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-29/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-29/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-29/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-29/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-29/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-29/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-29/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-29/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-29/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-29/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-29/n5-w4-ex.mp3"
+ }
+}
