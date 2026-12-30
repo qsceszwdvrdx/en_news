@@ -1,0 +1,542 @@
+{
+ "date": "2026-12-30",
+ "news": [
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "title_zh": "美國在聯合國緊急會議上面臨中俄強烈批評後，為對古巴的攻擊辯護",
+   "summary_en": "At an emergency UN meeting, China and Russia strongly criticized the US for attacking Cuba. The UN Secretary General also said the US broke international law with this strike. However, the US defended its actions.",
+   "summary_zh": "在聯合國緊急會議上，中國與俄羅斯強烈批評美國攻擊古巴。聯合國秘書長也表示美國的打擊行動違反了國際法。然而，美國為自己的行動進行了辯護。",
+   "why_important_en": "This event shows growing political tension between world powers like the US, China, and Russia. It also raises questions about international rules and global security.",
+   "why_important_zh": "這起事件顯示美、中、俄等世界強權之間政治緊張局勢升溫，同時也引發外界對國際規範與全球安全的關注。",
+   "vocab": [
+    {
+     "word": "fierce",
+     "pos": "adj.",
+     "kk": "[fɪrs]",
+     "meaning_zh": "激烈的；猛烈的",
+     "definition_en": "very strong, intense, or violent",
+     "sentence_en": "There is fierce competition between the two supermarkets in our neighborhood.",
+     "sentence_zh": "我們社區裡的那兩家超市之間競爭非常激烈。",
+     "synonyms": [
+      "intense",
+      "severe"
+     ],
+     "antonyms": [
+      "gentle",
+      "mild"
+     ],
+     "collocations": [
+      "fierce competition",
+      "fierce debate"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "accuse",
+     "pos": "v.",
+     "kk": "[əˈkjuz]",
+     "meaning_zh": "指控；控告",
+     "definition_en": "to say that someone has done something wrong or illegal",
+     "sentence_en": "She did not accuse anyone when her wallet went missing yesterday.",
+     "sentence_zh": "她昨天錢包不見時並沒有指責任何人。",
+     "synonyms": [
+      "blame",
+      "charge"
+     ],
+     "antonyms": [
+      "defend",
+      "praise"
+     ],
+     "collocations": [
+      "accuse someone of",
+      "falsely accuse"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "breach",
+     "pos": "v.",
+     "kk": "[britʃ]",
+     "meaning_zh": "違反；破壞",
+     "definition_en": "to break a rule, contract, or agreement",
+     "sentence_en": "You will breach the contract if you share these private documents.",
+     "sentence_zh": "如果你分享這些私密文件，就會違反合約。",
+     "synonyms": [
+      "violate",
+      "break"
+     ],
+     "antonyms": [
+      "follow",
+      "respect"
+     ],
+     "collocations": [
+      "breach a contract",
+      "breach the rules"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "secretary",
+     "pos": "n.",
+     "kk": "[ˈsɛkrəˌtɛri]",
+     "meaning_zh": "秘書",
+     "definition_en": "a person whose job is to help with office work and messages",
+     "sentence_en": "The secretary sent me an email to confirm our lunch appointment.",
+     "sentence_zh": "秘書寄了一封電子郵件給我，以確認我們的午餐約定。",
+     "synonyms": [
+      "assistant",
+      "clerk"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "executive secretary",
+      "private secretary"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Trump said Cuba's drones and weapons were a threat",
+   "title_zh": "川普稱古巴的無人機與武器構成威脅",
+   "summary_en": "Donald Trump stated that Cuba's drones and weapons posed a threat. However, some experts question whether Cuba's military is really able to attack the US mainland.",
+   "summary_zh": "唐納・川普表示古巴的無人機和武器構成了威脅。不過，部分專家質疑古巴軍方是否真有能力威脅美國本土。",
+   "why_important_en": "Understanding a country's real military power helps leaders make better defense decisions and avoid unnecessary conflicts.",
+   "why_important_zh": "了解一個國家的真實軍事能力有助於領導人做出更妥善的防衛決策，避免不必要的衝突。",
+   "vocab": [
+    {
+     "word": "drone",
+     "pos": "n.",
+     "kk": "[dron]",
+     "meaning_zh": "無人機",
+     "definition_en": "a small aircraft without a pilot controlled from the ground",
+     "sentence_en": "He bought a small drone to take photos during his vacation.",
+     "sentence_zh": "他買了一架小型無人機，打算在度假期間拍照。",
+     "synonyms": [
+      "unmanned aircraft"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "fly a drone",
+      "drone camera"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "question",
+     "pos": "v.",
+     "kk": "[ˈkwɛstʃən]",
+     "meaning_zh": "質疑；懷疑",
+     "definition_en": "to express doubt about whether something is true or good",
+     "sentence_en": "Several colleagues began to question his strange plan for the project.",
+     "sentence_zh": "好幾位同事開始懷疑他為這個專案提出的奇怪計畫。",
+     "synonyms": [
+      "doubt",
+      "challenge"
+     ],
+     "antonyms": [
+      "trust",
+      "believe"
+     ],
+     "collocations": [
+      "question the decision",
+      "question the accuracy"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "capability",
+     "pos": "n.",
+     "kk": "[ˌkepəˈbɪləti]",
+     "meaning_zh": "能力；才能",
+     "definition_en": "the ability or power to do something",
+     "sentence_en": "This smartphone has the capability to translate foreign languages in real time.",
+     "sentence_zh": "這款智慧型手機具備即時翻譯外語的能力。",
+     "synonyms": [
+      "ability",
+      "capacity"
+     ],
+     "antonyms": [
+      "inability",
+      "weakness"
+     ],
+     "collocations": [
+      "technical capability",
+      "beyond one's capability"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "mainland",
+     "pos": "n.",
+     "kk": "[ˈmenˌlænd]",
+     "meaning_zh": "本土；大陸",
+     "definition_en": "the main area of land of a country, not including islands",
+     "sentence_en": "We took a ferry from the small island back to the mainland.",
+     "sentence_zh": "我們搭乘渡輪從小島回到了本土。",
+     "synonyms": [
+      "continent"
+     ],
+     "antonyms": [
+      "island"
+     ],
+     "collocations": [
+      "mainland territory",
+      "return to the mainland"
+     ],
+     "toeic_common": false
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+   "title_zh": "法官認定川普向華爾街提供 Truth Social 貼文可能違反憲法",
+   "summary_en": "A federal judge said Donald Trump is likely violating the constitution. This is because Wall Street firms pay to see his market-moving posts on Truth Social before the general public.",
+   "summary_zh": "一名聯邦法官表示，唐納・川普可能違反了憲法。這是因為華爾街公司付費在一般大眾之前，搶先看到他發布在 Truth Social 上會影響市場的貼文。",
+   "why_important_en": "Fair access to public information is essential for financial markets and trust in government leadership.",
+   "why_important_zh": "公平獲取公共資訊對於金融市場的公平性以及民眾對政府領導層的信任至關重要。",
+   "vocab": [
+    {
+     "word": "likely",
+     "pos": "adj.",
+     "kk": "[ˈlaɪkli]",
+     "meaning_zh": "很可能的",
+     "definition_en": "probable or expected to happen",
+     "sentence_en": "It is likely that the train will be delayed by the snow.",
+     "sentence_zh": "火車很有可能會因為下雪而延誤。",
+     "synonyms": [
+      "probable",
+      "expected"
+     ],
+     "antonyms": [
+      "unlikely",
+      "improbable"
+     ],
+     "collocations": [
+      "most likely",
+      "likely outcome"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "firm",
+     "pos": "n.",
+     "kk": "[fɜrm]",
+     "meaning_zh": "商行；公司",
+     "definition_en": "a company or business organization",
+     "sentence_en": "She works for an international accounting firm in downtown Chicago.",
+     "sentence_zh": "她在芝加哥市中心的一家跨國會計事務所工作。",
+     "synonyms": [
+      "company",
+      "business"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "law firm",
+      "consulting firm"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "service",
+     "pos": "n.",
+     "kk": "[ˈsɜrvɪs]",
+     "meaning_zh": "服務；業務",
+     "definition_en": "work that a business provides for its customers",
+     "sentence_en": "The hotel offers great customer service and a free shuttle ride.",
+     "sentence_zh": "這家飯店提供優質的顧客服務與免費接駁車接送。",
+     "synonyms": [
+      "assistance",
+      "support"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "customer service",
+      "online service"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "federal",
+     "pos": "adj.",
+     "kk": "[ˈfɛdərəl]",
+     "meaning_zh": "聯邦的",
+     "definition_en": "relating to the central government rather than local states",
+     "sentence_en": "All domestic banks must follow federal regulations regarding cash deposits.",
+     "sentence_zh": "所有國內銀行都必須遵守有關現金存款的聯邦法規。",
+     "synonyms": [
+      "national",
+      "central"
+     ],
+     "antonyms": [
+      "local",
+      "regional"
+     ],
+     "collocations": [
+      "federal government",
+      "federal agency"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+   "title_zh": "尋子經歷啟發奧斯卡入圍電影的菲洛米娜・李逝世，享耆壽 93 歲",
+   "summary_en": "Philomena Lee has died at the age of 93. In 1955, she was forced to give up her young son, who was sold to an American couple. Her long search for him later inspired an Oscar-nominated movie and new legal reform.",
+   "summary_zh": "菲洛米娜・李逝世，享耆壽 93 歲。她在 1955 年被迫放棄年幼的兒子，孩子隨後被賣給一對美國夫婦。她多年尋子的經歷啟發了一部入圍奧斯卡的電影及相關法律改革。",
+   "why_important_en": "Her life story brought global attention to human rights issues and helped change adoption laws.",
+   "why_important_zh": "她的生平故事引發全球對人權議題的關注，並推動了收養相關法律的改革。",
+   "vocab": [
+    {
+     "word": "inspire",
+     "pos": "v.",
+     "kk": "[ɪnˈspaɪr]",
+     "meaning_zh": "激勵；賦予靈感",
+     "definition_en": "to give someone ideas or the desire to do something good",
+     "sentence_en": "The coach gave a wonderful speech to inspire the young players.",
+     "sentence_zh": "教練發表了一場精彩的演說來激勵年輕球員。",
+     "synonyms": [
+      "motivate",
+      "encourage"
+     ],
+     "antonyms": [
+      "discourage",
+      "depress"
+     ],
+     "collocations": [
+      "inspire someone to",
+      "inspire creativity"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "nominate",
+     "pos": "v.",
+     "kk": "[ˈnɑmɪˌnet]",
+     "meaning_zh": "提名；任命",
+     "definition_en": "to officially suggest someone for an award, honor, or job",
+     "sentence_en": "The committee chose to nominate Sarah for employee of the year.",
+     "sentence_zh": "委員會選擇提名莎拉為年度最佳員工。",
+     "synonyms": [
+      "name",
+      "recommend"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "nominate a candidate",
+      "nominate for an award"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "wealthy",
+     "pos": "adj.",
+     "kk": "[ˈwɛlθi]",
+     "meaning_zh": "富有的；富裕的",
+     "definition_en": "having a lot of money or property",
+     "sentence_en": "He grew up in a wealthy family and traveled around the world.",
+     "sentence_zh": "他成長於富裕的家庭，曾周遊列國。",
+     "synonyms": [
+      "rich",
+      "affluent"
+     ],
+     "antonyms": [
+      "poor",
+      "needy"
+     ],
+     "collocations": [
+      "wealthy family",
+      "wealthy individual"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "couple",
+     "pos": "n.",
+     "kk": "[ˈkʌpl]",
+     "meaning_zh": "夫妻；情侶",
+     "definition_en": "two people who are married or in a romantic relationship",
+     "sentence_en": "The young couple rented a small apartment near the subway station.",
+     "sentence_zh": "那對年輕夫妻在捷運站附近租了一間小公寓。",
+     "synonyms": [
+      "pair",
+      "partners"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "married couple",
+      "elderly couple"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+   "title_zh": "蒙古擁立 11 歲男童為新精神領袖，引發中國批評",
+   "summary_en": "Mongolia has named an 11-year-old boy as its new spiritual leader. This action brought criticism from China. Choosing leaders in Tibetan Buddhism remains a difficult political dispute between China and the Dalai Lama.",
+   "summary_zh": "蒙古擁立一名 11 歲男童為新的精神領袖。這項舉動引發了中國的批評。藏傳佛教領袖的選定一直是中國與達賴喇嘛之間棘手的政治爭議。",
+   "why_important_en": "Religious leadership choices in this region can impact diplomatic relations and political stability in Asia.",
+   "why_important_zh": "該地區的宗教領袖人選可能會影響亞洲的外交關係與政治穩定。",
+   "vocab": [
+    {
+     "word": "selection",
+     "pos": "n.",
+     "kk": "[səˈlɛkʃən]",
+     "meaning_zh": "挑選；選擇",
+     "definition_en": "the act of choosing someone or something from a group",
+     "sentence_en": "The bookstore has a wide selection of novels for new readers.",
+     "sentence_zh": "這家書店為初學讀者提供了豐富多元的小說選擇。",
+     "synonyms": [
+      "choice",
+      "range"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "wide selection",
+      "selection process"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "political",
+     "pos": "adj.",
+     "kk": "[pəˈlɪtɪkl]",
+     "meaning_zh": "政治的",
+     "definition_en": "relating to government, public policies, or state affairs",
+     "sentence_en": "They try to avoid political discussions during family dinner gatherings.",
+     "sentence_zh": "他們在家庭聚餐時盡量避免談論政治話題。",
+     "synonyms": [
+      "governmental",
+      "civic"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "political party",
+      "political debate"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "spiritual",
+     "pos": "adj.",
+     "kk": "[ˈspɪrɪtʃuəl]",
+     "meaning_zh": "精神的；心靈的；宗教的",
+     "definition_en": "relating to deep feelings, personal beliefs, or religion",
+     "sentence_en": "Yoga helped her find spiritual peace after a very stressful month.",
+     "sentence_zh": "瑜伽幫助她在經歷了極具壓力的一個月後找到了心靈的平靜。",
+     "synonyms": [
+      "religious",
+      "sacred"
+     ],
+     "antonyms": [
+      "physical",
+      "material"
+     ],
+     "collocations": [
+      "spiritual leader",
+      "spiritual guidance"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "draw",
+     "pos": "v.",
+     "kk": "[drɔ]",
+     "meaning_zh": "引起；吸引",
+     "definition_en": "to attract someone's attention or reaction",
+     "sentence_en": "The new coffee shop managed to draw many college students today.",
+     "sentence_zh": "這家新開的咖啡廳今天成功吸引了許多大學生。",
+     "synonyms": [
+      "attract",
+      "pull"
+     ],
+     "antonyms": [
+      "repel",
+      "push away"
+     ],
+     "collocations": [
+      "draw attention",
+      "draw interest"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-30/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-30/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-30/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-30/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-30/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-30/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-30/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-30/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-30/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-30/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-30/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-30/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-30/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-30/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-30/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-30/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-30/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-30/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-30/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-30/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-30/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-30/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-30/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-30/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-30/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-30/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-30/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-30/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-30/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-30/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-30/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-30/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-30/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-30/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-30/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-30/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-30/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-30/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-30/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-30/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-30/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-30/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-30/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-30/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-30/n5-w4-ex.mp3"
+ }
+}

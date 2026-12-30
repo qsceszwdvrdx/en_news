@@ -1,5 +1,494 @@
 [
 {
+"w": "firm",
+"pos": "n.",
+"kk": "[fɜrm]",
+"zh": "商行；公司",
+"def": "a company or business organization",
+"ex": "She works for an international accounting firm in downtown Chicago.",
+"exzh": "她在芝加哥市中心的一家跨國會計事務所工作。",
+"a": "audio/2026-12-30/n3-w2.mp3",
+"d": [
+[
+"2026-12-30",
+3
+],
+[
+"2026-12-29",
+3
+],
+[
+"2026-11-21",
+5
+]
+],
+"syn": [
+"company",
+"business"
+],
+"ant": []
+},
+{
+"w": "capability",
+"pos": "n.",
+"kk": "[ˌkepəˈbɪləti]",
+"zh": "能力；才能",
+"def": "the ability or power to do something",
+"ex": "This smartphone has the capability to translate foreign languages in real time.",
+"exzh": "這款智慧型手機具備即時翻譯外語的能力。",
+"a": "audio/2026-12-30/n2-w3.mp3",
+"d": [
+[
+"2026-12-30",
+2
+],
+[
+"2026-12-29",
+2
+]
+],
+"syn": [
+"ability",
+"capacity"
+],
+"ant": [
+"inability",
+"weakness"
+]
+},
+{
+"w": "accuse",
+"pos": "v.",
+"kk": "[əˈkjuz]",
+"zh": "指控；控告",
+"def": "to say that someone has done something wrong or illegal",
+"ex": "She did not accuse anyone when her wallet went missing yesterday.",
+"exzh": "她昨天錢包不見時並沒有指責任何人。",
+"a": "audio/2026-12-30/n1-w2.mp3",
+"d": [
+[
+"2026-12-30",
+1
+],
+[
+"2026-12-27",
+4
+],
+[
+"2026-12-20",
+2
+],
+[
+"2026-11-21",
+4
+],
+[
+"2026-11-10",
+1
+]
+],
+"syn": [
+"blame",
+"charge"
+],
+"ant": [
+"defend",
+"praise"
+]
+},
+{
+"w": "breach",
+"pos": "v.",
+"kk": "[britʃ]",
+"zh": "違反；破壞",
+"def": "to break a rule, contract, or agreement",
+"ex": "You will breach the contract if you share these private documents.",
+"exzh": "如果你分享這些私密文件，就會違反合約。",
+"a": "audio/2026-12-30/n1-w3.mp3",
+"d": [
+[
+"2026-12-30",
+1
+],
+[
+"2026-12-25",
+2
+]
+],
+"syn": [
+"violate",
+"break"
+],
+"ant": [
+"follow",
+"respect"
+]
+},
+{
+"w": "nominate",
+"pos": "v.",
+"kk": "[ˈnɑmɪˌnet]",
+"zh": "提名；任命",
+"def": "to officially suggest someone for an award, honor, or job",
+"ex": "The committee chose to nominate Sarah for employee of the year.",
+"exzh": "委員會選擇提名莎拉為年度最佳員工。",
+"a": "audio/2026-12-30/n4-w2.mp3",
+"d": [
+[
+"2026-12-30",
+4
+],
+[
+"2026-11-19",
+1
+]
+],
+"syn": [
+"name",
+"recommend"
+],
+"ant": []
+},
+{
+"w": "fierce",
+"pos": "adj.",
+"kk": "[fɪrs]",
+"zh": "激烈的；猛烈的",
+"def": "very strong, intense, or violent",
+"ex": "There is fierce competition between the two supermarkets in our neighborhood.",
+"exzh": "我們社區裡的那兩家超市之間競爭非常激烈。",
+"a": "audio/2026-12-30/n1-w1.mp3",
+"d": [
+[
+"2026-12-30",
+1
+]
+],
+"syn": [
+"intense",
+"severe"
+],
+"ant": [
+"gentle",
+"mild"
+]
+},
+{
+"w": "secretary",
+"pos": "n.",
+"kk": "[ˈsɛkrəˌtɛri]",
+"zh": "秘書",
+"def": "a person whose job is to help with office work and messages",
+"ex": "The secretary sent me an email to confirm our lunch appointment.",
+"exzh": "秘書寄了一封電子郵件給我，以確認我們的午餐約定。",
+"a": "audio/2026-12-30/n1-w4.mp3",
+"d": [
+[
+"2026-12-30",
+1
+]
+],
+"syn": [
+"assistant",
+"clerk"
+],
+"ant": []
+},
+{
+"w": "drone",
+"pos": "n.",
+"kk": "[dron]",
+"zh": "無人機",
+"def": "a small aircraft without a pilot controlled from the ground",
+"ex": "He bought a small drone to take photos during his vacation.",
+"exzh": "他買了一架小型無人機，打算在度假期間拍照。",
+"a": "audio/2026-12-30/n2-w1.mp3",
+"d": [
+[
+"2026-12-30",
+2
+]
+],
+"syn": [
+"unmanned aircraft"
+],
+"ant": []
+},
+{
+"w": "question",
+"pos": "v.",
+"kk": "[ˈkwɛstʃən]",
+"zh": "質疑；懷疑",
+"def": "to express doubt about whether something is true or good",
+"ex": "Several colleagues began to question his strange plan for the project.",
+"exzh": "好幾位同事開始懷疑他為這個專案提出的奇怪計畫。",
+"a": "audio/2026-12-30/n2-w2.mp3",
+"d": [
+[
+"2026-12-30",
+2
+]
+],
+"syn": [
+"doubt",
+"challenge"
+],
+"ant": [
+"trust",
+"believe"
+]
+},
+{
+"w": "mainland",
+"pos": "n.",
+"kk": "[ˈmenˌlænd]",
+"zh": "本土；大陸",
+"def": "the main area of land of a country, not including islands",
+"ex": "We took a ferry from the small island back to the mainland.",
+"exzh": "我們搭乘渡輪從小島回到了本土。",
+"a": "audio/2026-12-30/n2-w4.mp3",
+"d": [
+[
+"2026-12-30",
+2
+]
+],
+"syn": [
+"continent"
+],
+"ant": [
+"island"
+]
+},
+{
+"w": "likely",
+"pos": "adj.",
+"kk": "[ˈlaɪkli]",
+"zh": "很可能的",
+"def": "probable or expected to happen",
+"ex": "It is likely that the train will be delayed by the snow.",
+"exzh": "火車很有可能會因為下雪而延誤。",
+"a": "audio/2026-12-30/n3-w1.mp3",
+"d": [
+[
+"2026-12-30",
+3
+]
+],
+"syn": [
+"probable",
+"expected"
+],
+"ant": [
+"unlikely",
+"improbable"
+]
+},
+{
+"w": "service",
+"pos": "n.",
+"kk": "[ˈsɜrvɪs]",
+"zh": "服務；業務",
+"def": "work that a business provides for its customers",
+"ex": "The hotel offers great customer service and a free shuttle ride.",
+"exzh": "這家飯店提供優質的顧客服務與免費接駁車接送。",
+"a": "audio/2026-12-30/n3-w3.mp3",
+"d": [
+[
+"2026-12-30",
+3
+]
+],
+"syn": [
+"assistance",
+"support"
+],
+"ant": []
+},
+{
+"w": "federal",
+"pos": "adj.",
+"kk": "[ˈfɛdərəl]",
+"zh": "聯邦的",
+"def": "relating to the central government rather than local states",
+"ex": "All domestic banks must follow federal regulations regarding cash deposits.",
+"exzh": "所有國內銀行都必須遵守有關現金存款的聯邦法規。",
+"a": "audio/2026-12-30/n3-w4.mp3",
+"d": [
+[
+"2026-12-30",
+3
+]
+],
+"syn": [
+"national",
+"central"
+],
+"ant": [
+"local",
+"regional"
+]
+},
+{
+"w": "inspire",
+"pos": "v.",
+"kk": "[ɪnˈspaɪr]",
+"zh": "激勵；賦予靈感",
+"def": "to give someone ideas or the desire to do something good",
+"ex": "The coach gave a wonderful speech to inspire the young players.",
+"exzh": "教練發表了一場精彩的演說來激勵年輕球員。",
+"a": "audio/2026-12-30/n4-w1.mp3",
+"d": [
+[
+"2026-12-30",
+4
+]
+],
+"syn": [
+"motivate",
+"encourage"
+],
+"ant": [
+"discourage",
+"depress"
+]
+},
+{
+"w": "wealthy",
+"pos": "adj.",
+"kk": "[ˈwɛlθi]",
+"zh": "富有的；富裕的",
+"def": "having a lot of money or property",
+"ex": "He grew up in a wealthy family and traveled around the world.",
+"exzh": "他成長於富裕的家庭，曾周遊列國。",
+"a": "audio/2026-12-30/n4-w3.mp3",
+"d": [
+[
+"2026-12-30",
+4
+]
+],
+"syn": [
+"rich",
+"affluent"
+],
+"ant": [
+"poor",
+"needy"
+]
+},
+{
+"w": "couple",
+"pos": "n.",
+"kk": "[ˈkʌpl]",
+"zh": "夫妻；情侶",
+"def": "two people who are married or in a romantic relationship",
+"ex": "The young couple rented a small apartment near the subway station.",
+"exzh": "那對年輕夫妻在捷運站附近租了一間小公寓。",
+"a": "audio/2026-12-30/n4-w4.mp3",
+"d": [
+[
+"2026-12-30",
+4
+]
+],
+"syn": [
+"pair",
+"partners"
+],
+"ant": []
+},
+{
+"w": "selection",
+"pos": "n.",
+"kk": "[səˈlɛkʃən]",
+"zh": "挑選；選擇",
+"def": "the act of choosing someone or something from a group",
+"ex": "The bookstore has a wide selection of novels for new readers.",
+"exzh": "這家書店為初學讀者提供了豐富多元的小說選擇。",
+"a": "audio/2026-12-30/n5-w1.mp3",
+"d": [
+[
+"2026-12-30",
+5
+]
+],
+"syn": [
+"choice",
+"range"
+],
+"ant": []
+},
+{
+"w": "political",
+"pos": "adj.",
+"kk": "[pəˈlɪtɪkl]",
+"zh": "政治的",
+"def": "relating to government, public policies, or state affairs",
+"ex": "They try to avoid political discussions during family dinner gatherings.",
+"exzh": "他們在家庭聚餐時盡量避免談論政治話題。",
+"a": "audio/2026-12-30/n5-w2.mp3",
+"d": [
+[
+"2026-12-30",
+5
+]
+],
+"syn": [
+"governmental",
+"civic"
+],
+"ant": []
+},
+{
+"w": "spiritual",
+"pos": "adj.",
+"kk": "[ˈspɪrɪtʃuəl]",
+"zh": "精神的；心靈的；宗教的",
+"def": "relating to deep feelings, personal beliefs, or religion",
+"ex": "Yoga helped her find spiritual peace after a very stressful month.",
+"exzh": "瑜伽幫助她在經歷了極具壓力的一個月後找到了心靈的平靜。",
+"a": "audio/2026-12-30/n5-w3.mp3",
+"d": [
+[
+"2026-12-30",
+5
+]
+],
+"syn": [
+"religious",
+"sacred"
+],
+"ant": [
+"physical",
+"material"
+]
+},
+{
+"w": "draw",
+"pos": "v.",
+"kk": "[drɔ]",
+"zh": "引起；吸引",
+"def": "to attract someone's attention or reaction",
+"ex": "The new coffee shop managed to draw many college students today.",
+"exzh": "這家新開的咖啡廳今天成功吸引了許多大學生。",
+"a": "audio/2026-12-30/n5-w4.mp3",
+"d": [
+[
+"2026-12-30",
+5
+]
+],
+"syn": [
+"attract",
+"pull"
+],
+"ant": [
+"repel",
+"push away"
+]
+},
+{
 "w": "movement",
 "pos": "n.",
 "kk": "[ˈmuvmənt]",
@@ -223,31 +712,6 @@
 "ant": []
 },
 {
-"w": "firm",
-"pos": "n.",
-"kk": "[fɝm]",
-"zh": "公司，商行",
-"def": "a business company or organization",
-"ex": "She works for an international law firm located in downtown Chicago.",
-"exzh": "她在一家位於芝加哥市中心的跨國法律事務所工作。",
-"a": "audio/2026-12-29/n3-w2.mp3",
-"d": [
-[
-"2026-12-29",
-3
-],
-[
-"2026-11-21",
-5
-]
-],
-"syn": [
-"company",
-"enterprise"
-],
-"ant": []
-},
-{
 "w": "preliminary",
 "pos": "adj.",
 "kk": "[prɪˈlɪməˌnɛri]",
@@ -358,29 +822,6 @@
 "outcome"
 ],
 "ant": []
-},
-{
-"w": "capability",
-"pos": "n.",
-"kk": "[ˌkeɪpəˈbɪləti]",
-"zh": "能力，才能",
-"def": "the power or skill to do something",
-"ex": "This new software will expand our team's data processing capability greatly.",
-"exzh": "這款新軟體將大幅拓展我們團隊的數據處理能力。",
-"a": "audio/2026-12-29/n2-w3.mp3",
-"d": [
-[
-"2026-12-29",
-2
-]
-],
-"syn": [
-"ability",
-"capacity"
-],
-"ant": [
-"inability"
-]
 },
 {
 "w": "desire",
@@ -975,42 +1416,6 @@
 "officials"
 ],
 "ant": []
-},
-{
-"w": "accuse",
-"pos": "v.",
-"kk": "[əˈkjuz]",
-"zh": "指控",
-"def": "To say that someone has done something wrong or illegal.",
-"ex": "The manager accused him of being late for work.",
-"exzh": "經理指責他上班遲到。",
-"a": "audio/2026-12-27/n4-w1.mp3",
-"d": [
-[
-"2026-12-27",
-4
-],
-[
-"2026-12-20",
-2
-],
-[
-"2026-11-21",
-4
-],
-[
-"2026-11-10",
-1
-]
-],
-"syn": [
-"blame",
-"charge"
-],
-"ant": [
-"praise",
-"forgive"
-]
 },
 {
 "w": "ceasefire",
@@ -2064,29 +2469,6 @@
 ],
 "ant": [
 "publicity"
-]
-},
-{
-"w": "breach",
-"pos": "n.",
-"kk": "[britʃ]",
-"zh": "違反",
-"def": "An act of breaking a law, rule, or agreement.",
-"ex": "The company faced a lawsuit for a contract breach.",
-"exzh": "該公司因違反合約面臨訴訟。",
-"a": "audio/2026-12-25/n2-w3.mp3",
-"d": [
-[
-"2026-12-25",
-2
-]
-],
-"syn": [
-"violation",
-"infringement"
-],
-"ant": [
-"observance"
 ]
 },
 {
@@ -3195,7 +3577,7 @@
 "def": "something that is said or written officially",
 "ex": "The bank sends me a monthly statement by email.",
 "exzh": "銀行每個月會透過電子郵件寄送明細對帳單給我。",
-"a": "audio/2026-12-22/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3219,7 +3601,7 @@
 "def": "vehicles or people moving along a road, railway, or route",
 "ex": "There is always heavy morning traffic on this highway.",
 "exzh": "這條公路上早晨的交通總是十分擁擠。",
-"a": "audio/2026-12-22/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3243,7 +3625,7 @@
 "def": "to stop something temporarily",
 "ex": "The airline had to suspend all flights because of the heavy snowstorm.",
 "exzh": "由於暴風雪，航空公司不得不暫停所有航班。",
-"a": "audio/2026-12-22/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3267,7 +3649,7 @@
 "def": "a thing or person that is very popular and successful",
 "ex": "The new chocolate dessert was an instant hit at our café.",
 "exzh": "這款新的巧克力甜點在我們咖啡廳立刻大受歡迎。",
-"a": "audio/2026-12-22/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3291,7 +3673,7 @@
 "def": "one of the equal parts that the ownership of a company is divided into",
 "ex": "She bought fifty shares of the technology company yesterday.",
 "exzh": "她昨天買了五十股那家科技公司的股票。",
-"a": "audio/2026-12-22/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3319,7 +3701,7 @@
 "def": "to have an effect on someone or something",
 "ex": "Social media can strongly influence what clothes young people buy.",
 "exzh": "社群媒體會強烈影響年輕人購買什麼樣的衣服。",
-"a": "audio/2026-12-22/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3343,7 +3725,7 @@
 "def": "known about by many people in many places",
 "ex": "Our city is famous for its warm weather and sandy beaches.",
 "exzh": "我們的城市以溫暖的氣候和沙灘聞名。",
-"a": "audio/2026-12-22/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3367,7 +3749,7 @@
 "def": "existing or happening in the present time",
 "ex": "The hotel lobby has a very clean, contemporary style.",
 "exzh": "這間飯店的大廳風格非常乾淨且具現代感。",
-"a": "audio/2026-12-22/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3387,7 +3769,7 @@
 "def": "being the only one of its kind; special",
 "ex": "Each room in this guest house has a unique design.",
 "exzh": "這間民宿的每個房間都有獨特的設計。",
-"a": "audio/2026-12-22/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3407,7 +3789,7 @@
 "def": "to give money, goods, or help to an organization",
 "ex": "Many people donate winter coats to the local shelter.",
 "exzh": "許多人把冬天的外套捐贈給當地的收容所。",
-"a": "audio/2026-12-22/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3427,7 +3809,7 @@
 "def": "to express approval or admiration for someone",
 "ex": "The manager praised our team for finishing the project on time.",
 "exzh": "經理稱讚我們團隊準時完成了專案。",
-"a": "audio/2026-12-22/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3447,7 +3829,7 @@
 "def": "to make a serious or formal promise to do something",
 "ex": "We pledged to clean the office every Friday afternoon.",
 "exzh": "我們承諾每週五下午打掃辦公室。",
-"a": "audio/2026-12-22/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3467,7 +3849,7 @@
 "def": "the state of being known or talked about by many people",
 "ex": "The small family restaurant gained fame for its delicious pizza.",
 "exzh": "這間小型家庭餐廳因其美味的披薩而打響名氣。",
-"a": "audio/2026-12-22/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3487,7 +3869,7 @@
 "def": "liked or enjoyed by many people",
 "ex": "This Italian restaurant is very popular among office workers nearby.",
 "exzh": "這家義大利餐廳非常受到附近上班族的歡迎。",
-"a": "audio/2026-12-22/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3507,7 +3889,7 @@
 "def": "a particular way or path taken from one place to another",
 "ex": "I take a scenic bus route to work every day.",
 "exzh": "我每天搭乘一條風景優美的公車路線去上班。",
-"a": "audio/2026-12-22/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3527,7 +3909,7 @@
 "def": "the business of providing services for people on holiday",
 "ex": "Tourism brings thousands of new jobs to the island every summer.",
 "exzh": "每年夏天觀光業都為這座島嶼帶來數千個新工作機會。",
-"a": "audio/2026-12-22/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -3546,7 +3928,7 @@
 "def": "an administrative region in a state or country",
 "ex": "We drove across the county line to visit a popular farm.",
 "exzh": "我們開車越過郡界去參觀一處熱門的農場。",
-"a": "audio/2026-12-22/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-22",
@@ -6297,7 +6679,8 @@
 "syn": [
 "sequence",
 "chain"
-]
+],
+"ant": []
 },
 {
 "w": "pessimistic",
@@ -6317,6 +6700,10 @@
 "syn": [
 "negative",
 "gloomy"
+],
+"ant": [
+"optimistic",
+"hopeful"
 ]
 },
 {
@@ -6337,6 +6724,10 @@
 "syn": [
 "anxious",
 "concerned"
+],
+"ant": [
+"calm",
+"relaxed"
 ]
 },
 {
@@ -6357,6 +6748,10 @@
 "syn": [
 "essential",
 "fundamental"
+],
+"ant": [
+"advanced",
+"complex"
 ]
 },
 {
@@ -6377,7 +6772,8 @@
 "syn": [
 "expect",
 "foresee"
-]
+],
+"ant": []
 },
 {
 "w": "rebuke",
@@ -6397,6 +6793,9 @@
 "syn": [
 "criticize",
 "scold"
+],
+"ant": [
+"praise"
 ]
 },
 {
@@ -6417,7 +6816,8 @@
 "syn": [
 "examination",
 "inspection"
-]
+],
+"ant": []
 },
 {
 "w": "gather",
@@ -6437,6 +6837,10 @@
 "syn": [
 "collect",
 "assemble"
+],
+"ant": [
+"scatter",
+"disperse"
 ]
 },
 {
@@ -6457,7 +6861,8 @@
 "syn": [
 "activist",
 "advocate"
-]
+],
+"ant": []
 },
 {
 "w": "positive",
@@ -6477,6 +6882,10 @@
 "syn": [
 "good",
 "favorable"
+],
+"ant": [
+"negative",
+"pessimistic"
 ]
 },
 {
@@ -6505,6 +6914,10 @@
 "syn": [
 "contain",
 "cover"
+],
+"ant": [
+"exclude",
+"leave out"
 ]
 },
 {
@@ -6529,7 +6942,8 @@
 "syn": [
 "material",
 "media"
-]
+],
+"ant": []
 },
 {
 "w": "race",
@@ -6553,6 +6967,10 @@
 "syn": [
 "rush",
 "hurry"
+],
+"ant": [
+"crawl",
+"creep"
 ]
 },
 {
@@ -6577,6 +6995,10 @@
 "syn": [
 "fall down",
 "break down"
+],
+"ant": [
+"stand",
+"rise"
 ]
 },
 {
@@ -6597,7 +7019,8 @@
 "syn": [
 "heat",
 "warmth"
-]
+],
+"ant": []
 },
 {
 "w": "rural",
@@ -6617,6 +7040,10 @@
 "syn": [
 "countryside",
 "rustic"
+],
+"ant": [
+"urban",
+"city"
 ]
 },
 {
@@ -6637,6 +7064,10 @@
 "syn": [
 "establishment",
 "development"
+],
+"ant": [
+"destruction",
+"ruin"
 ]
 },
 {
@@ -6657,6 +7088,10 @@
 "syn": [
 "participate",
 "attend"
+],
+"ant": [
+"leave",
+"quit"
 ]
 },
 {
@@ -6677,7 +7112,8 @@
 "syn": [
 "recording",
 "broadcast"
-]
+],
+"ant": []
 },
 {
 "w": "immediate",
@@ -6697,6 +7133,10 @@
 "syn": [
 "instant",
 "prompt"
+],
+"ant": [
+"delayed",
+"slow"
 ]
 },
 {
@@ -6717,6 +7157,10 @@
 "syn": [
 "difficulty",
 "problem"
+],
+"ant": [
+"peace",
+"solution"
 ]
 },
 {
@@ -6737,7 +7181,8 @@
 "syn": [
 "system",
 "network"
-]
+],
+"ant": []
 },
 {
 "w": "name",
@@ -6757,6 +7202,10 @@
 "syn": [
 "appoint",
 "designate"
+],
+"ant": [
+"dismiss",
+"fire"
 ]
 },
 {
@@ -6777,6 +7226,10 @@
 "syn": [
 "initial",
 "earliest"
+],
+"ant": [
+"last",
+"final"
 ]
 },
 {
@@ -6797,7 +7250,8 @@
 "syn": [
 "amid",
 "surrounded by"
-]
+],
+"ant": []
 },
 {
 "w": "leader",
@@ -6825,6 +7279,9 @@
 "syn": [
 "head",
 "director"
+],
+"ant": [
+"follower"
 ]
 },
 {
@@ -6849,6 +7306,10 @@
 "syn": [
 "supposed",
 "suspected"
+],
+"ant": [
+"proven",
+"confirmed"
 ]
 },
 {
@@ -6877,6 +7338,10 @@
 "syn": [
 "quit",
 "step down"
+],
+"ant": [
+"stay",
+"accept"
 ]
 },
 {
@@ -6900,7 +7365,8 @@
 ],
 "syn": [
 "crisis"
-]
+],
+"ant": []
 },
 {
 "w": "return",
@@ -6920,6 +7386,10 @@
 "syn": [
 "come back",
 "go back"
+],
+"ant": [
+"leave",
+"depart"
 ]
 },
 {
@@ -6939,6 +7409,10 @@
 ],
 "syn": [
 "fairness"
+],
+"ant": [
+"injustice",
+"unfairness"
 ]
 },
 {
@@ -6958,6 +7432,9 @@
 ],
 "syn": [
 "lately"
+],
+"ant": [
+"long ago"
 ]
 },
 {
@@ -6977,7 +7454,8 @@
 ],
 "syn": [
 "financial plan"
-]
+],
+"ant": []
 },
 {
 "w": "express",
@@ -6997,6 +7475,10 @@
 "syn": [
 "state",
 "voice"
+],
+"ant": [
+"hide",
+"suppress"
 ]
 },
 {
@@ -7016,7 +7498,8 @@
 ],
 "syn": [
 "due date"
-]
+],
+"ant": []
 },
 {
 "w": "deliver",
@@ -7036,6 +7519,10 @@
 "syn": [
 "send",
 "bring"
+],
+"ant": [
+"collect",
+"receive"
 ]
 },
 {
@@ -7056,7 +7543,8 @@
 "syn": [
 "employees",
 "personnel"
-]
+],
+"ant": []
 },
 {
 "w": "perform",
@@ -7076,6 +7564,10 @@
 "syn": [
 "execute",
 "carry out"
+],
+"ant": [
+"neglect",
+"fail"
 ]
 },
 {
@@ -7096,7 +7588,8 @@
 "syn": [
 "site",
 "spot"
-]
+],
+"ant": []
 },
 {
 "w": "police",
@@ -7115,7 +7608,8 @@
 ],
 "syn": [
 "law enforcement"
-]
+],
+"ant": []
 },
 {
 "w": "arrive",
@@ -7134,6 +7628,10 @@
 ],
 "syn": [
 "reach"
+],
+"ant": [
+"depart",
+"leave"
 ]
 },
 {
@@ -7154,7 +7652,8 @@
 "syn": [
 "commerce",
 "business"
-]
+],
+"ant": []
 },
 {
 "w": "resort",
@@ -7174,7 +7673,8 @@
 "syn": [
 "retreat",
 "vacation spot"
-]
+],
+"ant": []
 },
 {
 "w": "reject",
@@ -7206,6 +7706,10 @@
 "syn": [
 "turn down",
 "decline"
+],
+"ant": [
+"accept",
+"approve"
 ]
 },
 {
@@ -7234,7 +7738,8 @@
 "syn": [
 "center",
 "building"
-]
+],
+"ant": []
 },
 {
 "w": "powerful",
@@ -7258,6 +7763,10 @@
 "syn": [
 "strong",
 "effective"
+],
+"ant": [
+"weak",
+"powerless"
 ]
 },
 {
@@ -7290,6 +7799,10 @@
 "syn": [
 "assault",
 "strike"
+],
+"ant": [
+"defense",
+"protection"
 ]
 },
 {
@@ -7314,6 +7827,9 @@
 "syn": [
 "manufacturing",
 "output"
+],
+"ant": [
+"destruction"
 ]
 },
 {
@@ -7334,6 +7850,10 @@
 "syn": [
 "approve",
 "succeed"
+],
+"ant": [
+"fail",
+"reject"
 ]
 },
 {
@@ -7354,6 +7874,10 @@
 "syn": [
 "prevent",
 "escape"
+],
+"ant": [
+"face",
+"confront"
 ]
 },
 {
@@ -7374,6 +7898,10 @@
 "syn": [
 "decline",
 "reject"
+],
+"ant": [
+"accept",
+"agree"
 ]
 },
 {
@@ -7394,6 +7922,9 @@
 "syn": [
 "guest",
 "caller"
+],
+"ant": [
+"host"
 ]
 },
 {
@@ -7414,7 +7945,8 @@
 "syn": [
 "society",
 "neighborhood"
-]
+],
+"ant": []
 },
 {
 "w": "appear",
@@ -7434,7 +7966,8 @@
 "syn": [
 "seem",
 "look"
-]
+],
+"ant": []
 },
 {
 "w": "least",
@@ -7454,6 +7987,10 @@
 "syn": [
 "minimum",
 "smallest"
+],
+"ant": [
+"most",
+"greatest"
 ]
 },
 {
@@ -7474,6 +8011,10 @@
 "syn": [
 "lifeless",
 "inactive"
+],
+"ant": [
+"alive",
+"active"
 ]
 },
 {
@@ -7494,7 +8035,8 @@
 "syn": [
 "rule",
 "regulation"
-]
+],
+"ant": []
 },
 {
 "w": "auction",
@@ -7518,7 +8060,8 @@
 "syn": [
 "sale",
 "bidding"
-]
+],
+"ant": []
 },
 {
 "w": "elect",
@@ -7542,6 +8085,10 @@
 "syn": [
 "choose",
 "select"
+],
+"ant": [
+"reject",
+"dismiss"
 ]
 },
 {
@@ -7562,7 +8109,8 @@
 "syn": [
 "discussion",
 "bargaining"
-]
+],
+"ant": []
 },
 {
 "w": "achieve",
@@ -7582,6 +8130,9 @@
 "syn": [
 "accomplish",
 "attain"
+],
+"ant": [
+"fail"
 ]
 },
 {
@@ -7602,6 +8153,9 @@
 "syn": [
 "obtain",
 "gain"
+],
+"ant": [
+"lose"
 ]
 },
 {
@@ -7622,7 +8176,8 @@
 "syn": [
 "show",
 "display"
-]
+],
+"ant": []
 },
 {
 "w": "conquest",
@@ -7642,6 +8197,10 @@
 "syn": [
 "takeover",
 "mastery"
+],
+"ant": [
+"surrender",
+"loss"
 ]
 },
 {
@@ -7662,6 +8221,10 @@
 "syn": [
 "unavoidable",
 "certain"
+],
+"ant": [
+"avoidable",
+"preventable"
 ]
 },
 {
@@ -7682,6 +8245,10 @@
 "syn": [
 "proceed",
 "keep going"
+],
+"ant": [
+"stop",
+"discontinue"
 ]
 },
 {
@@ -7702,7 +8269,8 @@
 "syn": [
 "profession",
 "occupation"
-]
+],
+"ant": []
 },
 {
 "w": "folk",
@@ -7722,6 +8290,9 @@
 "syn": [
 "traditional",
 "popular"
+],
+"ant": [
+"modern"
 ]
 },
 {
@@ -7742,6 +8313,10 @@
 "syn": [
 "progress",
 "improvement"
+],
+"ant": [
+"retreat",
+"decline"
 ]
 },
 {
@@ -7762,6 +8337,10 @@
 "syn": [
 "cause",
 "spark"
+],
+"ant": [
+"prevent",
+"stop"
 ]
 },
 {
@@ -7782,6 +8361,10 @@
 "syn": [
 "raise",
 "boost"
+],
+"ant": [
+"decrease",
+"reduce"
 ]
 },
 {
@@ -7810,7 +8393,8 @@
 "syn": [
 "disgrace",
 "shame"
-]
+],
+"ant": []
 },
 {
 "w": "rule",
@@ -7834,7 +8418,8 @@
 "syn": [
 "regulation",
 "guideline"
-]
+],
+"ant": []
 },
 {
 "w": "admit",
@@ -7858,6 +8443,9 @@
 "syn": [
 "confess",
 "acknowledge"
+],
+"ant": [
+"deny"
 ]
 },
 {
@@ -7878,7 +8466,8 @@
 "syn": [
 "congress",
 "legislature"
-]
+],
+"ant": []
 },
 {
 "w": "majority",
@@ -7898,6 +8487,9 @@
 "syn": [
 "bulk",
 "greater part"
+],
+"ant": [
+"minority"
 ]
 },
 {
@@ -7918,6 +8510,10 @@
 "syn": [
 "remove",
 "expel"
+],
+"ant": [
+"install",
+"appoint"
 ]
 },
 {
@@ -7938,7 +8534,8 @@
 "syn": [
 "pay",
 "wages"
-]
+],
+"ant": []
 },
 {
 "w": "regulatory",
@@ -7958,7 +8555,8 @@
 "syn": [
 "supervisory",
 "official"
-]
+],
+"ant": []
 },
 {
 "w": "effective",
@@ -7978,6 +8576,10 @@
 "syn": [
 "productive",
 "efficient"
+],
+"ant": [
+"ineffective",
+"useless"
 ]
 },
 {
@@ -7998,6 +8600,9 @@
 "syn": [
 "famous",
 "legendary"
+],
+"ant": [
+"unknown"
 ]
 },
 {
@@ -8018,6 +8623,10 @@
 "syn": [
 "avoid",
 "stop"
+],
+"ant": [
+"allow",
+"cause"
 ]
 },
 {
@@ -8038,7 +8647,8 @@
 "syn": [
 "bargain",
 "discuss"
-]
+],
+"ant": []
 },
 {
 "w": "legislation",
@@ -8058,7 +8668,8 @@
 "syn": [
 "law",
 "act"
-]
+],
+"ant": []
 },
 {
 "w": "murder",
@@ -8082,7 +8693,8 @@
 "syn": [
 "killing",
 "homicide"
-]
+],
+"ant": []
 },
 {
 "w": "profile",
@@ -8106,7 +8718,8 @@
 "syn": [
 "description",
 "summary"
-]
+],
+"ant": []
 },
 {
 "w": "insist",
@@ -8130,6 +8743,9 @@
 "syn": [
 "demand",
 "persist"
+],
+"ant": [
+"give in"
 ]
 },
 {
@@ -8150,6 +8766,10 @@
 "syn": [
 "decrease",
 "lower"
+],
+"ant": [
+"increase",
+"raise"
 ]
 },
 {
@@ -8170,6 +8790,10 @@
 "syn": [
 "well-known",
 "famous"
+],
+"ant": [
+"unknown",
+"obscure"
 ]
 },
 {
@@ -8190,6 +8814,10 @@
 "syn": [
 "frequently",
 "often"
+],
+"ant": [
+"rarely",
+"seldom"
 ]
 },
 {
@@ -8210,7 +8838,8 @@
 "syn": [
 "structure",
 "facility"
-]
+],
+"ant": []
 },
 {
 "w": "briefcase",
@@ -8230,7 +8859,8 @@
 "syn": [
 "case",
 "bag"
-]
+],
+"ant": []
 },
 {
 "w": "immediately",
@@ -8250,6 +8880,10 @@
 "syn": [
 "instantly",
 "at once"
+],
+"ant": [
+"later",
+"eventually"
 ]
 },
 {
@@ -8270,7 +8904,8 @@
 "syn": [
 "player",
 "sportsman"
-]
+],
+"ant": []
 },
 {
 "w": "capital",
@@ -8290,7 +8925,8 @@
 "syn": [
 "main city",
 "center"
-]
+],
+"ant": []
 },
 {
 "w": "illegally",
@@ -8310,6 +8946,10 @@
 "syn": [
 "unlawfully",
 "wrongfully"
+],
+"ant": [
+"legally",
+"lawfully"
 ]
 },
 {
@@ -8338,7 +8978,8 @@
 "syn": [
 "accident",
 "collision"
-]
+],
+"ant": []
 },
 {
 "w": "visit",
@@ -8366,7 +9007,8 @@
 "syn": [
 "call",
 "stay"
-]
+],
+"ant": []
 },
 {
 "w": "capture",
@@ -8390,7 +9032,8 @@
 "syn": [
 "record",
 "photograph"
-]
+],
+"ant": []
 },
 {
 "w": "combination",
@@ -8410,6 +9053,10 @@
 "syn": [
 "mixture",
 "union"
+],
+"ant": [
+"separation",
+"division"
 ]
 },
 {
@@ -11720,22 +12367,6 @@
 [
 "2026-11-20",
 5
-]
-]
-},
-{
-"w": "nominate",
-"pos": "v.",
-"kk": "[ˈnɑːməneɪt]",
-"zh": "提名",
-"def": "To officially suggest someone for a job or position.",
-"ex": "They decided to nominate her for the manager position.",
-"exzh": "他們決定提名她擔任經理職位。",
-"a": "",
-"d": [
-[
-"2026-11-19",
-1
 ]
 ]
 },
