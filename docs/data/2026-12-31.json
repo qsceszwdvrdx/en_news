@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-31",
+ "news": [
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+   "title_zh": "新報告顯示體制失靈導致愛普斯坦在新墨西哥州牧場的虐待行為",
+   "summary_en": "A state commission found that Jeffrey Epstein's New Mexico home did not get enough legal attention. The new report explains why this happened. It highlights failures in the system.",
+   "summary_zh": "一個州委員會發現，傑佛瑞·愛普斯坦在新墨西哥州的住所沒有受到足夠的法律關注。這份新報告解釋了原因，並強調了體制上的失靈。",
+   "why_important_en": "This report reveals how legal systems can fail to protect people from abuse. It helps the public understand how to improve oversight.",
+   "why_important_zh": "這份報告揭示了法律體系如何未能保護人們免受虐待。它有助於大眾了解如何改善監督機制。",
+   "vocab": [
+    {
+     "word": "commission",
+     "pos": "n.",
+     "kk": "[kəˈmɪʃən]",
+     "meaning_zh": "委員會",
+     "definition_en": "A group of people officially chosen to examine a problem or do a job.",
+     "sentence_en": "The commission will meet to discuss the new city park.",
+     "sentence_zh": "委員會將開會討論新的城市公園。",
+     "synonyms": [
+      "committee",
+      "board"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "set up a commission",
+      "government commission"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "convicted",
+     "pos": "adj.",
+     "kk": "[kənˈvɪktɪd]",
+     "meaning_zh": "被判有罪的",
+     "definition_en": "Having been officially found guilty of a crime in a court of law.",
+     "sentence_en": "The convicted man was sent to prison for five years.",
+     "sentence_zh": "這名被判有罪的男子被送進監獄服刑五年。",
+     "synonyms": [
+      "guilty",
+      "sentenced"
+     ],
+     "antonyms": [
+      "innocent"
+     ],
+     "collocations": [
+      "convicted criminal",
+      "convicted felon"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "scrutiny",
+     "pos": "n.",
+     "kk": "[ˈskrutəni]",
+     "meaning_zh": "審查；仔細檢查",
+     "definition_en": "The careful and detailed examination of something.",
+     "sentence_en": "His work is under close scrutiny by the manager.",
+     "sentence_zh": "他的工作正受到經理的嚴格審查。",
+     "synonyms": [
+      "inspection",
+      "examination"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "under scrutiny",
+      "close scrutiny"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "residence",
+     "pos": "n.",
+     "kk": "[ˈrɛzɪdəns]",
+     "meaning_zh": "住所；住宅",
+     "definition_en": "A place where a person lives.",
+     "sentence_en": "Please provide your current residence address for the form.",
+     "sentence_zh": "請在表格上提供您目前的居住地址。",
+     "synonyms": [
+      "home",
+      "dwelling"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "private residence",
+      "official residence"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+   "title_zh": "玫瑰花車遊行因可能出現「危及生命」的風暴而延期",
+   "summary_en": "The annual Rose Parade in California is delayed. A dangerous storm is expected to hit the area on New Year's Day. Organizers hope to hold the event one day later.",
+   "summary_zh": "加州的年度玫瑰花車遊行已延期。預計元旦當天會有危險的風暴來襲。主辦單位希望能在一天後舉行活動。",
+   "why_important_en": "Severe weather can disrupt large public events and threaten safety. This shows how organizations prioritize public welfare over schedules.",
+   "why_important_zh": "惡劣天氣會中斷大型公共活動並威脅安全。這顯示了組織如何將公眾福祉置於行程安排之上。",
+   "vocab": [
+    {
+     "word": "postpone",
+     "pos": "v.",
+     "kk": "[poˈspon]",
+     "meaning_zh": "延期",
+     "definition_en": "To arrange for an event to take place at a later time.",
+     "sentence_en": "We had to postpone the meeting until next Monday.",
+     "sentence_zh": "我們不得不將會議延期到下週一。",
+     "synonyms": [
+      "delay",
+      "put off"
+     ],
+     "antonyms": [
+      "advance",
+      "bring forward"
+     ],
+     "collocations": [
+      "postpone a meeting",
+      "postpone the date"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "potentially",
+     "pos": "adv.",
+     "kk": "[pəˈtɛnʃəli]",
+     "meaning_zh": "潛在地；可能地",
+     "definition_en": "Possibly, or capable of happening in the future.",
+     "sentence_en": "This new software is potentially very useful for our team.",
+     "sentence_zh": "這個新軟體對我們的團隊來說可能非常有用。",
+     "synonyms": [
+      "possibly",
+      "likely"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "potentially dangerous",
+      "potentially harmful"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "organizer",
+     "pos": "n.",
+     "kk": "[ˈɔrgəˌnaɪzɚ]",
+     "meaning_zh": "主辦者；組織者",
+     "definition_en": "A person or group who plans and prepares an event.",
+     "sentence_en": "The event organizer sent us an email with the details.",
+     "sentence_zh": "活動主辦方寄了一封包含細節的電子郵件給我們。",
+     "synonyms": [
+      "planner",
+      "coordinator"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "event organizer",
+      "community organizer"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "predict",
+     "pos": "v.",
+     "kk": "[prɪˈdɪkt]",
+     "meaning_zh": "預測",
+     "definition_en": "To say that an event will happen in the future.",
+     "sentence_en": "Experts predict that sales will rise next quarter.",
+     "sentence_zh": "專家預測下季銷售額將會上升。",
+     "synonyms": [
+      "forecast",
+      "foresee"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "predict the future",
+      "widely predicted"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "title_zh": "Meta AI 主管因稱 AI 優於「愚蠢」人類並使用侮辱性詞彙而道歉",
+   "summary_en": "A Meta AI leader apologized for his past comments. He had called humans stupid and used offensive language. He said his words were wrong.",
+   "summary_zh": "一位 Meta AI 主管為他過去的言論道歉。他曾稱人類愚蠢並使用了冒犯性語言。他說他的話是錯誤的。",
+   "why_important_en": "This highlights the importance of professional conduct for tech leaders. It shows how public figures must be careful with their language.",
+   "why_important_zh": "這凸顯了科技領袖職業操守的重要性。它顯示了公眾人物必須謹慎使用語言。",
+   "vocab": [
+    {
+     "word": "superior",
+     "pos": "adj.",
+     "kk": "[səˈpɪrɪɚ]",
+     "meaning_zh": "較好的；優越的",
+     "definition_en": "Better than average or better than other people or things.",
+     "sentence_en": "This brand offers superior quality compared to others.",
+     "sentence_zh": "與其他品牌相比，這個品牌提供更優越的品質。",
+     "synonyms": [
+      "better",
+      "excellent"
+     ],
+     "antonyms": [
+      "inferior"
+     ],
+     "collocations": [
+      "superior quality",
+      "superior performance"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "regret",
+     "pos": "n.",
+     "kk": "[rɪˈɡrɛt]",
+     "meaning_zh": "後悔；遺憾",
+     "definition_en": "A feeling of sadness about something that you did or did not do.",
+     "sentence_en": "I have no regrets about choosing this career path.",
+     "sentence_zh": "我對選擇這條職業道路一點也不後悔。",
+     "synonyms": [
+      "remorse",
+      "sorrow"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "express regret",
+      "deep regret"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "offensive",
+     "pos": "adj.",
+     "kk": "[əˈfɛnsɪv]",
+     "meaning_zh": "冒犯的；無禮的",
+     "definition_en": "Causing someone to feel deeply hurt, upset, or angry.",
+     "sentence_en": "He made an offensive joke during the lunch break.",
+     "sentence_zh": "他在午休時間開了一個冒犯人的玩笑。",
+     "synonyms": [
+      "insulting",
+      "rude"
+     ],
+     "antonyms": [
+      "polite",
+      "respectful"
+     ],
+     "collocations": [
+      "offensive language",
+      "offensive behavior"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "comment",
+     "pos": "n.",
+     "kk": "[ˈkɑmɛnt]",
+     "meaning_zh": "評論；意見",
+     "definition_en": "Something that you say or write that expresses your opinion.",
+     "sentence_en": "The manager appreciated my comment on the new project.",
+     "sentence_zh": "經理很感謝我對新專案提出的意見。",
+     "synonyms": [
+      "remark",
+      "opinion"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "make a comment",
+      "positive comment"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Watch: On the ground in Cuba after US strikes",
+   "title_zh": "觀看：美國空襲後的古巴現場報導",
+   "summary_en": "A reporter arrived in Cuba. This happened after the US attacked a warehouse. The US says the building was used for drones.",
+   "summary_zh": "一名記者抵達了古巴。這發生在美國攻擊一個倉庫之後。美國稱該建築被用於無人機。",
+   "why_important_en": "International military actions affect global relations. On-the-ground reporting helps people see the real situation.",
+   "why_important_zh": "國際軍事行動影響全球關係。實地報導有助於人們了解真實情況。",
+   "vocab": [
+    {
+     "word": "warehouse",
+     "pos": "n.",
+     "kk": "[ˈwɛrˌhaʊs]",
+     "meaning_zh": "倉庫",
+     "definition_en": "A large building for storing things before they are sold or used.",
+     "sentence_en": "The company moved its goods to a new warehouse.",
+     "sentence_zh": "公司將貨物搬到了新的倉庫。",
+     "synonyms": [
+      "storehouse",
+      "depot"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "large warehouse",
+      "storage warehouse"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "facility",
+     "pos": "n.",
+     "kk": "[fəˈsɪləti]",
+     "meaning_zh": "設施；場所",
+     "definition_en": "A place or building used for a particular activity or purpose.",
+     "sentence_en": "The hotel has a great fitness facility for guests.",
+     "sentence_zh": "這家飯店為房客提供了很棒的健身設施。",
+     "synonyms": [
+      "amenity",
+      "center"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "production facility",
+      "training facility"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "attack",
+     "pos": "v.",
+     "kk": "[əˈtæk]",
+     "meaning_zh": "攻擊",
+     "definition_en": "To use violence or force to hurt someone or damage something.",
+     "sentence_en": "The virus can attack your computer's operating system.",
+     "sentence_zh": "病毒會攻擊你電腦的作業系統。",
+     "synonyms": [
+      "assault",
+      "strike"
+     ],
+     "antonyms": [
+      "defend",
+      "protect"
+     ],
+     "collocations": [
+      "attack a target",
+      "under attack"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "land",
+     "pos": "v.",
+     "kk": "[lænd]",
+     "meaning_zh": "降落；抵達",
+     "definition_en": "To arrive on the ground after flying or traveling.",
+     "sentence_en": "Our plane will land at the airport in ten minutes.",
+     "sentence_zh": "我們的飛機將在十分鐘後降落在機場。",
+     "synonyms": [
+      "arrive",
+      "touch down"
+     ],
+     "antonyms": [
+      "take off"
+     ],
+     "collocations": [
+      "land safely",
+      "land at the airport"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "title_zh": "會議紀錄顯示，聯準會官員在美國通膨擔憂下預期進一步升息",
+   "summary_en": "US Federal Reserve officials met to discuss the economy. They believe interest rates need to go up more. This is because inflation is still high.",
+   "summary_zh": "美國聯準會官員開會討論經濟。他們認為利率需要進一步提高。這是因為通膨仍然很高。",
+   "why_important_en": "Interest rate changes affect the cost of borrowing money for everyone. It is a key tool for managing the national economy.",
+   "why_important_zh": "利率變動會影響每個人的借貸成本。這是管理國家經濟的關鍵工具。",
+   "vocab": [
+    {
+     "word": "inflation",
+     "pos": "n.",
+     "kk": "[ɪnˈfleʃən]",
+     "meaning_zh": "通貨膨脹",
+     "definition_en": "A general increase in prices and a fall in the value of money.",
+     "sentence_en": "High inflation makes it hard for families to save money.",
+     "sentence_zh": "高通膨讓家庭很難存錢。",
+     "synonyms": [
+      "price rise"
+     ],
+     "antonyms": [
+      "deflation"
+     ],
+     "collocations": [
+      "rising inflation",
+      "control inflation"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "policymaker",
+     "pos": "n.",
+     "kk": "[ˈpɑləsiˌmekɚ]",
+     "meaning_zh": "決策者",
+     "definition_en": "A person who is responsible for making official policies.",
+     "sentence_en": "The policymakers are meeting to discuss new tax laws.",
+     "sentence_zh": "決策者們正在開會討論新的稅法。",
+     "synonyms": [
+      "decision-maker",
+      "official"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "government policymakers",
+      "economic policymakers"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "economy",
+     "pos": "n.",
+     "kk": "[ɪˈkɑnəmi]",
+     "meaning_zh": "經濟",
+     "definition_en": "The system of trade and industry by which the wealth of a country is made and used.",
+     "sentence_en": "The local economy depends heavily on tourism.",
+     "sentence_zh": "當地經濟非常依賴旅遊業。",
+     "synonyms": [
+      "financial system"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "global economy",
+      "strong economy"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "projections",
+     "pos": "n.",
+     "kk": "[prəˈdʒɛkʃənz]",
+     "meaning_zh": "預測；估計",
+     "definition_en": "Calculations or estimates of future events based on current data.",
+     "sentence_en": "Our sales projections for next year look very positive.",
+     "sentence_zh": "我們明年的銷售預測看起來非常樂觀。",
+     "synonyms": [
+      "forecasts",
+      "estimates"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "financial projections",
+      "growth projections"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2026-12-31/n1-summary.mp3",
+  "n1-w1": "audio/2026-12-31/n1-w1.mp3",
+  "n1-w1-ex": "audio/2026-12-31/n1-w1-ex.mp3",
+  "n1-w2": "audio/2026-12-31/n1-w2.mp3",
+  "n1-w2-ex": "audio/2026-12-31/n1-w2-ex.mp3",
+  "n1-w3": "audio/2026-12-31/n1-w3.mp3",
+  "n1-w3-ex": "audio/2026-12-31/n1-w3-ex.mp3",
+  "n1-w4": "audio/2026-12-31/n1-w4.mp3",
+  "n1-w4-ex": "audio/2026-12-31/n1-w4-ex.mp3",
+  "n2-summary": "audio/2026-12-31/n2-summary.mp3",
+  "n2-w1": "audio/2026-12-31/n2-w1.mp3",
+  "n2-w1-ex": "audio/2026-12-31/n2-w1-ex.mp3",
+  "n2-w2": "audio/2026-12-31/n2-w2.mp3",
+  "n2-w2-ex": "audio/2026-12-31/n2-w2-ex.mp3",
+  "n2-w3": "audio/2026-12-31/n2-w3.mp3",
+  "n2-w3-ex": "audio/2026-12-31/n2-w3-ex.mp3",
+  "n2-w4": "audio/2026-12-31/n2-w4.mp3",
+  "n2-w4-ex": "audio/2026-12-31/n2-w4-ex.mp3",
+  "n3-summary": "audio/2026-12-31/n3-summary.mp3",
+  "n3-w1": "audio/2026-12-31/n3-w1.mp3",
+  "n3-w1-ex": "audio/2026-12-31/n3-w1-ex.mp3",
+  "n3-w2": "audio/2026-12-31/n3-w2.mp3",
+  "n3-w2-ex": "audio/2026-12-31/n3-w2-ex.mp3",
+  "n3-w3": "audio/2026-12-31/n3-w3.mp3",
+  "n3-w3-ex": "audio/2026-12-31/n3-w3-ex.mp3",
+  "n3-w4": "audio/2026-12-31/n3-w4.mp3",
+  "n3-w4-ex": "audio/2026-12-31/n3-w4-ex.mp3",
+  "n4-summary": "audio/2026-12-31/n4-summary.mp3",
+  "n4-w1": "audio/2026-12-31/n4-w1.mp3",
+  "n4-w1-ex": "audio/2026-12-31/n4-w1-ex.mp3",
+  "n4-w2": "audio/2026-12-31/n4-w2.mp3",
+  "n4-w2-ex": "audio/2026-12-31/n4-w2-ex.mp3",
+  "n4-w3": "audio/2026-12-31/n4-w3.mp3",
+  "n4-w3-ex": "audio/2026-12-31/n4-w3-ex.mp3",
+  "n4-w4": "audio/2026-12-31/n4-w4.mp3",
+  "n4-w4-ex": "audio/2026-12-31/n4-w4-ex.mp3",
+  "n5-summary": "audio/2026-12-31/n5-summary.mp3",
+  "n5-w1": "audio/2026-12-31/n5-w1.mp3",
+  "n5-w1-ex": "audio/2026-12-31/n5-w1-ex.mp3",
+  "n5-w2": "audio/2026-12-31/n5-w2.mp3",
+  "n5-w2-ex": "audio/2026-12-31/n5-w2-ex.mp3",
+  "n5-w3": "audio/2026-12-31/n5-w3.mp3",
+  "n5-w3-ex": "audio/2026-12-31/n5-w3-ex.mp3",
+  "n5-w4": "audio/2026-12-31/n5-w4.mp3",
+  "n5-w4-ex": "audio/2026-12-31/n5-w4-ex.mp3"
+ }
+}

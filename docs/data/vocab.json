@@ -1,5 +1,484 @@
 [
 {
+"w": "scrutiny",
+"pos": "n.",
+"kk": "[ˈskrutəni]",
+"zh": "審查；仔細檢查",
+"def": "The careful and detailed examination of something.",
+"ex": "His work is under close scrutiny by the manager.",
+"exzh": "他的工作正受到經理的嚴格審查。",
+"a": "audio/2026-12-31/n1-w3.mp3",
+"d": [
+[
+"2026-12-31",
+1
+],
+[
+"2026-12-15",
+4
+]
+],
+"syn": [
+"inspection",
+"examination"
+],
+"ant": []
+},
+{
+"w": "facility",
+"pos": "n.",
+"kk": "[fəˈsɪləti]",
+"zh": "設施；場所",
+"def": "A place or building used for a particular activity or purpose.",
+"ex": "The hotel has a great fitness facility for guests.",
+"exzh": "這家飯店為房客提供了很棒的健身設施。",
+"a": "audio/2026-12-31/n4-w2.mp3",
+"d": [
+[
+"2026-12-31",
+4
+],
+[
+"2026-12-12",
+4
+],
+[
+"2026-12-05",
+1
+],
+[
+"2026-11-22",
+4
+]
+],
+"syn": [
+"amenity",
+"center"
+],
+"ant": []
+},
+{
+"w": "attack",
+"pos": "v.",
+"kk": "[əˈtæk]",
+"zh": "攻擊",
+"def": "To use violence or force to hurt someone or damage something.",
+"ex": "The virus can attack your computer's operating system.",
+"exzh": "病毒會攻擊你電腦的作業系統。",
+"a": "audio/2026-12-31/n4-w3.mp3",
+"d": [
+[
+"2026-12-31",
+4
+],
+[
+"2026-12-12",
+3
+],
+[
+"2026-12-02",
+2
+],
+[
+"2026-11-22",
+5
+],
+[
+"2026-11-18",
+2
+]
+],
+"syn": [
+"assault",
+"strike"
+],
+"ant": [
+"defend",
+"protect"
+]
+},
+{
+"w": "postpone",
+"pos": "v.",
+"kk": "[poˈspon]",
+"zh": "延期",
+"def": "To arrange for an event to take place at a later time.",
+"ex": "We had to postpone the meeting until next Monday.",
+"exzh": "我們不得不將會議延期到下週一。",
+"a": "audio/2026-12-31/n2-w1.mp3",
+"d": [
+[
+"2026-12-31",
+2
+],
+[
+"2026-12-01",
+1
+],
+[
+"2026-11-26",
+2
+]
+],
+"syn": [
+"delay",
+"put off"
+],
+"ant": [
+"advance",
+"bring forward"
+]
+},
+{
+"w": "organizer",
+"pos": "n.",
+"kk": "[ˈɔrgəˌnaɪzɚ]",
+"zh": "主辦者；組織者",
+"def": "A person or group who plans and prepares an event.",
+"ex": "The event organizer sent us an email with the details.",
+"exzh": "活動主辦方寄了一封包含細節的電子郵件給我們。",
+"a": "audio/2026-12-31/n2-w3.mp3",
+"d": [
+[
+"2026-12-31",
+2
+],
+[
+"2026-11-16",
+1
+]
+],
+"syn": [
+"planner",
+"coordinator"
+],
+"ant": []
+},
+{
+"w": "commission",
+"pos": "n.",
+"kk": "[kəˈmɪʃən]",
+"zh": "委員會",
+"def": "A group of people officially chosen to examine a problem or do a job.",
+"ex": "The commission will meet to discuss the new city park.",
+"exzh": "委員會將開會討論新的城市公園。",
+"a": "audio/2026-12-31/n1-w1.mp3",
+"d": [
+[
+"2026-12-31",
+1
+]
+],
+"syn": [
+"committee",
+"board"
+],
+"ant": []
+},
+{
+"w": "convicted",
+"pos": "adj.",
+"kk": "[kənˈvɪktɪd]",
+"zh": "被判有罪的",
+"def": "Having been officially found guilty of a crime in a court of law.",
+"ex": "The convicted man was sent to prison for five years.",
+"exzh": "這名被判有罪的男子被送進監獄服刑五年。",
+"a": "audio/2026-12-31/n1-w2.mp3",
+"d": [
+[
+"2026-12-31",
+1
+]
+],
+"syn": [
+"guilty",
+"sentenced"
+],
+"ant": [
+"innocent"
+]
+},
+{
+"w": "residence",
+"pos": "n.",
+"kk": "[ˈrɛzɪdəns]",
+"zh": "住所；住宅",
+"def": "A place where a person lives.",
+"ex": "Please provide your current residence address for the form.",
+"exzh": "請在表格上提供您目前的居住地址。",
+"a": "audio/2026-12-31/n1-w4.mp3",
+"d": [
+[
+"2026-12-31",
+1
+]
+],
+"syn": [
+"home",
+"dwelling"
+],
+"ant": []
+},
+{
+"w": "potentially",
+"pos": "adv.",
+"kk": "[pəˈtɛnʃəli]",
+"zh": "潛在地；可能地",
+"def": "Possibly, or capable of happening in the future.",
+"ex": "This new software is potentially very useful for our team.",
+"exzh": "這個新軟體對我們的團隊來說可能非常有用。",
+"a": "audio/2026-12-31/n2-w2.mp3",
+"d": [
+[
+"2026-12-31",
+2
+]
+],
+"syn": [
+"possibly",
+"likely"
+],
+"ant": []
+},
+{
+"w": "predict",
+"pos": "v.",
+"kk": "[prɪˈdɪkt]",
+"zh": "預測",
+"def": "To say that an event will happen in the future.",
+"ex": "Experts predict that sales will rise next quarter.",
+"exzh": "專家預測下季銷售額將會上升。",
+"a": "audio/2026-12-31/n2-w4.mp3",
+"d": [
+[
+"2026-12-31",
+2
+]
+],
+"syn": [
+"forecast",
+"foresee"
+],
+"ant": []
+},
+{
+"w": "superior",
+"pos": "adj.",
+"kk": "[səˈpɪrɪɚ]",
+"zh": "較好的；優越的",
+"def": "Better than average or better than other people or things.",
+"ex": "This brand offers superior quality compared to others.",
+"exzh": "與其他品牌相比，這個品牌提供更優越的品質。",
+"a": "audio/2026-12-31/n3-w1.mp3",
+"d": [
+[
+"2026-12-31",
+3
+]
+],
+"syn": [
+"better",
+"excellent"
+],
+"ant": [
+"inferior"
+]
+},
+{
+"w": "regret",
+"pos": "n.",
+"kk": "[rɪˈɡrɛt]",
+"zh": "後悔；遺憾",
+"def": "A feeling of sadness about something that you did or did not do.",
+"ex": "I have no regrets about choosing this career path.",
+"exzh": "我對選擇這條職業道路一點也不後悔。",
+"a": "audio/2026-12-31/n3-w2.mp3",
+"d": [
+[
+"2026-12-31",
+3
+]
+],
+"syn": [
+"remorse",
+"sorrow"
+],
+"ant": []
+},
+{
+"w": "offensive",
+"pos": "adj.",
+"kk": "[əˈfɛnsɪv]",
+"zh": "冒犯的；無禮的",
+"def": "Causing someone to feel deeply hurt, upset, or angry.",
+"ex": "He made an offensive joke during the lunch break.",
+"exzh": "他在午休時間開了一個冒犯人的玩笑。",
+"a": "audio/2026-12-31/n3-w3.mp3",
+"d": [
+[
+"2026-12-31",
+3
+]
+],
+"syn": [
+"insulting",
+"rude"
+],
+"ant": [
+"polite",
+"respectful"
+]
+},
+{
+"w": "comment",
+"pos": "n.",
+"kk": "[ˈkɑmɛnt]",
+"zh": "評論；意見",
+"def": "Something that you say or write that expresses your opinion.",
+"ex": "The manager appreciated my comment on the new project.",
+"exzh": "經理很感謝我對新專案提出的意見。",
+"a": "audio/2026-12-31/n3-w4.mp3",
+"d": [
+[
+"2026-12-31",
+3
+]
+],
+"syn": [
+"remark",
+"opinion"
+],
+"ant": []
+},
+{
+"w": "warehouse",
+"pos": "n.",
+"kk": "[ˈwɛrˌhaʊs]",
+"zh": "倉庫",
+"def": "A large building for storing things before they are sold or used.",
+"ex": "The company moved its goods to a new warehouse.",
+"exzh": "公司將貨物搬到了新的倉庫。",
+"a": "audio/2026-12-31/n4-w1.mp3",
+"d": [
+[
+"2026-12-31",
+4
+]
+],
+"syn": [
+"storehouse",
+"depot"
+],
+"ant": []
+},
+{
+"w": "land",
+"pos": "v.",
+"kk": "[lænd]",
+"zh": "降落；抵達",
+"def": "To arrive on the ground after flying or traveling.",
+"ex": "Our plane will land at the airport in ten minutes.",
+"exzh": "我們的飛機將在十分鐘後降落在機場。",
+"a": "audio/2026-12-31/n4-w4.mp3",
+"d": [
+[
+"2026-12-31",
+4
+]
+],
+"syn": [
+"arrive",
+"touch down"
+],
+"ant": [
+"take off"
+]
+},
+{
+"w": "inflation",
+"pos": "n.",
+"kk": "[ɪnˈfleʃən]",
+"zh": "通貨膨脹",
+"def": "A general increase in prices and a fall in the value of money.",
+"ex": "High inflation makes it hard for families to save money.",
+"exzh": "高通膨讓家庭很難存錢。",
+"a": "audio/2026-12-31/n5-w1.mp3",
+"d": [
+[
+"2026-12-31",
+5
+]
+],
+"syn": [
+"price rise"
+],
+"ant": [
+"deflation"
+]
+},
+{
+"w": "policymaker",
+"pos": "n.",
+"kk": "[ˈpɑləsiˌmekɚ]",
+"zh": "決策者",
+"def": "A person who is responsible for making official policies.",
+"ex": "The policymakers are meeting to discuss new tax laws.",
+"exzh": "決策者們正在開會討論新的稅法。",
+"a": "audio/2026-12-31/n5-w2.mp3",
+"d": [
+[
+"2026-12-31",
+5
+]
+],
+"syn": [
+"decision-maker",
+"official"
+],
+"ant": []
+},
+{
+"w": "economy",
+"pos": "n.",
+"kk": "[ɪˈkɑnəmi]",
+"zh": "經濟",
+"def": "The system of trade and industry by which the wealth of a country is made and used.",
+"ex": "The local economy depends heavily on tourism.",
+"exzh": "當地經濟非常依賴旅遊業。",
+"a": "audio/2026-12-31/n5-w3.mp3",
+"d": [
+[
+"2026-12-31",
+5
+]
+],
+"syn": [
+"financial system"
+],
+"ant": []
+},
+{
+"w": "projections",
+"pos": "n.",
+"kk": "[prəˈdʒɛkʃənz]",
+"zh": "預測；估計",
+"def": "Calculations or estimates of future events based on current data.",
+"ex": "Our sales projections for next year look very positive.",
+"exzh": "我們明年的銷售預測看起來非常樂觀。",
+"a": "audio/2026-12-31/n5-w4.mp3",
+"d": [
+[
+"2026-12-31",
+5
+]
+],
+"syn": [
+"forecasts",
+"estimates"
+],
+"ant": []
+},
+{
 "w": "firm",
 "pos": "n.",
 "kk": "[fɜrm]",
@@ -3093,7 +3572,7 @@
 "def": "An object or place that you try to hit or reach.",
 "ex": "We need to reach our sales target by Friday.",
 "exzh": "我們需要在週五前達成銷售目標。",
-"a": "audio/2026-12-23/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3129,7 +3608,7 @@
 "def": "A place where judges decide legal cases.",
 "ex": "The lawyer went to court for the hearing.",
 "exzh": "律師去法院參加聽證會。",
-"a": "audio/2026-12-23/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3157,7 +3636,7 @@
 "def": "Doing a lot of things or moving a lot.",
 "ex": "She stays active by going to the gym every morning.",
 "exzh": "她每天早上去健身房以保持活躍。",
-"a": "audio/2026-12-23/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3181,7 +3660,7 @@
 "def": "To plan how something will look or work.",
 "ex": "They design comfortable furniture for modern offices.",
 "exzh": "他們為現代辦公室設計舒適的家具。",
-"a": "audio/2026-12-23/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3205,7 +3684,7 @@
 "def": "To create or make something new.",
 "ex": "Our team will develop a new app for the company.",
 "exzh": "我們的團隊將為公司開發一款新應用程式。",
-"a": "audio/2026-12-23/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3233,7 +3712,7 @@
 "def": "A person who has a position of authority in a government.",
 "ex": "A government official will speak at the conference.",
 "exzh": "一位政府官員將在會議上發言。",
-"a": "audio/2026-12-23/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3269,7 +3748,7 @@
 "def": "To stop something from moving or happening.",
 "ex": "The heavy traffic blocked the road to the airport.",
 "exzh": "繁忙的交通阻擋了通往機場的道路。",
-"a": "audio/2026-12-23/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3293,7 +3772,7 @@
 "def": "To say that something is true without proof yet.",
 "ex": "The manager claims the new office will be ready soon.",
 "exzh": "經理聲稱新辦公室很快就會準備好。",
-"a": "audio/2026-12-23/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3317,7 +3796,7 @@
 "def": "More or additional.",
 "ex": "We need further information before we make a decision.",
 "exzh": "在做決定前，我們需要更進一步的資訊。",
-"a": "audio/2026-12-23/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3341,7 +3820,7 @@
 "def": "To say that something is not true.",
 "ex": "He denied taking the documents from the office.",
 "exzh": "他否認從辦公室拿走文件。",
-"a": "audio/2026-12-23/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3369,7 +3848,7 @@
 "def": "In a way that achieves what you wanted.",
 "ex": "She successfully finished the project before the deadline.",
 "exzh": "她在截止日期前成功完成了專案。",
-"a": "audio/2026-12-23/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3393,7 +3872,7 @@
 "def": "A set of actions you decide to do.",
 "ex": "Do you have a plan for your summer vacation?",
 "exzh": "你有暑假計畫了嗎？",
-"a": "audio/2026-12-23/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3417,7 +3896,7 @@
 "def": "To give something to someone in exchange for money.",
 "ex": "They sell fresh coffee at the shop downstairs.",
 "exzh": "樓下的商店有賣新鮮咖啡。",
-"a": "audio/2026-12-23/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3437,7 +3916,7 @@
 "def": "The power to make decisions or manage something.",
 "ex": "She has full control over the department budget.",
 "exzh": "她對部門預算有完全的控制權。",
-"a": "audio/2026-12-23/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3457,7 +3936,7 @@
 "def": "A person who belongs to a group or team.",
 "ex": "Every team member must attend the meeting today.",
 "exzh": "每位團隊成員都必須參加今天的會議。",
-"a": "audio/2026-12-23/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3477,7 +3956,7 @@
 "def": "The process of looking after someone or something.",
 "ex": "The nurse provides excellent care for all patients.",
 "exzh": "護理師為所有病患提供優質的照護。",
-"a": "audio/2026-12-23/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3497,7 +3976,7 @@
 "def": "To cause something to happen.",
 "ex": "Poor communication can lead to many problems at work.",
 "exzh": "溝通不良會導致工作上許多問題。",
-"a": "audio/2026-12-23/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3517,7 +3996,7 @@
 "def": "To become higher or greater in number.",
 "ex": "The price of gas will rise again next month.",
 "exzh": "下個月油價將會再次上漲。",
-"a": "audio/2026-12-23/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3537,7 +4016,7 @@
 "def": "The reason why something happens.",
 "ex": "The police are still looking for the cause of the fire.",
 "exzh": "警方仍在調查火災的原因。",
-"a": "audio/2026-12-23/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -3557,7 +4036,7 @@
 "def": "Prepared to do something.",
 "ex": "Are you ready to start the presentation?",
 "exzh": "你準備好開始簡報了嗎？",
-"a": "audio/2026-12-23/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-23",
@@ -6799,27 +7278,6 @@
 ]
 },
 {
-"w": "scrutiny",
-"pos": "n.",
-"kk": "[ˈskruːtəni]",
-"zh": "審查",
-"def": "Careful and close examination of something.",
-"ex": "The new policy is under close scrutiny by the public.",
-"exzh": "這項新政策正受到公眾的密切審查。",
-"a": "",
-"d": [
-[
-"2026-12-15",
-4
-]
-],
-"syn": [
-"examination",
-"inspection"
-],
-"ant": []
-},
-{
 "w": "gather",
 "pos": "v.",
 "kk": "[ˈɡæðər]",
@@ -7713,35 +8171,6 @@
 ]
 },
 {
-"w": "facility",
-"pos": "n.",
-"kk": "[fəˈsɪlətɪ]",
-"zh": "設施，場所",
-"def": "a place or building used for a particular purpose or activity",
-"ex": "The hotel provides a modern fitness facility for all staying guests.",
-"exzh": "這家飯店為所有入住旅客提供現代化的健身設施。",
-"a": "",
-"d": [
-[
-"2026-12-12",
-4
-],
-[
-"2026-12-05",
-1
-],
-[
-"2026-11-22",
-4
-]
-],
-"syn": [
-"center",
-"building"
-],
-"ant": []
-},
-{
 "w": "powerful",
 "pos": "adj.",
 "kk": "[ˈpaʊɚfəl]",
@@ -7767,42 +8196,6 @@
 "ant": [
 "weak",
 "powerless"
-]
-},
-{
-"w": "attack",
-"pos": "n.",
-"kk": "[əˈtæk]",
-"zh": "襲擊，攻擊",
-"def": "an act of violence intended to hurt someone or something",
-"ex": "The company system was protected against a serious computer attack.",
-"exzh": "公司系統受到了保護，免於一場嚴重的電腦攻擊。",
-"a": "",
-"d": [
-[
-"2026-12-12",
-3
-],
-[
-"2026-12-02",
-2
-],
-[
-"2026-11-22",
-5
-],
-[
-"2026-11-18",
-2
-]
-],
-"syn": [
-"assault",
-"strike"
-],
-"ant": [
-"defense",
-"protection"
 ]
 },
 {
@@ -10631,26 +11024,6 @@
 ]
 },
 {
-"w": "postpone",
-"pos": "v.",
-"kk": "[poˈspon]",
-"zh": "延後",
-"def": "To arrange for an event to take place at a time later than first planned.",
-"ex": "We had to postpone our meeting because the manager is sick.",
-"exzh": "因為經理生病了，我們不得不延後會議。",
-"a": "",
-"d": [
-[
-"2026-12-01",
-1
-],
-[
-"2026-11-26",
-2
-]
-]
-},
-{
 "w": "underscores",
 "pos": "v.",
 "kk": "[ˌʌndɚˈskɔrz]",
@@ -12706,22 +13079,6 @@
 "def": "happening once every year",
 "ex": "Our company holds an annual meeting for all staff in December.",
 "exzh": "我們公司在十二月會為全體員工舉辦年度會議。",
-"a": "",
-"d": [
-[
-"2026-11-16",
-1
-]
-]
-},
-{
-"w": "organizer",
-"pos": "n.",
-"kk": "[ˈɔrɡənaɪzɚ]",
-"zh": "主辦單位；組織者",
-"def": "a person or group that plans and arranges an event",
-"ex": "The event organizers sent an email with the new schedule.",
-"exzh": "活動主辦方寄出了一封附有新日程表的電子郵件。",
 "a": "",
 "d": [
 [
