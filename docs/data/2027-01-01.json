@@ -1,0 +1,528 @@
+{
+ "date": "2027-01-01",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+  },
+  {
+   "source": "NPR News",
+   "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "title_zh": "川普將加拿大汽車及零件關稅調升至 35%，重燃貿易戰",
+   "summary_en": "President Trump increased taxes on Canadian car imports to 35%. This move restarts a trade conflict between the two countries. However, the increase was lower than his earlier threats.",
+   "summary_zh": "川普總統將加拿大汽車進口稅提高至 35%。此舉重啟了兩國之間的貿易衝突。不過，這次的調幅低於他先前的威脅。",
+   "why_important_en": "Changes in trade taxes affect the prices of goods and the relationship between neighboring countries.",
+   "why_important_zh": "貿易稅的變動會影響商品價格以及鄰國之間的關係。",
+   "vocab": [
+    {
+     "word": "tariff",
+     "pos": "n.",
+     "kk": "[ˈtærɪf]",
+     "meaning_zh": "關稅",
+     "definition_en": "A tax that a government collects on goods coming into a country.",
+     "sentence_en": "The government decided to lower the tariff on imported electronics.",
+     "sentence_zh": "政府決定降低進口電子產品的關稅。",
+     "synonyms": [
+      "tax",
+      "duty"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "impose a tariff",
+      "raise tariffs"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "passenger",
+     "pos": "n.",
+     "kk": "[ˈpæsəndʒər]",
+     "meaning_zh": "乘客",
+     "definition_en": "A person who is traveling in a vehicle but is not driving it.",
+     "sentence_en": "Please show your ticket to the passenger sitting next to you.",
+     "sentence_zh": "請向坐在你旁邊的乘客出示你的票。",
+     "synonyms": [
+      "traveler",
+      "commuter"
+     ],
+     "antonyms": [
+      "driver"
+     ],
+     "collocations": [
+      "passenger seat",
+      "bus passenger"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "automotive",
+     "pos": "adj.",
+     "kk": "[ˌɔtəˈmoʊtɪv]",
+     "meaning_zh": "汽車的",
+     "definition_en": "Relating to motor vehicles like cars and trucks.",
+     "sentence_en": "He works for a large automotive company in Detroit.",
+     "sentence_zh": "他在底特律一家大型汽車公司工作。",
+     "synonyms": [
+      "car",
+      "motor"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "automotive industry",
+      "automotive parts"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "preferential",
+     "pos": "adj.",
+     "kk": "[ˌprɛfəˈrɛnʃəl]",
+     "meaning_zh": "優先的；優惠的",
+     "definition_en": "Giving an advantage to one person or group over others.",
+     "sentence_en": "Members of our club get preferential treatment when booking rooms.",
+     "sentence_zh": "我們俱樂部的會員在訂房時享有優惠待遇。",
+     "synonyms": [
+      "favored",
+      "advantageous"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "preferential treatment",
+      "preferential rates"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+   "title_zh": "雪崩「掩埋」喀什米爾村莊，恐有數十人罹難",
+   "summary_en": "A massive avalanche hit a village in Kashmir after heavy snow. Many houses are buried, and rescue teams have found 28 bodies so far. Officials worry that at least 65 people may have died.",
+   "summary_zh": "一場大規模雪崩在強降雪後襲擊了喀什米爾的一個村莊。許多房屋被掩埋，救援隊目前已發現 28 具遺體。官員擔心至少有 65 人可能已經罹難。",
+   "why_important_en": "Natural disasters like avalanches cause significant loss of life and require urgent rescue efforts.",
+   "why_important_zh": "像雪崩這樣的自然災害會造成重大的生命損失，並需要緊急的救援行動。",
+   "vocab": [
+    {
+     "word": "massive",
+     "pos": "adj.",
+     "kk": "[ˈmæsɪv]",
+     "meaning_zh": "巨大的；大規模的",
+     "definition_en": "Very large, heavy, or serious.",
+     "sentence_en": "The company made a massive profit this year.",
+     "sentence_zh": "公司今年獲得了巨大的利潤。",
+     "synonyms": [
+      "huge",
+      "enormous"
+     ],
+     "antonyms": [
+      "tiny",
+      "small"
+     ],
+     "collocations": [
+      "massive scale",
+      "massive amount"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "recover",
+     "pos": "v.",
+     "kk": "[rɪˈkʌvər]",
+     "meaning_zh": "找回；尋獲",
+     "definition_en": "To get back something that was lost or stolen.",
+     "sentence_en": "The police managed to recover the stolen laptop quickly.",
+     "sentence_zh": "警方成功找回了那台被偷的筆記型電腦。",
+     "synonyms": [
+      "retrieve",
+      "find"
+     ],
+     "antonyms": [
+      "lose"
+     ],
+     "collocations": [
+      "recover data",
+      "recover costs"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "heavy",
+     "pos": "adj.",
+     "kk": "[ˈhɛvi]",
+     "meaning_zh": "大量的；密集的",
+     "definition_en": "Large in amount, force, or degree.",
+     "sentence_en": "There is heavy traffic on the highway this morning.",
+     "sentence_zh": "今天早上高速公路上的交通非常擁擠。",
+     "synonyms": [
+      "intense",
+      "thick"
+     ],
+     "antonyms": [
+      "light"
+     ],
+     "collocations": [
+      "heavy rain",
+      "heavy workload"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "official",
+     "pos": "n.",
+     "kk": "[əˈfɪʃəl]",
+     "meaning_zh": "官員",
+     "definition_en": "A person who has a position of authority in a company or government.",
+     "sentence_en": "The government official will speak at the meeting tomorrow.",
+     "sentence_zh": "那位政府官員明天將在會議上發言。",
+     "synonyms": [
+      "administrator",
+      "representative"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "government official",
+      "senior official"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "Trump says US working to get stranded Americans out of Cuba",
+   "title_zh": "川普表示美國正努力將受困古巴的美國人接回",
+   "summary_en": "Many Americans are stuck in Cuba because commercial flights stopped after a US military strike. President Trump said the government is working to bring them home safely.",
+   "summary_zh": "許多美國人因美國軍事攻擊後商業航班停飛而受困於古巴。川普總統表示政府正努力將他們安全接回家。",
+   "why_important_en": "Ensuring the safety and return of citizens during international conflicts is a top priority for governments.",
+   "why_important_zh": "在國際衝突期間確保公民的安全與返國是政府的首要任務。",
+   "vocab": [
+    {
+     "word": "stranded",
+     "pos": "adj.",
+     "kk": "[ˈstrændɪd]",
+     "meaning_zh": "受困的；滯留的",
+     "definition_en": "Unable to leave a place because of a problem like no transport.",
+     "sentence_en": "We were stranded at the airport for six hours.",
+     "sentence_zh": "我們在機場滯留了六個小時。",
+     "synonyms": [
+      "stuck",
+      "abandoned"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "stranded passengers",
+      "stranded travelers"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "commercial",
+     "pos": "adj.",
+     "kk": "[kəˈmɜrʃəl]",
+     "meaning_zh": "商業的",
+     "definition_en": "Related to buying and selling things.",
+     "sentence_en": "The building is used for commercial purposes only.",
+     "sentence_zh": "這棟建築僅用於商業用途。",
+     "synonyms": [
+      "business",
+      "trade"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "commercial flight",
+      "commercial bank"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "priority",
+     "pos": "n.",
+     "kk": "[praɪˈɔrɪti]",
+     "meaning_zh": "優先事項",
+     "definition_en": "Something that is more important than other things.",
+     "sentence_en": "My top priority is to finish this report by noon.",
+     "sentence_zh": "我最重要的任務是在中午前完成這份報告。",
+     "synonyms": [
+      "preference",
+      "focus"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "top priority",
+      "high priority"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "direct",
+     "pos": "adj.",
+     "kk": "[dəˈrɛkt]",
+     "meaning_zh": "直接的",
+     "definition_en": "Going straight from one place to another without stopping.",
+     "sentence_en": "Is there a direct flight from Taipei to London?",
+     "sentence_zh": "有從台北到倫敦的直飛航班嗎？",
+     "synonyms": [
+      "straight",
+      "immediate"
+     ],
+     "antonyms": [
+      "indirect"
+     ],
+     "collocations": [
+      "direct flight",
+      "direct contact"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "title_zh": "俄羅斯與烏克蘭進入兩天新年停火，準備交換更多戰俘",
+   "summary_en": "Russia and Ukraine started a two-day truce for the New Year. They are also planning to exchange prisoners. Another ceasefire is expected for the Orthodox Christmas holiday.",
+   "summary_zh": "俄羅斯與烏克蘭為新年開始了兩天的停火。他們也計畫交換戰俘。預計在東正教聖誕節假期期間還會有另一次停火。",
+   "why_important_en": "Temporary ceasefires provide brief relief from conflict and allow for humanitarian exchanges.",
+   "why_important_zh": "暫時停火能為衝突帶來短暫的緩解，並允許進行人道主義交換。",
+   "vocab": [
+    {
+     "word": "ceasefire",
+     "pos": "n.",
+     "kk": "[ˈsisˌfaɪər]",
+     "meaning_zh": "停火",
+     "definition_en": "An agreement to stop fighting for a period of time.",
+     "sentence_en": "Both sides agreed to a ceasefire to help the people.",
+     "sentence_zh": "雙方同意停火以幫助民眾。",
+     "synonyms": [
+      "truce",
+      "armistice"
+     ],
+     "antonyms": [
+      "war",
+      "conflict"
+     ],
+     "collocations": [
+      "call a ceasefire",
+      "observe a ceasefire"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "swap",
+     "pos": "v.",
+     "kk": "[swɑp]",
+     "meaning_zh": "交換",
+     "definition_en": "To give something to someone and receive something in return.",
+     "sentence_en": "Can we swap seats so I can sit by the window?",
+     "sentence_zh": "我們可以交換座位嗎，這樣我就可以坐在窗邊？",
+     "synonyms": [
+      "exchange",
+      "trade"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "swap places",
+      "swap information"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "truce",
+     "pos": "n.",
+     "kk": "[trus]",
+     "meaning_zh": "休戰；停戰協定",
+     "definition_en": "A short period of time when fighting stops.",
+     "sentence_en": "The two managers called a truce during the long meeting.",
+     "sentence_zh": "兩位經理在漫長的會議中暫時休戰（停止爭論）。",
+     "synonyms": [
+      "ceasefire",
+      "break"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "call a truce",
+      "sign a truce"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "holiday",
+     "pos": "n.",
+     "kk": "[ˈhɑləˌdeɪ]",
+     "meaning_zh": "節日；假期",
+     "definition_en": "A special day or period of time when people do not work.",
+     "sentence_en": "Are you going anywhere for the upcoming holiday?",
+     "sentence_zh": "你即將到來的假期要去哪裡嗎？",
+     "synonyms": [
+      "vacation",
+      "break"
+     ],
+     "antonyms": [
+      "workday"
+     ],
+     "collocations": [
+      "public holiday",
+      "holiday season"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "title_zh": "伊朗警告已「準備就緒」，據傳川普考慮發動重大美軍攻擊",
+   "summary_en": "Iran said it is ready for conflict after reports that President Trump is thinking about military strikes. Oil prices rose by 6% because of these tensions.",
+   "summary_zh": "在有報導稱川普總統考慮進行軍事攻擊後，伊朗表示已準備好應對衝突。由於這些緊張局勢，油價上漲了 6%。",
+   "why_important_en": "Rising tensions between nations can impact global markets like oil prices and increase the risk of war.",
+   "why_important_zh": "國家之間緊張局勢的升溫會影響全球市場（如油價），並增加戰爭風險。",
+   "vocab": [
+    {
+     "word": "warn",
+     "pos": "v.",
+     "kk": "[wɔrn]",
+     "meaning_zh": "警告",
+     "definition_en": "To tell someone about a possible danger or problem.",
+     "sentence_en": "The sign warns people not to swim in this area.",
+     "sentence_zh": "標誌警告人們不要在這個區域游泳。",
+     "synonyms": [
+      "alert",
+      "caution"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "warn someone about",
+      "issue a warning"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "reportedly",
+     "pos": "adv.",
+     "kk": "[rɪˈpɔrtɪdli]",
+     "meaning_zh": "據報導",
+     "definition_en": "According to what people say or what is in the news.",
+     "sentence_en": "The new manager is reportedly very strict with deadlines.",
+     "sentence_zh": "據報導，新經理對截止日期非常嚴格。",
+     "synonyms": [
+      "allegedly",
+      "supposedly"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "reportedly said",
+      "reportedly planning"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "combat",
+     "pos": "n.",
+     "kk": "[ˈkɑmbæt]",
+     "meaning_zh": "戰鬥",
+     "definition_en": "Fighting, especially during a war.",
+     "sentence_en": "The soldiers were trained for combat in difficult areas.",
+     "sentence_zh": "士兵們受過在困難地區戰鬥的訓練。",
+     "synonyms": [
+      "fighting",
+      "battle"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "combat operations",
+      "combat zone"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "tension",
+     "pos": "n.",
+     "kk": "[ˈtɛnʃən]",
+     "meaning_zh": "緊張局勢",
+     "definition_en": "A feeling of fear or anger between people or groups.",
+     "sentence_en": "There is a lot of tension in the office today.",
+     "sentence_zh": "今天辦公室裡的氣氛非常緊張。",
+     "synonyms": [
+      "strain",
+      "stress"
+     ],
+     "antonyms": [
+      "calm",
+      "peace"
+     ],
+     "collocations": [
+      "reduce tension",
+      "high tension"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2027-01-01/n1-summary.mp3",
+  "n1-w1": "audio/2027-01-01/n1-w1.mp3",
+  "n1-w1-ex": "audio/2027-01-01/n1-w1-ex.mp3",
+  "n1-w2": "audio/2027-01-01/n1-w2.mp3",
+  "n1-w2-ex": "audio/2027-01-01/n1-w2-ex.mp3",
+  "n1-w3": "audio/2027-01-01/n1-w3.mp3",
+  "n1-w3-ex": "audio/2027-01-01/n1-w3-ex.mp3",
+  "n1-w4": "audio/2027-01-01/n1-w4.mp3",
+  "n1-w4-ex": "audio/2027-01-01/n1-w4-ex.mp3",
+  "n2-summary": "audio/2027-01-01/n2-summary.mp3",
+  "n2-w1": "audio/2027-01-01/n2-w1.mp3",
+  "n2-w1-ex": "audio/2027-01-01/n2-w1-ex.mp3",
+  "n2-w2": "audio/2027-01-01/n2-w2.mp3",
+  "n2-w2-ex": "audio/2027-01-01/n2-w2-ex.mp3",
+  "n2-w3": "audio/2027-01-01/n2-w3.mp3",
+  "n2-w3-ex": "audio/2027-01-01/n2-w3-ex.mp3",
+  "n2-w4": "audio/2027-01-01/n2-w4.mp3",
+  "n2-w4-ex": "audio/2027-01-01/n2-w4-ex.mp3",
+  "n3-summary": "audio/2027-01-01/n3-summary.mp3",
+  "n3-w1": "audio/2027-01-01/n3-w1.mp3",
+  "n3-w1-ex": "audio/2027-01-01/n3-w1-ex.mp3",
+  "n3-w2": "audio/2027-01-01/n3-w2.mp3",
+  "n3-w2-ex": "audio/2027-01-01/n3-w2-ex.mp3",
+  "n3-w3": "audio/2027-01-01/n3-w3.mp3",
+  "n3-w3-ex": "audio/2027-01-01/n3-w3-ex.mp3",
+  "n3-w4": "audio/2027-01-01/n3-w4.mp3",
+  "n3-w4-ex": "audio/2027-01-01/n3-w4-ex.mp3",
+  "n4-summary": "audio/2027-01-01/n4-summary.mp3",
+  "n4-w1": "audio/2027-01-01/n4-w1.mp3",
+  "n4-w1-ex": "audio/2027-01-01/n4-w1-ex.mp3",
+  "n4-w2": "audio/2027-01-01/n4-w2.mp3",
+  "n4-w2-ex": "audio/2027-01-01/n4-w2-ex.mp3",
+  "n4-w3": "audio/2027-01-01/n4-w3.mp3",
+  "n4-w3-ex": "audio/2027-01-01/n4-w3-ex.mp3",
+  "n4-w4": "audio/2027-01-01/n4-w4.mp3",
+  "n4-w4-ex": "audio/2027-01-01/n4-w4-ex.mp3",
+  "n5-summary": "audio/2027-01-01/n5-summary.mp3",
+  "n5-w1": "audio/2027-01-01/n5-w1.mp3",
+  "n5-w1-ex": "audio/2027-01-01/n5-w1-ex.mp3",
+  "n5-w2": "audio/2027-01-01/n5-w2.mp3",
+  "n5-w2-ex": "audio/2027-01-01/n5-w2-ex.mp3",
+  "n5-w3": "audio/2027-01-01/n5-w3.mp3",
+  "n5-w3-ex": "audio/2027-01-01/n5-w3-ex.mp3",
+  "n5-w4": "audio/2027-01-01/n5-w4.mp3",
+  "n5-w4-ex": "audio/2027-01-01/n5-w4-ex.mp3"
+ }
+}

@@ -1,5 +1,504 @@
 [
 {
+"w": "ceasefire",
+"pos": "n.",
+"kk": "[ˈsisˌfaɪər]",
+"zh": "停火",
+"def": "An agreement to stop fighting for a period of time.",
+"ex": "Both sides agreed to a ceasefire to help the people.",
+"exzh": "雙方同意停火以幫助民眾。",
+"a": "audio/2027-01-01/n4-w1.mp3",
+"d": [
+[
+"2027-01-01",
+4
+],
+[
+"2026-12-27",
+2
+],
+[
+"2026-12-14",
+3
+]
+],
+"syn": [
+"truce",
+"armistice"
+],
+"ant": [
+"war",
+"conflict"
+]
+},
+{
+"w": "truce",
+"pos": "n.",
+"kk": "[trus]",
+"zh": "休戰；停戰協定",
+"def": "A short period of time when fighting stops.",
+"ex": "The two managers called a truce during the long meeting.",
+"exzh": "兩位經理在漫長的會議中暫時休戰（停止爭論）。",
+"a": "audio/2027-01-01/n4-w3.mp3",
+"d": [
+[
+"2027-01-01",
+4
+],
+[
+"2026-12-25",
+4
+]
+],
+"syn": [
+"ceasefire",
+"break"
+],
+"ant": []
+},
+{
+"w": "holiday",
+"pos": "n.",
+"kk": "[ˈhɑləˌdeɪ]",
+"zh": "節日；假期",
+"def": "A special day or period of time when people do not work.",
+"ex": "Are you going anywhere for the upcoming holiday?",
+"exzh": "你即將到來的假期要去哪裡嗎？",
+"a": "audio/2027-01-01/n4-w4.mp3",
+"d": [
+[
+"2027-01-01",
+4
+],
+[
+"2026-12-24",
+1
+]
+],
+"syn": [
+"vacation",
+"break"
+],
+"ant": [
+"workday"
+]
+},
+{
+"w": "official",
+"pos": "n.",
+"kk": "[əˈfɪʃəl]",
+"zh": "官員",
+"def": "A person who has a position of authority in a company or government.",
+"ex": "The government official will speak at the meeting tomorrow.",
+"exzh": "那位政府官員明天將在會議上發言。",
+"a": "audio/2027-01-01/n2-w4.mp3",
+"d": [
+[
+"2027-01-01",
+2
+],
+[
+"2026-12-23",
+4
+],
+[
+"2026-12-02",
+1
+],
+[
+"2026-11-29",
+3
+],
+[
+"2026-11-24",
+2
+],
+[
+"2026-11-22",
+3
+]
+],
+"syn": [
+"administrator",
+"representative"
+],
+"ant": []
+},
+{
+"w": "warn",
+"pos": "v.",
+"kk": "[wɔrn]",
+"zh": "警告",
+"def": "To tell someone about a possible danger or problem.",
+"ex": "The sign warns people not to swim in this area.",
+"exzh": "標誌警告人們不要在這個區域游泳。",
+"a": "audio/2027-01-01/n5-w1.mp3",
+"d": [
+[
+"2027-01-01",
+5
+],
+[
+"2026-12-19",
+5
+],
+[
+"2026-12-03",
+2
+]
+],
+"syn": [
+"alert",
+"caution"
+],
+"ant": []
+},
+{
+"w": "swap",
+"pos": "v.",
+"kk": "[swɑp]",
+"zh": "交換",
+"def": "To give something to someone and receive something in return.",
+"ex": "Can we swap seats so I can sit by the window?",
+"exzh": "我們可以交換座位嗎，這樣我就可以坐在窗邊？",
+"a": "audio/2027-01-01/n4-w2.mp3",
+"d": [
+[
+"2027-01-01",
+4
+],
+[
+"2026-12-17",
+3
+],
+[
+"2026-12-08",
+3
+]
+],
+"syn": [
+"exchange",
+"trade"
+],
+"ant": []
+},
+{
+"w": "commercial",
+"pos": "adj.",
+"kk": "[kəˈmɜrʃəl]",
+"zh": "商業的",
+"def": "Related to buying and selling things.",
+"ex": "The building is used for commercial purposes only.",
+"exzh": "這棟建築僅用於商業用途。",
+"a": "audio/2027-01-01/n3-w2.mp3",
+"d": [
+[
+"2027-01-01",
+3
+],
+[
+"2026-12-07",
+5
+]
+],
+"syn": [
+"business",
+"trade"
+],
+"ant": []
+},
+{
+"w": "passenger",
+"pos": "n.",
+"kk": "[ˈpæsəndʒər]",
+"zh": "乘客",
+"def": "A person who is traveling in a vehicle but is not driving it.",
+"ex": "Please show your ticket to the passenger sitting next to you.",
+"exzh": "請向坐在你旁邊的乘客出示你的票。",
+"a": "audio/2027-01-01/n1-w2.mp3",
+"d": [
+[
+"2027-01-01",
+1
+],
+[
+"2026-11-28",
+4
+]
+],
+"syn": [
+"traveler",
+"commuter"
+],
+"ant": [
+"driver"
+]
+},
+{
+"w": "tariff",
+"pos": "n.",
+"kk": "[ˈtærɪf]",
+"zh": "關稅",
+"def": "A tax that a government collects on goods coming into a country.",
+"ex": "The government decided to lower the tariff on imported electronics.",
+"exzh": "政府決定降低進口電子產品的關稅。",
+"a": "audio/2027-01-01/n1-w1.mp3",
+"d": [
+[
+"2027-01-01",
+1
+]
+],
+"syn": [
+"tax",
+"duty"
+],
+"ant": []
+},
+{
+"w": "automotive",
+"pos": "adj.",
+"kk": "[ˌɔtəˈmoʊtɪv]",
+"zh": "汽車的",
+"def": "Relating to motor vehicles like cars and trucks.",
+"ex": "He works for a large automotive company in Detroit.",
+"exzh": "他在底特律一家大型汽車公司工作。",
+"a": "audio/2027-01-01/n1-w3.mp3",
+"d": [
+[
+"2027-01-01",
+1
+]
+],
+"syn": [
+"car",
+"motor"
+],
+"ant": []
+},
+{
+"w": "preferential",
+"pos": "adj.",
+"kk": "[ˌprɛfəˈrɛnʃəl]",
+"zh": "優先的；優惠的",
+"def": "Giving an advantage to one person or group over others.",
+"ex": "Members of our club get preferential treatment when booking rooms.",
+"exzh": "我們俱樂部的會員在訂房時享有優惠待遇。",
+"a": "audio/2027-01-01/n1-w4.mp3",
+"d": [
+[
+"2027-01-01",
+1
+]
+],
+"syn": [
+"favored",
+"advantageous"
+],
+"ant": []
+},
+{
+"w": "massive",
+"pos": "adj.",
+"kk": "[ˈmæsɪv]",
+"zh": "巨大的；大規模的",
+"def": "Very large, heavy, or serious.",
+"ex": "The company made a massive profit this year.",
+"exzh": "公司今年獲得了巨大的利潤。",
+"a": "audio/2027-01-01/n2-w1.mp3",
+"d": [
+[
+"2027-01-01",
+2
+]
+],
+"syn": [
+"huge",
+"enormous"
+],
+"ant": [
+"tiny",
+"small"
+]
+},
+{
+"w": "recover",
+"pos": "v.",
+"kk": "[rɪˈkʌvər]",
+"zh": "找回；尋獲",
+"def": "To get back something that was lost or stolen.",
+"ex": "The police managed to recover the stolen laptop quickly.",
+"exzh": "警方成功找回了那台被偷的筆記型電腦。",
+"a": "audio/2027-01-01/n2-w2.mp3",
+"d": [
+[
+"2027-01-01",
+2
+]
+],
+"syn": [
+"retrieve",
+"find"
+],
+"ant": [
+"lose"
+]
+},
+{
+"w": "heavy",
+"pos": "adj.",
+"kk": "[ˈhɛvi]",
+"zh": "大量的；密集的",
+"def": "Large in amount, force, or degree.",
+"ex": "There is heavy traffic on the highway this morning.",
+"exzh": "今天早上高速公路上的交通非常擁擠。",
+"a": "audio/2027-01-01/n2-w3.mp3",
+"d": [
+[
+"2027-01-01",
+2
+]
+],
+"syn": [
+"intense",
+"thick"
+],
+"ant": [
+"light"
+]
+},
+{
+"w": "stranded",
+"pos": "adj.",
+"kk": "[ˈstrændɪd]",
+"zh": "受困的；滯留的",
+"def": "Unable to leave a place because of a problem like no transport.",
+"ex": "We were stranded at the airport for six hours.",
+"exzh": "我們在機場滯留了六個小時。",
+"a": "audio/2027-01-01/n3-w1.mp3",
+"d": [
+[
+"2027-01-01",
+3
+]
+],
+"syn": [
+"stuck",
+"abandoned"
+],
+"ant": []
+},
+{
+"w": "priority",
+"pos": "n.",
+"kk": "[praɪˈɔrɪti]",
+"zh": "優先事項",
+"def": "Something that is more important than other things.",
+"ex": "My top priority is to finish this report by noon.",
+"exzh": "我最重要的任務是在中午前完成這份報告。",
+"a": "audio/2027-01-01/n3-w3.mp3",
+"d": [
+[
+"2027-01-01",
+3
+]
+],
+"syn": [
+"preference",
+"focus"
+],
+"ant": []
+},
+{
+"w": "direct",
+"pos": "adj.",
+"kk": "[dəˈrɛkt]",
+"zh": "直接的",
+"def": "Going straight from one place to another without stopping.",
+"ex": "Is there a direct flight from Taipei to London?",
+"exzh": "有從台北到倫敦的直飛航班嗎？",
+"a": "audio/2027-01-01/n3-w4.mp3",
+"d": [
+[
+"2027-01-01",
+3
+]
+],
+"syn": [
+"straight",
+"immediate"
+],
+"ant": [
+"indirect"
+]
+},
+{
+"w": "reportedly",
+"pos": "adv.",
+"kk": "[rɪˈpɔrtɪdli]",
+"zh": "據報導",
+"def": "According to what people say or what is in the news.",
+"ex": "The new manager is reportedly very strict with deadlines.",
+"exzh": "據報導，新經理對截止日期非常嚴格。",
+"a": "audio/2027-01-01/n5-w2.mp3",
+"d": [
+[
+"2027-01-01",
+5
+]
+],
+"syn": [
+"allegedly",
+"supposedly"
+],
+"ant": []
+},
+{
+"w": "combat",
+"pos": "n.",
+"kk": "[ˈkɑmbæt]",
+"zh": "戰鬥",
+"def": "Fighting, especially during a war.",
+"ex": "The soldiers were trained for combat in difficult areas.",
+"exzh": "士兵們受過在困難地區戰鬥的訓練。",
+"a": "audio/2027-01-01/n5-w3.mp3",
+"d": [
+[
+"2027-01-01",
+5
+]
+],
+"syn": [
+"fighting",
+"battle"
+],
+"ant": []
+},
+{
+"w": "tension",
+"pos": "n.",
+"kk": "[ˈtɛnʃən]",
+"zh": "緊張局勢",
+"def": "A feeling of fear or anger between people or groups.",
+"ex": "There is a lot of tension in the office today.",
+"exzh": "今天辦公室裡的氣氛非常緊張。",
+"a": "audio/2027-01-01/n5-w4.mp3",
+"d": [
+[
+"2027-01-01",
+5
+]
+],
+"syn": [
+"strain",
+"stress"
+],
+"ant": [
+"calm",
+"peace"
+]
+},
+{
 "w": "scrutiny",
 "pos": "n.",
 "kk": "[ˈskrutəni]",
@@ -1897,34 +2396,6 @@
 "ant": []
 },
 {
-"w": "ceasefire",
-"pos": "n.",
-"kk": "[ˈsisˌfaɪr]",
-"zh": "停火",
-"def": "An agreement to stop fighting for a period of time.",
-"ex": "Both sides finally agreed to a ceasefire this morning.",
-"exzh": "雙方終於在今天早上同意停火。",
-"a": "audio/2026-12-27/n2-w2.mp3",
-"d": [
-[
-"2026-12-27",
-2
-],
-[
-"2026-12-14",
-3
-]
-],
-"syn": [
-"truce",
-"armistice"
-],
-"ant": [
-"war",
-"conflict"
-]
-},
-{
 "w": "wound",
 "pos": "v.",
 "kk": "[wund]",
@@ -3059,28 +3530,6 @@
 ]
 },
 {
-"w": "truce",
-"pos": "n.",
-"kk": "[trus]",
-"zh": "休戰",
-"def": "An agreement to stop fighting or arguing for a time.",
-"ex": "The two friends finally called a truce after the fight.",
-"exzh": "那兩個朋友在吵架後終於休戰了。",
-"a": "audio/2026-12-25/n4-w2.mp3",
-"d": [
-[
-"2026-12-25",
-4
-]
-],
-"syn": [
-"ceasefire"
-],
-"ant": [
-"war"
-]
-},
-{
 "w": "consider",
 "pos": "v.",
 "kk": "[kənˈsɪdɚ]",
@@ -3187,7 +3636,7 @@
 "def": "a change in idea or position, or a period of work",
 "ex": "My brother works the night shift at a downtown hotel.",
 "exzh": "我哥哥在市中心的一家飯店值夜班。",
-"a": "audio/2026-12-24/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3212,7 +3661,7 @@
 "def": "a time when people vote to choose an official leader",
 "ex": "All staff members will vote in the committee election tomorrow.",
 "exzh": "所有員工明天都將在委員會選舉中進行投票。",
-"a": "audio/2026-12-24/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3241,7 +3690,7 @@
 "def": "very unusual, special, or much better than normal",
 "ex": "The young chef showed extraordinary cooking talent at the dinner party.",
 "exzh": "這位年輕廚師在晚宴上展現了非凡的烹飪天賦。",
-"a": "audio/2026-12-24/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3262,29 +3711,6 @@
 ]
 },
 {
-"w": "holiday",
-"pos": "n.",
-"kk": "[ˈhɑləˌde]",
-"zh": "假期；節日",
-"def": "a day of rest when people do not go to work or school",
-"ex": "Our office will be closed next Monday for a national holiday.",
-"exzh": "我們辦公室下週一因國定假日將暫停開放。",
-"a": "audio/2026-12-24/n1-w2.mp3",
-"d": [
-[
-"2026-12-24",
-1
-]
-],
-"syn": [
-"vacation",
-"break"
-],
-"ant": [
-"workday"
-]
-},
-{
 "w": "wave",
 "pos": "n.",
 "kk": "[wev]",
@@ -3292,7 +3718,7 @@
 "def": "a sudden increase or group of things happening together",
 "ex": "The store welcomed a new wave of customers during lunch hour.",
 "exzh": "這家店在午餐時間迎來了一批新顧客。",
-"a": "audio/2026-12-24/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3313,7 +3739,7 @@
 "def": "happening during the night or very quickly",
 "ex": "Could you please send this package by overnight delivery to our client?",
 "exzh": "你能用隔夜快遞把這個包裹寄給我們的客戶嗎？",
-"a": "audio/2026-12-24/n1-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3333,7 +3759,7 @@
 "def": "an argument or disagreement between people or groups",
 "ex": "The customer service manager helped solve the billing dispute very quickly.",
 "exzh": "客服經理迅速協助解決了這筆帳單爭端。",
-"a": "audio/2026-12-24/n2-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3356,7 +3782,7 @@
 "def": "the rate at which someone or something moves or operates",
 "ex": "You should reduce your driving speed when the road is wet.",
 "exzh": "當路面潮濕時，你應該降低行車速度。",
-"a": "audio/2026-12-24/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3377,7 +3803,7 @@
 "def": "for the use of only one person or group, not public",
 "ex": "The manager asked to have a private conversation in her office.",
 "exzh": "經理要求在她的辦公室進行一場私人談話。",
-"a": "audio/2026-12-24/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3400,7 +3826,7 @@
 "def": "money, food, or other help given to people in need",
 "ex": "The organization collected clothes and food to provide aid to homeless people.",
 "exzh": "該機構募集了衣物與食物，以向無家可歸者提供援助。",
-"a": "audio/2026-12-24/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3421,7 +3847,7 @@
 "def": "to keep someone or something in your mind",
 "ex": "Please remember to turn off the lights before leaving the room.",
 "exzh": "離開房間前請記得隨手關燈。",
-"a": "audio/2026-12-24/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3443,7 +3869,7 @@
 "def": "a famous and successful actor, musician, or sports player",
 "ex": "She became a pop star after winning the singing contest last year.",
 "exzh": "她在去年贏得歌唱比賽後成了一位流行明星。",
-"a": "audio/2026-12-24/n4-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3463,7 +3889,7 @@
 "def": "a person in charge of a film or an organization",
 "ex": "The sales director scheduled a team meeting for tomorrow afternoon.",
 "exzh": "業務總監安排了明天下午召開團隊會議。",
-"a": "audio/2026-12-24/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3484,7 +3910,7 @@
 "def": "a large amount of water covering an area that is usually dry",
 "ex": "Heavy rain caused a flood in the basement of our apartment building.",
 "exzh": "大雨導致我們公寓大樓的地下室淹水。",
-"a": "audio/2026-12-24/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3507,7 +3933,7 @@
 "def": "to keep someone in a place they cannot escape from",
 "ex": "Several passengers were trapped in the elevator when the power went out.",
 "exzh": "停電時，有幾位乘客被困在電梯裡。",
-"a": "audio/2026-12-24/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3531,7 +3957,7 @@
 "def": "a sudden bad event that causes great damage or suffering",
 "ex": "The insurance company covers losses caused by natural disasters like earthquakes.",
 "exzh": "這家保險公司承保地震等自然災害所造成的損失。",
-"a": "audio/2026-12-24/n5-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3552,7 +3978,7 @@
 "def": "the general weather conditions of an area over a long period",
 "ex": "Hawaii has a warm climate that attracts millions of visitors each year.",
 "exzh": "夏威夷氣候溫暖，每年吸引數百萬名遊客。",
-"a": "audio/2026-12-24/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-24",
@@ -3702,42 +4128,6 @@
 "syn": [
 "create",
 "design"
-]
-},
-{
-"w": "official",
-"pos": "n.",
-"kk": "[əˈfɪʃəl]",
-"zh": "官員",
-"def": "A person who has a position of authority in a government.",
-"ex": "A government official will speak at the conference.",
-"exzh": "一位政府官員將在會議上發言。",
-"a": "",
-"d": [
-[
-"2026-12-23",
-4
-],
-[
-"2026-12-02",
-1
-],
-[
-"2026-11-29",
-3
-],
-[
-"2026-11-24",
-2
-],
-[
-"2026-11-22",
-3
-]
-],
-"syn": [
-"representative",
-"administrator"
 ]
 },
 {
@@ -5322,31 +5712,6 @@
 "ant": []
 },
 {
-"w": "warn",
-"pos": "v.",
-"kk": "[wɔrn]",
-"zh": "警告；提醒",
-"def": "to tell someone about possible danger or a problem",
-"ex": "The weather report warned people about the icy road conditions.",
-"exzh": "天氣預報提醒民眾路面可能結冰的危險。",
-"a": "",
-"d": [
-[
-"2026-12-19",
-5
-],
-[
-"2026-12-03",
-2
-]
-],
-"syn": [
-"alert",
-"caution"
-],
-"ant": []
-},
-{
 "w": "temporarily",
 "pos": "adv.",
 "kk": "[ˌtɛmpəˈrɛrəli]",
@@ -6198,31 +6563,6 @@
 "change",
 "destroy"
 ]
-},
-{
-"w": "swap",
-"pos": "n.",
-"kk": "[swɑp]",
-"zh": "交換",
-"def": "The act of giving one thing and getting another.",
-"ex": "Let's swap seats so you can see better.",
-"exzh": "我們交換座位吧，這樣你看得比較清楚。",
-"a": "",
-"d": [
-[
-"2026-12-17",
-3
-],
-[
-"2026-12-08",
-3
-]
-],
-"syn": [
-"exchange",
-"trade"
-],
-"ant": []
 },
 {
 "w": "role",
@@ -9856,22 +10196,6 @@
 ]
 },
 {
-"w": "commercial",
-"pos": "adj.",
-"kk": "[kəˈmɝʃəl]",
-"zh": "商業的；商務的",
-"def": "related to buying and selling goods or services for business",
-"ex": "The downtown district is filled with commercial buildings and popular restaurants.",
-"exzh": "市中心區域到處都是商業大樓和熱門餐廳。",
-"a": "",
-"d": [
-[
-"2026-12-07",
-5
-]
-]
-},
-{
 "w": "tightly",
 "pos": "adv.",
 "kk": "[ˈtaɪtli]",
@@ -11636,22 +11960,6 @@
 [
 "2026-11-14",
 2
-]
-]
-},
-{
-"w": "passenger",
-"pos": "n.",
-"kk": "[ˈpæsəndʒɚ]",
-"zh": "乘客，旅客",
-"def": "a person who is traveling in a vehicle, train, or plane",
-"ex": "Every passenger must fasten their seatbelt before the car moves.",
-"exzh": "每位乘客在車子開動前都必須繫好安全帶。",
-"a": "",
-"d": [
-[
-"2026-11-28",
-4
 ]
 ]
 },
