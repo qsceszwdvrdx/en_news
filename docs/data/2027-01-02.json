@@ -1,0 +1,514 @@
+{
+ "date": "2027-01-02",
+ "news": [
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "The Guardian World",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street"
+  },
+  {
+   "source": "BBC World",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "items": [
+  {
+   "index": 1,
+   "title_en": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+   "title_zh": "美國與以色列對伊朗發動空襲，川普重啟衝突",
+   "summary_en": "The US and Israel started new military strikes against Iran. President Trump confirmed the attack on social media. This is the first major military action in months.",
+   "summary_zh": "美國與以色列對伊朗發動了新的軍事打擊。川普總統在社群媒體上證實了這次攻擊。這是數月以來首次重大的軍事行動。",
+   "why_important_en": "This event marks a significant escalation in the ongoing Middle East conflict. It could lead to further instability in the region.",
+   "why_important_zh": "此事件標誌著中東衝突的重大升級，可能導致該地區局勢進一步不穩定。",
+   "vocab": [
+    {
+     "word": "aerial",
+     "pos": "adj.",
+     "kk": "[ˈɛrɪəl]",
+     "meaning_zh": "航空的；空中的",
+     "definition_en": "Happening in the air or from an aircraft.",
+     "sentence_en": "The pilot performed an amazing aerial show for the crowd.",
+     "sentence_zh": "飛行員為觀眾表演了一場精彩的空中秀。",
+     "synonyms": [
+      "airborne"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "aerial view",
+      "aerial attack"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "resume",
+     "pos": "v.",
+     "kk": "[rɪˈzum]",
+     "meaning_zh": "重新開始；繼續",
+     "definition_en": "To start something again after a pause.",
+     "sentence_en": "We will resume the meeting after a short coffee break.",
+     "sentence_zh": "我們在短暫的咖啡休息後將繼續開會。",
+     "synonyms": [
+      "restart",
+      "continue"
+     ],
+     "antonyms": [
+      "stop",
+      "pause"
+     ],
+     "collocations": [
+      "resume work",
+      "resume operations"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "era",
+     "pos": "n.",
+     "kk": "[ˈɪrə]",
+     "meaning_zh": "時代；年代",
+     "definition_en": "A long period of time in history.",
+     "sentence_en": "We are living in the digital era of technology.",
+     "sentence_zh": "我們正生活在科技的數位時代。",
+     "synonyms": [
+      "age",
+      "period"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "new era",
+      "modern era"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "conflict",
+     "pos": "n.",
+     "kk": "[ˈkɑnflɪkt]",
+     "meaning_zh": "衝突；爭執",
+     "definition_en": "A serious disagreement or fighting.",
+     "sentence_en": "They had a conflict about where to go for dinner.",
+     "sentence_zh": "他們對於晚餐要去哪裡吃產生了分歧。",
+     "synonyms": [
+      "dispute",
+      "clash"
+     ],
+     "antonyms": [
+      "peace",
+      "agreement"
+     ],
+     "collocations": [
+      "resolve conflict",
+      "armed conflict"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title_en": "Israeli strikes in Gaza kill at least 20 Palestinians",
+   "title_zh": "以色列對加薩發動空襲，造成至少 20 名巴勒斯坦人死亡",
+   "summary_en": "Israeli strikes in Gaza killed 20 people, including seven family members. This was the deadliest day since the new government took power. The attacks happened near Gaza City.",
+   "summary_zh": "以色列對加薩的空襲造成 20 人死亡，其中包括七名家庭成員。這是新政府上台以來最致命的一天。攻擊發生在加薩市附近。",
+   "why_important_en": "The high number of casualties highlights the worsening humanitarian situation in Gaza. It reflects the ongoing intensity of the conflict.",
+   "why_important_zh": "高傷亡人數凸顯了加薩日益惡化的人道主義局勢，反映了衝突持續的激烈程度。",
+   "vocab": [
+    {
+     "word": "devastated",
+     "pos": "adj.",
+     "kk": "[ˈdɛvəˌstetɪd]",
+     "meaning_zh": "被毀壞的；極度震驚的",
+     "definition_en": "Completely destroyed or very upset.",
+     "sentence_en": "The storm left the small town completely devastated.",
+     "sentence_zh": "那場暴風雨讓這個小鎮徹底被毀。",
+     "synonyms": [
+      "destroyed",
+      "ruined"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "devastated area",
+      "feel devastated"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "territory",
+     "pos": "n.",
+     "kk": "[ˈtɛrəˌtɔri]",
+     "meaning_zh": "領土；地區",
+     "definition_en": "An area of land under the control of a government.",
+     "sentence_en": "The company is expanding into new market territory.",
+     "sentence_zh": "該公司正在擴展新的市場領域。",
+     "synonyms": [
+      "region",
+      "area"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "new territory",
+      "foreign territory"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "separate",
+     "pos": "v.",
+     "kk": "[ˈsɛpəˌret]",
+     "meaning_zh": "分開；隔離",
+     "definition_en": "To move or keep two things apart.",
+     "sentence_en": "Please separate the trash into paper and plastic.",
+     "sentence_zh": "請將垃圾分類為紙類和塑膠類。",
+     "synonyms": [
+      "divide",
+      "split"
+     ],
+     "antonyms": [
+      "join",
+      "combine"
+     ],
+     "collocations": [
+      "separate from",
+      "keep separate"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "apartment",
+     "pos": "n.",
+     "kk": "[əˈpɑrtmənt]",
+     "meaning_zh": "公寓",
+     "definition_en": "A set of rooms for living in, usually on one floor of a building.",
+     "sentence_en": "I am looking for a small apartment near the subway.",
+     "sentence_zh": "我正在找地鐵附近的小公寓。",
+     "synonyms": [
+      "flat"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "rent an apartment",
+      "apartment building"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title_en": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "title_zh": "「我們走的每一步都是勝利」：瑞士滑雪勝地致命火災一週年",
+   "summary_en": "It has been one year since a fire at a Swiss ski resort killed 41 people. Survivors with serious injuries are still working hard to recover. They describe their daily progress as a victory.",
+   "summary_zh": "瑞士滑雪勝地的一場火災造成 41 人死亡，至今已過了一年。受重傷的倖存者仍在努力康復。他們將每天的進步描述為一場勝利。",
+   "why_important_en": "This story focuses on the long-term recovery of survivors after a tragedy. It highlights human resilience.",
+   "why_important_zh": "這則報導關注悲劇發生後倖存者的長期康復過程，凸顯了人類的韌性。",
+   "vocab": [
+    {
+     "word": "resort",
+     "pos": "n.",
+     "kk": "[rɪˈzɔrt]",
+     "meaning_zh": "度假勝地",
+     "definition_en": "A place where many people go for a holiday.",
+     "sentence_en": "We booked a nice beach resort for our summer vacation.",
+     "sentence_zh": "我們為暑假預訂了一間不錯的海灘度假村。",
+     "synonyms": [
+      "holiday center"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "ski resort",
+      "beach resort"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "recover",
+     "pos": "v.",
+     "kk": "[rɪˈkʌvɚ]",
+     "meaning_zh": "康復；恢復",
+     "definition_en": "To get better after being ill or injured.",
+     "sentence_en": "It takes time to recover from a bad cold.",
+     "sentence_zh": "從重感冒中恢復需要時間。",
+     "synonyms": [
+      "get better",
+      "heal"
+     ],
+     "antonyms": [
+      "worsen"
+     ],
+     "collocations": [
+      "recover from",
+      "fully recover"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "progress",
+     "pos": "n.",
+     "kk": "[ˈprɑɡrɛs]",
+     "meaning_zh": "進步；進展",
+     "definition_en": "Movement towards a goal or improvement.",
+     "sentence_en": "The team is making good progress on the new project.",
+     "sentence_zh": "團隊在進行新專案方面取得了不錯的進展。",
+     "synonyms": [
+      "advancement",
+      "improvement"
+     ],
+     "antonyms": [
+      "decline"
+     ],
+     "collocations": [
+      "make progress",
+      "good progress"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "deadly",
+     "pos": "adj.",
+     "kk": "[ˈdɛdli]",
+     "meaning_zh": "致命的",
+     "definition_en": "Likely to cause death.",
+     "sentence_en": "The snake has a deadly poison.",
+     "sentence_zh": "那條蛇有致命的毒液。",
+     "synonyms": [
+      "fatal",
+      "lethal"
+     ],
+     "antonyms": [
+      "harmless"
+     ],
+     "collocations": [
+      "deadly weapon",
+      "deadly accident"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title_en": "Manhattan explosion linked to makeshift stove on truck injures eight",
+   "title_zh": "曼哈頓爆炸案與卡車上的簡易爐具相關，造成八人受傷",
+   "summary_en": "A truck exploded in Manhattan, injuring five people. Police say it was an accident caused by a cooking stove. There is no evidence of a crime.",
+   "summary_zh": "一輛卡車在曼哈頓爆炸，造成五人受傷。警方表示這是一起由烹飪爐具引起的意外。沒有證據顯示涉及犯罪。",
+   "why_important_en": "This incident caused public alarm in a busy city area. It is important to clarify that it was an accident to prevent panic.",
+   "why_important_zh": "這起事件在繁忙的城市區域引起了公眾恐慌。澄清這是一起意外對於防止恐慌很重要。",
+   "vocab": [
+    {
+     "word": "explosion",
+     "pos": "n.",
+     "kk": "[ɪkˈsploʊʒən]",
+     "meaning_zh": "爆炸",
+     "definition_en": "A sudden, loud, and violent release of energy.",
+     "sentence_en": "The loud explosion scared everyone in the building.",
+     "sentence_zh": "巨大的爆炸聲嚇到了大樓裡的每個人。",
+     "synonyms": [
+      "blast"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "cause an explosion",
+      "gas explosion"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "evidence",
+     "pos": "n.",
+     "kk": "[ˈɛvɪdəns]",
+     "meaning_zh": "證據",
+     "definition_en": "Facts or signs that show something is true.",
+     "sentence_en": "The police found no evidence of a break-in.",
+     "sentence_zh": "警方沒有發現闖入的證據。",
+     "synonyms": [
+      "proof"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "find evidence",
+      "lack of evidence"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "accident",
+     "pos": "n.",
+     "kk": "[ˈæksɪdənt]",
+     "meaning_zh": "意外；事故",
+     "definition_en": "Something bad that happens without being planned.",
+     "sentence_en": "I dropped my phone by accident while walking.",
+     "sentence_zh": "我走路時不小心把手機掉了。",
+     "synonyms": [
+      "mishap"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "car accident",
+      "by accident"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "hospital",
+     "pos": "n.",
+     "kk": "[ˈhɑspɪtəl]",
+     "meaning_zh": "醫院",
+     "definition_en": "A place where sick or injured people are treated.",
+     "sentence_en": "She works as a nurse at the local hospital.",
+     "sentence_zh": "她在當地醫院擔任護士。",
+     "synonyms": [
+      "clinic"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "go to the hospital",
+      "hospital staff"
+     ],
+     "toeic_common": true
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title_en": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "title_zh": "喀什米爾村民告訴 BBC，他們挖掘數日尋找雪崩倖存者",
+   "summary_en": "Villagers in Kashmir had to search for survivors of an avalanche by themselves. They could not get help because mobile networks were down and roads were blocked.",
+   "summary_zh": "喀什米爾的村民必須自行尋找雪崩的倖存者。由於行動網路中斷且道路封鎖，他們無法獲得外部協助。",
+   "why_important_en": "This highlights the vulnerability of remote communities during natural disasters. It shows the importance of infrastructure in emergencies.",
+   "why_important_zh": "這凸顯了偏遠社區在自然災害中的脆弱性，顯示了基礎設施在緊急情況下的重要性。",
+   "vocab": [
+    {
+     "word": "avalanche",
+     "pos": "n.",
+     "kk": "[ˈævəˌlæntʃ]",
+     "meaning_zh": "雪崩",
+     "definition_en": "A large amount of snow falling down a mountain.",
+     "sentence_en": "The skiers were lucky to escape the avalanche.",
+     "sentence_zh": "滑雪者很幸運地逃過了雪崩。",
+     "synonyms": [
+      "snowslide"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "survive an avalanche",
+      "trigger an avalanche"
+     ],
+     "toeic_common": false
+    },
+    {
+     "word": "survivor",
+     "pos": "n.",
+     "kk": "[sɚˈvaɪvɚ]",
+     "meaning_zh": "倖存者",
+     "definition_en": "A person who continues to live after an accident or disaster.",
+     "sentence_en": "The rescue team is still looking for any survivors.",
+     "sentence_zh": "救援隊仍在尋找任何倖存者。",
+     "synonyms": [
+      "victim"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "find survivors",
+      "sole survivor"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "network",
+     "pos": "n.",
+     "kk": "[ˈnɛtˌwɚk]",
+     "meaning_zh": "網路",
+     "definition_en": "A system of connected lines or computers.",
+     "sentence_en": "The hotel has a very fast wireless network.",
+     "sentence_zh": "這家飯店有非常快的無線網路。",
+     "synonyms": [
+      "system",
+      "connection"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "mobile network",
+      "social network"
+     ],
+     "toeic_common": true
+    },
+    {
+     "word": "emergency",
+     "pos": "n.",
+     "kk": "[ɪˈmɜrdʒənsi]",
+     "meaning_zh": "緊急情況",
+     "definition_en": "A serious situation that needs immediate action.",
+     "sentence_en": "Please call this number in case of an emergency.",
+     "sentence_zh": "如果發生緊急情況，請撥打這個號碼。",
+     "synonyms": [
+      "crisis"
+     ],
+     "antonyms": [],
+     "collocations": [
+      "emergency call",
+      "emergency exit"
+     ],
+     "toeic_common": true
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "n1-summary": "audio/2027-01-02/n1-summary.mp3",
+  "n1-w1": "audio/2027-01-02/n1-w1.mp3",
+  "n1-w1-ex": "audio/2027-01-02/n1-w1-ex.mp3",
+  "n1-w2": "audio/2027-01-02/n1-w2.mp3",
+  "n1-w2-ex": "audio/2027-01-02/n1-w2-ex.mp3",
+  "n1-w3": "audio/2027-01-02/n1-w3.mp3",
+  "n1-w3-ex": "audio/2027-01-02/n1-w3-ex.mp3",
+  "n1-w4": "audio/2027-01-02/n1-w4.mp3",
+  "n1-w4-ex": "audio/2027-01-02/n1-w4-ex.mp3",
+  "n2-summary": "audio/2027-01-02/n2-summary.mp3",
+  "n2-w1": "audio/2027-01-02/n2-w1.mp3",
+  "n2-w1-ex": "audio/2027-01-02/n2-w1-ex.mp3",
+  "n2-w2": "audio/2027-01-02/n2-w2.mp3",
+  "n2-w2-ex": "audio/2027-01-02/n2-w2-ex.mp3",
+  "n2-w3": "audio/2027-01-02/n2-w3.mp3",
+  "n2-w3-ex": "audio/2027-01-02/n2-w3-ex.mp3",
+  "n2-w4": "audio/2027-01-02/n2-w4.mp3",
+  "n2-w4-ex": "audio/2027-01-02/n2-w4-ex.mp3",
+  "n3-summary": "audio/2027-01-02/n3-summary.mp3",
+  "n3-w1": "audio/2027-01-02/n3-w1.mp3",
+  "n3-w1-ex": "audio/2027-01-02/n3-w1-ex.mp3",
+  "n3-w2": "audio/2027-01-02/n3-w2.mp3",
+  "n3-w2-ex": "audio/2027-01-02/n3-w2-ex.mp3",
+  "n3-w3": "audio/2027-01-02/n3-w3.mp3",
+  "n3-w3-ex": "audio/2027-01-02/n3-w3-ex.mp3",
+  "n3-w4": "audio/2027-01-02/n3-w4.mp3",
+  "n3-w4-ex": "audio/2027-01-02/n3-w4-ex.mp3",
+  "n4-summary": "audio/2027-01-02/n4-summary.mp3",
+  "n4-w1": "audio/2027-01-02/n4-w1.mp3",
+  "n4-w1-ex": "audio/2027-01-02/n4-w1-ex.mp3",
+  "n4-w2": "audio/2027-01-02/n4-w2.mp3",
+  "n4-w2-ex": "audio/2027-01-02/n4-w2-ex.mp3",
+  "n4-w3": "audio/2027-01-02/n4-w3.mp3",
+  "n4-w3-ex": "audio/2027-01-02/n4-w3-ex.mp3",
+  "n4-w4": "audio/2027-01-02/n4-w4.mp3",
+  "n4-w4-ex": "audio/2027-01-02/n4-w4-ex.mp3",
+  "n5-summary": "audio/2027-01-02/n5-summary.mp3",
+  "n5-w1": "audio/2027-01-02/n5-w1.mp3",
+  "n5-w1-ex": "audio/2027-01-02/n5-w1-ex.mp3",
+  "n5-w2": "audio/2027-01-02/n5-w2.mp3",
+  "n5-w2-ex": "audio/2027-01-02/n5-w2-ex.mp3",
+  "n5-w3": "audio/2027-01-02/n5-w3.mp3",
+  "n5-w3-ex": "audio/2027-01-02/n5-w3-ex.mp3",
+  "n5-w4": "audio/2027-01-02/n5-w4.mp3",
+  "n5-w4-ex": "audio/2027-01-02/n5-w4-ex.mp3"
+ }
+}

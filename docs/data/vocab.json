@@ -1,5 +1,470 @@
 [
 {
+"w": "recover",
+"pos": "v.",
+"kk": "[rɪˈkʌvɚ]",
+"zh": "康復；恢復",
+"def": "To get better after being ill or injured.",
+"ex": "It takes time to recover from a bad cold.",
+"exzh": "從重感冒中恢復需要時間。",
+"a": "audio/2027-01-02/n3-w2.mp3",
+"d": [
+[
+"2027-01-02",
+3
+],
+[
+"2027-01-01",
+2
+]
+],
+"syn": [
+"get better",
+"heal"
+],
+"ant": [
+"worsen"
+]
+},
+{
+"w": "deadly",
+"pos": "adj.",
+"kk": "[ˈdɛdli]",
+"zh": "致命的",
+"def": "Likely to cause death.",
+"ex": "The snake has a deadly poison.",
+"exzh": "那條蛇有致命的毒液。",
+"a": "audio/2027-01-02/n3-w4.mp3",
+"d": [
+[
+"2027-01-02",
+3
+],
+[
+"2026-12-21",
+4
+],
+[
+"2026-11-22",
+2
+]
+],
+"syn": [
+"fatal",
+"lethal"
+],
+"ant": [
+"harmless"
+]
+},
+{
+"w": "progress",
+"pos": "n.",
+"kk": "[ˈprɑɡrɛs]",
+"zh": "進步；進展",
+"def": "Movement towards a goal or improvement.",
+"ex": "The team is making good progress on the new project.",
+"exzh": "團隊在進行新專案方面取得了不錯的進展。",
+"a": "audio/2027-01-02/n3-w3.mp3",
+"d": [
+[
+"2027-01-02",
+3
+],
+[
+"2026-12-16",
+1
+]
+],
+"syn": [
+"advancement",
+"improvement"
+],
+"ant": [
+"decline"
+]
+},
+{
+"w": "emergency",
+"pos": "n.",
+"kk": "[ɪˈmɜrdʒənsi]",
+"zh": "緊急情況",
+"def": "A serious situation that needs immediate action.",
+"ex": "Please call this number in case of an emergency.",
+"exzh": "如果發生緊急情況，請撥打這個號碼。",
+"a": "audio/2027-01-02/n5-w4.mp3",
+"d": [
+[
+"2027-01-02",
+5
+],
+[
+"2026-12-13",
+3
+],
+[
+"2026-11-20",
+3
+]
+],
+"syn": [
+"crisis"
+],
+"ant": []
+},
+{
+"w": "resort",
+"pos": "n.",
+"kk": "[rɪˈzɔrt]",
+"zh": "度假勝地",
+"def": "A place where many people go for a holiday.",
+"ex": "We booked a nice beach resort for our summer vacation.",
+"exzh": "我們為暑假預訂了一間不錯的海灘度假村。",
+"a": "audio/2027-01-02/n3-w1.mp3",
+"d": [
+[
+"2027-01-02",
+3
+],
+[
+"2026-12-13",
+5
+]
+],
+"syn": [
+"holiday center"
+],
+"ant": []
+},
+{
+"w": "territory",
+"pos": "n.",
+"kk": "[ˈtɛrəˌtɔri]",
+"zh": "領土；地區",
+"def": "An area of land under the control of a government.",
+"ex": "The company is expanding into new market territory.",
+"exzh": "該公司正在擴展新的市場領域。",
+"a": "audio/2027-01-02/n2-w2.mp3",
+"d": [
+[
+"2027-01-02",
+2
+],
+[
+"2026-12-03",
+2
+]
+],
+"syn": [
+"region",
+"area"
+],
+"ant": []
+},
+{
+"w": "network",
+"pos": "n.",
+"kk": "[ˈnɛtˌwɚk]",
+"zh": "網路",
+"def": "A system of connected lines or computers.",
+"ex": "The hotel has a very fast wireless network.",
+"exzh": "這家飯店有非常快的無線網路。",
+"a": "audio/2027-01-02/n5-w3.mp3",
+"d": [
+[
+"2027-01-02",
+5
+],
+[
+"2026-12-01",
+5
+]
+],
+"syn": [
+"system",
+"connection"
+],
+"ant": []
+},
+{
+"w": "accident",
+"pos": "n.",
+"kk": "[ˈæksɪdənt]",
+"zh": "意外；事故",
+"def": "Something bad that happens without being planned.",
+"ex": "I dropped my phone by accident while walking.",
+"exzh": "我走路時不小心把手機掉了。",
+"a": "audio/2027-01-02/n4-w3.mp3",
+"d": [
+[
+"2027-01-02",
+4
+],
+[
+"2026-11-11",
+5
+]
+],
+"syn": [
+"mishap"
+],
+"ant": []
+},
+{
+"w": "aerial",
+"pos": "adj.",
+"kk": "[ˈɛrɪəl]",
+"zh": "航空的；空中的",
+"def": "Happening in the air or from an aircraft.",
+"ex": "The pilot performed an amazing aerial show for the crowd.",
+"exzh": "飛行員為觀眾表演了一場精彩的空中秀。",
+"a": "audio/2027-01-02/n1-w1.mp3",
+"d": [
+[
+"2027-01-02",
+1
+]
+],
+"syn": [
+"airborne"
+],
+"ant": []
+},
+{
+"w": "resume",
+"pos": "v.",
+"kk": "[rɪˈzum]",
+"zh": "重新開始；繼續",
+"def": "To start something again after a pause.",
+"ex": "We will resume the meeting after a short coffee break.",
+"exzh": "我們在短暫的咖啡休息後將繼續開會。",
+"a": "audio/2027-01-02/n1-w2.mp3",
+"d": [
+[
+"2027-01-02",
+1
+]
+],
+"syn": [
+"restart",
+"continue"
+],
+"ant": [
+"stop",
+"pause"
+]
+},
+{
+"w": "era",
+"pos": "n.",
+"kk": "[ˈɪrə]",
+"zh": "時代；年代",
+"def": "A long period of time in history.",
+"ex": "We are living in the digital era of technology.",
+"exzh": "我們正生活在科技的數位時代。",
+"a": "audio/2027-01-02/n1-w3.mp3",
+"d": [
+[
+"2027-01-02",
+1
+]
+],
+"syn": [
+"age",
+"period"
+],
+"ant": []
+},
+{
+"w": "conflict",
+"pos": "n.",
+"kk": "[ˈkɑnflɪkt]",
+"zh": "衝突；爭執",
+"def": "A serious disagreement or fighting.",
+"ex": "They had a conflict about where to go for dinner.",
+"exzh": "他們對於晚餐要去哪裡吃產生了分歧。",
+"a": "audio/2027-01-02/n1-w4.mp3",
+"d": [
+[
+"2027-01-02",
+1
+]
+],
+"syn": [
+"dispute",
+"clash"
+],
+"ant": [
+"peace",
+"agreement"
+]
+},
+{
+"w": "devastated",
+"pos": "adj.",
+"kk": "[ˈdɛvəˌstetɪd]",
+"zh": "被毀壞的；極度震驚的",
+"def": "Completely destroyed or very upset.",
+"ex": "The storm left the small town completely devastated.",
+"exzh": "那場暴風雨讓這個小鎮徹底被毀。",
+"a": "audio/2027-01-02/n2-w1.mp3",
+"d": [
+[
+"2027-01-02",
+2
+]
+],
+"syn": [
+"destroyed",
+"ruined"
+],
+"ant": []
+},
+{
+"w": "separate",
+"pos": "v.",
+"kk": "[ˈsɛpəˌret]",
+"zh": "分開；隔離",
+"def": "To move or keep two things apart.",
+"ex": "Please separate the trash into paper and plastic.",
+"exzh": "請將垃圾分類為紙類和塑膠類。",
+"a": "audio/2027-01-02/n2-w3.mp3",
+"d": [
+[
+"2027-01-02",
+2
+]
+],
+"syn": [
+"divide",
+"split"
+],
+"ant": [
+"join",
+"combine"
+]
+},
+{
+"w": "apartment",
+"pos": "n.",
+"kk": "[əˈpɑrtmənt]",
+"zh": "公寓",
+"def": "A set of rooms for living in, usually on one floor of a building.",
+"ex": "I am looking for a small apartment near the subway.",
+"exzh": "我正在找地鐵附近的小公寓。",
+"a": "audio/2027-01-02/n2-w4.mp3",
+"d": [
+[
+"2027-01-02",
+2
+]
+],
+"syn": [
+"flat"
+],
+"ant": []
+},
+{
+"w": "explosion",
+"pos": "n.",
+"kk": "[ɪkˈsploʊʒən]",
+"zh": "爆炸",
+"def": "A sudden, loud, and violent release of energy.",
+"ex": "The loud explosion scared everyone in the building.",
+"exzh": "巨大的爆炸聲嚇到了大樓裡的每個人。",
+"a": "audio/2027-01-02/n4-w1.mp3",
+"d": [
+[
+"2027-01-02",
+4
+]
+],
+"syn": [
+"blast"
+],
+"ant": []
+},
+{
+"w": "evidence",
+"pos": "n.",
+"kk": "[ˈɛvɪdəns]",
+"zh": "證據",
+"def": "Facts or signs that show something is true.",
+"ex": "The police found no evidence of a break-in.",
+"exzh": "警方沒有發現闖入的證據。",
+"a": "audio/2027-01-02/n4-w2.mp3",
+"d": [
+[
+"2027-01-02",
+4
+]
+],
+"syn": [
+"proof"
+],
+"ant": []
+},
+{
+"w": "hospital",
+"pos": "n.",
+"kk": "[ˈhɑspɪtəl]",
+"zh": "醫院",
+"def": "A place where sick or injured people are treated.",
+"ex": "She works as a nurse at the local hospital.",
+"exzh": "她在當地醫院擔任護士。",
+"a": "audio/2027-01-02/n4-w4.mp3",
+"d": [
+[
+"2027-01-02",
+4
+]
+],
+"syn": [
+"clinic"
+],
+"ant": []
+},
+{
+"w": "avalanche",
+"pos": "n.",
+"kk": "[ˈævəˌlæntʃ]",
+"zh": "雪崩",
+"def": "A large amount of snow falling down a mountain.",
+"ex": "The skiers were lucky to escape the avalanche.",
+"exzh": "滑雪者很幸運地逃過了雪崩。",
+"a": "audio/2027-01-02/n5-w1.mp3",
+"d": [
+[
+"2027-01-02",
+5
+]
+],
+"syn": [
+"snowslide"
+],
+"ant": []
+},
+{
+"w": "survivor",
+"pos": "n.",
+"kk": "[sɚˈvaɪvɚ]",
+"zh": "倖存者",
+"def": "A person who continues to live after an accident or disaster.",
+"ex": "The rescue team is still looking for any survivors.",
+"exzh": "救援隊仍在尋找任何倖存者。",
+"a": "audio/2027-01-02/n5-w2.mp3",
+"d": [
+[
+"2027-01-02",
+5
+]
+],
+"syn": [
+"victim"
+],
+"ant": []
+},
+{
 "w": "ceasefire",
 "pos": "n.",
 "kk": "[ˈsisˌfaɪər]",
@@ -319,29 +784,6 @@
 "ant": [
 "tiny",
 "small"
-]
-},
-{
-"w": "recover",
-"pos": "v.",
-"kk": "[rɪˈkʌvər]",
-"zh": "找回；尋獲",
-"def": "To get back something that was lost or stolen.",
-"ex": "The police managed to recover the stolen laptop quickly.",
-"exzh": "警方成功找回了那台被偷的筆記型電腦。",
-"a": "audio/2027-01-01/n2-w2.mp3",
-"d": [
-[
-"2027-01-01",
-2
-]
-],
-"syn": [
-"retrieve",
-"find"
-],
-"ant": [
-"lose"
 ]
 },
 {
@@ -3291,7 +3733,7 @@
 "def": "To ask a higher court to change a legal decision.",
 "ex": "The lawyer will appeal the decision to a higher court.",
 "exzh": "律師將會向高等法院提出上訴。",
-"a": "audio/2026-12-25/n2-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3319,7 +3761,7 @@
 "def": "An official decision made by a judge or court.",
 "ex": "The judge announced his final ruling after the trial.",
 "exzh": "法官在審判後宣布了他的最終裁決。",
-"a": "audio/2026-12-25/n2-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3344,7 +3786,7 @@
 "def": "To make something explode.",
 "ex": "The workers will detonate the old bridge tomorrow morning.",
 "exzh": "工人們明天早上將會引爆那座舊橋。",
-"a": "audio/2026-12-25/n1-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3365,7 +3807,7 @@
 "def": "Able to cause an explosion.",
 "ex": "The situation in the office became very explosive yesterday.",
 "exzh": "辦公室的情況昨天變得非常火爆。",
-"a": "audio/2026-12-25/n1-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3387,7 +3829,7 @@
 "def": "A person who attends a funeral to show sadness for someone who died.",
 "ex": "Many mourners gathered at the church to say goodbye.",
 "exzh": "許多哀悼者聚集在教堂道別。",
-"a": "audio/2026-12-25/n1-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3407,7 +3849,7 @@
 "def": "The state of being free from public attention or observation.",
 "ex": "I value my privacy when I am at home.",
 "exzh": "我在家時很重視我的隱私。",
-"a": "audio/2026-12-25/n2-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3429,7 +3871,7 @@
 "def": "In a way that causes death.",
 "ex": "The driver was fatally injured in the car accident.",
 "exzh": "那名司機在車禍中受到致命傷。",
-"a": "audio/2026-12-25/n3-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3449,7 +3891,7 @@
 "def": "A period of violent and uncontrolled behavior.",
 "ex": "The angry customer went on a rampage in the store.",
 "exzh": "那名憤怒的顧客在店裡橫衝直撞。",
-"a": "audio/2026-12-25/n3-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3470,7 +3912,7 @@
 "def": "To show a quality or feeling.",
 "ex": "The students exhibit great interest in learning English.",
 "exzh": "學生們表現出對學習英文的濃厚興趣。",
-"a": "audio/2026-12-25/n3-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3493,7 +3935,7 @@
 "def": "Relating to the mind.",
 "ex": "Taking a break is good for your mental health.",
 "exzh": "休息一下對你的心理健康有幫助。",
-"a": "audio/2026-12-25/n3-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3515,7 +3957,7 @@
 "def": "To make something last for a longer time.",
 "ex": "Can we extend our hotel stay by one night?",
 "exzh": "我們可以將飯店住宿延長一晚嗎？",
-"a": "audio/2026-12-25/n4-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3537,7 +3979,7 @@
 "def": "To think about something carefully.",
 "ex": "I am considering buying a new laptop for work.",
 "exzh": "我正在考慮買一台新的筆電來工作。",
-"a": "audio/2026-12-25/n4-w3.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3557,7 +3999,7 @@
 "def": "A rule that limits what you can do.",
 "ex": "There is a weight restriction for carry-on bags.",
 "exzh": "隨身行李有重量限制。",
-"a": "audio/2026-12-25/n4-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3577,7 +4019,7 @@
 "def": "A slide of a large mass of dirt and rock down a mountain.",
 "ex": "The landslide blocked the road to the mountain village.",
 "exzh": "土石流阻斷了通往山村的道路。",
-"a": "audio/2026-12-25/n5-w1.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3594,7 +4036,7 @@
 "def": "The total number of people who have died or been hurt.",
 "ex": "The death toll from the storm is very high.",
 "exzh": "那場風暴的死亡人數非常高。",
-"a": "audio/2026-12-25/n5-w2.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -3614,7 +4056,7 @@
 "def": "To cover something with soil or other material.",
 "ex": "The dog likes to bury his bone in the garden.",
 "exzh": "那隻狗喜歡把骨頭埋在花園裡。",
-"a": "audio/2026-12-25/n5-w4.mp3",
+"a": "",
 "d": [
 [
 "2026-12-25",
@@ -4024,7 +4466,8 @@
 "syn": [
 "goal",
 "objective"
-]
+],
+"ant": []
 },
 {
 "w": "court",
@@ -4052,7 +4495,8 @@
 "syn": [
 "tribunal",
 "judge"
-]
+],
+"ant": []
 },
 {
 "w": "active",
@@ -4076,6 +4520,10 @@
 "syn": [
 "energetic",
 "busy"
+],
+"ant": [
+"inactive",
+"lazy"
 ]
 },
 {
@@ -4100,7 +4548,8 @@
 "syn": [
 "plan",
 "create"
-]
+],
+"ant": []
 },
 {
 "w": "develop",
@@ -4128,6 +4577,9 @@
 "syn": [
 "create",
 "design"
+],
+"ant": [
+"destroy"
 ]
 },
 {
@@ -4152,6 +4604,10 @@
 "syn": [
 "stop",
 "prevent"
+],
+"ant": [
+"allow",
+"permit"
 ]
 },
 {
@@ -4176,6 +4632,9 @@
 "syn": [
 "state",
 "assert"
+],
+"ant": [
+"deny"
 ]
 },
 {
@@ -4200,7 +4659,8 @@
 "syn": [
 "additional",
 "more"
-]
+],
+"ant": []
 },
 {
 "w": "deny",
@@ -4228,6 +4688,10 @@
 "syn": [
 "refuse",
 "reject"
+],
+"ant": [
+"admit",
+"accept"
 ]
 },
 {
@@ -4252,6 +4716,9 @@
 "syn": [
 "well",
 "effectively"
+],
+"ant": [
+"unsuccessfully"
 ]
 },
 {
@@ -4276,7 +4743,8 @@
 "syn": [
 "idea",
 "strategy"
-]
+],
+"ant": []
 },
 {
 "w": "sell",
@@ -4296,6 +4764,10 @@
 "syn": [
 "trade",
 "market"
+],
+"ant": [
+"buy",
+"purchase"
 ]
 },
 {
@@ -4316,7 +4788,8 @@
 "syn": [
 "authority",
 "management"
-]
+],
+"ant": []
 },
 {
 "w": "member",
@@ -4336,7 +4809,8 @@
 "syn": [
 "part",
 "participant"
-]
+],
+"ant": []
 },
 {
 "w": "care",
@@ -4356,6 +4830,9 @@
 "syn": [
 "attention",
 "treatment"
+],
+"ant": [
+"neglect"
 ]
 },
 {
@@ -4376,7 +4853,8 @@
 "syn": [
 "cause",
 "result in"
-]
+],
+"ant": []
 },
 {
 "w": "rise",
@@ -4396,6 +4874,10 @@
 "syn": [
 "increase",
 "grow"
+],
+"ant": [
+"fall",
+"drop"
 ]
 },
 {
@@ -4416,6 +4898,10 @@
 "syn": [
 "reason",
 "source"
+],
+"ant": [
+"effect",
+"result"
 ]
 },
 {
@@ -4436,6 +4922,9 @@
 "syn": [
 "prepared",
 "set"
+],
+"ant": [
+"unprepared"
 ]
 },
 {
@@ -4460,7 +4949,8 @@
 "syn": [
 "declaration",
 "announcement"
-]
+],
+"ant": []
 },
 {
 "w": "traffic",
@@ -4484,7 +4974,8 @@
 "syn": [
 "vehicles",
 "movement"
-]
+],
+"ant": []
 },
 {
 "w": "suspend",
@@ -4508,6 +4999,10 @@
 "syn": [
 "pause",
 "halt"
+],
+"ant": [
+"continue",
+"resume"
 ]
 },
 {
@@ -4532,6 +5027,10 @@
 "syn": [
 "success",
 "triumph"
+],
+"ant": [
+"failure",
+"flop"
 ]
 },
 {
@@ -4560,7 +5059,8 @@
 "syn": [
 "stock",
 "equity"
-]
+],
+"ant": []
 },
 {
 "w": "influence",
@@ -4584,7 +5084,8 @@
 "syn": [
 "affect",
 "impact"
-]
+],
+"ant": []
 },
 {
 "w": "famous",
@@ -4608,6 +5109,9 @@
 "syn": [
 "well-known",
 "celebrated"
+],
+"ant": [
+"unknown"
 ]
 },
 {
@@ -4628,6 +5132,10 @@
 "syn": [
 "modern",
 "current"
+],
+"ant": [
+"traditional",
+"old"
 ]
 },
 {
@@ -4648,6 +5156,10 @@
 "syn": [
 "distinct",
 "special"
+],
+"ant": [
+"common",
+"ordinary"
 ]
 },
 {
@@ -4668,6 +5180,10 @@
 "syn": [
 "give",
 "contribute"
+],
+"ant": [
+"receive",
+"take"
 ]
 },
 {
@@ -4688,6 +5204,10 @@
 "syn": [
 "compliment",
 "applaud"
+],
+"ant": [
+"criticize",
+"blame"
 ]
 },
 {
@@ -4708,7 +5228,8 @@
 "syn": [
 "commit",
 "swear"
-]
+],
+"ant": []
 },
 {
 "w": "fame",
@@ -4728,7 +5249,8 @@
 "syn": [
 "reputation",
 "renown"
-]
+],
+"ant": []
 },
 {
 "w": "popular",
@@ -4748,6 +5270,9 @@
 "syn": [
 "well-liked",
 "favorite"
+],
+"ant": [
+"unpopular"
 ]
 },
 {
@@ -4768,7 +5293,8 @@
 "syn": [
 "path",
 "way"
-]
+],
+"ant": []
 },
 {
 "w": "tourism",
@@ -4787,7 +5313,8 @@
 ],
 "syn": [
 "travel industry"
-]
+],
+"ant": []
 },
 {
 "w": "county",
@@ -4807,7 +5334,8 @@
 "syn": [
 "district",
 "province"
-]
+],
+"ant": []
 },
 {
 "w": "former",
@@ -4835,6 +5363,10 @@
 "syn": [
 "previous",
 "past"
+],
+"ant": [
+"current",
+"present"
 ]
 },
 {
@@ -4863,6 +5395,10 @@
 "syn": [
 "accept",
 "authorize"
+],
+"ant": [
+"reject",
+"refuse"
 ]
 },
 {
@@ -4887,31 +5423,8 @@
 "syn": [
 "perform",
 "implement"
-]
-},
-{
-"w": "deadly",
-"pos": "adj.",
-"kk": "[ˈdɛdlɪ]",
-"zh": "致命的",
-"def": "likely to cause death; very dangerous",
-"ex": "The doctor warned that eating those wild berries could be deadly.",
-"exzh": "醫生警告說，吃那些野莓可能是致命的。",
-"a": "",
-"d": [
-[
-"2026-12-21",
-4
 ],
-[
-"2026-11-22",
-2
-]
-],
-"syn": [
-"fatal",
-"lethal"
-]
+"ant": []
 },
 {
 "w": "protest",
@@ -4935,7 +5448,8 @@
 "syn": [
 "rally",
 "demonstration"
-]
+],
+"ant": []
 },
 {
 "w": "department",
@@ -4955,7 +5469,8 @@
 "syn": [
 "division",
 "section"
-]
+],
+"ant": []
 },
 {
 "w": "responsible",
@@ -4975,6 +5490,9 @@
 "syn": [
 "accountable",
 "in charge"
+],
+"ant": [
+"irresponsible"
 ]
 },
 {
@@ -4995,7 +5513,8 @@
 "syn": [
 "announcement",
 "bulletin"
-]
+],
+"ant": []
 },
 {
 "w": "inconvenience",
@@ -5015,6 +5534,9 @@
 "syn": [
 "trouble",
 "difficulty"
+],
+"ant": [
+"convenience"
 ]
 },
 {
@@ -5035,7 +5557,8 @@
 "syn": [
 "pour",
 "flood"
-]
+],
+"ant": []
 },
 {
 "w": "struggle",
@@ -5055,7 +5578,8 @@
 "syn": [
 "fight",
 "conflict"
-]
+],
+"ant": []
 },
 {
 "w": "intensify",
@@ -5075,6 +5599,10 @@
 "syn": [
 "strengthen",
 "escalate"
+],
+"ant": [
+"weaken",
+"decrease"
 ]
 },
 {
@@ -6997,29 +7525,6 @@
 ]
 },
 {
-"w": "progress",
-"pos": "n.",
-"kk": "[ˈprɑɡrɛs]",
-"zh": "進展；進步",
-"def": "the process of improving or getting closer to a goal",
-"ex": "We made great progress on the marketing plan this afternoon.",
-"exzh": "今天下午我們在行銷企劃上有很大的進展。",
-"a": "",
-"d": [
-[
-"2026-12-16",
-1
-]
-],
-"syn": [
-"advance",
-"improvement"
-],
-"ant": [
-"decline"
-]
-},
-{
 "w": "lawyer",
 "pos": "n.",
 "kk": "[ˈlɔjɚ]",
@@ -7478,6 +7983,9 @@
 "syn": [
 "sum",
 "amount"
+],
+"ant": [
+"part"
 ]
 },
 {
@@ -8143,30 +8651,6 @@
 ]
 },
 {
-"w": "emergency",
-"pos": "n.",
-"kk": "[ɪˈmɝdʒənsi]",
-"zh": "緊急情況，突發事件",
-"def": "a dangerous situation that happens suddenly and needs quick action",
-"ex": "In case of emergency, please call this number immediately.",
-"exzh": "如遇緊急狀況，請立即撥打這個號碼。",
-"a": "",
-"d": [
-[
-"2026-12-13",
-3
-],
-[
-"2026-11-20",
-3
-]
-],
-"syn": [
-"crisis"
-],
-"ant": []
-},
-{
 "w": "return",
 "pos": "v.",
 "kk": "[rɪˈtɝn]",
@@ -8450,27 +8934,6 @@
 "syn": [
 "commerce",
 "business"
-],
-"ant": []
-},
-{
-"w": "resort",
-"pos": "n.",
-"kk": "[rɪˈzɔrt]",
-"zh": "度假村，勝地",
-"def": "a place where many people go on vacation to relax",
-"ex": "They spent a relaxing weekend at a beach resort in Hawaii.",
-"exzh": "他們在夏威夷的海灘度假村度過了一個放鬆的週末。",
-"a": "",
-"d": [
-[
-"2026-12-13",
-5
-]
-],
-"syn": [
-"retreat",
-"vacation spot"
 ],
 "ant": []
 },
@@ -9810,7 +10273,8 @@
 "syn": [
 "signified",
 "indicated"
-]
+],
+"ant": []
 },
 {
 "w": "history",
@@ -9829,6 +10293,9 @@
 ],
 "syn": [
 "the past"
+],
+"ant": [
+"future"
 ]
 },
 {
@@ -9849,6 +10316,10 @@
 "syn": [
 "biggest",
 "greatest"
+],
+"ant": [
+"smallest",
+"tiniest"
 ]
 },
 {
@@ -9869,7 +10340,8 @@
 "syn": [
 "cosmos",
 "space"
-]
+],
+"ant": []
 },
 {
 "w": "meeting",
@@ -9889,7 +10361,8 @@
 "syn": [
 "conference",
 "gathering"
-]
+],
+"ant": []
 },
 {
 "w": "pilot",
@@ -9909,7 +10382,8 @@
 "syn": [
 "aviator",
 "captain"
-]
+],
+"ant": []
 },
 {
 "w": "modern",
@@ -9929,6 +10403,10 @@
 "syn": [
 "contemporary",
 "new"
+],
+"ant": [
+"ancient",
+"traditional"
 ]
 },
 {
@@ -9949,7 +10427,8 @@
 "syn": [
 "variety",
 "selection"
-]
+],
+"ant": []
 },
 {
 "w": "bright",
@@ -9969,6 +10448,10 @@
 "syn": [
 "shining",
 "vivid"
+],
+"ant": [
+"dark",
+"dim"
 ]
 },
 {
@@ -9993,6 +10476,14 @@
 "2026-11-17",
 1
 ]
+],
+"syn": [
+"search",
+"look for"
+],
+"ant": [
+"avoid",
+"ignore"
 ]
 },
 {
@@ -10013,6 +10504,13 @@
 "2026-11-20",
 3
 ]
+],
+"syn": [
+"try",
+"aim"
+],
+"ant": [
+"give up"
 ]
 },
 {
@@ -10033,6 +10531,14 @@
 "2026-11-11",
 3
 ]
+],
+"syn": [
+"create",
+"establish"
+],
+"ant": [
+"destroy",
+"dissolve"
 ]
 },
 {
@@ -10049,6 +10555,14 @@
 "2026-12-07",
 1
 ]
+],
+"syn": [
+"step down",
+"stop working"
+],
+"ant": [
+"work",
+"continue"
 ]
 },
 {
@@ -10065,6 +10579,14 @@
 "2026-12-07",
 1
 ]
+],
+"syn": [
+"leading",
+"powerful"
+],
+"ant": [
+"weak",
+"submissive"
 ]
 },
 {
@@ -10081,6 +10603,14 @@
 "2026-12-07",
 2
 ]
+],
+"syn": [
+"leader",
+"head"
+],
+"ant": [
+"subordinate",
+"follower"
 ]
 },
 {
@@ -10097,6 +10627,14 @@
 "2026-12-07",
 2
 ]
+],
+"syn": [
+"remove",
+"pull out"
+],
+"ant": [
+"insert",
+"deposit"
 ]
 },
 {
@@ -10113,6 +10651,14 @@
 "2026-12-07",
 3
 ]
+],
+"syn": [
+"alliance",
+"union"
+],
+"ant": [
+"division",
+"separation"
 ]
 },
 {
@@ -10129,7 +10675,12 @@
 "2026-12-07",
 3
 ]
-]
+],
+"syn": [
+"ballot",
+"choice"
+],
+"ant": []
 },
 {
 "w": "crowd",
@@ -10145,7 +10696,12 @@
 "2026-12-07",
 4
 ]
-]
+],
+"syn": [
+"mob",
+"group"
+],
+"ant": []
 },
 {
 "w": "gathering",
@@ -10161,7 +10717,12 @@
 "2026-12-07",
 4
 ]
-]
+],
+"syn": [
+"assembly",
+"meeting"
+],
+"ant": []
 },
 {
 "w": "event",
@@ -10177,7 +10738,12 @@
 "2026-12-07",
 4
 ]
-]
+],
+"syn": [
+"occasion",
+"function"
+],
+"ant": []
 },
 {
 "w": "aircraft",
@@ -10193,7 +10759,12 @@
 "2026-12-07",
 5
 ]
-]
+],
+"syn": [
+"airplane",
+"plane"
+],
+"ant": []
 },
 {
 "w": "tightly",
@@ -10209,6 +10780,13 @@
 "2026-12-06",
 1
 ]
+],
+"syn": [
+"firmly",
+"securely"
+],
+"ant": [
+"loosely"
 ]
 },
 {
@@ -10225,6 +10803,14 @@
 "2026-12-06",
 2
 ]
+],
+"syn": [
+"citizen",
+"subject"
+],
+"ant": [
+"foreigner",
+"alien"
 ]
 },
 {
@@ -10241,7 +10827,12 @@
 "2026-12-06",
 2
 ]
-]
+],
+"syn": [
+"individuality",
+"character"
+],
+"ant": []
 },
 {
 "w": "disclose",
@@ -10257,6 +10848,14 @@
 "2026-12-06",
 2
 ]
+],
+"syn": [
+"reveal",
+"uncover"
+],
+"ant": [
+"hide",
+"conceal"
 ]
 },
 {
@@ -10273,6 +10872,14 @@
 "2026-12-06",
 3
 ]
+],
+"syn": [
+"empty",
+"unoccupied"
+],
+"ant": [
+"occupied",
+"full"
 ]
 },
 {
@@ -10289,7 +10896,12 @@
 "2026-12-06",
 3
 ]
-]
+],
+"syn": [
+"consultant",
+"counselor"
+],
+"ant": []
 },
 {
 "w": "rename",
@@ -10305,7 +10917,12 @@
 "2026-12-06",
 4
 ]
-]
+],
+"syn": [
+"retitle",
+"relabel"
+],
+"ant": []
 },
 {
 "w": "forest",
@@ -10321,7 +10938,12 @@
 "2026-12-06",
 4
 ]
-]
+],
+"syn": [
+"woods",
+"jungle"
+],
+"ant": []
 },
 {
 "w": "actor",
@@ -10337,7 +10959,12 @@
 "2026-12-06",
 4
 ]
-]
+],
+"syn": [
+"performer",
+"player"
+],
+"ant": []
 },
 {
 "w": "strip",
@@ -10353,6 +10980,14 @@
 "2026-12-06",
 4
 ]
+],
+"syn": [
+"deprive",
+"remove"
+],
+"ant": [
+"grant",
+"award"
 ]
 },
 {
@@ -10369,7 +11004,12 @@
 "2026-12-06",
 5
 ]
-]
+],
+"syn": [
+"motorway",
+"expressway"
+],
+"ant": []
 },
 {
 "w": "tunnel",
@@ -10385,7 +11025,12 @@
 "2026-12-06",
 5
 ]
-]
+],
+"syn": [
+"underpass",
+"passage"
+],
+"ant": []
 },
 {
 "w": "media",
@@ -10401,7 +11046,12 @@
 "2026-12-06",
 5
 ]
-]
+],
+"syn": [
+"press",
+"broadcasting"
+],
+"ant": []
 },
 {
 "w": "province",
@@ -10417,7 +11067,12 @@
 "2026-12-06",
 5
 ]
-]
+],
+"syn": [
+"region",
+"state"
+],
+"ant": []
 },
 {
 "w": "weapon",
@@ -10437,7 +11092,12 @@
 "2026-12-03",
 5
 ]
-]
+],
+"syn": [
+"arm",
+"armament"
+],
+"ant": []
 },
 {
 "w": "issue",
@@ -10465,6 +11125,14 @@
 "2026-11-14",
 1
 ]
+],
+"syn": [
+"release",
+"publish"
+],
+"ant": [
+"withdraw",
+"recall"
 ]
 },
 {
@@ -10489,6 +11157,14 @@
 "2026-11-13",
 3
 ]
+],
+"syn": [
+"danger",
+"risk"
+],
+"ant": [
+"safety",
+"protection"
 ]
 },
 {
@@ -10509,7 +11185,12 @@
 "2026-11-21",
 3
 ]
-]
+],
+"syn": [
+"magistrate",
+"justice"
+],
+"ant": []
 },
 {
 "w": "unarmed",
@@ -10525,6 +11206,13 @@
 "2026-12-05",
 2
 ]
+],
+"syn": [
+"defenseless",
+"weaponless"
+],
+"ant": [
+"armed"
 ]
 },
 {
@@ -10541,7 +11229,12 @@
 "2026-12-05",
 2
 ]
-]
+],
+"syn": [
+"headquarters",
+"station"
+],
+"ant": []
 },
 {
 "w": "halt",
@@ -10557,6 +11250,14 @@
 "2026-12-05",
 2
 ]
+],
+"syn": [
+"stop",
+"pause"
+],
+"ant": [
+"start",
+"continue"
 ]
 },
 {
@@ -10573,6 +11274,14 @@
 "2026-12-05",
 3
 ]
+],
+"syn": [
+"creation",
+"development"
+],
+"ant": [
+"destruction",
+"dissolution"
 ]
 },
 {
@@ -10589,6 +11298,14 @@
 "2026-12-05",
 4
 ]
+],
+"syn": [
+"restoration",
+"remodeling"
+],
+"ant": [
+"demolition",
+"destruction"
 ]
 },
 {
@@ -10605,7 +11322,12 @@
 "2026-12-05",
 4
 ]
-]
+],
+"syn": [
+"funds",
+"money"
+],
+"ant": []
 },
 {
 "w": "closure",
@@ -10621,6 +11343,14 @@
 "2026-12-05",
 4
 ]
+],
+"syn": [
+"shutdown",
+"closing"
+],
+"ant": [
+"opening",
+"launch"
 ]
 },
 {
@@ -10637,6 +11367,14 @@
 "2026-12-05",
 5
 ]
+],
+"syn": [
+"protect",
+"guard"
+],
+"ant": [
+"attack",
+"criticize"
 ]
 },
 {
@@ -10653,6 +11391,14 @@
 "2026-12-05",
 5
 ]
+],
+"syn": [
+"guard",
+"defend"
+],
+"ant": [
+"harm",
+"endanger"
 ]
 },
 {
@@ -10673,6 +11419,14 @@
 "2026-11-22",
 1
 ]
+],
+"syn": [
+"obey",
+"follow"
+],
+"ant": [
+"disobey",
+"refuse"
 ]
 },
 {
@@ -10689,6 +11443,14 @@
 "2026-12-04",
 1
 ]
+],
+"syn": [
+"unmatched",
+"unequaled"
+],
+"ant": [
+"common",
+"familiar"
 ]
 },
 {
@@ -10705,6 +11467,14 @@
 "2026-12-04",
 1
 ]
+],
+"syn": [
+"designation",
+"nomination"
+],
+"ant": [
+"dismissal",
+"removal"
 ]
 },
 {
@@ -10721,6 +11491,14 @@
 "2026-12-04",
 1
 ]
+],
+"syn": [
+"end",
+"run out"
+],
+"ant": [
+"continue",
+"renew"
 ]
 },
 {
@@ -10737,6 +11515,14 @@
 "2026-12-04",
 2
 ]
+],
+"syn": [
+"ignore",
+"reject"
+],
+"ant": [
+"accept",
+"consider"
 ]
 },
 {
@@ -10753,7 +11539,12 @@
 "2026-12-04",
 2
 ]
-]
+],
+"syn": [
+"record",
+"script"
+],
+"ant": []
 },
 {
 "w": "purport",
@@ -10769,7 +11560,12 @@
 "2026-12-04",
 2
 ]
-]
+],
+"syn": [
+"claim",
+"pretend"
+],
+"ant": []
 },
 {
 "w": "conversation",
@@ -10785,6 +11581,13 @@
 "2026-12-04",
 2
 ]
+],
+"syn": [
+"chat",
+"talk"
+],
+"ant": [
+"silence"
 ]
 },
 {
@@ -10801,6 +11604,14 @@
 "2026-12-04",
 3
 ]
+],
+"syn": [
+"support",
+"help"
+],
+"ant": [
+"oppose",
+"resist"
 ]
 },
 {
@@ -10817,6 +11628,14 @@
 "2026-12-04",
 3
 ]
+],
+"syn": [
+"order",
+"system"
+],
+"ant": [
+"chaos",
+"disorder"
 ]
 },
 {
@@ -10833,6 +11652,14 @@
 "2026-12-04",
 4
 ]
+],
+"syn": [
+"rage",
+"anger"
+],
+"ant": [
+"calm",
+"peace"
 ]
 },
 {
@@ -10849,6 +11676,13 @@
 "2026-12-04",
 4
 ]
+],
+"syn": [
+"interrogate",
+"question"
+],
+"ant": [
+"answer"
 ]
 },
 {
@@ -10865,6 +11699,13 @@
 "2026-12-04",
 4
 ]
+],
+"syn": [
+"sale abroad",
+"shipping abroad"
+],
+"ant": [
+"import"
 ]
 },
 {
@@ -10881,6 +11722,14 @@
 "2026-12-04",
 5
 ]
+],
+"syn": [
+"continuous",
+"unbroken"
+],
+"ant": [
+"broken",
+"interrupted"
 ]
 },
 {
@@ -10897,7 +11746,12 @@
 "2026-12-04",
 5
 ]
-]
+],
+"syn": [
+"therapy",
+"cure"
+],
+"ant": []
 },
 {
 "w": "warning",
@@ -10913,7 +11767,12 @@
 "2026-12-04",
 5
 ]
-]
+],
+"syn": [
+"alert",
+"caution"
+],
+"ant": []
 },
 {
 "w": "security",
@@ -10945,6 +11804,14 @@
 "2026-11-17",
 5
 ]
+],
+"syn": [
+"safety",
+"protection"
+],
+"ant": [
+"danger",
+"risk"
 ]
 },
 {
@@ -10965,6 +11832,14 @@
 "2026-12-02",
 4
 ]
+],
+"syn": [
+"benefit",
+"advantage"
+],
+"ant": [
+"harm",
+"disadvantage"
 ]
 },
 {
@@ -10985,6 +11860,14 @@
 "2026-11-27",
 1
 ]
+],
+"syn": [
+"expand",
+"extend"
+],
+"ant": [
+"shrink",
+"stop"
 ]
 },
 {
@@ -11001,6 +11884,14 @@
 "2026-12-03",
 1
 ]
+],
+"syn": [
+"teamwork",
+"partnership"
+],
+"ant": [
+"conflict",
+"competition"
 ]
 },
 {
@@ -11017,6 +11908,14 @@
 "2026-12-03",
 1
 ]
+],
+"syn": [
+"strengthen",
+"increase"
+],
+"ant": [
+"weaken",
+"lessen"
 ]
 },
 {
@@ -11033,22 +11932,14 @@
 "2026-12-03",
 2
 ]
-]
-},
-{
-"w": "territory",
-"pos": "n.",
-"kk": "[ˈtɛrəˌtɔri]",
-"zh": "領土",
-"def": "Land that belongs to a specific country or group.",
-"ex": "The company is expanding into new sales territory.",
-"exzh": "公司正在擴展新的銷售領域。",
-"a": "",
-"d": [
-[
-"2026-12-03",
-2
-]
+],
+"syn": [
+"unfriendly",
+"aggressive"
+],
+"ant": [
+"friendly",
+"welcoming"
 ]
 },
 {
@@ -11065,6 +11956,14 @@
 "2026-12-03",
 3
 ]
+],
+"syn": [
+"growth",
+"increase"
+],
+"ant": [
+"shrinkage",
+"reduction"
 ]
 },
 {
@@ -11081,6 +11980,14 @@
 "2026-12-03",
 3
 ]
+],
+"syn": [
+"crowded",
+"packed"
+],
+"ant": [
+"empty",
+"deserted"
 ]
 },
 {
@@ -11097,6 +12004,14 @@
 "2026-12-03",
 3
 ]
+],
+"syn": [
+"unfair",
+"unbalanced"
+],
+"ant": [
+"equal",
+"fair"
 ]
 },
 {
@@ -11113,7 +12028,12 @@
 "2026-12-03",
 4
 ]
-]
+],
+"syn": [
+"backer",
+"funder"
+],
+"ant": []
 },
 {
 "w": "billionaire",
@@ -11129,6 +12049,13 @@
 "2026-12-03",
 4
 ]
+],
+"syn": [
+"magnate",
+"plutocrat"
+],
+"ant": [
+"pauper"
 ]
 },
 {
@@ -11145,6 +12072,14 @@
 "2026-12-03",
 4
 ]
+],
+"syn": [
+"praise",
+"honor"
+],
+"ant": [
+"insult",
+"disrespect"
 ]
 },
 {
@@ -11169,6 +12104,14 @@
 "2026-11-17",
 4
 ]
+],
+"syn": [
+"test",
+"difficulty"
+],
+"ant": [
+"cinch",
+"piece of cake"
 ]
 },
 {
@@ -11189,7 +12132,12 @@
 "2026-11-26",
 3
 ]
-]
+],
+"syn": [
+"check",
+"examine"
+],
+"ant": []
 },
 {
 "w": "demand",
@@ -11209,6 +12157,13 @@
 "2026-11-25",
 2
 ]
+],
+"syn": [
+"need",
+"request"
+],
+"ant": [
+"supply"
 ]
 },
 {
@@ -11229,6 +12184,14 @@
 "2026-11-15",
 4
 ]
+],
+"syn": [
+"regional",
+"community"
+],
+"ant": [
+"national",
+"global"
 ]
 },
 {
@@ -11245,6 +12208,14 @@
 "2026-12-02",
 1
 ]
+],
+"syn": [
+"alien",
+"external"
+],
+"ant": [
+"native",
+"domestic"
 ]
 },
 {
@@ -11261,6 +12232,14 @@
 "2026-12-02",
 2
 ]
+],
+"syn": [
+"force",
+"brutality"
+],
+"ant": [
+"peace",
+"calm"
 ]
 },
 {
@@ -11277,6 +12256,14 @@
 "2026-12-02",
 2
 ]
+],
+"syn": [
+"powerful",
+"forceful"
+],
+"ant": [
+"weak",
+"fragile"
 ]
 },
 {
@@ -11293,6 +12280,14 @@
 "2026-12-02",
 2
 ]
+],
+"syn": [
+"global",
+"worldwide"
+],
+"ant": [
+"domestic",
+"local"
 ]
 },
 {
@@ -11309,6 +12304,14 @@
 "2026-12-02",
 3
 ]
+],
+"syn": [
+"shut down",
+"lock up"
+],
+"ant": [
+"open",
+"start"
 ]
 },
 {
@@ -11325,6 +12328,14 @@
 "2026-12-02",
 5
 ]
+],
+"syn": [
+"dispute",
+"quarrel"
+],
+"ant": [
+"agreement",
+"harmony"
 ]
 },
 {
@@ -11345,6 +12356,14 @@
 "2026-11-27",
 4
 ]
+],
+"syn": [
+"position",
+"station"
+],
+"ant": [
+"withdraw",
+"recall"
 ]
 },
 {
@@ -11361,6 +12380,14 @@
 "2026-12-01",
 2
 ]
+],
+"syn": [
+"highlights",
+"stresses"
+],
+"ant": [
+"downplays",
+"ignores"
 ]
 },
 {
@@ -11377,6 +12404,14 @@
 "2026-12-01",
 2
 ]
+],
+"syn": [
+"connection",
+"bond"
+],
+"ant": [
+"separation",
+"division"
 ]
 },
 {
@@ -11393,6 +12428,14 @@
 "2026-12-01",
 2
 ]
+],
+"syn": [
+"leave",
+"go"
+],
+"ant": [
+"arrive",
+"stay"
 ]
 },
 {
@@ -11409,6 +12452,14 @@
 "2026-12-01",
 2
 ]
+],
+"syn": [
+"escort",
+"go with"
+],
+"ant": [
+"leave",
+"abandon"
 ]
 },
 {
@@ -11425,6 +12476,14 @@
 "2026-12-01",
 3
 ]
+],
+"syn": [
+"closure",
+"stoppage"
+],
+"ant": [
+"opening",
+"startup"
 ]
 },
 {
@@ -11441,7 +12500,12 @@
 "2026-12-01",
 3
 ]
-]
+],
+"syn": [
+"cause",
+"present"
+],
+"ant": []
 },
 {
 "w": "dilemma",
@@ -11457,6 +12521,13 @@
 "2026-12-01",
 3
 ]
+],
+"syn": [
+"problem",
+"predicament"
+],
+"ant": [
+"solution"
 ]
 },
 {
@@ -11473,6 +12544,14 @@
 "2026-12-01",
 4
 ]
+],
+"syn": [
+"disagreement",
+"debate"
+],
+"ant": [
+"agreement",
+"harmony"
 ]
 },
 {
@@ -11489,6 +12568,14 @@
 "2026-12-01",
 4
 ]
+],
+"syn": [
+"authentic",
+"genuine"
+],
+"ant": [
+"copied",
+"fake"
 ]
 },
 {
@@ -11505,6 +12592,14 @@
 "2026-12-01",
 5
 ]
+],
+"syn": [
+"discover",
+"spot"
+],
+"ant": [
+"miss",
+"overlook"
 ]
 },
 {
@@ -11521,22 +12616,14 @@
 "2026-12-01",
 5
 ]
-]
-},
-{
-"w": "network",
-"pos": "n.",
-"kk": "[ˈnɛtˌwɝk]",
-"zh": "網路",
-"def": "A group of computers that are connected to each other.",
-"ex": "The office network is very slow today.",
-"exzh": "辦公室網路今天很慢。",
-"a": "",
-"d": [
-[
-"2026-12-01",
-5
-]
+],
+"syn": [
+"illegal",
+"unapproved"
+],
+"ant": [
+"authorized",
+"allowed"
 ]
 },
 {
@@ -11553,6 +12640,14 @@
 "2026-12-01",
 5
 ]
+],
+"syn": [
+"preventive",
+"protective"
+],
+"ant": [
+"reckless",
+"careless"
 ]
 },
 {
@@ -11569,6 +12664,14 @@
 "2026-11-30",
 1
 ]
+],
+"syn": [
+"stern",
+"firm"
+],
+"ant": [
+"easy",
+"lenient"
 ]
 },
 {
@@ -11589,6 +12692,14 @@
 "2026-11-20",
 4
 ]
+],
+"syn": [
+"lessen",
+"reduce"
+],
+"ant": [
+"worsen",
+"tighten"
 ]
 },
 {
@@ -13784,22 +14895,6 @@
 [
 "2026-11-11",
 4
-]
-]
-},
-{
-"w": "accident",
-"pos": "n.",
-"kk": "[ˈæksɪdənt]",
-"zh": "事故",
-"def": "An unfortunate event that happens unexpectedly and causes damage or injury.",
-"ex": "I had a small accident while driving to work today.",
-"exzh": "我今天開車去上班時發生了一點小事故。",
-"a": "",
-"d": [
-[
-"2026-11-11",
-5
 ]
 ]
 },
